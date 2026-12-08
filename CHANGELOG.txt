@@ -26,3 +26,12 @@ Conventions coverage audit.
 
 -New AUD-0003: 7 of 22 conventions enforced, 4 partial, 8 unchecked, 3 judgment.
 -New ASP-0008, ASP-0009, ASP-0010. NCR-0006 extended.
+
+--------------------
+COMMIT 12/08/2026
+Security tab links.
+
+-drift_check.py: new policy rule for files GitHub renders outside the tree. ScanCore covered.
+-.github/SECURITY.md no longer a shared file; each names its own repository.
+-4 new negative tests, 19 in all.
+-NCR-0003 second cause. CAPA-0003 verification corrected.
