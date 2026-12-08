@@ -43,7 +43,8 @@ No product code lives here. What lives here is everything that keeps the product
 
 | Folder | What it holds |
 | :--- | :--- |
-| [`QUALITY_MANUAL.md`](QUALITY_MANUAL.md) | Policy, scope, roles, document & record control, the ISO 9001 / AS9100 map. Start here. |
+| [`AGENTS.md`](AGENTS.md) | The boot sequence for any model that works here. |
+| [`QUALITY_MANUAL.md`](QUALITY_MANUAL.md) | Policy, scope, roles, authority, document & record control, the ISO 9001 / AS9100 map. Start here. |
 | [`SOP/`](SOP) | Standard operating procedures. What we do & who does it. |
 | [`WI/`](WI) | Work instructions. Step by step, for one task. |
 | [`CONTROLS/`](CONTROLS) | Each risk, the control against it, & whether that control is automated. |

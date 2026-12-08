@@ -70,7 +70,36 @@ This is a map, not a certification claim. It shows where each clause's intent li
 | 8.5.1.3 (AS9100) | Production process verification (first article) | [SOP-005](SOP/SOP-005_RELEASE.md): every version's Evidence section |
 | 8.5.2 | Identification & traceability | Version stamps, CHANGELOG, record IDs |
 | 8.6 | Release of products | Static analysis gate & suites, per product |
-| 8.7 | Nonconforming outputs | [SOP-003](SOP/SOP-003_NONCONFORMANCE_AND_CAPA.md), [RECORDS/NCR/](RECORDS/NCR) |
+| 8.7 | Nonconforming outputs, concessions | [SOP-003](SOP/SOP-003_NONCONFORMANCE_AND_CAPA.md), [RECORDS/NCR/](RECORDS/NCR), §7 & [RECORDS/HOLDS/](RECORDS/HOLDS) |
 | 9.2 | Internal audit | [RECORDS/AUDITS/](RECORDS/AUDITS) |
 | 9.3 | Management review | [SOP-006](SOP/SOP-006_PLANNING_AND_QUALITY_CYCLE.md), [RECORDS/REVIEWS/](RECORDS/REVIEWS) |
 | 10.2 | Corrective action | [SOP-003](SOP/SOP-003_NONCONFORMANCE_AND_CAPA.md), [RECORDS/CAPA/](RECORDS/CAPA) |
+
+## 7. Authority
+
+### Decisions only the Owner makes
+
+No chat, agent or orchestrator makes these. Reaching one is a halt: stop & ask.
+
+- Choosing or changing a version stamp.
+- Cutting, moving or deleting a tag or a release.
+- The timing & content of any disclosure, & publishing an advisory.
+- Changing a repository's settings, permissions or integrations.
+- Approving an SOP or work instruction, or changing one's status.
+- Approving a dependency, or renewing an approval.
+- Releasing a hold by concession (below).
+- Deleting anything that cannot be restored: a branch with unmerged work, a record, a file outside a working copy.
+- Anything that spends money, or speaks for HonestRepair in public.
+
+### Stop-ship
+
+The Purple Team may place a **hold** on any release, of any product, at any time, when it has evidence that the release does not conform. A hold is a record in [`RECORDS/HOLDS/`](RECORDS/HOLDS). While it is open, the product is not tagged, published or announced.
+
+A hold is lifted in one of two ways only:
+
+1. **By correction.** The finding is fixed, the evidence shows it, & the Purple Team closes the hold.
+2. **By concession.** The Owner decides to release anyway. The concession is written into the hold record, in public, with the reason & the Owner's name, before the release goes out. It is never removed.
+
+The Owner keeps the final say, because the Owner is accountable. What the Owner may not do is release quietly: an override that leaves no record is the failure this section exists to prevent. Releasing by concession is allowed. Releasing without a record is not.
+
+The Purple Team may not hold a release for anything but evidence of nonconformance. Not for opinion, for a preference, or to force a priority.
