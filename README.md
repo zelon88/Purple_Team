@@ -11,6 +11,7 @@
   <a href="QUALITY_MANUAL.md"><strong>Quality Manual</strong></a> ·
   <a href="RECORDS/NCR">Nonconformances</a> ·
   <a href="CONTROLS/CONTROL_MATRIX.md">Control Matrix</a> ·
+  <a href="WORK_ORDERS">Work Orders</a> ·
   <a href="ASPIRATIONS">Aspirations</a>
 </p>
 
@@ -49,7 +50,8 @@ No product code lives here. What lives here is everything that keeps the product
 | [`REGISTERS/`](REGISTERS) | Controlled documents across every repository, & the risk register. |
 | [`RECORDS/`](RECORDS) | Nonconformance reports, corrective & preventive actions, audits, management reviews. |
 | [`TOOLS/`](TOOLS) | Cross-repository checks. Product QC tools stay canon in the Engine. |
-| [`ASPIRATIONS/`](ASPIRATIONS) | Forward-looking proposals, promoted to Discussions by the Owner. |
+| [`WORK_ORDERS/`](WORK_ORDERS) | Jobs ready to hand to the chat that owns the code. |
+| [`ASPIRATIONS/`](ASPIRATIONS) | Ideas & directions, from first sketch to shipped or closed. |
 | [`CHANGELOG.txt`](CHANGELOG.txt) | Every change to this repository. |
 
 ---

@@ -33,6 +33,7 @@ Every product released under the HonestRepair name, & the processes that build, 
 | Role | Who | Responsible for |
 | :--- | :--- | :--- |
 | Owner | Justin Grimes | Accountable for every decision. Approves SOPs. Owns version stamps, release timing & disclosure timing. |
+| Orchestrator | The Owner, today | Chooses the next job & hands it to a chat, under [SOP-004](SOP/SOP-004_ORCHESTRATION.md). Written as a role, not a person, so the chair can change hands. |
 | Purple Team | The "Purple Team / QC" chat | Writes & maintains this repository: SOPs, records, the control matrix & the cross-repository checks. Ships no product code. |
 | Canon | The HRProprietary chat | Engine development & reconciliation of Engine changes made in the application chats. |
 | Process owners | Each application chat, the ScanCore chat & the dependency approval chat | Carry out corrective actions in the code they own. |
@@ -42,7 +43,7 @@ The Purple Team finds & specifies. The chat that owns the code makes the change.
 ## 4. Document control
 
 - Every controlled document carries an **ID**, a **Status** & an **Owner** at the top.
-- IDs: `QM-`, `SOP-`, `WI-` for documents; `NCR-`, `CAPA-`, `AUD-`, `MR-` for records; `ASP-` for proposals. Numbers are never reused.
+- IDs: `QM-`, `SOP-`, `WI-` for documents; `NCR-`, `CAPA-`, `AUD-`, `MR-` for records; `ASP-` for ideas & proposals; `WO-` for work orders. Numbers are never reused.
 - Status: `DRAFT` → `EFFECTIVE` → `SUPERSEDED`. A document becomes `EFFECTIVE` only when the Owner approves it. Until then it is guidance, not procedure.
 - Revision history is the git history plus [`CHANGELOG.txt`](CHANGELOG.txt). A superseded document stays in place with its status changed & a pointer to its replacement.
 - Documents controlled in the product repositories (CODING_CONVENTIONS, ABOUT_QUALITY_CONTROL, SECURITY, DEPENDENCY_APPROVALS & the rest) stay where they are. This repository lists them in the [document register](REGISTERS/DOCUMENT_REGISTER.md) & does not copy them.

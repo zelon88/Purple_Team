@@ -1,0 +1,47 @@
+# Work Orders
+
+A work order hands one job to the chat that owns the code. It must stand alone: a chat that has never seen this repository can read it & do the job. [SOP-004](../SOP/SOP-004_ORCHESTRATION.md) says how the next job is chosen.
+
+## Lifecycle
+
+| Status | Meaning |
+| :--- | :--- |
+| `READY` | Written & waiting for quota. |
+| `IN PROGRESS` | Handed to a chat. |
+| `DONE` | Shipped. The record says in which version & what changed from the order. |
+| `CLOSED` | Not done, with the reason. A normal outcome. |
+
+## Size
+
+`Small`, `Medium` or `Large`, matched to the quota classes in SOP-004.
+
+## Shape
+
+Copy this:
+
+```
+# WO-0000 Title
+
+**ID:** WO-0000
+**Status:** READY
+**For:** the chat that owns the code
+**Size:** Small / Medium / Large, & what that buys
+**Answers:** the record or aspiration this comes from
+**Opened:** YYYY-MM-DD
+
+## Why
+## What to build
+## Tests, including the ones that must fail
+## Done means
+```
+
+## Embargo
+
+A work order for a vulnerability still under disclosure is not written here. It goes to the Owner privately, & a stub follows the rules of [WI-001](../WI/WI-001_EMBARGOED_RECORD_STUB.md).
+
+## Index
+
+| ID | Title | For | Size | Status |
+| :--- | :--- | :--- | :--- | :--- |
+| [WO-0001](WO-0001_CONVENTION_22_CHECK.md) | A check for convention 22 | Canon | Medium | READY |
+| [WO-0002](WO-0002_EDGE_UPDATE_BRANCH.md) | Bleeding Edge updates follow the default branch | Canon | Small | READY |
