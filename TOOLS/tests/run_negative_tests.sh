@@ -1,0 +1,97 @@
+#!/usr/bin/env bash
+# Negative tests for the Purple Team tools.
+# Each case plants a known fault & expects the tool's documented exit code.
+# Usage:  bash TOOLS/tests/run_negative_tests.sh
+# Exit 0 when every case behaves as expected, 1 otherwise.
+
+set -u
+TOOLS="$(cd "$(dirname "$0")/.." && pwd)"
+REPO="$(dirname "$TOOLS")"
+WORK="$(mktemp -d)"
+trap 'rm -rf "$WORK"' EXIT
+PASS=0
+FAIL=0
+
+# Run a command & compare its exit code with the expected one.
+expect() {
+  local want="$1" name="$2"; shift 2
+  "$@" > "$WORK/out.txt" 2>&1
+  local got=$?
+  if [ "$got" = "$want" ]; then
+    echo "PASS  $name (exit $got)"; PASS=$((PASS + 1))
+  else
+    echo "FAIL  $name (wanted $want, got $got)"; sed 's/^/      /' "$WORK/out.txt"; FAIL=$((FAIL + 1))
+  fi
+}
+
+# Build a clean fixture of four repositories that share one tool & one security pointer.
+makeClones() {
+  rm -rf "$WORK/clones"
+  for repo in Canon AppA AppB; do
+    mkdir -p "$WORK/clones/$repo/Tools" "$WORK/clones/$repo/.github" "$WORK/clones/$repo/Documentation"
+    printf 'shared tool v1.0.0\n' > "$WORK/clones/$repo/Tools/check.py"
+    printf '# Policy\nSee [full](../Documentation/SECURITY.md).\n' > "$WORK/clones/$repo/.github/SECURITY.md"
+    printf '# Full policy\n' > "$WORK/clones/$repo/Documentation/SECURITY.md"
+  done
+  cat > "$WORK/manifest.txt" <<'EOF'
+canon   Canon
+repos   Canon AppA AppB
+shared  Tools/check.py
+shared  .github/SECURITY.md
+links   .github/SECURITY.md
+EOF
+}
+
+D="python3 $TOOLS/drift_check.py"
+
+makeClones
+expect 0 "drift: identical copies pass" $D "$WORK/clones" "$WORK/manifest.txt"
+
+makeClones; printf 'local edit\n' >> "$WORK/clones/AppA/Tools/check.py"
+expect 1 "drift: undeclared change fails" $D "$WORK/clones" "$WORK/manifest.txt"
+
+makeClones; printf 'shared tool v1.0.0ur\n' > "$WORK/clones/AppA/Tools/check.py"
+expect 0 "drift: change with ur stamp is declared" $D "$WORK/clones" "$WORK/manifest.txt"
+grep -q '^UNRECON' "$WORK/out.txt" && { echo "PASS  drift: ur copy reported UNRECON"; PASS=$((PASS + 1)); } || { echo "FAIL  drift: ur copy not reported UNRECON"; FAIL=$((FAIL + 1)); }
+
+makeClones; rm "$WORK/clones/AppB/Tools/check.py"
+expect 1 "drift: missing copy fails" $D "$WORK/clones" "$WORK/manifest.txt"
+
+makeClones; rm "$WORK/clones/Canon/Tools/check.py"
+expect 1 "drift: missing canon copy fails" $D "$WORK/clones" "$WORK/manifest.txt"
+
+makeClones; rm "$WORK/clones/AppB/Documentation/SECURITY.md"
+expect 1 "drift: broken link fails" $D "$WORK/clones" "$WORK/manifest.txt"
+
+makeClones; printf 'bogus line\n' >> "$WORK/manifest.txt"
+expect 2 "drift: unreadable manifest exits 2" $D "$WORK/clones" "$WORK/manifest.txt"
+
+makeClones; rm -rf "$WORK/clones/AppB"
+expect 2 "drift: missing clone exits 2" $D "$WORK/clones" "$WORK/manifest.txt"
+
+E="python3 $TOOLS/embargo_check.py"
+
+rm -rf "$WORK/repo"; mkdir -p "$WORK/repo"; cp -r "$REPO/RECORDS" "$WORK/repo/"
+expect 0 "embargo: this repository's stubs pass" $E "$WORK/repo"
+
+printf 'The attack works by doing X.\n' >> "$WORK/repo/RECORDS/NCR/NCR-0001.md"
+expect 1 "embargo: detail in a stub fails" $E "$WORK/repo"
+
+rm -rf "$WORK/repo"; mkdir -p "$WORK/repo"; cp -r "$REPO/RECORDS" "$WORK/repo/"
+printf '**Severity:** Critical\n' >> "$WORK/repo/RECORDS/CAPA/CAPA-0001.md"
+expect 1 "embargo: a field outside the list fails" $E "$WORK/repo"
+
+rm -rf "$WORK/repo"; mkdir -p "$WORK/repo"; cp -r "$REPO/RECORDS" "$WORK/repo/"
+sed -i 's/^# NCR-0001$/# NCR-0001 A descriptive title/' "$WORK/repo/RECORDS/NCR/NCR-0001.md"
+expect 1 "embargo: a heading with a title fails" $E "$WORK/repo"
+
+rm -rf "$WORK/repo"; mkdir -p "$WORK/repo"; cp -r "$REPO/RECORDS" "$WORK/repo/"
+sed -i 's/^> Embargoed\..*/> Embargoed. It concerns the sign in page./' "$WORK/repo/RECORDS/NCR/NCR-0001.md"
+expect 1 "embargo: text added to the notice fails" $E "$WORK/repo"
+
+rm -rf "$WORK/repo"; mkdir -p "$WORK/repo"
+expect 2 "embargo: no RECORDS folder exits 2" $E "$WORK/repo"
+
+echo
+echo "$PASS passed, $FAIL failed."
+[ "$FAIL" = 0 ]
