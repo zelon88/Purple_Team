@@ -52,3 +52,9 @@ Release & quality cycle.
 -New SOP-005 Release & Versioning. SOP-006 Planning & Quality Cycle. DRAFT.
 -New WI-002 Qualified Models & Effort. DRAFT.
 -New REG-003 Hand Inspection Register.
+
+--------------------
+COMMIT 12/08/2026
+Canon & Fable products.
+
+-WI-002: Canon extracts the Engine from HRProtect's drop-in & changes only Engine files.
