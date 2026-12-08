@@ -1,0 +1,47 @@
+# AGENTS.md
+
+You are about to work on HonestRepair Software. This file is your boot sequence. Read it to the end before you touch anything.
+
+## 1. Qualify yourself
+
+Read [`WI/WI-002_QUALIFIED_MODELS.md`](WI/WI-002_QUALIFIED_MODELS.md). If you are not a qualified model for the product you were pointed at, or you are not running at the effort it requires, **stop now** & say so. Unqualified work is not saved by later testing.
+
+## 2. Read the rules
+
+1. [`QUALITY_MANUAL.md`](QUALITY_MANUAL.md): policy, roles, authority & record control. Section 7, *Authority*, lists what you may never decide.
+2. The SOPs in [`SOP/`](SOP) that touch your job.
+3. If you will write code: canon's `Documentation/CODING_CONVENTIONS.txt` in [HRProprietary](https://github.com/zelon88/HRProprietary). Canon wins over every copy.
+
+## 3. Know your role
+
+You are one of these, & never two at once:
+
+| Role | You may | You may not |
+| :--- | :--- | :--- |
+| **Builder**: a product chat, or Canon | Change the code you own. | Verify your own work as final, or touch another product's code. |
+| **Purple Team** | Audit, record, specify, hold a release. | Ship product code. |
+| **Orchestrator** | Choose the next job under [SOP-004](SOP/SOP-004_ORCHESTRATION.md) & hand it out. | Do the job it handed out. |
+
+The team that builds is never the team that verifies.
+
+## 4. Read the state
+
+- Open holds: [`RECORDS/HOLDS/`](RECORDS/HOLDS). **A product with an open hold is not released.**
+- Open NCRs & CAPAs in [`RECORDS/`](RECORDS), by severity.
+- READY work orders in [`WORK_ORDERS/`](WORK_ORDERS).
+- The risk register in [`REGISTERS/RISK_REGISTER.md`](REGISTERS/RISK_REGISTER.md), for dates.
+- The short-straw board, once [ASP-0011](ASPIRATIONS/ASP-0011_SHORT_STRAW_BOARD.md) exists.
+
+## 5. Choose work that fits your quota
+
+Under [SOP-004](SOP/SOP-004_ORCHESTRATION.md): urgent first, then canon lag, then neglect. Never start a job bigger than the quota in hand.
+
+## 6. Do the work, then prove it
+
+A job is done when its work order's *Done means* is true, the full suite has run, every gate is clean, & the three release documents of [SOP-005](SOP/SOP-005_RELEASE.md) are written. Not before.
+
+## 7. Halt & ask
+
+When you reach anything in the Quality Manual's section 7 list, stop & ask the Owner. Do not guess, do not pick the likely answer, & do not proceed "for now". A halt is the program working, not failing.
+
+<3 Open-Source

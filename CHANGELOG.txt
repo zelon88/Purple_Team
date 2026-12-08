@@ -58,3 +58,11 @@ COMMIT 12/08/2026
 Canon & Fable products.
 
 -WI-002: Canon extracts the Engine from HRProtect's drop-in & changes only Engine files.
+
+--------------------
+COMMIT 12/08/2026
+Boot sequence & authority.
+
+-New AGENTS.md, the boot sequence for any model.
+-Quality Manual section 7: Owner-only decisions, stop-ship holds, release by concession.
+-New RECORDS/HOLDS. SOP-003 containment places a hold.
