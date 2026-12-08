@@ -66,10 +66,11 @@ This is a map, not a certification claim. It shows where each clause's intent li
 | 8.1.2 (AS9100) | Configuration management | Engine canon, `r` / `ur` stamps, reconciliation files, [`drift_check.py`](TOOLS/drift_check.py) |
 | 8.1.4 (AS9100) | Counterfeit & suspect parts | Dependency approvals, supply chain audit, [SOP-001](SOP/SOP-001_UPSTREAM_DEFECTS.md) |
 | 8.4 | Externally provided products | Dependency manifests & approvals, [SOP-001](SOP/SOP-001_UPSTREAM_DEFECTS.md) |
-| 8.5.1.3 (AS9100) | Production process verification (first article) | Release verification: test suites, planted faults, upgrade tests |
+| 7.2 | Competence | [WI-002](WI/WI-002_QUALIFIED_MODELS.md): qualified models & effort |
+| 8.5.1.3 (AS9100) | Production process verification (first article) | [SOP-005](SOP/SOP-005_RELEASE.md): every version's Evidence section |
 | 8.5.2 | Identification & traceability | Version stamps, CHANGELOG, record IDs |
 | 8.6 | Release of products | Static analysis gate & suites, per product |
 | 8.7 | Nonconforming outputs | [SOP-003](SOP/SOP-003_NONCONFORMANCE_AND_CAPA.md), [RECORDS/NCR/](RECORDS/NCR) |
 | 9.2 | Internal audit | [RECORDS/AUDITS/](RECORDS/AUDITS) |
-| 9.3 | Management review | [RECORDS/REVIEWS/](RECORDS/REVIEWS) |
+| 9.3 | Management review | [SOP-006](SOP/SOP-006_PLANNING_AND_QUALITY_CYCLE.md), [RECORDS/REVIEWS/](RECORDS/REVIEWS) |
 | 10.2 | Corrective action | [SOP-003](SOP/SOP-003_NONCONFORMANCE_AND_CAPA.md), [RECORDS/CAPA/](RECORDS/CAPA) |

@@ -44,3 +44,11 @@ Orchestration.
 -New WORK_ORDERS: WO-0001 Convention 22 check, WO-0002 Edge update branch.
 -ASPIRATIONS lifecycle, As conceived / As built. New ASP-0011.
 -Orchestrator role in the Quality Manual.
+
+--------------------
+COMMIT 12/08/2026
+Release & quality cycle.
+
+-New SOP-005 Release & Versioning. SOP-006 Planning & Quality Cycle. DRAFT.
+-New WI-002 Qualified Models & Effort. DRAFT.
+-New REG-003 Hand Inspection Register.
