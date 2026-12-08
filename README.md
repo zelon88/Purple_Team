@@ -1,44 +1,87 @@
-# Purple_Team
+<h1 align="center">Purple_Team</h1>
 
-Quality Control Archive for HonestRepair Software.
+<h3 align="center">We attack our own software, in public, and write down how we stopped ourselves.</h3>
 
-This repository is the quality system for every HonestRepair product: the HRProprietary Engine, HRConvert2, HRCloud3, HRProtect, ScanCore & whatever comes next. It holds no product code. It holds the procedures we work by, the records of what went wrong & how we fixed it, & the checks that keep it from happening again.
+<p align="center">
+  The quality system behind every HonestRepair product.<br>
+  <strong>HRProprietary Engine</strong> · <strong>HRConvert2</strong> · <strong>HRCloud3</strong> · <strong>HRProtect</strong> · <strong>ScanCore</strong>
+</p>
 
-The name says how we work. The red pass asks how a product, a procedure or a person's assumption fails, drifts or gets abused. The blue pass names the control that catches it. A finding is closed only when that control runs without anyone having to remember it.
+<p align="center">
+  <a href="QUALITY_MANUAL.md"><strong>Quality Manual</strong></a> ·
+  <a href="RECORDS/NCR">Nonconformances</a> ·
+  <a href="CONTROLS/CONTROL_MATRIX.md">Control Matrix</a> ·
+  <a href="ASPIRATIONS">Aspirations</a>
+</p>
 
-## Aims
+---
 
-1. Improve the quality & durability of every HonestRepair product.
-2. Improve organizational stability & trust: anything the products depend on is written down here, not held in one person's head or one chat's memory.
-3. Automate both: every procedure names the check that enforces it.
+## 🟣 Why a Purple Team?
 
-## Layout
+HonestRepair software runs on servers we will never see, for people we will never meet. They cannot audit us, so we audit ourselves, and we do it where anyone can watch.
+
+Red teams break things. Blue teams defend them. A purple team does both at once, on every finding:
+
+- **🔴 The red pass** asks how a product, a procedure or an assumption fails, drifts or gets abused.
+- **🔵 The blue pass** names the control that catches it.
+- **🟣 A finding closes** only when that control runs without anyone having to remember it, and has been seen to fail against the defect it targets.
+
+No product code lives here. What lives here is everything that keeps the product code honest.
+
+---
+
+## 🎯 Aims
+
+1. **Durability.** Improve the quality and durability of every HonestRepair product.
+2. **Trust.** Anything the products depend on is written down here, not held in one person's head or one chat's memory.
+3. **Automation.** Every procedure names the check that enforces it.
+
+---
+
+## 🗂️ What Is Here
 
 | Folder | What it holds |
 | :--- | :--- |
 | [`QUALITY_MANUAL.md`](QUALITY_MANUAL.md) | Policy, scope, roles, document & record control, the ISO 9001 / AS9100 map. Start here. |
 | [`SOP/`](SOP) | Standard operating procedures. What we do & who does it. |
 | [`WI/`](WI) | Work instructions. Step by step, for one task. |
-| [`CONTROLS/`](CONTROLS) | The control matrix: each risk, the control against it, & whether that control is automated. |
-| [`REGISTERS/`](REGISTERS) | Living lists: controlled documents across all repositories, & the risk register. |
+| [`CONTROLS/`](CONTROLS) | Each risk, the control against it, & whether that control is automated. |
+| [`REGISTERS/`](REGISTERS) | Controlled documents across every repository, & the risk register. |
 | [`RECORDS/`](RECORDS) | Nonconformance reports, corrective & preventive actions, audits, management reviews. |
 | [`TOOLS/`](TOOLS) | Cross-repository checks. Product QC tools stay canon in the Engine. |
-| [`ASPIRATIONS/`](ASPIRATIONS) | Forward-looking proposals. The owner promotes them to Discussions. |
+| [`ASPIRATIONS/`](ASPIRATIONS) | Forward-looking proposals, promoted to Discussions by the Owner. |
 | [`CHANGELOG.txt`](CHANGELOG.txt) | Every change to this repository. |
 
-## Running the checks
+---
+
+## ⚙️ Running The Checks
 
 ```
 python3 TOOLS/embargo_check.py
 python3 TOOLS/drift_check.py <folder holding clones of the product repositories>
+bash TOOLS/tests/run_negative_tests.sh
 ```
 
-See [`TOOLS/README.md`](TOOLS/README.md).
+Every check exits `0` when clean, `1` when it finds something & `2` when it could not run. See [`TOOLS/README.md`](TOOLS/README.md).
 
-## Security
+---
 
-This repository is public. Vulnerabilities still under coordinated disclosure appear here only as embargoed stubs. To report a vulnerability, use the **Security** tab of the affected product's repository.
+## 🔐 Security
 
-## License
+This repository is public. A vulnerability still under coordinated disclosure appears here only as an embargoed stub, & its details are published when the fix has reached users.
 
-GPLv3. See [`LICENSE`](LICENSE).
+To report a vulnerability, use **Security → Report a vulnerability** on the affected product's repository. Every report is read, & every reporter is credited.
+
+---
+
+## 📜 License
+
+[GNU General Public License v3.0](LICENSE).
+
+<p align="center">
+  <sub>Built by <a href="https://github.com/zelon88">@zelon88</a>, who would rather find it first.</sub>
+</p>
+
+<p align="center">
+  <strong>&lt;3 Open-Source</strong>
+</p>

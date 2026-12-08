@@ -14,7 +14,7 @@ Controlled documents that live in the product repositories. They stay where they
 | `Documentation/ABOUT_QUALITY_CONTROL.txt` | ✓ | ✓ | ✓ | ✓ | ✓ |
 | `Documentation/ABOUT_DEPENDENCIES.txt` | ✓ | ✓ | ✓ | ✓ | – |
 | `Documentation/DEPENDENCY_APPROVALS.txt` | ✓ | ✓ | ✓ | ✓ | – |
-| `Documentation/SECURITY.md` & `.txt` | ✗ NCR-0003 | ✓ | ✗ NCR-0003 | ✗ NCR-0003 | ✓ |
+| `Documentation/SECURITY.md` & `.txt` | ✓ | ✓ | ✓ | PR #6 | ✓ |
 | `.github/SECURITY.md` (pointer) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | `Documentation/ERROR_DESCRIPTIONS.txt` | ✓ | ✓ | ✓ | ✓ | ✓ |
 | `Documentation/CHANGELOG.txt` | – | ✓ | ✓ | ✓ | ✓ |
@@ -31,7 +31,7 @@ Controlled documents that live in the product repositories. They stay where they
 
 | Document | Canon source | Owning chat |
 | :--- | :--- | :--- |
-| CODING_CONVENTIONS | HRProprietary | Canon |
+| CODING_CONVENTIONS | HRProprietary | Canon. A copy sits in the claude.ai Project instructions, outside every repository; see NCR-0006. |
 | ABOUT_QUALITY_CONTROL & the shared QC tools | HRProprietary | Canon |
 | ABOUT_DEPENDENCIES, DEPENDENCY_APPROVALS | Each repository | Dependency approval chat |
 | SECURITY | Each repository | Each product chat; policy set by [SOP-002](../SOP/SOP-002_COORDINATED_DISCLOSURE.md) |

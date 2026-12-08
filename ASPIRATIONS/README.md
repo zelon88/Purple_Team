@@ -12,3 +12,4 @@ Each proposal says what problem it solves, what it would cost, & which risk or r
 | [ASP-0004](ASP-0004_AUTOMATE_THIS_REPOSITORY.md) | Run this repository's checks without anyone remembering to | PROPOSED |
 | [ASP-0005](ASP-0005_ENGINE_NAMED_QC_TOOLS.md) | Give the shared QC tools Engine names | PROPOSED |
 | [ASP-0006](ASP-0006_UNTRUSTED_READER_TEST_KIT.md) | A standard test kit for every reader of untrusted files | PROPOSED |
+| [ASP-0007](ASP-0007_REPOSITORY_SECURITY_CHECKLIST.md) | A security checklist every repository passes, checked by a tool | PROPOSED |
