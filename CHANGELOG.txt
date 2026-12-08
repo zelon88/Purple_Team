@@ -9,3 +9,4 @@ Initial structure.
 -NCR-0001 (embargoed), NCR-0002, NCR-0003. CAPA-0001 (embargoed), CAPA-0002, CAPA-0003. AUD-0001.
 -ASP-0001 to ASP-0006.
 -New embargo_check.py & drift_check.py, with negative tests.
+-NCR-0004, NCR-0005, AUD-0002, ASP-0007. R-009 & R-010. NCR-0001 & NCR-0003 updated.

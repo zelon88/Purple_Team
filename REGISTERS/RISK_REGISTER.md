@@ -16,3 +16,5 @@ Risks to the products & to the organization that are not yet fully controlled. L
 | R-006 | A temporary upstream fork outlives its reason. | Medium | Medium | SOP-001. | ASP-0003. |
 | R-007 | A page with injected script reads a signed-in key. | Low | High | Output escaping, `textContent`, framing policy. | ASP-0002. |
 | R-008 | One person owns every decision; there is no deputy. | Medium | High | This repository, the documentation & the reconciliation records. | The Owner's call. Writing everything down is the mitigation available today. |
+| R-009 | A fix sits on Bleeding Edge while installations on the default `'latest'` channel wait for the next tag. | Medium | High | None. Tagging is the Owner's decision. | Owner decides whether SOP-002 requires a tag as soon as a security fix ships. |
+| R-010 | A reporter cannot find a private channel & reports in public, or not at all. | Medium | High | Policies & pointers; NCR-0005 open. | Enable private reporting; ASP-0007. |
