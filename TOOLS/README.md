@@ -1,0 +1,37 @@
+# Tools
+
+Cross-repository checks. They read & report; they change nothing. Product QC tools stay canon in the HRProprietary Engine & are not copied here.
+
+Every tool exits `0` when clean, `1` when it finds something, & `2` when it could not run. Every message says what to do next.
+
+## embargo_check.py
+
+```
+python3 TOOLS/embargo_check.py
+```
+
+Fails if any record in `RECORDS/` marked `EMBARGOED` carries a line other than those [WI-001](../WI/WI-001_EMBARGOED_RECORD_STUB.md) allows. Run it before every commit. It cannot judge whether a title says too much; you must.
+
+## drift_check.py
+
+```
+mkdir ../clones && cd ../clones
+git clone --depth 1 https://github.com/zelon88/HRProprietary
+git clone --depth 1 https://github.com/zelon88/HRConvert2
+git clone --depth 1 https://github.com/zelon88/HRCloud3
+git clone --depth 1 https://github.com/zelon88/HRProtect
+cd - && python3 TOOLS/drift_check.py ../clones
+```
+
+Reads [`drift_manifest.txt`](drift_manifest.txt) & reports:
+
+| Result | Meaning |
+| :--- | :--- |
+| `OK` | The copy matches canon, or the link resolves. |
+| `UNRECON` | The copy differs from canon & carries an `ur` stamp. Declared drift. Does not fail. |
+| `FAIL` | Undeclared drift, a missing file, or a link to nothing. |
+| `NOTE` | Information only. |
+
+## Negative tests
+
+Both tools were seen to fail before they were trusted. See `tests/run_negative_tests.sh`.

@@ -1,0 +1,169 @@
+#!/usr/bin/env python3
+# Purple Team drift check.
+# Compares the QC tools that every Engine application carries against the canon copy,
+# and compares documents that one repository keeps in two places.
+# It reads only. It changes nothing.
+#
+# It also checks that the relative links in named documents lead to files that exist.
+#
+# Usage:  python3 TOOLS/drift_check.py <folder holding the repository clones> [manifest]
+#
+# Exit 0: no undeclared drift.
+# Exit 1: undeclared drift, a missing shared file, a mirror pair that differs, or a broken link.
+# Exit 2: the manifest or the clone folder could not be read.
+#
+# A copy that differs from canon but carries an "ur" Engine stamp (for example v5.0.0ur)
+# is reported as UNRECONCILED. That is declared, expected drift & does not fail the check.
+
+import hashlib
+import os
+import re
+import sys
+
+LINK = re.compile(r'\]\(([^)\s]+)\)')
+
+UR_STAMP = re.compile(r'\bv\d+\.\d+\.\d+ur\b')
+
+
+# Return the sha256 of a file, or None when it cannot be read.
+def fileHash(filePath):
+  try:
+    with open(filePath, 'rb') as handle:
+      return hashlib.sha256(handle.read()).hexdigest()
+  except OSError:
+    return None
+
+
+# Return True when the file declares itself unreconciled with an "ur" stamp.
+def carriesUrStamp(filePath):
+  try:
+    with open(filePath, 'r', encoding='utf-8', errors='replace') as handle:
+      return UR_STAMP.search(handle.read()) is not None
+  except OSError:
+    return False
+
+
+# Parse the manifest. Return (canon, repos, shared, mirrors, links), or None with a message on stderr.
+def readManifest(manifestPath):
+  canon, repos, shared, mirrors, links = None, [], [], [], []
+  try:
+    with open(manifestPath, 'r', encoding='utf-8') as handle:
+      lines = handle.readlines()
+  except OSError as error:
+    print('Cannot read the manifest: ' + str(error), file=sys.stderr)
+    return None
+  for number, line in enumerate(lines, 1):
+    words = line.split('#', 1)[0].split()
+    if not words:
+      continue
+    kind, values = words[0], words[1:]
+    if kind == 'canon' and len(values) == 1:
+      canon = values[0]
+    elif kind == 'repos' and values:
+      repos.extend(values)
+    elif kind == 'shared' and len(values) == 1:
+      shared.append(values[0])
+    elif kind == 'mirror' and len(values) == 2:
+      mirrors.append((values[0], values[1]))
+    elif kind == 'links' and len(values) == 1:
+      links.append(values[0])
+    else:
+      print('Manifest line ' + str(number) + ' is not understood: ' + line.strip(), file=sys.stderr)
+      return None
+  if canon is None or canon not in repos:
+    print('The manifest must name a canon repository that is also listed under repos.', file=sys.stderr)
+    return None
+  return canon, repos, shared, mirrors, links
+
+
+# Check every shared file against canon. Return the number of failures.
+def checkShared(cloneRoot, canon, repos, shared):
+  failures = 0
+  for relPath in shared:
+    canonHash = fileHash(os.path.join(cloneRoot, canon, relPath))
+    if canonHash is None:
+      print('FAIL     ' + canon + '/' + relPath + '  Canon copy is missing. Restore it in canon first.')
+      failures += 1
+      continue
+    for repo in repos:
+      if repo == canon:
+        continue
+      copyPath = os.path.join(cloneRoot, repo, relPath)
+      copyHash = fileHash(copyPath)
+      if copyHash is None:
+        print('FAIL     ' + repo + '/' + relPath + '  Missing. Copy it from ' + canon + '.')
+        failures += 1
+      elif copyHash == canonHash:
+        print('OK       ' + repo + '/' + relPath)
+      elif carriesUrStamp(copyPath):
+        print('UNRECON  ' + repo + '/' + relPath + '  Differs from canon & carries an ur stamp. Reconcile in ' + canon + '.')
+      else:
+        print('FAIL     ' + repo + '/' + relPath + '  Differs from canon with no ur stamp. Reconcile it or stamp it ur.')
+        failures += 1
+  return failures
+
+
+# Check every mirror pair inside each repository. Return the number of failures.
+def checkMirrors(cloneRoot, repos, mirrors):
+  failures = 0
+  for repo in repos:
+    for first, second in mirrors:
+      firstHash = fileHash(os.path.join(cloneRoot, repo, first))
+      secondHash = fileHash(os.path.join(cloneRoot, repo, second))
+      if firstHash is None and secondHash is None:
+        continue
+      if firstHash is None or secondHash is None:
+        print('NOTE     ' + repo + '  Carries only one of ' + first + ' & ' + second + '.')
+      elif firstHash != secondHash:
+        print('FAIL     ' + repo + '  ' + first + ' & ' + second + ' differ. Keep one source & copy it to the other.')
+        failures += 1
+      else:
+        print('OK       ' + repo + '  ' + first + ' = ' + second)
+  return failures
+
+
+# Check that every relative link in each named document resolves. Return the number of failures.
+def checkLinks(cloneRoot, repos, links):
+  failures = 0
+  for repo in repos:
+    for relPath in links:
+      docPath = os.path.join(cloneRoot, repo, relPath)
+      try:
+        with open(docPath, 'r', encoding='utf-8', errors='replace') as handle:
+          text = handle.read()
+      except OSError:
+        continue
+      for target in LINK.findall(text):
+        if re.match(r'^[a-z]+:', target) or target.startswith('#'):
+          continue
+        targetPath = os.path.normpath(os.path.join(os.path.dirname(docPath), target.split('#', 1)[0]))
+        if os.path.exists(targetPath):
+          print('OK       ' + repo + '/' + relPath + '  -> ' + target)
+        else:
+          print('FAIL     ' + repo + '/' + relPath + '  Links to ' + target + ', which does not exist. Add the file or fix the link.')
+          failures += 1
+  return failures
+
+
+def main():
+  if len(sys.argv) not in (2, 3):
+    print('Usage: python3 TOOLS/drift_check.py <folder holding the repository clones> [manifest]', file=sys.stderr)
+    return 2
+  cloneRoot = sys.argv[1]
+  manifestPath = sys.argv[2] if len(sys.argv) == 3 else os.path.join(os.path.dirname(os.path.abspath(__file__)), 'drift_manifest.txt')
+  manifest = readManifest(manifestPath)
+  if manifest is None:
+    return 2
+  canon, repos, shared, mirrors, links = manifest
+  missing = [repo for repo in repos if not os.path.isdir(os.path.join(cloneRoot, repo))]
+  if missing:
+    print('These clones are not in ' + cloneRoot + ': ' + ', '.join(missing), file=sys.stderr)
+    return 2
+  failures = checkShared(cloneRoot, canon, repos, shared) + checkMirrors(cloneRoot, repos, mirrors) + checkLinks(cloneRoot, repos, links)
+  print('')
+  print(str(failures) + ' failure(s).')
+  return 1 if failures else 0
+
+
+if __name__ == '__main__':
+  sys.exit(main())

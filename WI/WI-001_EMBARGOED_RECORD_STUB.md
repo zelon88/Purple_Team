@@ -1,0 +1,36 @@
+# WI-001 Writing an Embargoed Record Stub
+
+**ID:** WI-001
+**Status:** DRAFT
+**Owner:** Justin Grimes (zelon88)
+
+Use this when a record concerns a vulnerability still under coordinated disclosure ([SOP-002](../SOP/SOP-002_COORDINATED_DISCLOSURE.md)).
+
+## Steps
+
+1. Write the full record somewhere private first: a draft security advisory on the affected repository, or a document the Owner holds.
+2. Create the stub in this repository using only the lines below. Nothing else is allowed, not even a comment.
+3. Run `python3 TOOLS/embargo_check.py`. It must pass before you commit.
+4. Read the **Title** one more time. The check cannot judge it. It must not name the attack, the weakness, the component or the header involved.
+
+## The stub
+
+```
+# NCR-0000
+
+> Embargoed. Details will be published here when the owner releases them.
+
+**ID:** NCR-0000
+**Title:** Security finding (embargoed)
+**Status:** EMBARGOED
+**Opened:** YYYY-MM-DD
+**Owner:** Justin Grimes (zelon88)
+**Products:** every affected product, each marked fixed or open
+**Private record:** where the full record is held, without a link to it
+**Release condition:** the owner's decision, or a date
+**Linked:** other record IDs
+```
+
+## Allowed lines
+
+A heading that is the record ID alone, the `> Embargoed.` notice exactly as shown, blank lines, & the fields **ID**, **Title**, **Status**, **Opened**, **Owner**, **Products**, **Private record**, **Release condition** & **Linked**.

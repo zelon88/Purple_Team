@@ -1,0 +1,11 @@
+--------------------
+COMMIT 12/07/2026
+Initial structure.
+
+-README, Quality Manual, ISO 9001 / AS9100 map.
+-SOP-001 Upstream defects. SOP-002 Coordinated disclosure. SOP-003 NCR & CAPA. All DRAFT.
+-WI-001 Embargoed record stubs.
+-Control matrix, document register, risk register.
+-NCR-0001 (embargoed), NCR-0002, NCR-0003. CAPA-0001 (embargoed), CAPA-0002, CAPA-0003. AUD-0001.
+-ASP-0001 to ASP-0006.
+-New embargo_check.py & drift_check.py, with negative tests.

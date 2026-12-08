@@ -1,0 +1,74 @@
+# Quality Manual
+
+**ID:** QM-001
+**Status:** DRAFT
+**Owner:** Justin Grimes (zelon88)
+
+## 1. Policy
+
+HonestRepair software is used by people we will never meet, on machines we will never see. They cannot audit us, so we audit ourselves, in public, & we write down how.
+
+- A control that depends on someone remembering it is not a control.
+- A check that has never been seen to fail is not trusted. Every automated check is negative-tested before it counts.
+- A finding is fixed, not noted. Documenting a finding without resolving it is not an acceptable close.
+- The sandbox is the security boundary. Filters, sanitizers & linters are convenience layers & are never treated as boundaries.
+- Procedures belong in this repository, not in any one chat's memory or any one person's head.
+
+## 2. Scope
+
+Every product released under the HonestRepair name, & the processes that build, test, release & support them:
+
+| Product | Repository | Role |
+| :--- | :--- | :--- |
+| HRProprietary Engine | zelon88/HRProprietary | Canon. Every Engine change is merged here. |
+| HRConvert2 | zelon88/HRConvert2 | Engine application. |
+| HRCloud3 | zelon88/HRCloud3 | Engine application. |
+| HRProtect | zelon88/HRProtect | Engine application. |
+| ScanCore | zelon88/ScanCore | Standalone component, bundled by the applications. |
+| ScanCore Definitions | zelon88/ScanCore_Definitions | Data for ScanCore. |
+| Patched upstream forks | zelon88/PyMeshLab, zelon88/vcglib & others | Temporary, under [SOP-001](SOP/SOP-001_UPSTREAM_DEFECTS.md). |
+
+## 3. Roles
+
+| Role | Who | Responsible for |
+| :--- | :--- | :--- |
+| Owner | Justin Grimes | Accountable for every decision. Approves SOPs. Owns version stamps, release timing & disclosure timing. |
+| Purple Team | The "Purple Team / QC" chat | Writes & maintains this repository: SOPs, records, the control matrix & the cross-repository checks. Ships no product code. |
+| Canon | The HRProprietary chat | Engine development & reconciliation of Engine changes made in the application chats. |
+| Process owners | Each application chat, the ScanCore chat & the dependency approval chat | Carry out corrective actions in the code they own. |
+
+The Purple Team finds & specifies. The chat that owns the code makes the change. This keeps one source of Engine changes & one source of product changes, & keeps this repository from becoming another fork to reconcile.
+
+## 4. Document control
+
+- Every controlled document carries an **ID**, a **Status** & an **Owner** at the top.
+- IDs: `QM-`, `SOP-`, `WI-` for documents; `NCR-`, `CAPA-`, `AUD-`, `MR-` for records; `ASP-` for proposals. Numbers are never reused.
+- Status: `DRAFT` → `EFFECTIVE` → `SUPERSEDED`. A document becomes `EFFECTIVE` only when the Owner approves it. Until then it is guidance, not procedure.
+- Revision history is the git history plus [`CHANGELOG.txt`](CHANGELOG.txt). A superseded document stays in place with its status changed & a pointer to its replacement.
+- Documents controlled in the product repositories (CODING_CONVENTIONS, ABOUT_QUALITY_CONTROL, SECURITY, DEPENDENCY_APPROVALS & the rest) stay where they are. This repository lists them in the [document register](REGISTERS/DOCUMENT_REGISTER.md) & does not copy them.
+
+## 5. Record control
+
+- A record states what happened, the evidence, & what was done. It is never rewritten after it is closed. A correction is appended & dated.
+- **Embargo.** This repository is public. A record about a vulnerability still under coordinated disclosure is kept here only as a stub, per [WI-001](WI/WI-001_EMBARGOED_RECORD_STUB.md). The full record is held privately by the Owner. [`TOOLS/embargo_check.py`](TOOLS/embargo_check.py) fails if a stub carries more than it may. When the Owner publishes, the stub is replaced by the full record & the status changes.
+
+## 6. ISO 9001:2015 & AS9100D map
+
+This is a map, not a certification claim. It shows where each clause's intent lives here, so nothing is forgotten & nothing is done for show.
+
+| Clause | Intent | Where it lives |
+| :--- | :--- | :--- |
+| 4 | Context & scope | §2 above |
+| 5 | Leadership & policy | §1, §3 above |
+| 6.1 | Risks & opportunities | [Risk register](REGISTERS/RISK_REGISTER.md), [ASPIRATIONS/](ASPIRATIONS) |
+| 7.5 | Documented information | §4, §5 above, [document register](REGISTERS/DOCUMENT_REGISTER.md) |
+| 8.1.2 (AS9100) | Configuration management | Engine canon, `r` / `ur` stamps, reconciliation files, [`drift_check.py`](TOOLS/drift_check.py) |
+| 8.1.4 (AS9100) | Counterfeit & suspect parts | Dependency approvals, supply chain audit, [SOP-001](SOP/SOP-001_UPSTREAM_DEFECTS.md) |
+| 8.4 | Externally provided products | Dependency manifests & approvals, [SOP-001](SOP/SOP-001_UPSTREAM_DEFECTS.md) |
+| 8.5.1.3 (AS9100) | Production process verification (first article) | Release verification: test suites, planted faults, upgrade tests |
+| 8.5.2 | Identification & traceability | Version stamps, CHANGELOG, record IDs |
+| 8.6 | Release of products | Static analysis gate & suites, per product |
+| 8.7 | Nonconforming outputs | [SOP-003](SOP/SOP-003_NONCONFORMANCE_AND_CAPA.md), [RECORDS/NCR/](RECORDS/NCR) |
+| 9.2 | Internal audit | [RECORDS/AUDITS/](RECORDS/AUDITS) |
+| 9.3 | Management review | [RECORDS/REVIEWS/](RECORDS/REVIEWS) |
+| 10.2 | Corrective action | [SOP-003](SOP/SOP-003_NONCONFORMANCE_AND_CAPA.md), [RECORDS/CAPA/](RECORDS/CAPA) |

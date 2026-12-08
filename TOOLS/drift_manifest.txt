@@ -1,0 +1,21 @@
+# Drift manifest for TOOLS/drift_check.py.
+# Lines starting with # are comments. Paths are relative to each repository root.
+#
+# canon   <repo>            The repository whose copy is authoritative.
+# repos   <repo> ...        Repositories that carry the shared files.
+# shared  <path>            A file every listed repository should carry byte for byte.
+# mirror  <path> <path>     Two copies of one document inside a single repository.
+# links   <path>            A document whose relative links must lead to files that exist.
+
+canon   HRProprietary
+repos   HRProprietary HRConvert2 HRCloud3 HRProtect
+
+shared  Documentation/Build/hrconvert2-check.py
+shared  Documentation/Build/hrconvert2-check.sh
+shared  Documentation/Build/hrconvert2-doccheck.py
+shared  Documentation/Build/hrconvert2-messages-cli.php
+shared  Documentation/Build/hrconvert2-approvals.py
+shared  Documentation/Build/hrconvert2-release-fetch.sh
+
+shared  .github/SECURITY.md
+links   .github/SECURITY.md
