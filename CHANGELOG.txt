@@ -19,3 +19,10 @@ Security posture audit. README rewritten. NCR-0006.
 -README leads with what we do, ends with <3 Open-Source.
 -NCR-0005 closed. AUD-0002 follow-up.
 -New NCR-0006: the Project's copy of the conventions lacks Convention 22.
+
+--------------------
+COMMIT 12/08/2026
+Conventions coverage audit.
+
+-New AUD-0003: 7 of 22 conventions enforced, 4 partial, 8 unchecked, 3 judgment.
+-New ASP-0008, ASP-0009, ASP-0010. NCR-0006 extended.

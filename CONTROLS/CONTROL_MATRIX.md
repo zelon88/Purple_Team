@@ -22,3 +22,5 @@ Each row is something that must not happen, the control that stops or catches it
 | C-012 | A reader of untrusted files follows a link, blocks on a FIFO, or reads a swapped file. | FIFO, link & swap tests. | HRCloud3 log reader; ASP-0006 | Partly |
 
 "When run" means the control works but nothing runs it automatically yet. ASP-0004 proposes how.
+
+Rule-by-rule coverage of the coding conventions is in [AUD-0003](../RECORDS/AUDITS/AUD-0003_CONVENTIONS_COVERAGE.md).
