@@ -20,10 +20,12 @@ git clone --depth 1 https://github.com/zelon88/HRProprietary
 git clone --depth 1 https://github.com/zelon88/HRConvert2
 git clone --depth 1 https://github.com/zelon88/HRCloud3
 git clone --depth 1 https://github.com/zelon88/HRProtect
+git clone --depth 1 https://github.com/zelon88/ScanCore
 cd - && python3 TOOLS/drift_check.py ../clones
 ```
 
-Reads [`drift_manifest.txt`](drift_manifest.txt) & reports:
+Reads [`drift_manifest.txt`](drift_manifest.txt) & reports. Its `policy` rule holds `.github/SECURITY.md` to absolute links, because GitHub shows that file at `/security/policy`, where a relative link resolves to a 404.
+
 
 | Result | Meaning |
 | :--- | :--- |

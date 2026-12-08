@@ -13,7 +13,7 @@ Each row is something that must not happen, the control that stops or catches it
 | C-003 | Documentation cites a function or file that does not exist. | Doc checker. | `hrconvert2-doccheck.py` | Yes, when run |
 | C-004 | A dependency is used without a current approval. | Approvals tool. | `hrconvert2-approvals.py --check` | Yes, when run |
 | C-005 | An application's shared QC tools drift from canon without saying so. | Drift check; `ur` stamps declare expected drift. | `TOOLS/drift_check.py` | Yes, when run |
-| C-006 | A security policy link leads nowhere. | Drift check, link rule. | `TOOLS/drift_check.py` | Yes, when run |
+| C-006 | A security policy link leads nowhere, in the file tree or on the Security tab. | Drift check, link & policy rules. | `TOOLS/drift_check.py` | Yes, when run |
 | C-007 | Embargoed detail appears in this public repository. | Stub-only records. | WI-001, `TOOLS/embargo_check.py` | Yes, when run |
 | C-008 | An Engine change made in an application is lost. | Reconciliation records; canon merges. | `ENGINE_RECONCILIATION_*.txt` | No |
 | C-009 | A security fix regresses on upgrade. | An upgrade test showing the old behaviour. | Each product's suites | Partly |

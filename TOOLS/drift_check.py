@@ -4,7 +4,9 @@
 # and compares documents that one repository keeps in two places.
 # It reads only. It changes nothing.
 #
-# It also checks that the relative links in named documents lead to files that exist.
+# It also checks that the relative links in named documents lead to files that exist, & that a
+# document GitHub renders outside the file tree, such as .github/SECURITY.md, uses only links
+# that still work there.
 #
 # Usage:  python3 TOOLS/drift_check.py <folder holding the repository clones> [manifest]
 #
@@ -21,6 +23,7 @@ import re
 import sys
 
 LINK = re.compile(r'\]\(([^)\s]+)\)')
+BLOB = re.compile(r'^https://github\.com/([^/]+)/([^/]+)/blob/([^/]+)/([^#?]+)')
 
 UR_STAMP = re.compile(r'\bv\d+\.\d+\.\d+ur\b')
 
@@ -43,9 +46,9 @@ def carriesUrStamp(filePath):
     return False
 
 
-# Parse the manifest. Return (canon, repos, shared, mirrors, links), or None with a message on stderr.
+# Parse the manifest. Return (canon, repos, shared, mirrors, links, policies, also), or None with a message on stderr.
 def readManifest(manifestPath):
-  canon, repos, shared, mirrors, links = None, [], [], [], []
+  canon, repos, shared, mirrors, links, policies, also = None, [], [], [], [], [], []
   try:
     with open(manifestPath, 'r', encoding='utf-8') as handle:
       lines = handle.readlines()
@@ -67,13 +70,17 @@ def readManifest(manifestPath):
       mirrors.append((values[0], values[1]))
     elif kind == 'links' and len(values) == 1:
       links.append(values[0])
+    elif kind == 'policy' and len(values) == 1:
+      policies.append(values[0])
+    elif kind == 'also' and values:
+      also.extend(values)
     else:
       print('Manifest line ' + str(number) + ' is not understood: ' + line.strip(), file=sys.stderr)
       return None
   if canon is None or canon not in repos:
     print('The manifest must name a canon repository that is also listed under repos.', file=sys.stderr)
     return None
-  return canon, repos, shared, mirrors, links
+  return canon, repos, shared, mirrors, links, policies, also
 
 
 # Check every shared file against canon. Return the number of failures.
@@ -145,6 +152,45 @@ def checkLinks(cloneRoot, repos, links):
   return failures
 
 
+# Check a document GitHub renders outside the file tree, as it renders .github/SECURITY.md at
+# /security/policy. A relative link there resolves against that address & lands on a 404, even
+# when the file exists. Every link must be absolute. A link into the same repository's files must
+# use the HEAD ref, so it follows the default branch whatever its name, & must lead to a file
+# that exists. Return the number of failures.
+def checkPolicies(cloneRoot, repos, policies):
+  failures = 0
+  for repo in repos:
+    for relPath in policies:
+      docPath = os.path.join(cloneRoot, repo, relPath)
+      try:
+        with open(docPath, 'r', encoding='utf-8', errors='replace') as handle:
+          text = handle.read()
+      except OSError:
+        print('FAIL     ' + repo + '/' + relPath + '  Missing. Every repository needs it.')
+        failures += 1
+        continue
+      for target in LINK.findall(text):
+        if target.startswith('#'):
+          continue
+        if not re.match(r'^https?://', target):
+          print('FAIL     ' + repo + '/' + relPath + '  Relative link ' + target + ' breaks where GitHub renders this file. Use https://github.com/<owner>/' + repo + '/blob/HEAD/<path>.')
+          failures += 1
+          continue
+        blob = BLOB.match(target)
+        if blob is None or blob.group(2).lower() != repo.lower():
+          print('OK       ' + repo + '/' + relPath + '  -> ' + target)
+          continue
+        if blob.group(3) != 'HEAD':
+          print('FAIL     ' + repo + '/' + relPath + '  Link pins the ref ' + blob.group(3) + '. Use HEAD, which follows the default branch.')
+          failures += 1
+        elif os.path.exists(os.path.join(cloneRoot, repo, blob.group(4))):
+          print('OK       ' + repo + '/' + relPath + '  -> ' + target)
+        else:
+          print('FAIL     ' + repo + '/' + relPath + '  Links to ' + blob.group(4) + ', which does not exist. Add the file or fix the link.')
+          failures += 1
+  return failures
+
+
 def main():
   if len(sys.argv) not in (2, 3):
     print('Usage: python3 TOOLS/drift_check.py <folder holding the repository clones> [manifest]', file=sys.stderr)
@@ -154,12 +200,12 @@ def main():
   manifest = readManifest(manifestPath)
   if manifest is None:
     return 2
-  canon, repos, shared, mirrors, links = manifest
-  missing = [repo for repo in repos if not os.path.isdir(os.path.join(cloneRoot, repo))]
+  canon, repos, shared, mirrors, links, policies, also = manifest
+  missing = [repo for repo in repos + also if not os.path.isdir(os.path.join(cloneRoot, repo))]
   if missing:
     print('These clones are not in ' + cloneRoot + ': ' + ', '.join(missing), file=sys.stderr)
     return 2
-  failures = checkShared(cloneRoot, canon, repos, shared) + checkMirrors(cloneRoot, repos, mirrors) + checkLinks(cloneRoot, repos, links)
+  failures = checkShared(cloneRoot, canon, repos, shared) + checkMirrors(cloneRoot, repos, mirrors) + checkLinks(cloneRoot, repos, links) + checkPolicies(cloneRoot, repos + also, policies)
   print('')
   print(str(failures) + ' failure(s).')
   return 1 if failures else 0

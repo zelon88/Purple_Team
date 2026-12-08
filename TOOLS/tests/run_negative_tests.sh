@@ -30,15 +30,16 @@ makeClones() {
   for repo in Canon AppA AppB; do
     mkdir -p "$WORK/clones/$repo/Tools" "$WORK/clones/$repo/.github" "$WORK/clones/$repo/Documentation"
     printf 'shared tool v1.0.0\n' > "$WORK/clones/$repo/Tools/check.py"
-    printf '# Policy\nSee [full](../Documentation/SECURITY.md).\n' > "$WORK/clones/$repo/.github/SECURITY.md"
+    printf '# Policy\nSee [full](../Documentation/SECURITY.md).\n' > "$WORK/clones/$repo/Documentation/README.md"
+    printf '# Pointer\nSee [full](https://github.com/zelon88/%s/blob/HEAD/Documentation/SECURITY.md).\n' "$repo" > "$WORK/clones/$repo/.github/SECURITY.md"
     printf '# Full policy\n' > "$WORK/clones/$repo/Documentation/SECURITY.md"
   done
   cat > "$WORK/manifest.txt" <<'EOF'
 canon   Canon
 repos   Canon AppA AppB
 shared  Tools/check.py
-shared  .github/SECURITY.md
-links   .github/SECURITY.md
+links   Documentation/README.md
+policy  .github/SECURITY.md
 EOF
 }
 
@@ -62,6 +63,18 @@ expect 1 "drift: missing canon copy fails" $D "$WORK/clones" "$WORK/manifest.txt
 
 makeClones; rm "$WORK/clones/AppB/Documentation/SECURITY.md"
 expect 1 "drift: broken link fails" $D "$WORK/clones" "$WORK/manifest.txt"
+
+makeClones; printf 'See [full](../Documentation/SECURITY.md).\n' > "$WORK/clones/AppA/.github/SECURITY.md"
+expect 1 "drift: relative link in a policy fails" $D "$WORK/clones" "$WORK/manifest.txt"
+
+makeClones; printf 'See [full](https://github.com/zelon88/AppA/blob/master/Documentation/SECURITY.md).\n' > "$WORK/clones/AppA/.github/SECURITY.md"
+expect 1 "drift: policy link pinned to a branch fails" $D "$WORK/clones" "$WORK/manifest.txt"
+
+makeClones; printf 'See [full](https://github.com/zelon88/AppA/blob/HEAD/Documentation/MISSING.md).\n' > "$WORK/clones/AppA/.github/SECURITY.md"
+expect 1 "drift: policy link to a missing file fails" $D "$WORK/clones" "$WORK/manifest.txt"
+
+makeClones; rm "$WORK/clones/AppB/.github/SECURITY.md"
+expect 1 "drift: missing policy fails" $D "$WORK/clones" "$WORK/manifest.txt"
 
 makeClones; printf 'bogus line\n' >> "$WORK/manifest.txt"
 expect 2 "drift: unreadable manifest exits 2" $D "$WORK/clones" "$WORK/manifest.txt"
