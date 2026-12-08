@@ -13,3 +13,6 @@ Each proposal says what problem it solves, what it would cost, & which risk or r
 | [ASP-0005](ASP-0005_ENGINE_NAMED_QC_TOOLS.md) | Give the shared QC tools Engine names | PROPOSED |
 | [ASP-0006](ASP-0006_UNTRUSTED_READER_TEST_KIT.md) | A standard test kit for every reader of untrusted files | PROPOSED |
 | [ASP-0007](ASP-0007_REPOSITORY_SECURITY_CHECKLIST.md) | A security checklist every repository passes, checked by a tool | PROPOSED |
+| [ASP-0008](ASP-0008_BOUNDARY_RULE_CHECKS.md) | Checks for the boundary rules | PROPOSED |
+| [ASP-0009](ASP-0009_BROWSER_SUITE_IN_REPOSITORY.md) | Browser & HTML validation in the repository's suites | PROPOSED |
+| [ASP-0010](ASP-0010_CHANGELOG_AT_COMMIT.md) | Every code change reaches the changelog | PROPOSED |
