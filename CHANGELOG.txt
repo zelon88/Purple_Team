@@ -35,3 +35,12 @@ Security tab links.
 -.github/SECURITY.md no longer a shared file; each names its own repository.
 -4 new negative tests, 19 in all.
 -NCR-0003 second cause. CAPA-0003 verification corrected.
+
+--------------------
+COMMIT 12/08/2026
+Orchestration.
+
+-New SOP-004 Orchestration. DRAFT.
+-New WORK_ORDERS: WO-0001 Convention 22 check, WO-0002 Edge update branch.
+-ASPIRATIONS lifecycle, As conceived / As built. New ASP-0011.
+-Orchestrator role in the Quality Manual.

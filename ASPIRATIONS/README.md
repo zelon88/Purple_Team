@@ -1,8 +1,40 @@
 # Aspirations
 
-Forward-looking proposals, numbered `ASP-0001` onward. The Purple Team writes them; the Owner decides which become Discussions, & which become work in a product chat.
+Ideas, directions & features that are not yet work. This folder is where the Owner's brainstorms live, alongside the Purple Team's proposals, so they can be read & carried forward by any chat, & by whoever holds the orchestrator's chair later. GitHub Discussions remain open for public conversation, but this folder is the record.
 
-Each proposal says what problem it solves, what it would cost, & which risk or record it answers. Once promoted, it gets a **Discussion:** line with the link. Once done or dropped, its **Status** says so & it stays here.
+An idea usually changes a great deal between its first sketch & the feature that ships, & that is the process working. Each aspiration keeps its first sketch so the difference can be seen.
+
+## Lifecycle
+
+| Status | Meaning |
+| :--- | :--- |
+| `IDEA` | Written down. Not yet thought through. |
+| `SHAPED` | Thought through enough to know its size & which product owns it. |
+| `READY` | A work order exists. See [`WORK_ORDERS/`](../WORK_ORDERS). |
+| `DONE` | Built. The record adds **As built**, beside **As conceived**, & the version it shipped in. |
+| `CLOSED` | Not built, with the reason: superseded, overtaken, or misguided. A normal outcome. |
+
+Older proposals written before this lifecycle say `PROPOSED`, which means `IDEA`.
+
+## Shape
+
+```
+# ASP-0000 Title
+
+**ID:** ASP-0000
+**Status:** IDEA
+**Product:** which product, or All
+**Answers:** a record, a risk, or nothing
+**Discussion:** a link, if one exists
+
+## As conceived
+The first sketch, kept as it was written.
+
+## As built
+Added when DONE.
+```
+
+## Index
 
 | ID | Title | Status |
 | :--- | :--- | :--- |
@@ -16,3 +48,4 @@ Each proposal says what problem it solves, what it would cost, & which risk or r
 | [ASP-0008](ASP-0008_BOUNDARY_RULE_CHECKS.md) | Checks for the boundary rules | PROPOSED |
 | [ASP-0009](ASP-0009_BROWSER_SUITE_IN_REPOSITORY.md) | Browser & HTML validation in the repository's suites | PROPOSED |
 | [ASP-0010](ASP-0010_CHANGELOG_AT_COMMIT.md) | Every code change reaches the changelog | PROPOSED |
+| [ASP-0011](ASP-0011_SHORT_STRAW_BOARD.md) | The short-straw board | IDEA |
