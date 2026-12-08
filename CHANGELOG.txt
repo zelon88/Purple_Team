@@ -12,8 +12,10 @@ Initial structure.
 
 --------------------
 COMMIT 12/07/2026
-README rewritten. Closures & NCR-0006.
+Security posture audit. README rewritten. NCR-0006.
 
+-New NCR-0004, NCR-0005, AUD-0002, ASP-0007. R-009 & R-010.
+-NCR-0001 & CAPA-0001 stubs trimmed. NCR-0003 updated.
 -README leads with what we do, ends with <3 Open-Source.
--NCR-0005 closed. NCR-0003 & AUD-0002 updated.
+-NCR-0005 closed. AUD-0002 follow-up.
 -New NCR-0006: the Project's copy of the conventions lacks Convention 22.
