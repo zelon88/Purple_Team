@@ -13,6 +13,11 @@ In manufacturing, a special process such as welding or heat treatment is done on
 | All products, by default | Claude Opus 5.5 or greater | Maximum |
 | ScanCore & HRProtect | Claude Fable 5.2 or greater, only | Maximum |
 
+- **Canon may extract the Engine from a Fable product.** For any other product, the product chat extracts its own reconciliation kit for Canon. For HRProtect, because Fable costs substantially more quota, the order is reversed: the Owner gives the Canon chat the complete HRProtect drop-in install, & Canon extracts the Engine from it.
+  - Canon reads the whole tree but changes **only Engine files**. HRProtect's own code & the bundled ScanCore are out of bounds, as ScanCore's source always is to Canon.
+  - A defect Canon spots outside the Engine is written up for the HRProtect chat, not fixed in place.
+  - HRProtect's `ENGINE_RECONCILIATION_HRPROTECT.txt` still carries the Fable chat's intent, & Canon reads it first. Without it, Canon sees what changed but not why.
+  - The canon Engine goes back into HRProtect through the HRProtect chat, on Fable.
 - **No model change mid-cycle.** A change destroys context. Change only between versions, in a new session that starts from the last status notes & reconciliation file.
 - **Less than maximum effort** only for a task scoped tightly by a supervisor who knows the code, & never across files the supervisor has not scoped.
 
