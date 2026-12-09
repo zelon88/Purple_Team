@@ -94,8 +94,14 @@ First release inspection.
 
 --------------------
 COMMIT 12/08/2026
+Re-inspection at maximum effort.
+
+-REL-HRProprietary-v5.1.2: steps 5 & 6 done again at maximum effort. Dated note. PASS stands.
+
+--------------------
+COMMIT 12/08/2026
 Pilot follow-up.
 
 -WI-003: Owner states model & effort in the hand-off. Base & drift step fit Canon.
 -SOP-005: delivery base, Canon's reconciliation record, pin-only example changes keep their stamps.
--NCR-0003 & NCR-0007 closed. New NCR-0008. Note on REL-HRProprietary-v5.1.2.
+-NCR-0003 & NCR-0007 closed. NCR-0008 opened & closed by re-inspection. Note on REL-HRProprietary-v5.1.2.

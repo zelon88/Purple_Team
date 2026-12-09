@@ -114,4 +114,20 @@ Every changed line of all 14 files was read, about 480 diff lines.
 
 **PASS.** Every gate & every suite the Inspector re-ran on drop-in 44 over `6235cad` matched the Evidence. Both re-planted faults were caught, drift is clean, & the claimed NCR-0004 fix is in canon with a test that holds it. The open embargo is not referred to by anything shipped. The six findings are recorded above. None is evidence that the release fails to conform: two are rulings or gaps in a draft procedure, one is the Owner's own waiver, & one is about a document that is not published. NCR-0004 stays open until HRProtect takes the canon sync.
 
-2026-12-08, note by the Quality Manager. The Owner reports the Inspector ran at medium effort. WI-002 requires maximum, so the Inspector was not qualified, & the record's line that the Owner confirms WI-002 does not hold. The gate & suite results are mechanical & were reproduced against the Evidence, so they stand as data. The judgment steps, 5 & 6, were done below the qualified effort. Disposition is the Owner's: NCR-0008.
+## Note, 2026-12-08
+
+The Owner found that the first pass ran at medium effort, below WI-002's maximum. At the Owner's direction, steps 5 & 6 were done again at maximum effort in this chat. Steps 1 to 4 & 7 stand as recorded: their results are tool output, re-run & matched.
+
+**Embargo read, again.** The Inspector read the following against the one open embargo the Owner confirmed: the whole status notes, the CHANGELOG entry, every changed line, & each of the 14 files whole, since a drop-in publishes whole files. Drop-in 44 adds no reference to the embargo, & every other line it ships is unchanged from `6235cad`. Finding 4 stands. One matter went to the Owner privately.
+
+**Diff read, again.** Every changed line was read: 51 hunks across the 14 files, none sampled. Nothing new was found.
+
+- `resolveUpdateTarget()`: only edge's address changed. The latest & tag paths are untouched, & the function still makes its one network call for latest alone.
+- test_install Part 17's no-network check can fail, because the stand-in counts every call (`testlib-cli.php`, line 311).
+- `hrconvert2-release-fetch.sh` names no branch & fetches no branch archive, as the notes say.
+- No `refs/heads` address remains in the Engine. The only one left is the history line in DEVELOPMENT_NOTES.txt.
+- Every new comment is a complete sentence. No function, message, setting or input was added, & the address still reaches the same host through `escapeshellarg()`, so none of AUD-0003's unchecked rules is engaged.
+
+Findings 1 to 6 stand as written. The decision stands: **PASS.**
+
+2026-12-08, note by the Quality Manager. The Owner reports the Inspector ran at medium effort. WI-002 requires maximum, so the Inspector was not qualified, & the record's line that the Owner confirms WI-002 does not hold. The gate & suite results are mechanical & were reproduced against the Evidence, so they stand as data. The judgment steps, 5 & 6, were done below the qualified effort. The Owner's disposition was re-inspection of steps 5 & 6 at maximum effort, recorded in the note above. NCR-0008 is closed.
