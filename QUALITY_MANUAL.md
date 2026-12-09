@@ -44,7 +44,7 @@ The Purple Team finds & specifies. The chat that owns the code makes the change.
 ## 4. Document control
 
 - Every controlled document carries an **ID**, a **Status** & an **Owner** at the top.
-- IDs: `QM-`, `SOP-`, `WI-` for documents; `NCR-`, `CAPA-`, `AUD-`, `MR-` for records; `ASP-` for ideas & proposals; `WO-` for work orders. Numbers are never reused.
+- IDs: `QM-`, `SOP-`, `WI-` for documents; `NCR-`, `CAPA-`, `AUD-`, `MR-` for records; `ASP-` for Purple Team proposals; `WO-` for work orders; `MN-` for meeting notes. Numbers are never reused.
 - Status: `DRAFT` → `EFFECTIVE` → `SUPERSEDED`. A document becomes `EFFECTIVE` only when the Owner approves it. Until then it is guidance, not procedure.
 - Revision history is the git history plus [`CHANGELOG.txt`](CHANGELOG.txt). A superseded document stays in place with its status changed & a pointer to its replacement.
 - Documents controlled in the product repositories (CODING_CONVENTIONS, ABOUT_QUALITY_CONTROL, SECURITY, DEPENDENCY_APPROVALS & the rest) stay where they are. This repository lists them in the [document register](REGISTERS/DOCUMENT_REGISTER.md) & does not copy them.
