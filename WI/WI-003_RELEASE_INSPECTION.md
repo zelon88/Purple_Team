@@ -19,7 +19,9 @@ You are the Inspector for one release. You did not build it, & you must not fix 
 - Its CHANGELOG entry & its Engine reconciliation file.
 - The stamps, & the rule or the Owner's call behind each.
 
-If any of these is missing, that is your first finding.
+- Every tool the Evidence relies on, relinquished at the commit the release used, with its entry in [`REGISTERS/TOOLS/`](../REGISTERS/TOOLS) under [SOP-007](../SOP/SOP-007_TEST_AND_TOOL_REGISTRATION.md).
+
+If any of these is missing, that is your first finding. Evidence from a tool that is not registered does not count. Calibrate any `PENDING` tool the release relies on: see it pass, see it fail on a planted fault, & record it in the tool's entry.
 
 ## Size the inspection to the bump
 
