@@ -84,3 +84,10 @@ Version rule.
 -Owner keeps MINOR, MAJOR, skipped numbers, published stamps & the veto. Quality Manual section 7 updated.
 -Only Canon advances the Engine's number. Products append ur.
 -WI-003 inspects each stamp against the rule. Proposed by the HRProprietary team.
+
+--------------------
+COMMIT 12/08/2026
+First release inspection.
+
+-New REL-HRProprietary-v5.1.2. PASS, six minor findings.
+-New NCR-0007: WI-003 & SOP-005 do not fit a Canon release.
