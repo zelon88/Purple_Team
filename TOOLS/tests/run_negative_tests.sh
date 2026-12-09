@@ -105,6 +105,15 @@ expect 1 "embargo: text added to the notice fails" $E "$WORK/repo"
 rm -rf "$WORK/repo"; mkdir -p "$WORK/repo"
 expect 2 "embargo: no RECORDS folder exits 2" $E "$WORK/repo"
 
+L="python3 $TOOLS/link_check.py"
+
+expect 0 "links: this repository passes" $L "$REPO"
+
+rm -rf "$WORK/links"; mkdir -p "$WORK/links/sub"; printf '[gone](missing.md)\n' > "$WORK/links/sub/a.md"
+expect 1 "links: a link to nothing fails" $L "$WORK/links"
+
+expect 2 "links: no repository exits 2" $L "$WORK/no-such-folder"
+
 echo
 echo "$PASS passed, $FAIL failed."
 [ "$FAIL" = 0 ]

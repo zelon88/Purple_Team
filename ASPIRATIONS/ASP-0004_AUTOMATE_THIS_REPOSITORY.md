@@ -1,7 +1,7 @@
 # ASP-0004 Run this repository's checks without anyone remembering to
 
 **ID:** ASP-0004
-**Status:** PROPOSED
+**Status:** DONE
 **Answers:** Policy: a control that depends on someone remembering it is not a control.
 
 Today the checks in `TOOLS/` run when someone runs them. Options:
@@ -11,3 +11,5 @@ Today the checks in `TOOLS/` run when someone runs them. Options:
 3. A scheduled Purple Team session that clones every product repository & runs `drift_check.py`, reporting drift as it appears.
 
 The Owner decides.
+
+2026-12-09, MN-0002. Built: `.github/workflows/checks.yml`, with no third party action.
