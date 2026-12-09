@@ -9,7 +9,7 @@ You are the Inspector for one release. You did not build it, & you must not fix 
 ## Before you start
 
 1. Read [`AGENTS.md`](../AGENTS.md). You are the Purple Team role, & only that.
-2. Confirm you are qualified for this product under [WI-002](WI-002_QUALIFIED_MODELS.md). For ScanCore & HRProtect that means Fable 5.2 or greater. If you are not qualified, stop.
+2. Confirm you are qualified for this product under [WI-002](WI-002_QUALIFIED_MODELS.md), model **& effort**. For ScanCore & HRProtect that means Fable 5.2 or greater. You cannot see your own effort setting, so the Owner states both in the hand-off, & you record them as stated. If the hand-off does not state them, ask. If they do not meet WI-002, stop.
 3. Start in a **fresh chat**. Do not inspect in the chat that built the release, or in the Quality Manager's chat. You are useful because you have not seen the builders' reasoning.
 
 ## What you are given
@@ -32,9 +32,9 @@ If any of these is missing, that is your first finding.
 ## Steps
 
 1. **Completeness.** Hold the status notes against [SOP-005](../SOP/SOP-005_RELEASE.md). Are the three documents present? Does Evidence list every suite with its count, the planted faults, the browser & HTML runs where the product serves pages, the upgrade test, every checker, & the model & effort?
-2. **Re-run, do not read.** Unpack the archive over the previous tagged release in a scratch directory & run the gates yourself: both static checkers, the doc checker, the message checker, `approvals --check`. Run the suites the bump requires. Your numbers, not theirs, go in the record. A difference from the Evidence section is a finding even if both pass.
+2. **Re-run, do not read.** Unpack the archive over its base in a scratch directory. The base is the commit the drop-in names: the previous tag for a product release, or, for Canon, the `main` commit of the previous version. Build the base from a checkout, or with `git -c tar.umask=022 archive`. A tree with group-write modes is refused by the Engine with 28008, & that failure is the scratch tree's, not the product's. Then & run the gates yourself: both static checkers, the doc checker, the message checker, `approvals --check`. Run the suites the bump requires. Your numbers, not theirs, go in the record. A difference from the Evidence section is a finding even if both pass.
 3. **Traceability.** Every file in the archive appears in the CHANGELOG entry or is explained, & every CHANGELOG line matches a change. Every touched component has a new stamp, & each stamp is the one the version rule in SOP-005 gives, or is named as the Owner's call. Every pin of a changed component moved with it. Engine changes are in the reconciliation file with their reason.
-4. **Drift.** Run `TOOLS/drift_check.py` against the release's tree beside current canon. Undeclared drift is a finding.
+4. **Drift.** Run `TOOLS/drift_check.py` against the release's tree beside current canon. For a Canon release, the release tree stands in as `HRProprietary`, beside fresh clones of the products. Undeclared drift is a finding.
 5. **Embargo.** Read the status notes, the CHANGELOG entry & any document headed for publication against every open embargo. The Owner lists open embargoes privately. If you have not been told whether any exist, ask before you pass.
 6. **Read the diff.** For each touched file, read the change against the conventions. Look for what the gates cannot see: AUD-0003 lists the conventions with no check. You are sampling, not re-reviewing the whole release, so say what you read.
 7. **Open items.** Every NCR & CAPA that names this product: is anything this release claims to fix actually fixed, & does any open hold block it?

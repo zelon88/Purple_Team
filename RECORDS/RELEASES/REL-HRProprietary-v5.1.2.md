@@ -129,3 +129,5 @@ The Owner found that the first pass ran at medium effort, below WI-002's maximum
 - Every new comment is a complete sentence. No function, message, setting or input was added, & the address still reaches the same host through `escapeshellarg()`, so none of AUD-0003's unchecked rules is engaged.
 
 Findings 1 to 6 stand as written. The decision stands: **PASS.**
+
+2026-12-08, note by the Quality Manager. The Owner reports the Inspector ran at medium effort. WI-002 requires maximum, so the Inspector was not qualified, & the record's line that the Owner confirms WI-002 does not hold. The gate & suite results are mechanical & were reproduced against the Evidence, so they stand as data. The judgment steps, 5 & 6, were done below the qualified effort. The Owner's disposition was re-inspection of steps 5 & 6 at maximum effort, recorded in the note above. NCR-0008 is closed.

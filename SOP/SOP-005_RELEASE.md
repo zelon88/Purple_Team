@@ -30,7 +30,7 @@ The methodology itself has a lineage. The Engine's major version counts its gene
 ### The version rule
 
 1. **The default is the next PATCH.**
-2. **Every component whose file changed takes the release's number.** Nothing untouched moves.
+2. **Every component whose file changed takes the release's number.** Nothing untouched moves. A kit example whose file changed only to move a pin keeps its own stamp.
 3. **Every pin of a changed component moves in the same release:** the Engine's exact pins, both examples, test rows that print versions & README rows. config.php's minimum moves only when a required setting is added or removed.
 4. **A MINOR, a MAJOR or a skipped number is the Owner's,** & the work order names it. Without one, rule 1 applies.
 5. **The status notes name each stamp & the rule that gave it.** The Owner can change any stamp with a word before the push. A stamp changed after inspection is re-inspected for its version rows & pins only.
@@ -52,7 +52,7 @@ Running less is allowed only in an emergency, & the status notes must say what w
 | Document | Purpose | Where |
 | :--- | :--- | :--- |
 | **CHANGELOG** | Every code change, itemized, terse. Never rewritten. | `Documentation/CHANGELOG.txt`, or `ENGINE_CHANGELOG.txt` in canon |
-| **Engine reconciliation** | What this version changed in the Engine & why, so canon can merge it & keep its intent. | `Documentation/ENGINE_RECONCILIATION_<APP>.txt` |
+| **Engine reconciliation** | What this version changed in the Engine & why, so canon can merge it & keep its intent. | `Documentation/ENGINE_RECONCILIATION_<APP>.txt`. For Canon, which reconciles rather than being reconciled: the version's section in `DEVELOPMENT_NOTES.txt` & the status notes. |
 | **Status notes** | The Owner's ledger: what was done, the evidence, what is open, what comes next. | Project docs, published with the product when the Owner chooses |
 
 When a version changes a security control, its status notes come with a short audit & security brief. A brief about an embargoed finding stays private.
@@ -80,7 +80,7 @@ The Owner's hand test is acceptance, not inspection, & does not count as testing
 
 ## Delivery
 
-A release is delivered as a cumulative drop-in archive of the files touched since the last tag. Once touched, a file stays in every later archive, so the newest archive supersedes the rest.
+A release is delivered as a cumulative drop-in archive of the files touched since its base: the last tag for a product, or the previous version's `main` commit for Canon, which pushes each version untagged. The drop-in names its base. Once touched, a file stays in every later archive, so the newest archive supersedes the rest.
 
 ## Publishing status notes
 
