@@ -1,0 +1,52 @@
+# Purple Team checks.
+# Runs the repository's own checks on every push & pull request, & the cross-repository
+# drift check every Monday & on demand.
+# No third party action is used, not even actions/checkout. Every step is a shell command
+# against public repositories, so nothing outside GitHub's runner & git is trusted.
+
+name: Purple Team checks
+
+on:
+  push:
+  pull_request:
+  schedule:
+    - cron: '17 9 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  repository:
+    name: Embargo, negative tests & links
+    runs-on: ubuntu-latest
+    steps:
+      - name: Fetch this commit
+        run: |
+          git init -q purple_team
+          cd purple_team
+          git fetch -q --depth 1 "$GITHUB_SERVER_URL/$GITHUB_REPOSITORY" "$GITHUB_SHA"
+          git checkout -q FETCH_HEAD
+      - name: Embargo check
+        run: python3 purple_team/TOOLS/embargo_check.py purple_team
+      - name: Negative tests
+        run: bash purple_team/TOOLS/tests/run_negative_tests.sh
+      - name: Internal links
+        run: python3 purple_team/TOOLS/link_check.py purple_team
+
+  drift:
+    name: Drift across the product repositories
+    if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Fetch this commit & the products
+        run: |
+          git init -q purple_team
+          git -C purple_team fetch -q --depth 1 "$GITHUB_SERVER_URL/$GITHUB_REPOSITORY" "$GITHUB_SHA"
+          git -C purple_team checkout -q FETCH_HEAD
+          mkdir clones
+          for repo in HRProprietary HRConvert2 HRCloud3 HRProtect ScanCore; do
+            git clone -q --depth 1 "$GITHUB_SERVER_URL/zelon88/$repo" "clones/$repo"
+          done
+      - name: Drift check
+        run: python3 purple_team/TOOLS/drift_check.py clones

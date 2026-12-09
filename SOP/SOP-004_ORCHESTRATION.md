@@ -25,7 +25,7 @@ Work is paid for in model quota, & quota comes in uneven amounts. Match the job 
 | **Large** | A feature: hours of output, testing & tool use. A canon reconciliation. A new product bite. |
 | **Medium** | One work order of medium size: a new check, a pipeline, a contained refactor. |
 | **Small** | Cleanup, a small work order, a bug, an audit, a record. |
-| **None** | Thinking. New ideas & changes to old ones go into [`ASPIRATIONS/`](../ASPIRATIONS), to wait for quota. |
+| **None** | Thinking. The Owner's ideas go into the Owner's GitHub Discussions, or to the Purple Team as meeting notes. The Purple Team's go into [`ASPIRATIONS/`](../ASPIRATIONS). All of them wait for quota. |
 
 Never start a job larger than the quota in hand. A half-finished bite cannot be pushed (convention 15), & the quota spent on it is lost to rollback.
 
@@ -46,7 +46,7 @@ A job goes to the chat that owns the code as a **work order** in [`WORK_ORDERS/`
 
 ## Ideas & their lifecycle
 
-An idea begins as an aspiration & usually changes a great deal before it is built. That is expected & good. See the lifecycle in [`ASPIRATIONS/README.md`](../ASPIRATIONS/README.md). An aspiration closed unfinished is a normal outcome: it was superseded, overtaken, or wrong, & the record of why is worth keeping.
+An idea, whether it starts as a Discussion, a meeting note or a Purple Team proposal, usually changes a great deal before it is built. That is expected & good. See the lifecycle in [`ASPIRATIONS/README.md`](../ASPIRATIONS/README.md). An aspiration closed unfinished is a normal outcome: it was superseded, overtaken, or wrong, & the record of why is worth keeping.
 
 ## What the orchestrator reads
 

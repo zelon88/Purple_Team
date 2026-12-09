@@ -34,6 +34,18 @@ Reads [`drift_manifest.txt`](drift_manifest.txt) & reports. Its `policy` rule ho
 | `FAIL` | Undeclared drift, a missing file, or a link to nothing. |
 | `NOTE` | Information only. |
 
+## link_check.py
+
+```
+python3 TOOLS/link_check.py
+```
+
+Fails when a relative link in any Markdown file here leads to nothing.
+
+## Automation
+
+`.github/workflows/checks.yml` runs the embargo check, the negative tests & the link check on every push & pull request. It runs the drift check every Monday, & on demand from the Actions tab. It uses no third party action, not even `actions/checkout`: every step is git & Python against public repositories.
+
 ## Negative tests
 
 Both tools were seen to fail before they were trusted. See `tests/run_negative_tests.sh`.

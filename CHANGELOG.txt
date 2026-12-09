@@ -119,3 +119,12 @@ Logo.
 
 -New Logos/Purple_Team_square.png & Purple_Team_banner.png.
 -README opens with the banner.
+
+--------------------
+COMMIT 12/09/2026
+MN-0002 & automation.
+
+-New MN-0002: the Owner's decisions on ASP-0001 to ASP-0011, tool storage, the gate, dissimilar twins, peer review.
+-Aspirations are now the Purple Team's proposals; the Owner's ideas live in Discussions & meeting notes. SOP-004 to match.
+-New .github/workflows/checks.yml, with no third party action. ASP-0004 done.
+-New link_check.py. Negative tests now 22.
