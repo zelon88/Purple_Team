@@ -113,3 +113,5 @@ Every changed line of all 14 files was read, about 480 diff lines.
 ## Decision
 
 **PASS.** Every gate & every suite the Inspector re-ran on drop-in 44 over `6235cad` matched the Evidence. Both re-planted faults were caught, drift is clean, & the claimed NCR-0004 fix is in canon with a test that holds it. The open embargo is not referred to by anything shipped. The six findings are recorded above. None is evidence that the release fails to conform: two are rulings or gaps in a draft procedure, one is the Owner's own waiver, & one is about a document that is not published. NCR-0004 stays open until HRProtect takes the canon sync.
+
+2026-12-08, note by the Quality Manager. The Owner reports the Inspector ran at medium effort. WI-002 requires maximum, so the Inspector was not qualified, & the record's line that the Owner confirms WI-002 does not hold. The gate & suite results are mechanical & were reproduced against the Evidence, so they stand as data. The judgment steps, 5 & 6, were done below the qualified effort. Disposition is the Owner's: NCR-0008.

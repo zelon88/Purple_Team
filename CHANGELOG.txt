@@ -91,3 +91,11 @@ First release inspection.
 
 -New REL-HRProprietary-v5.1.2. PASS, six minor findings.
 -New NCR-0007: WI-003 & SOP-005 do not fit a Canon release.
+
+--------------------
+COMMIT 12/08/2026
+Pilot follow-up.
+
+-WI-003: Owner states model & effort in the hand-off. Base & drift step fit Canon.
+-SOP-005: delivery base, Canon's reconciliation record, pin-only example changes keep their stamps.
+-NCR-0003 & NCR-0007 closed. New NCR-0008. Note on REL-HRProprietary-v5.1.2.
