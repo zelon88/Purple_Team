@@ -32,7 +32,7 @@ Every product released under the HonestRepair name, & the processes that build, 
 
 | Role | Who | Responsible for |
 | :--- | :--- | :--- |
-| Owner | Justin Grimes | Accountable for every decision. Approves SOPs. Owns version stamps, release timing & disclosure timing. |
+| Owner | Justin Grimes | Accountable for every decision. Approves SOPs. Owns the version rule & its exceptions, release timing & disclosure timing. |
 | Orchestrator | The Owner, today | Chooses the next job & hands it to a chat, under [SOP-004](SOP/SOP-004_ORCHESTRATION.md). Written as a role, not a person, so the chair can change hands. |
 | Purple Team: Quality Manager | The "Purple Team / QC" chat | Writes & maintains this repository: SOPs, records, the control matrix & the cross-repository checks. Ships no product code. |
 | Purple Team: Inspector | A fresh chat for each release | Inspects one release under [WI-003](WI/WI-003_RELEASE_INSPECTION.md) & records PASS or HOLD. Has not seen the build. Fixes nothing. |
@@ -82,7 +82,7 @@ This is a map, not a certification claim. It shows where each clause's intent li
 
 No chat, agent or orchestrator makes these. Reaching one is a halt: stop & ask.
 
-- Choosing or changing a version stamp.
+- Choosing a MINOR or MAJOR, skipping a number, or changing a published stamp. Ordinary stamps follow the rule in [SOP-005](SOP/SOP-005_RELEASE.md).
 - Cutting, moving or deleting a tag or a release.
 - The timing & content of any disclosure, & publishing an advisory.
 - Changing a repository's settings, permissions or integrations.

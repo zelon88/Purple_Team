@@ -75,3 +75,12 @@ Release inspection.
 -New RECORDS/RELEASES with template.
 -SOP-005: product team, Inspector, then Owner acceptance.
 -Quality Manager & Inspector roles in the Quality Manual & AGENTS.md.
+
+--------------------
+COMMIT 12/08/2026
+Version rule.
+
+-SOP-005: the version rule as practiced. Default PATCH, touched components only, pins move together.
+-Owner keeps MINOR, MAJOR, skipped numbers, published stamps & the veto. Quality Manual section 7 updated.
+-Only Canon advances the Engine's number. Products append ur.
+-WI-003 inspects each stamp against the rule. Proposed by the HRProprietary team.

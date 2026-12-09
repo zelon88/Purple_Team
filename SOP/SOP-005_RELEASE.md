@@ -25,7 +25,18 @@ The methodology itself has a lineage. The Engine's major version counts its gene
 - `MAJOR.MINOR.PATCH`, compared numerically, never as strings.
 - **Every component whose file changed gets a new version.** The version of each touched component is chosen at release time.
 - Numbers usually go in order, but any part may skip for any reason the Owner chooses. A version is a name, not a count.
-- The Owner chooses every version. A chat applies the stamp it is given & never bumps one on its own.
+- Stamps follow the rule below. The Owner owns the rule, its exceptions & the veto.
+
+### The version rule
+
+1. **The default is the next PATCH.**
+2. **Every component whose file changed takes the release's number.** Nothing untouched moves.
+3. **Every pin of a changed component moves in the same release:** the Engine's exact pins, both examples, test rows that print versions & README rows. config.php's minimum moves only when a required setting is added or removed.
+4. **A MINOR, a MAJOR or a skipped number is the Owner's,** & the work order names it. Without one, rule 1 applies.
+5. **The status notes name each stamp & the rule that gave it.** The Owner can change any stamp with a word before the push. A stamp changed after inspection is re-inspected for its version rows & pins only.
+6. **Only Canon advances the Engine's number.** A product chat's copy of the Engine keeps the canon number it started from, with `ur` appended. Canon numbers the merged Engine by this same rule when it reconciles.
+
+Still the Owner's alone: a MINOR or MAJOR, a skipped number, re-stamping anything published, release timing & disclosure timing.
 - An application's copy of the Engine carries the canon stamp, plus `ur` while it holds unreconciled kits, or `r` once reconciled.
 
 ## What every numbered version must have
