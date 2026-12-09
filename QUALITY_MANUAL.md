@@ -67,6 +67,7 @@ This is a map, not a certification claim. It shows where each clause's intent li
 | 8.1.2 (AS9100) | Configuration management | Engine canon, `r` / `ur` stamps, reconciliation files, [`drift_check.py`](TOOLS/drift_check.py) |
 | 8.1.4 (AS9100) | Counterfeit & suspect parts | Dependency approvals, supply chain audit, [SOP-001](SOP/SOP-001_UPSTREAM_DEFECTS.md) |
 | 8.4 | Externally provided products | Dependency manifests & approvals, [SOP-001](SOP/SOP-001_UPSTREAM_DEFECTS.md) |
+| 7.1.5 | Monitoring & measuring resources | [SOP-007](SOP/SOP-007_TEST_AND_TOOL_REGISTRATION.md), [REG-004](REGISTERS/TOOLS) |
 | 7.2 | Competence | [WI-002](WI/WI-002_QUALIFIED_MODELS.md): qualified models & effort |
 | 8.5.1.3 (AS9100) | Production process verification (first article) | [SOP-005](SOP/SOP-005_RELEASE.md): every version's Evidence section |
 | 8.5.2 | Identification & traceability | Version stamps, CHANGELOG, record IDs |

@@ -128,3 +128,12 @@ MN-0002 & automation.
 -Aspirations are now the Purple Team's proposals; the Owner's ideas live in Discussions & meeting notes. SOP-004 to match.
 -New .github/workflows/checks.yml, with no third party action. ASP-0004 done.
 -New link_check.py. Negative tests now 22.
+
+--------------------
+COMMIT 12/09/2026
+Tool storage.
+
+-New SOP-007 Test & Tool Registration & Calibration. DRAFT.
+-New REG-004 Tool Register, with template.
+-WI-003: tools relinquished at first article inspection; PENDING tools calibrated there.
+-New NCR-0009: bisect.sh documented in two products that lack it.

@@ -1,0 +1,60 @@
+# SOP-007 Test & Tool Registration & Calibration
+
+**ID:** SOP-007
+**Status:** DRAFT
+**Owner:** Justin Grimes (zelon88)
+
+## Purpose
+
+A measurement is only as good as the instrument that took it. Every test, checker & harness that produces evidence for a release is registered, calibrated before it is relied on, & calibrated again on a schedule. This is ISO 9001 clause 7.1.5, monitoring & measuring resources, applied to code.
+
+## Scope
+
+Anything whose output appears in an Evidence section, a release record or an audit: test suites, static checkers, doc & message checkers, approval tools, install & containment harnesses such as `contained.sh`, probes such as `bisect.sh`, browser & HTML validation runs, & the fixtures they depend on.
+
+## Ownership
+
+- **The product team owns each tool:** its specification & its code. Both stay in the product's repository. Nothing is copied here.
+- **Canon owns the shared Engine tools.** A product that carries a canon copy registers nothing for it. `drift_check.py` already shows when its copy differs.
+- **The Purple Team owns the register & the calibration.** It inspects each tool for fitness, quality, effectiveness & usefulness, & never takes it over.
+
+## Registering
+
+A tool is registered by a pull request to this repository that adds or updates its product's register file, [`REGISTERS/TOOLS/TR-<Product>.md`](../REGISTERS/TOOLS), from the [template](../REGISTERS/TOOLS/TEMPLATE.md). One entry per tool. It records where the tool lives, at which commit, what it measures, how to run it, what it needs, & the evidence that it can fail.
+
+Registration must stay cheap. An entry can be short, & a tool can be registered as `PENDING` & used at once.
+
+## Rogue tests
+
+A test that is run but not registered is a rogue test. **Evidence from a rogue test does not count** toward a release. That is the whole rule. It is not a penalty: register the test & its evidence counts again.
+
+## Relinquishing at first article inspection
+
+Every tool a release's Evidence relies on is relinquished to the Inspector at first article inspection, at the commit the release used, & is inspected with the release code it tested. A `PENDING` tool is calibrated during that inspection. A release cannot pass on evidence from a tool that is neither registered nor calibrated by the end of its inspection.
+
+## Calibration
+
+A tool is `CALIBRATED` when an Inspector, under [WI-003](../WI/WI-003_RELEASE_INSPECTION.md) or a dedicated calibration pass, has seen it:
+
+1. pass on a known-good tree;
+2. **fail on a planted fault** that it exists to catch, & pass again once the fault is removed;
+3. give an output a less capable model can act on.
+
+A tool that has never been seen to fail is not calibrated, however long it has passed.
+
+## Expiry
+
+Every calibration expires on **January 1st** of the year after it was given, the same day as dependency approvals, so approval & calibration are renewed in one season. Expiries are batched by product, so each product team handles its whole batch in one exchange with the Purple Team. An expired tool is used as `PENDING` until it is calibrated again.
+
+## Status
+
+| Status | Meaning |
+| :--- | :--- |
+| `PENDING` | Registered, not yet calibrated. Its evidence counts only once it is calibrated. |
+| `CALIBRATED` | Seen to pass & to fail as it should. The date & expiry are recorded. |
+| `EXPIRED` | Past January 1st. Treated as `PENDING`. |
+| `RETIRED` | No longer used. The entry stays, so old evidence can still be traced to the tool that produced it. |
+
+## Proposed, awaiting the Owner
+
+**Dissimilar twins** (MN-0002 item 4): a tool that gates a release or guards a boundary has a second, independent implementation that shares none of its code, such as `hrconvert2-check.py` & `hrconvert2-check.sh`, or a written reason for having none.
