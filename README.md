@@ -51,6 +51,7 @@ No product code lives here. What lives here is everything that keeps the product
 | [`REGISTERS/`](REGISTERS) | Controlled documents across every repository, & the risk register. |
 | [`RECORDS/`](RECORDS) | Nonconformance reports, corrective & preventive actions, audits, management reviews. |
 | [`TOOLS/`](TOOLS) | Cross-repository checks. Product QC tools stay canon in the Engine. |
+| [`MEETINGS/`](MEETINGS) | Meeting notes: what the Owner & the Purple Team discussed, decided & assigned. |
 | [`WORK_ORDERS/`](WORK_ORDERS) | Jobs ready to hand to the chat that owns the code. |
 | [`ASPIRATIONS/`](ASPIRATIONS) | Ideas & directions, from first sketch to shipped or closed. |
 | [`CHANGELOG.txt`](CHANGELOG.txt) | Every change to this repository. |
