@@ -34,7 +34,8 @@ Every product released under the HonestRepair name, & the processes that build, 
 | :--- | :--- | :--- |
 | Owner | Justin Grimes | Accountable for every decision. Approves SOPs. Owns version stamps, release timing & disclosure timing. |
 | Orchestrator | The Owner, today | Chooses the next job & hands it to a chat, under [SOP-004](SOP/SOP-004_ORCHESTRATION.md). Written as a role, not a person, so the chair can change hands. |
-| Purple Team | The "Purple Team / QC" chat | Writes & maintains this repository: SOPs, records, the control matrix & the cross-repository checks. Ships no product code. |
+| Purple Team: Quality Manager | The "Purple Team / QC" chat | Writes & maintains this repository: SOPs, records, the control matrix & the cross-repository checks. Ships no product code. |
+| Purple Team: Inspector | A fresh chat for each release | Inspects one release under [WI-003](WI/WI-003_RELEASE_INSPECTION.md) & records PASS or HOLD. Has not seen the build. Fixes nothing. |
 | Canon | The HRProprietary chat | Engine development & reconciliation of Engine changes made in the application chats. |
 | Process owners | Each application chat, the ScanCore chat & the dependency approval chat | Carry out corrective actions in the code they own. |
 
