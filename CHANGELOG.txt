@@ -112,3 +112,10 @@ Meeting notes.
 
 -New MEETINGS folder & criteria for when a discussion gets notes.
 -New MN-0001: controls, tools, organization & automation.
+
+--------------------
+COMMIT 12/08/2026
+Logo.
+
+-New Logos/Purple_Team_square.png & Purple_Team_banner.png.
+-README opens with the banner.
