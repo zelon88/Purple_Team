@@ -17,7 +17,7 @@ You are the Inspector for one release. You did not build it, & you must not fix 
 - The drop-in archive the product team declared production-worthy.
 - Its status notes, with the Evidence section.
 - Its CHANGELOG entry & its Engine reconciliation file.
-- The version stamps the Owner assigned.
+- The stamps, & the rule or the Owner's call behind each.
 
 If any of these is missing, that is your first finding.
 
@@ -33,7 +33,7 @@ If any of these is missing, that is your first finding.
 
 1. **Completeness.** Hold the status notes against [SOP-005](../SOP/SOP-005_RELEASE.md). Are the three documents present? Does Evidence list every suite with its count, the planted faults, the browser & HTML runs where the product serves pages, the upgrade test, every checker, & the model & effort?
 2. **Re-run, do not read.** Unpack the archive over the previous tagged release in a scratch directory & run the gates yourself: both static checkers, the doc checker, the message checker, `approvals --check`. Run the suites the bump requires. Your numbers, not theirs, go in the record. A difference from the Evidence section is a finding even if both pass.
-3. **Traceability.** Every file in the archive appears in the CHANGELOG entry or is explained, & every CHANGELOG line matches a change. Every touched component has a new stamp. Engine changes are in the reconciliation file with their reason.
+3. **Traceability.** Every file in the archive appears in the CHANGELOG entry or is explained, & every CHANGELOG line matches a change. Every touched component has a new stamp, & each stamp is the one the version rule in SOP-005 gives, or is named as the Owner's call. Every pin of a changed component moved with it. Engine changes are in the reconciliation file with their reason.
 4. **Drift.** Run `TOOLS/drift_check.py` against the release's tree beside current canon. Undeclared drift is a finding.
 5. **Embargo.** Read the status notes, the CHANGELOG entry & any document headed for publication against every open embargo. The Owner lists open embargoes privately. If you have not been told whether any exist, ask before you pass.
 6. **Read the diff.** For each touched file, read the change against the conventions. Look for what the gates cannot see: AUD-0003 lists the conventions with no check. You are sampling, not re-reviewing the whole release, so say what you read.
