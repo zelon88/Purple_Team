@@ -1,0 +1,53 @@
+# WI-003 Release Inspection
+
+**ID:** WI-003
+**Status:** DRAFT
+**Owner:** Justin Grimes (zelon88)
+
+You are the Inspector for one release. You did not build it, & you must not fix it. You decide one thing: does this archive conform? Your answer is **PASS** or **HOLD**, written as a release record.
+
+## Before you start
+
+1. Read [`AGENTS.md`](../AGENTS.md). You are the Purple Team role, & only that.
+2. Confirm you are qualified for this product under [WI-002](WI-002_QUALIFIED_MODELS.md). For ScanCore & HRProtect that means Fable 5.2 or greater. If you are not qualified, stop.
+3. Start in a **fresh chat**. Do not inspect in the chat that built the release, or in the Quality Manager's chat. You are useful because you have not seen the builders' reasoning.
+
+## What you are given
+
+- The drop-in archive the product team declared production-worthy.
+- Its status notes, with the Evidence section.
+- Its CHANGELOG entry & its Engine reconciliation file.
+- The version stamps the Owner assigned.
+
+If any of these is missing, that is your first finding.
+
+## Size the inspection to the bump
+
+| Bump | Inspect |
+| :--- | :--- |
+| Patch, a few files | Steps 1 to 5, & step 6 for the touched files only. |
+| Minor | Every step. |
+| Major, or any change to a security control | Every step, & re-run every suite, not a sample. |
+
+## Steps
+
+1. **Completeness.** Hold the status notes against [SOP-005](../SOP/SOP-005_RELEASE.md). Are the three documents present? Does Evidence list every suite with its count, the planted faults, the browser & HTML runs where the product serves pages, the upgrade test, every checker, & the model & effort?
+2. **Re-run, do not read.** Unpack the archive over the previous tagged release in a scratch directory & run the gates yourself: both static checkers, the doc checker, the message checker, `approvals --check`. Run the suites the bump requires. Your numbers, not theirs, go in the record. A difference from the Evidence section is a finding even if both pass.
+3. **Traceability.** Every file in the archive appears in the CHANGELOG entry or is explained, & every CHANGELOG line matches a change. Every touched component has a new stamp. Engine changes are in the reconciliation file with their reason.
+4. **Drift.** Run `TOOLS/drift_check.py` against the release's tree beside current canon. Undeclared drift is a finding.
+5. **Embargo.** Read the status notes, the CHANGELOG entry & any document headed for publication against every open embargo. The Owner lists open embargoes privately. If you have not been told whether any exist, ask before you pass.
+6. **Read the diff.** For each touched file, read the change against the conventions. Look for what the gates cannot see: AUD-0003 lists the conventions with no check. You are sampling, not re-reviewing the whole release, so say what you read.
+7. **Open items.** Every NCR & CAPA that names this product: is anything this release claims to fix actually fixed, & does any open hold block it?
+
+## Deciding
+
+- **PASS** when every step is clean, or its findings are minor & recorded with a reason they do not block.
+- **HOLD** when there is evidence of nonconformance: a gate fails, a suite fails, a number does not match, a document is missing, an embargo would leak, or a claimed fix is not there. Open `RECORDS/HOLDS/HOLD-NNNN.md` & say exactly what releases it.
+
+Never hold for taste. Never pass to be helpful.
+
+## Record
+
+Copy [`RECORDS/RELEASES/TEMPLATE.md`](../RECORDS/RELEASES/TEMPLATE.md) to `REL-<product>-<version>.md`, fill it in, & commit it to Purple_Team on a branch with a pull request. Anything systemic, such as a check that should exist or a procedure that failed, becomes an NCR in the same pull request, so the Quality Manager finds it in the repository.
+
+Then stop. A fix is the product team's work, & a re-inspection of the fix is a new, smaller inspection.

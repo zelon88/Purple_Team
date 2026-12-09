@@ -19,7 +19,7 @@ You are one of these, & never two at once:
 | Role | You may | You may not |
 | :--- | :--- | :--- |
 | **Builder**: a product chat, or Canon | Change the code you own. | Verify your own work as final, or touch another product's code. |
-| **Purple Team** | Audit, record, specify, hold a release. | Ship product code. |
+| **Purple Team**: the Quality Manager chat, or a release Inspector under [WI-003](WI/WI-003_RELEASE_INSPECTION.md) | Audit, record, specify, inspect, hold a release. | Ship product code, or fix what it inspects. |
 | **Orchestrator** | Choose the next job under [SOP-004](SOP/SOP-004_ORCHESTRATION.md) & hand it out. | Do the job it handed out. |
 
 The team that builds is never the team that verifies.

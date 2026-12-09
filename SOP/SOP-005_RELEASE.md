@@ -57,6 +57,16 @@ The status notes carry an **Evidence** section, which serves as the version's fi
 - every checker's result, & any finding carried forward with its reason;
 - the model & effort that did the work. See [WI-002](../WI/WI-002_QUALIFIED_MODELS.md).
 
+## Inspection
+
+A numbered version goes through three hands, in this order:
+
+1. **The product team** works & tests until it declares the version production-worthy, with its three documents & its Evidence.
+2. **The Purple Team Inspector**, in a fresh chat under [WI-003](../WI/WI-003_RELEASE_INSPECTION.md), re-runs the gates & suites on that exact archive & records PASS or HOLD in [`RECORDS/RELEASES/`](../RECORDS/RELEASES).
+3. **The Owner** tests by hand, then pushes or tags. Something the Owner finds goes back to step 1, & only the change is re-inspected.
+
+The Owner's hand test is acceptance, not inspection, & does not count as testing. A version with an open hold is not pushed, except by concession under the Quality Manual, section 7.
+
 ## Delivery
 
 A release is delivered as a cumulative drop-in archive of the files touched since the last tag. Once touched, a file stays in every later archive, so the newest archive supersedes the rest.

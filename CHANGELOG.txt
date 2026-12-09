@@ -66,3 +66,12 @@ Boot sequence & authority.
 -New AGENTS.md, the boot sequence for any model.
 -Quality Manual section 7: Owner-only decisions, stop-ship holds, release by concession.
 -New RECORDS/HOLDS. SOP-003 containment places a hold.
+
+--------------------
+COMMIT 12/08/2026
+Release inspection.
+
+-New WI-003 Release Inspection. DRAFT.
+-New RECORDS/RELEASES with template.
+-SOP-005: product team, Inspector, then Owner acceptance.
+-Quality Manager & Inspector roles in the Quality Manual & AGENTS.md.
