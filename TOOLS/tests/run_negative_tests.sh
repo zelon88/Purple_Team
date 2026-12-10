@@ -133,6 +133,38 @@ expect 1 "links: a link to nothing fails" $L "$WORK/links"
 
 expect 2 "links: no repository exits 2" $L "$WORK/no-such-folder"
 
+G="python3 $TOOLS/release_gate.py"
+
+# Build a Purple_Team fixture with one passing release record, & a release description.
+makeGate() {
+  rm -rf "$WORK/pt"; mkdir -p "$WORK/pt/RECORDS/RELEASES" "$WORK/pt/RECORDS/HOLDS"
+  printf '# REL\n\n**Result:** PASS\n' > "$WORK/pt/RECORDS/RELEASES/REL-Prod-v1.2.3.md"
+  cp "$TOOLS/templates/release_pull_request.md" "$WORK/body.md"
+  sed -i 's/^- \[ \]/- [x]/' "$WORK/body.md"
+  sed -i 's/^Describe, in your own words.*/Upgraded my bare metal test server from v1.2.2 \& converted ten files of each type./' "$WORK/body.md"
+}
+
+makeGate
+expect 0 "gate: a passed, accepted release may merge" $G Prod 1.2.3 --pr-body "$WORK/body.md" --purple-team "$WORK/pt"
+
+makeGate; rm "$WORK/pt/RECORDS/RELEASES/REL-Prod-v1.2.3.md"
+expect 1 "gate: no release record fails" $G Prod 1.2.3 --purple-team "$WORK/pt"
+
+makeGate; printf '# REL\n\n**Result:** HOLD\n' > "$WORK/pt/RECORDS/RELEASES/REL-Prod-v1.2.3.md"
+expect 1 "gate: a HOLD result fails" $G Prod 1.2.3 --purple-team "$WORK/pt"
+
+makeGate; printf '# HOLD-0001\n\n**Status:** OPEN\n**Product:** Prod v1.2.3\n' > "$WORK/pt/RECORDS/HOLDS/HOLD-0001.md"
+expect 1 "gate: an open hold fails" $G Prod 1.2.3 --purple-team "$WORK/pt"
+
+makeGate; sed -i '0,/^- \[x\]/s//- [ ]/' "$WORK/body.md"
+expect 1 "gate: an unticked box fails" $G Prod 1.2.3 --pr-body "$WORK/body.md" --purple-team "$WORK/pt"
+
+makeGate; cp "$TOOLS/templates/release_pull_request.md" "$WORK/body.md"; sed -i 's/^- \[ \]/- [x]/' "$WORK/body.md"
+expect 1 "gate: template text as acceptance fails" $G Prod 1.2.3 --pr-body "$WORK/body.md" --purple-team "$WORK/pt"
+
+makeGate
+expect 2 "gate: a bad version exits 2" $G Prod banana --purple-team "$WORK/pt"
+
 echo
 echo "$PASS passed, $FAIL failed."
 [ "$FAIL" = 0 ]
