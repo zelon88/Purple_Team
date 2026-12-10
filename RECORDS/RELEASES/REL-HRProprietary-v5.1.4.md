@@ -1,0 +1,257 @@
+# REL-HRProprietary-v5.1.4
+
+**ID:** REL-HRProprietary-v5.1.4
+**Product:** HRProprietary (canon Engine kit) v5.1.4: WO-0003's dependency approval renewals, batches A to D
+**Engine:** v5.1.2, canon, stamped plainly. No Engine component changed, so none takes v5.1.4.
+**Result:** HOLD, [HOLD-0002](../HOLDS/HOLD-0002.md)
+**Inspected:** 2026-12-10
+**Inspector:** Claude Opus 5.5 at maximum effort, as the Owner stated in the hand-off, in a fresh chat.
+**Built by:** Claude Opus 5.5 at maximum effort, in the dependency approval chat, one session, compacted once before Batch D, from the status notes
+**Scope:** Patch: 28 records changed over the base, & the archive holds those 28. Steps 1 to 8, the hand-off's four WO-0003 checks, & every suite on both assemblies & on an installation upgraded from tag v5.1.1.
+**Linked:** [HOLD-0002](../HOLDS/HOLD-0002.md), [NCR-0016](../NCR/NCR-0016.md), [NCR-0017](../NCR/NCR-0017.md), [WO-0003](../../WORK_ORDERS/WO-0003_APPROVAL_RENEWAL_2027.md), R-001, [HOLD-0001](../HOLDS/HOLD-0001.md), [NCR-0010](../NCR/NCR-0010.md), [NCR-0012](../NCR/NCR-0012.md), [NCR-0013](../NCR/NCR-0013.md), [NCR-0015](../NCR/NCR-0015.md)
+
+## Received
+
+- `HRProprietary-dropin-WO0003-ABCD-v5.1.4.tar`, SHA-256 `eb3d66b7b05b2fc72df65a91161800dca2cee3d4c9705d43ced95c8eb661d579`. 28 files, every one a `DEPENDENCY_APPROVALS.txt`, mode 644, dated 2026-12-10 at 00:20 & 00:49. No link, & nothing group or other writable.
+- The status notes, `HRPROPRIETARY_V514_STATUS.md`, SHA-256 `c32498756d9e6ed9a88907cb102e241e6458577efc62cd331d98437b8d2ba075` as received, with Evidence. They mark every renewal as proposed & carry no approval line.
+- The Owner's approval. It was given in this inspection's chat, & at the Owner's direction the Inspector entered it into the notes word for word, which makes their SHA-256 `0d8c512f6ce7ffdd998dad9fa2420e06e30c1564117403904172d35dadc0435c`: *Canon v5.1.4 approved for release and tag as HRProprietary v5.1.4 by Justin Grimes (zelon88) on 12/10 @ 1:22pm. I have reviewed the findings from the dependency audit contained within and approve them within their respective scope for the specified duration.* It names no batch. Finding 1.
+- The CHANGELOG entry & canon's reconciliation note, **given as lines to paste in the notes rather than in the archive**. The README's history & upgrade lines are described rather than given in their final form. Finding 2.
+- The stamps: rule 1's next PATCH. Under rule 2 no Engine component changed & no pin moves. Each record keeps v5.1.0 in its header, which is the approvals tool's version. The tool writes it into every record & puts it back on a refresh.
+- The tools: TR-HRProprietary's 29 entries, every one CALIBRATED on 2026-12-10 & expiring 2027-01-01. None is PENDING, so none needed calibrating here. The Evidence also rests on a splice script & a profile-removal harness, which the notes say are registered nowhere. That evidence does not count.
+- The hand-off:
+  - Base: `main` at `1d5903a`, which is v5.1.3.
+  - The Owner's list of open embargoes was given privately. No public record may identify any embargo on it, this one & the drop-in's records included, & every approval record is to be read for that.
+  - Check WO-0003's batches four ways: `--check` & `--states`; each renewal's version, expiry & agreement across records; the planted expiry test; & the Owner's approval of each batch, by name.
+  - A tag is planned, so step 8 applies.
+  - Evidence counts only from TR-HRProprietary's tools, named by register ID. Fix nothing.
+- The base. The hand-off names `1d5903a`. The notes, written before v5.1.2 & v5.1.3 were pushed, name `6235cad` & drop-in 46. None of the 28 records changed between those two commits. Both bases were built with `git -c tar.umask=022 archive`. Replayed over `1d5903a`, the drop-in changes exactly its 28 files & nothing else, & over `6235cad` it gives the same 28 files, byte for byte.
+
+## WO-0003, as the hand-off asks
+
+### 1. `--check` & `--states` on the release tree
+
+T-HRPROPRIETARY-005, run by its registered command inside T-HRPROPRIETARY-008 on assemblies made by T-HRPROPRIETARY-010, on 2026-12-10.
+
+| | Example | Starter |
+| :--- | :--- | :--- |
+| `--check`, base | 93, every one UNAUDITED | 51, every one UNAUDITED |
+| `--check`, release | 132: 64 UNAUDITED & 68 OFFPOLICY | 67: 37 UNAUDITED & 30 OFFPOLICY |
+| `--states`, release | 136 sections: 72 current, 64 never audited, none lapsed, none invalid | The same 136 states |
+
+Batches A to D on the release tree:
+
+- **Lapsed:** none today.
+- **Invalid:** none.
+- **Never audited:** one, Genisoimage in the Archiver's record. The release clears the other 29 of the 30 never-audited sections the v5.1.2 re-inspection listed in these batches.
+- **Left to lapse on 2027-01-02:** MeshLab & PyMeshLab in the Model record, & Genisoimage & Syslinux Utils in the Archive record. Finding 3.
+- **OFFPOLICY:** every 01/01/2028 renewal, 68 sections on the Example & 30 on the Starter. The tool holds an approval given in 2026 to 01/01/2027, as ABOUT_DEPENDENCIES.txt step 5c says, while WO-0003 asks for 01/01/2028. Each state stays current, & the Engine reads only Status & Expires on, so nothing is refused. Finding 4.
+
+### 2. Each renewal
+
+The section texts were compared byte for byte, section by section, against every other record & against the base. In all 28 records, only the 69 renewed sections differ from the base. Each renewed dependency reads the same in every record that names it. Every facts block, every field label & every other section is the base's, byte for byte.
+
+| Batch | Dependency | Records | What the approval names | Deployed version named | Expires | One answer |
+| :---: | :--- | ---: | :--- | :--- | :--- | :---: |
+| A | Bubblewrap | 27 | 0.8 or later, as the Engine builds sandboxes at v5.1.1 | Debian 12's, 0.8.0-2+deb12u1. Not Ubuntu 24.04's | 01/01/2028 | ✓ |
+| A | ClamAV | 2 | 1.4 or later, clamscan under its profile | Ubuntu's, 1.5.4. Not Debian 12's | 01/01/2028 | ✓ |
+| A | ScanCore | 2 | v2.0.0 as bundled | v2.0.0 | 01/01/2028 | ✓ |
+| B | Assimp | 1 | HRConvert2's own build of 6.0.6, as its script pins it | 6.0.6, by its pinned commit | 01/01/2028 | ✓ |
+| B | PyMeshLab | 1 | HRConvert2's own build from its fork's release, pinned by SHA-256 | By its pinned hash. No version number | 01/01/2027 | ✓ |
+| B | NumPy 3.14 | 1 | Whatever PyPI serves at install, unpinned | 2.5.4 on 12/10/2026 | 01/01/2028 | ✓ |
+| B | Python 3.14 | 1 | The newest 3.14 at install, 3.14.10 or later | 3.14.10 | 01/01/2028 | ✓ |
+| B | pip 3.14 | 1 | The newest at install, 26.2 or later | Not named beyond the floor | 01/01/2028 | ✓ |
+| B | OpenSCAD | 1 | 2021.01 from the distribution | 2021.01 | 01/01/2028 | ✓ |
+| B | MeshLab | 1 | Not renewed | | 01/01/2027 | |
+| C | FFMPEG | 5 | HRConvert2's own build of release/6.1 at its pinned commit | By its pinned commit | 01/01/2028 | ✓ |
+| C | ImageMagick | 4 | HRConvert2's own build of 7.1.2-36 | 7.1.2-36 | 01/01/2028 | ✓ |
+| C | Inkscape | 1 | 1.2 or later from the distribution | 1.2.2 on both, & each package's fix | 01/01/2028 | ✓ |
+| C | LibreOffice | 2 | No version. Headless, under its profile | Ubuntu 24.04's 24.2.7 & Debian 12's 7.4.7 | 01/01/2028 | ✓ |
+| C | Calibre | 1 | HRConvert2's own copy of 9.13.0, pinned by SHA-256 | 9.13.0 | 01/01/2028 | ✓ |
+| C | Tesseract | 1 | 4.0 or later from the distribution | 5.3.4 & 5.3.0 | 01/01/2028 | ✓ |
+| C | Poppler Utils | 2 | 20.09 or later from the distribution | 24.02.0 & 22.12.0 | 01/01/2028 | ✓ |
+| C | Dia | 1 | 0.97 or later from the distribution | Both platforms' snapshots | 01/01/2028 | ✓ |
+| D | 7-Zip | 4 | HRConvert2's own build of 26.06, or a distribution's 7-Zip at 26.02 or later | 26.06, & Debian 12's p7zip-full 16.02+really26.02 | 01/01/2028 | ✓ |
+| D | RAR | 3 | 5.0 or later, installed by hand, writing only | None can be: each host keeps what it was given. 7.00, 7.01 & 7.23 are named | 01/01/2028 | ✓ |
+| D | Tar | 3 | The host's GNU tar, 1.30 or later | Both platforms' | 01/01/2028 | ✓ |
+| D | Zip | 3 | 3.0 or later from the distribution, writing only | Both platforms' zip & unzip | 01/01/2028 | ✓ |
+| D | PHP Zip | 2 | The platform's PHP zip extension & libzip | Both platforms'. Not the Docker image's PHP 8.5 build | 01/01/2028 | ✓ |
+| D | Genisoimage | 2 | Not renewed | | 01/01/2027 in Archive. Never audited in Archiver | ✗ |
+| D | Syslinux Utils | 1 | Not renewed | | 01/01/2027 | |
+
+- **Expiry:** all 21 renewals to 2028 expire on 01/01/2028. PyMeshLab's expires on 01/01/2027, as the notes say.
+- **One answer:** each of the 22 renewed dependencies gives one answer in every record that names it. Genisoimage's two records differ, & neither says why. Finding 9.
+- **The exact deployed version:**
+  - Eight approvals name it: ScanCore, Assimp, PyMeshLab, OpenSCAD, FFMPEG, ImageMagick, Calibre & 7-Zip's own build.
+  - Fourteen approve a floor or the platform's package, & their answers name what each platform carries today.
+  - Four leave today's version unnamed: Bubblewrap's on Ubuntu 24.04, ClamAV's on Debian 12, pip's, & PHP Zip's in the Docker image.
+  - Finding 7.
+
+### 3. The planted expiry test
+
+The plant: in a scratch copy of the release tree, Bubblewrap's Expires on in the Archive record & LibreOffice's in the Document record were each set to 12/31/2026, & the copy was assembled by T-HRPROPRIETARY-010. The clock was moved with libfaketime 0.9.10, with TZ set to America/New_York, & PHP's zone was UTC, as php.ini set it. The Engine's `-v` ran on the Example, installed inside T-HRPROPRIETARY-009 the way test_starter installs the Starter.
+
+| Tree | Local time | `--check`, Example | `--check`, Starter | `--states` | The Engine's `-v`, Example |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| Planted | 12/31 18:59:55 | 132. Both OFFPOLICY only | 67. Bubblewrap OFFPOLICY only | Both current | 72 of 136 current |
+| Planted | 12/31 19:00:05 | 132 | 67 | Both current | 70 of 136. `Archive LAPSED, Bubblewrap` & `Document LAPSED, LibreOffice` |
+| Planted | 01/01 00:00:05 | 134. Both EXPIRED | 68. Bubblewrap EXPIRED. LibreOffice not seen | Both lapsed | 70 of 136, both LAPSED |
+| As released | 01/01 00:00:05 | 132 | 67 | Current | 72 of 136 |
+| As released | 01/02 00:00:05 | 136. EXPIRED for MeshLab, PyMeshLab, Genisoimage & Syslinux Utils | 67. None of the four | The four lapsed | 68 of 136 from 01/01 19:00:05, with `3D Model LAPSED, MeshLab & PyMeshLab` & `Archive LAPSED, Genisoimage & Syslinux Utils` |
+
+On the Example, both `--check` & `-v` report the planted approval lapsed on January 1st, as WO-0003 asks. Two limits came with it:
+- The Engine judges the day in PHP's zone & the tool in the host's. On a New York host, the Engine lapses an approval at 19:00 on the day it expires, & the tool five hours later. [NCR-0017](../NCR/NCR-0017.md).
+- The Starter's `--check` judges only what its manifest declares, which is 24 of the records' 68 dependencies, & only Bubblewrap & Tar of the 25 in batches A to D. So it missed the planted LibreOffice lapse, & the four lapses of 01/02. The Starter's `-v` has no approvals section, since it accepts no pipeline. Finding 6.
+
+### 4. The Owner's approval, by batch
+
+The notes as received show no approval of any batch. The Owner's approval, now in the notes, names no batch. It approves "the findings from the dependency audit … within their respective scope". The notes leave twelve decisions to the Owner, & the approval answers none of them by name. Three of them change what is approved:
+- Decision 8: Genisoimage & Syslinux Utils lapse, or are bridged.
+- Decision 9: 7-Zip from Debian 12's `p7zip-full` package, which the Owner's own condition of 11/02 ruled out by name.
+- Decision 10: a RAR licence for every server that keeps RAR, which spends money.
+
+Approving or renewing a dependency is the Owner's alone (Quality Manual, section 7), & WO-0003 has the Owner approve each batch before it is pushed. This is a finding, as the hand-off directs, & ground 1 of HOLD-0002, as the same gap was ground 2 of HOLD-0001.
+
+## Gates, as re-run by the Inspector
+
+Inside T-HRPROPRIETARY-008, on assemblies T-HRPROPRIETARY-010 made from the release tree & from `1d5903a`. Ubuntu 24.04.5, PHP 8.3.6, Python 3.13.18, bubblewrap 0.9.0-1ubuntu0.3. Every gate's output on the release matched the base's line for line, but for the folder each names, except T-HRPROPRIETARY-005's.
+
+| Gate | Inspector's result | Product team's result | Match |
+| :--- | :--- | :--- | :---: |
+| T-HRPROPRIETARY-001 `hrconvert2-check.py`, Example & Starter | Every check passed, both | Not reported | n/a |
+| T-HRPROPRIETARY-002 `hrconvert2-check.sh`, Example & Starter | Every check passed, both | Not reported | n/a |
+| T-HRPROPRIETARY-004 `hrconvert2-messages-cli.php`, Example & Starter | Every check passed, both | Not reported | n/a |
+| T-HRPROPRIETARY-003 `hrconvert2-doccheck.py`, Example | Every check passed | Not reported | n/a |
+| T-HRPROPRIETARY-003 `hrconvert2-doccheck.py`, Starter | 38 findings, the base's names & line numbers | Not reported | n/a |
+| T-HRPROPRIETARY-005 `--check`, Starter | 67, from the base's 51 | 67, from 51, as "canon" | ✓ |
+| T-HRPROPRIETARY-005 `--check`, Example | 132, from the base's 93 | Not reported. The notes give 129 from 90 on an HRConvert2 copy made with an unregistered splice script | n/a |
+| T-HRPROPRIETARY-005 `--states` | As in WO-0003 check 1 | The same counts | ✓ |
+
+## Suites, as re-run by the Inspector
+
+Inside T-HRPROPRIETARY-008, with test_starter inside T-HRPROPRIETARY-009. Every suite loads T-HRPROPRIETARY-007. The third column is the installation upgraded from v5.1.1 under step 8, below.
+
+| Suite | Example / Starter | Upgraded installation | Result | Matches Evidence |
+| :--- | ---: | ---: | :--- | :---: |
+| T-HRPROPRIETARY-011 test_events | 440 | 440 | Pass | Not run by the team |
+| T-HRPROPRIETARY-012 test_events_load | 27 | 27 | Pass | Not run by the team |
+| T-HRPROPRIETARY-013 test_events_engine | 17 | 17 | Pass | Not run by the team |
+| T-HRPROPRIETARY-014 test_kernel | 170. 172 with v4.3.1, `5e3ebc6`, named | 170 & 172 | Pass | Not run by the team |
+| T-HRPROPRIETARY-015 test_kernel_without_engine | 11 | 11 | Pass | Not run by the team |
+| T-HRPROPRIETARY-016 test_install | 72 | 72 | Pass | Not run by the team |
+| T-HRPROPRIETARY-017 test_schedule | 201 | 201 | Pass | Not run by the team |
+| T-HRPROPRIETARY-018 test_quarantine | 176 | 176 | Pass | Not run by the team |
+| T-HRPROPRIETARY-020 test_identity | 50 / 50 | 50 | Pass | Not run by the team |
+| T-HRPROPRIETARY-021 test_depends | 97 / 94 | 97 | Pass | Not run by the team |
+| T-HRPROPRIETARY-022 test_approvals | 102 / 102 | 102 | Pass | ✓, 102 |
+| T-HRPROPRIETARY-023 test_gate | 149 / 149 | 149 | Pass | Not run by the team |
+| T-HRPROPRIETARY-024 test_contract | 34 / 34 | 34 | Pass | Not run by the team |
+| T-HRPROPRIETARY-025 test_pages | 54 / 54 | 54 | Pass | Not run by the team |
+| T-HRPROPRIETARY-026 test_storage | 237 / 237 | 237 | Pass | Not run by the team |
+| T-HRPROPRIETARY-027 test_encryption | 94 / 94 | 94 | Pass | Not run by the team |
+| T-HRPROPRIETARY-028 test_userkeys | 65 / 65 | 65 | Pass | Not run by the team |
+| T-HRPROPRIETARY-029 test_limits | 31 / 31 | 31 | Pass | Not run by the team |
+| T-HRPROPRIETARY-019 test_starter | 36 | Not applicable | Pass | Not run by the team |
+
+On the base, every suite gave the same counts, & every output matched line for line. The team ran test_approvals alone & named the rest as not run, because only records changed. SOP-005 allows less than the full suite only in an emergency. Finding 11.
+
+## Tag-to-tag upgrade, step 8
+
+The Owner plans a tag. No installation updates from HRProprietary's own tags: the kit's Example updates from HRConvert2's repository, & the Starter names no update source. So the Inspector made the nearest installation.
+
+1. **v5.1.1 installed.** The kit at tag v5.1.1, `6235cad`, was assembled as the Example by its own T-HRPROPRIETARY-010, & installed inside T-HRPROPRIETARY-009 with `--config --repair` & `-fp`. Its `-v` reported Engine 5.1.1 & 43 of 136 approvals current.
+2. **Settings & data given.** Four settings were changed in its `config.php`: `$EnableAutoUpdates`, `$ApplicationTitle`, `$RequireCurrentDependencyApprovals` & `$UpdateConnectionTimeout`. Two accounts were added, & one of them was made an administrator & the other disabled.
+3. **Upgraded on 'latest'.** The installation ran its own `-u`, on `'latest'`. The network was the one thing replaced: a curl stand-in of the Inspector's answered `'latest'` with v5.1.4 & served the release as a product would publish it. That package was the release's assembled Example with the default `config.php` its own `--config --repair` writes, packed as GitHub packs a tag, with one top folder & modes through umask 002. SHA-256 `cdf7ccd548e5cc25cff8f0b9e99c7689bdb1069a24e26bf54f15c71c159a2df7`.
+4. **What v5.1.1's updater did:** downloaded, merged, swapped & validated. It reported `Updated to v5.1.4` & `4 configuration setting(s) were carried over`, & kept the previous installation in `Last-Installed-Version`.
+5. **Settings survived.** All four settings kept their values.
+6. **Data survived.** `--account --list` was the same, line for line. No file in the data location was lost. Two log files grew, & every earlier byte of each was kept. Nothing else changed.
+7. **The upgraded installation is the release.** Its tree is the release package's, byte for byte, except `config.php`'s four carried settings. Its 30 records are the release's. Its `-v` reports Engine 5.1.2 & 72 of 136 current, & matches a fresh install of the release with the same settings, line for line. Both, & v5.1.1 before the upgrade, report the same 25 failed checks: converters this workspace lacks, the kit's missing interface folders & no Apache.
+8. **Every gate & suite passes from it.** The suites refuse a tree they can write, so they ran from a copy of the upgraded installation inside T-HRPROPRIETARY-008. Every gate & suite passed with the release's counts, as the table above shows.
+
+The suites are registered, & their passes count. The upgrade's route rests on the Inspector's curl stand-in, which is registered nowhere, so under the hand-off the route is the Inspector's reading. SOP-005's field test, on a real installation, remains open to the Owner. Finding 16.
+
+## Traceability
+
+- **All 28 files are covered by the entry.** Its line names 28 records, & no other file differs from `1d5903a`.
+- **The CHANGELOG lines against the change:**
+  - "renewed to 01/01/2028" & "28 records" match.
+  - "PyMeshLab ... through 01/01/2027 only" & "not renewed" match.
+  - "No code changed" matches.
+  - "Answers ... that the code or upstream contradicted are replaced" does not. Every answer in the 69 renewed sections was rewritten, but for pip's one-word 3f. Nine of the 25 approvals replaced were given on 11/05, not on 11/02 or 11/04. Finding 8.
+- **Stamps & pins:** none moved. Both code checkers' pin checks passed. config.php's minimum is unchanged.
+- **The three documents.** The release changes `ENGINE_CHANGELOG.txt`, `DEVELOPMENT_NOTES.txt` & `README.txt`, & the archive holds none of the three. Finding 2. Taken as given, the lines would conform. The Inspector pasted them into a scratch copy, with the README lines placed beside v5.1.3's. On that copy T-HRPROPRIETARY-003 passed on the Example & gave the Starter's 38 findings, with seven line numbers in DEVELOPMENT_NOTES.txt moved by nine. That is a reading of the given text, not of the documents that would be pushed.
+- **A refresh round trip.** Run once in scratch copies of both assemblies, `--refresh` rewrote the records & left all 30 byte for byte. `--refresh` is the tool's write mode, which its entry does not calibrate (NCR-0012), so this is a reading.
+- **WO-0003's other deliverable.** The work order asks whether the supply chain workbook is generated from the records. The notes answer only in a friction item. Finding 14.
+
+## Drift
+
+`TOOLS/drift_check.py`, with the release tree as `HRProprietary` beside fresh clones of HRConvert2 `84bf094`, HRCloud3 `8509e30`, HRProtect `d650759` & ScanCore `e943097`, gave **0 failures**. Its two UNRECON lines are HRProtect's `ur`-stamped doc & message checkers, which are declared & are not this release's. The drift manifest does not cover approval records. WO-0003's second test, `--states` on each product after its canon sync, is the products' to run.
+
+`drift_check.py` is registered in no TR file ([NCR-0015](../NCR/NCR-0015.md)), so its result is this step's reading, not counted evidence.
+
+## Embargo read
+
+Read against the Owner's private list of open embargoes:
+- the status notes whole, & the lines they give to paste;
+- all 30 approval records in the release tree. Each of the 22 renewed dependencies' sections was read whole once, since it reads the same in every record that names it.
+
+Every other section, & every record's header, is the base's byte for byte, so the drop-in publishes nothing `main` does not already hold. In the Inspector's reading, nothing the release adds identifies any open embargo. Every renewal's conditions are written in terms of versions, builds & sandbox profiles.
+
+This record names no open embargo, & does not give their count.
+
+## Diff read
+
+The whole change was read, with no sampling. `diff -ru` of the base & the release tree shows 127 hunks, with 3,319 lines added & 2,532 removed, all within the 69 renewed sections.
+
+**Facts checked against the code:**
+- **Sandbox profiles,** in HRConvert2 `84bf094`'s `getSandboxProfiles()`. RequireSandbox is set on libreoffice, imagemagick, tesseract, inkscape, dia, calibre, pymeshlab, assimp & ffmpeg, & not on openscad, clamav, scancore, archive or poppler. The clamav profile adds `/var/lib/clamav` & `/etc/clamav`, & the scancore profile adds `/etc/php`. That is as the records say.
+- **Pins,** in HRConvert2's build scripts & manifest: Assimp 6.0.6 by commit, ImageMagick 7.1.2-36, FFmpeg's release/6.1 at a pinned commit, & 7-Zip's Fallback of 26.06 by SHA-256 on a floor of 26.02, with the Package `p7zip-full p7zip-rar`. That is as the records say.
+- **ScanCore.** The v2.0.0 tag, `0b43329`, matches the pipeline copy in canon & in each product byte for byte. v2.0.0 calls no ctype function, as its 1e says. HRProtect also carries an older second copy at `Resources/ScanCore`, which the record's 3d does not mention. The notes write it up for HRProtect's chat.
+- **Sandbox code.** The Engine's sandbox code is unchanged since v5.1.1, so Bubblewrap's condition holds for the release's Engine.
+
+**Recorded, not findings:**
+- PHP Zip is approved to parse every packaged office upload unsandboxed, inside the converting process, with no size check. The record says so & proposes moving the work into a sandboxed process (decision 12). The sandbox is the boundary under the Quality Manual, section 1, so this approval rests on the platforms' libzip alone. It is the Owner's to accept, as written.
+- The Tar & Bubblewrap answers in canon's `Documentation` record speak of HRConvert2, though that record serves the Engine, which every product runs. A product taking them should read them that way.
+- ScanCore's record cites its own check & test, which are registered nowhere (REL-HRProprietary-v5.1.3, finding 4).
+- No function, message, setting, input or pin was added, so none of AUD-0003's unchecked rules is engaged. No security control changed, as the notes' brief says.
+
+## Open items
+
+- **R-001 & WO-0003:** not closed by this release. Finding 3.
+- **NCR-0013:** its items 5 & 6 were met again. By the tool, the approvals not renewed lapse on 2027-01-02. By the Engine, on a host west of UTC, they lapse the evening before. `--check` warns of none of them ahead.
+- **NCR-0012:** `hrconvert2-approvals.py` was run with `--check` & `--states`, except for one `--refresh` in scratch copies, recorded as a reading.
+- **NCR-0010:** the Evidence's splice script & profile-removal harness live only in the builder's workspace.
+- **NCR-0015:** `drift_check.py` is still unregistered.
+- **NCR-0004, NCR-0006, NCR-0009, NCR-0014 & CAPA-0001 to CAPA-0003:** not this release's.
+- **Holds:** none was open before HOLD-0002. HOLD-0001 was released by correction on 2026-12-10.
+- **The notes' own *Findings* & *Write-ups*:** these concern code outside this release. The Inspector reproduced the notes' findings 1 & 2: [NCR-0017](../NCR/NCR-0017.md) & finding 6. The rest is left to the Owner & the chats the notes name.
+
+## Findings
+
+| # | Finding | Severity | Blocks release |
+| :---: | :--- | :--- | :---: |
+| 1 | The status notes show no approval of any WO-0003 batch by name. The Owner's approval of 12/10, entered at the Owner's direction, names none, & it leaves open three decisions that change what is approved: 8, 9 & 10. | Major | Yes, HOLD-0002 |
+| 2 | The archive does not carry the three documents the release changes. `ENGINE_CHANGELOG.txt`, `DEVELOPMENT_NOTES.txt` & `README.txt` arrive as lines to paste, & README's lines are described rather than given. The tree pushed would hold changes no inspection saw. v5.1.3 is `main` at `1d5903a` now, so the three can be delivered. | Major | Yes, HOLD-0002 |
+| 3 | Four approvals in batches B & D lapse on 2027-01-02: MeshLab & PyMeshLab in the Model record, & Genisoimage & Syslinux Utils in the Archive record. The Engine lapses them at midnight UTC, which is 19:00 on 01/01 in New York. With `--Require Current Dependency Approvals--` TRUE, the 3D Model & Archive pipelines are refused from then on. The notes put the Archive pipeline to the Owner as decision 8, & say nothing of the Model pipeline. This release does not finish WO-0003, & R-001 stays open. | Major | No. The Owner's decision, before 2027-01-01 |
+| 4 | Every 01/01/2028 renewal is OFFPOLICY by canon's own rule: 68 findings on the Example & 30 on the Starter. No record can clear them without breaking WO-0003. The Engine is unaffected. Decision 3, & [NCR-0016](../NCR/NCR-0016.md). | Minor | No |
+| 5 | The Engine & the tool judge today in different zones, & their lapses differ by the host's offset from UTC. Not this release's. [NCR-0017](../NCR/NCR-0017.md). | Minor | No |
+| 6 | `--check` judges only the dependencies its tree's manifest declares. On the Starter that is 24 of 68, & 2 of the 25 in batches A to D. test_approvals documents it, but WO-0003's first test does not say which assembly it means, & HRCloud3 carries the pipelines while declaring none of their dependencies. Not this release's. [NCR-0016](../NCR/NCR-0016.md). | Minor | No |
+| 7 | The exact deployed version. Eight approvals name it, & fourteen approve a floor or the platform's package. So they cover versions no one audited, though WO-0003 says an approved vendor is not an approved artifact. For four, today's version goes unnamed: Bubblewrap's on Ubuntu 24.04, ClamAV's on Debian 12, pip's, & PHP Zip's in the Docker image. WO-0003 names no reference platform. [NCR-0016](../NCR/NCR-0016.md). | Minor | No |
+| 8 | The CHANGELOG line says the answers the code or upstream contradicted were replaced. All but one of the answers in the 69 sections were rewritten, & nine of the approvals replaced were given on 11/05. | Minor | No |
+| 9 | Genisoimage's two records differ: current to 01/01/2027 in Archive, & never audited in Archiver. Neither record says why, as WO-0003 asks for every dependency in its mixed row. Part of decision 8. | Minor | No |
+| 10 | Some approvals carry conditions the Engine cannot read. Assimp, PyMeshLab & Calibre approve HRConvert2's artifacts & say that the artifact canon declares runs outside them. ClamAV, Poppler Utils, 7-Zip, RAR & Zip hold only inside a sandbox their profile does not require. Bubblewrap, ClamAV, Python 3.14 & pip hold only above the manifest's floor. The Engine reads each as current, & each record says so. [NCR-0016](../NCR/NCR-0016.md). | Minor | No |
+| 11 | The Evidence falls short of SOP-005 in four ways. It names no tool by register ID or command. It gives no count for the Example, & no result from the code, doc & message checkers. It ran less than the full suite without an emergency. It rests in part on two tools registered nowhere. Every count was re-run here by registered tools, & all pass. NCR-0010. | Minor | No |
+| 12 | The notes record no design freeze. SOP-004's freeze took effect on 12/10, after this version was built, & the Owner's approval is not one. The release pull request's checklist asks for one. | Minor | No |
+| 13 | The notes are out of date: they name `6235cad` as the base & drop-in 46 as unpushed. The replay shows no effect. Correct them before the notes are published. | Minor | No |
+| 14 | WO-0003 asks the Owner one question: is the workbook generated from the records, or kept by hand? The notes answer it only in a friction item, which says the first answer was wrong. | Minor | No |
+| 15 | WI-002 does not say whether an audit record of ScanCore, written in canon, is ScanCore work (decision 6). No ScanCore code changed. [NCR-0016](../NCR/NCR-0016.md). | Minor | No |
+| 16 | Step 8 fits a Canon release badly. No installation updates from HRProprietary's tags, & the Starter has no update source. The route ran on the Inspector's own curl stand-in, which is registered nowhere, & the suites refuse a writable installation. The suites' passes count, & the route is a reading. [NCR-0016](../NCR/NCR-0016.md). | Minor | No |
+
+## Decision
+
+**HOLD, [HOLD-0002](../HOLDS/HOLD-0002.md).** The archive is what its notes say it is. Over `1d5903a` it changes 28 records & nothing else, & each of the 22 renewed dependencies reads the same in every record that names it. Every gate & suite passes on both assemblies, & on an installation that v5.1.1's own `-u` upgraded with its settings & data intact. The planted expiry test is reported on January 1st, & nothing the release adds identifies an open embargo.
+
+Two things stop it, & neither needs a record to change:
+- The notes show no approval of any batch by name. The approval of 12/10 names none & leaves three decisions open that change what is approved, & approving a dependency is the Owner's alone.
+- The archive does not carry the three documents the release changes, so the tree pushed would not be the tree inspected.
+
+Both can be corrected well before 2027-01-01. Separately, four approvals still lapse on 2027-01-02, & that is the Owner's to decide before then (finding 3). The tag waits for the hold to be lifted & for SOP-005's week on the default branch, unless the Owner decides otherwise.
