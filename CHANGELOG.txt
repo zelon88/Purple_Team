@@ -145,3 +145,10 @@ Findings from tool registration.
 -New NCR-0010: evidence from tools kept only in chat workspaces.
 -New NCR-0011: HRConvert2's egress test cannot pass its second check.
 -SOP-005: Evidence names each tool by register ID & its own command.
+
+--------------------
+COMMIT 12/09/2026
+NCR-0001 published.
+
+-NCR-0001 & CAPA-0001: embargoed stubs replaced by full records after GHSA-m3wr-pvgw-v8p9. NCR-0001 closed.
+-Embargo negative tests now use their own fixture stub. 23 in all.
