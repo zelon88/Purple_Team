@@ -165,3 +165,12 @@ COMMIT 12/09/2026
 Assets.
 
 -Logos/ renamed ASSETS/, matching the other top-level folders. README updated.
+
+--------------------
+COMMIT 12/10/2026
+Re-inspection of HRProprietary v5.1.2.
+
+-REL-HRProprietary-v5.1.2: dated note of a full re-inspection under WI-003 & WO-0003. HOLD.
+-New HOLD-0001: drop-in 44 lacks the WO-0003 renewals its hand-off named, & a matter went to the Owner privately.
+-New NCR-0013: procedure gaps met in the re-inspection. New NCR-0014: no test that --account --password ends sign ins.
+-TR-HRProprietary: 28 tools calibrated, expiring 2027-01-01. Two limits recorded.

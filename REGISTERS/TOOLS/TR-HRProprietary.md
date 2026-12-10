@@ -3,14 +3,14 @@
 **Product:** HRProprietary, the canon Engine kit
 **Repository:** https://github.com/zelon88/HRProprietary
 **Owning chat:** Canon, the HRProprietary chat
-**Last updated:** 2026-12-09
+**Last updated:** 2026-12-10
 
 Registered under [SOP-007](../../SOP/SOP-007_TEST_AND_TOOL_REGISTRATION.md). Every entry is at commit `6235cad17d1f7da63014257e839deb306375b617`, today's `main`, which holds v5.1.1 & the Purple Team's security policy & its links. The one exception is `bisect.sh`, which is not at that commit yet.
 
 Canon owns the shared Engine tools, so this register holds every test & tool a product carries as a canon copy: five checkers, a sandbox probe, the suites' library, two contained runners, the example assembler & 19 suites. That is 29 tools. A product registers none of them for its own copy.
 
 **Not pushed yet.** Two canon drop-ins wait for the Owner:
-- Drop-in 44, v5.1.2, passed inspection as [REL-HRProprietary-v5.1.2](../../RECORDS/RELEASES/REL-HRProprietary-v5.1.2.md).
+- Drop-in 44, v5.1.2, passed inspection on 2026-12-08 as [REL-HRProprietary-v5.1.2](../../RECORDS/RELEASES/REL-HRProprietary-v5.1.2.md), & is held since 2026-12-10 by [HOLD-0001](../../RECORDS/HOLDS/HOLD-0001.md).
 - Drop-in 46, v5.1.3, takes `bisect.sh` into canon under [NCR-0009](../../RECORDS/NCR/NCR-0009.md).
 
 When they are pushed, three entries change:
@@ -28,39 +28,41 @@ When they are pushed, three entries change:
 
 No "Can fail" line below is a calibration. Each names a fault the Canon chat planted in a scratch copy, never in a repository, & saw the tool fail on, with the date & the copy it was seen on. Where that copy differs from this commit's, the line says how. Two lines record a failure nobody planted, & say so. Every other line says "Not yet shown."
 
+**Calibrated on 2026-12-10.** The Inspector for REL-HRProprietary-v5.1.2 calibrated, under WI-003, the 28 tools that release's Evidence relies on, every one but `bisect.sh`, in scratch copies of drop-in 44 over `6235cad`. Each was seen to pass the tested tree, to fail on a planted fault it exists to catch, & to pass again with the file put back byte for byte, & each failure named its check & what it saw. Each entry's *Calibrated* line declares its fault, so another Inspector can plant the same one. Every calibration expires on 2027-01-01, under SOP-007.
+
 ## Summary
 
 | ID | Tool | Kind | Status | Expires |
 | :--- | :--- | :--- | :--- | :--- |
-| T-HRPROPRIETARY-001 | `Documentation/Build/hrconvert2-check.py` | Checker | PENDING | |
-| T-HRPROPRIETARY-002 | `Documentation/Build/hrconvert2-check.sh` | Checker | PENDING | |
-| T-HRPROPRIETARY-003 | `Documentation/Build/hrconvert2-doccheck.py` | Checker | PENDING | |
-| T-HRPROPRIETARY-004 | `Documentation/Build/hrconvert2-messages-cli.php` | Checker | PENDING | |
-| T-HRPROPRIETARY-005 | `Documentation/Build/hrconvert2-approvals.py` | Checker | PENDING | |
+| T-HRPROPRIETARY-001 | `Documentation/Build/hrconvert2-check.py` | Checker | CALIBRATED | 2027-01-01 |
+| T-HRPROPRIETARY-002 | `Documentation/Build/hrconvert2-check.sh` | Checker | CALIBRATED | 2027-01-01 |
+| T-HRPROPRIETARY-003 | `Documentation/Build/hrconvert2-doccheck.py` | Checker | CALIBRATED | 2027-01-01 |
+| T-HRPROPRIETARY-004 | `Documentation/Build/hrconvert2-messages-cli.php` | Checker | CALIBRATED | 2027-01-01 |
+| T-HRPROPRIETARY-005 | `Documentation/Build/hrconvert2-approvals.py` | Checker | CALIBRATED | 2027-01-01 |
 | T-HRPROPRIETARY-006 | `Documentation/Build/bisect.sh` | Probe | PENDING | |
-| T-HRPROPRIETARY-007 | `Documentation/Build/Tests/testlib-cli.php` | Harness | PENDING | |
-| T-HRPROPRIETARY-008 | `Documentation/Build/Tests/contained.sh` | Harness | PENDING | |
-| T-HRPROPRIETARY-009 | `Documentation/Build/Tests/contained-install.sh` | Harness | PENDING | |
-| T-HRPROPRIETARY-010 | `Documentation/Build/Tests/assemble-example.sh` | Harness | PENDING | |
-| T-HRPROPRIETARY-011 | `Documentation/Build/Tests/test_events-cli.php` | Suite | PENDING | |
-| T-HRPROPRIETARY-012 | `Documentation/Build/Tests/test_events_load-cli.php` | Suite | PENDING | |
-| T-HRPROPRIETARY-013 | `Documentation/Build/Tests/test_events_engine-cli.php` | Suite | PENDING | |
-| T-HRPROPRIETARY-014 | `Documentation/Build/Tests/test_kernel-cli.php` | Suite | PENDING | |
-| T-HRPROPRIETARY-015 | `Documentation/Build/Tests/test_kernel_without_engine-cli.php` | Suite | PENDING | |
-| T-HRPROPRIETARY-016 | `Documentation/Build/Tests/test_install-cli.php` | Suite | PENDING | |
-| T-HRPROPRIETARY-017 | `Documentation/Build/Tests/test_schedule-cli.php` | Suite | PENDING | |
-| T-HRPROPRIETARY-018 | `Documentation/Build/Tests/test_quarantine-cli.php` | Suite | PENDING | |
-| T-HRPROPRIETARY-019 | `Documentation/Build/Tests/test_starter-cli.php` | Suite | PENDING | |
-| T-HRPROPRIETARY-020 | `Documentation/Build/Tests/test_identity-cli.php` | Suite | PENDING | |
-| T-HRPROPRIETARY-021 | `Documentation/Build/Tests/test_depends-cli.php` | Suite | PENDING | |
-| T-HRPROPRIETARY-022 | `Documentation/Build/Tests/test_approvals-cli.php` | Suite | PENDING | |
-| T-HRPROPRIETARY-023 | `Documentation/Build/Tests/test_gate-cli.php` | Suite | PENDING | |
-| T-HRPROPRIETARY-024 | `Documentation/Build/Tests/test_contract-cli.php` | Suite | PENDING | |
-| T-HRPROPRIETARY-025 | `Documentation/Build/Tests/test_pages-cli.php` | Suite | PENDING | |
-| T-HRPROPRIETARY-026 | `Documentation/Build/Tests/test_storage-cli.php` | Suite | PENDING | |
-| T-HRPROPRIETARY-027 | `Documentation/Build/Tests/test_encryption-cli.php` | Suite | PENDING | |
-| T-HRPROPRIETARY-028 | `Documentation/Build/Tests/test_userkeys-cli.php` | Suite | PENDING | |
-| T-HRPROPRIETARY-029 | `Documentation/Build/Tests/test_limits-cli.php` | Suite | PENDING | |
+| T-HRPROPRIETARY-007 | `Documentation/Build/Tests/testlib-cli.php` | Harness | CALIBRATED | 2027-01-01 |
+| T-HRPROPRIETARY-008 | `Documentation/Build/Tests/contained.sh` | Harness | CALIBRATED | 2027-01-01 |
+| T-HRPROPRIETARY-009 | `Documentation/Build/Tests/contained-install.sh` | Harness | CALIBRATED | 2027-01-01 |
+| T-HRPROPRIETARY-010 | `Documentation/Build/Tests/assemble-example.sh` | Harness | CALIBRATED | 2027-01-01 |
+| T-HRPROPRIETARY-011 | `Documentation/Build/Tests/test_events-cli.php` | Suite | CALIBRATED | 2027-01-01 |
+| T-HRPROPRIETARY-012 | `Documentation/Build/Tests/test_events_load-cli.php` | Suite | CALIBRATED | 2027-01-01 |
+| T-HRPROPRIETARY-013 | `Documentation/Build/Tests/test_events_engine-cli.php` | Suite | CALIBRATED | 2027-01-01 |
+| T-HRPROPRIETARY-014 | `Documentation/Build/Tests/test_kernel-cli.php` | Suite | CALIBRATED | 2027-01-01 |
+| T-HRPROPRIETARY-015 | `Documentation/Build/Tests/test_kernel_without_engine-cli.php` | Suite | CALIBRATED | 2027-01-01 |
+| T-HRPROPRIETARY-016 | `Documentation/Build/Tests/test_install-cli.php` | Suite | CALIBRATED | 2027-01-01 |
+| T-HRPROPRIETARY-017 | `Documentation/Build/Tests/test_schedule-cli.php` | Suite | CALIBRATED | 2027-01-01 |
+| T-HRPROPRIETARY-018 | `Documentation/Build/Tests/test_quarantine-cli.php` | Suite | CALIBRATED | 2027-01-01 |
+| T-HRPROPRIETARY-019 | `Documentation/Build/Tests/test_starter-cli.php` | Suite | CALIBRATED | 2027-01-01 |
+| T-HRPROPRIETARY-020 | `Documentation/Build/Tests/test_identity-cli.php` | Suite | CALIBRATED | 2027-01-01 |
+| T-HRPROPRIETARY-021 | `Documentation/Build/Tests/test_depends-cli.php` | Suite | CALIBRATED | 2027-01-01 |
+| T-HRPROPRIETARY-022 | `Documentation/Build/Tests/test_approvals-cli.php` | Suite | CALIBRATED | 2027-01-01 |
+| T-HRPROPRIETARY-023 | `Documentation/Build/Tests/test_gate-cli.php` | Suite | CALIBRATED | 2027-01-01 |
+| T-HRPROPRIETARY-024 | `Documentation/Build/Tests/test_contract-cli.php` | Suite | CALIBRATED | 2027-01-01 |
+| T-HRPROPRIETARY-025 | `Documentation/Build/Tests/test_pages-cli.php` | Suite | CALIBRATED | 2027-01-01 |
+| T-HRPROPRIETARY-026 | `Documentation/Build/Tests/test_storage-cli.php` | Suite | CALIBRATED | 2027-01-01 |
+| T-HRPROPRIETARY-027 | `Documentation/Build/Tests/test_encryption-cli.php` | Suite | CALIBRATED | 2027-01-01 |
+| T-HRPROPRIETARY-028 | `Documentation/Build/Tests/test_userkeys-cli.php` | Suite | CALIBRATED | 2027-01-01 |
+| T-HRPROPRIETARY-029 | `Documentation/Build/Tests/test_limits-cli.php` | Suite | CALIBRATED | 2027-01-01 |
 
 The checkers run from the root of an application assembled from the kit by `assemble-example.sh`, or of an installation. A release runs them inside `contained.sh`, as written below. Counts are this commit's, from a full run on 2026-12-09.
 
@@ -77,7 +79,8 @@ The checkers run from the root of an application assembled from the kit by `asse
 - **Limits:**
   - It reads the source & runs none of it, so a fault that only running shows is not seen.
   - It holds the rules its 29 checks name. AUD-0003 lists the conventions no checker holds yet.
-- **Status:** PENDING
+- **Calibrated:** 2026-12-10, by the Inspector for REL-HRProprietary-v5.1.2, in a scratch copy of drop-in 44 over `6235cad` & assembled as the Example, where this tool is this commit's byte for byte. It passed the tested tree. With engine.php's Environment Core pin left at v4.3.3, it reported `PIN       environmentCore.php is pinned at 4.3.3 & declares 5.1.2`, 1 finding, & exited `1`. With the pin put back, every check passed.
+- **Status:** CALIBRATED on 2026-12-10. Expires 2027-01-01.
 
 ## T-HRPROPRIETARY-002 `hrconvert2-check.sh`
 
@@ -92,7 +95,8 @@ The checkers run from the root of an application assembled from the kit by `asse
 - **Limits:**
   - It has 17 checks to the Python's 29, so not every rule has a second opinion.
   - It reads the source & runs none of it.
-- **Status:** PENDING
+- **Calibrated:** 2026-12-10, by the Inspector for REL-HRProprietary-v5.1.2, in a scratch copy of drop-in 44 over `6235cad` & assembled as the Example, where this tool is this commit's byte for byte. It passed the tested tree. With the fault planted for T-HRPROPRIETARY-001, it reported the same PIN finding & exited `1`, so the twins agreed. Put back, every check passed.
+- **Status:** CALIBRATED on 2026-12-10. Expires 2027-01-01.
 
 ## T-HRPROPRIETARY-003 `hrconvert2-doccheck.py`
 
@@ -107,7 +111,8 @@ The checkers run from the root of an application assembled from the kit by `asse
 - **Limits:**
   - On the Starter's assembly it reports 38 NAMES findings at this commit, for HRConvert2 functions the Starter does not carry. That is by design, so a release compares the count & the names with its base's.
   - It does not check that a build tool a document cites is present. NCR-0009 is that gap.
-- **Status:** PENDING
+- **Calibrated:** 2026-12-10, by the Inspector for REL-HRProprietary-v5.1.2, in a scratch copy of drop-in 44 over `6235cad` & assembled as the Example, where this tool is this commit's byte for byte. It passed the tested tree, & gave the Starter's 38 findings. With the Environment Core's `verifyPhpConfiguration()` renamed, it reported `NAMES    Documentation/ABOUT_PIPELINE_COMPONENTS.txt:679 verifyPhpConfiguration() is not defined anywhere`, 1 finding, & exited `1`. Put back, every check passed.
+- **Status:** CALIBRATED on 2026-12-10. Expires 2027-01-01.
 
 ## T-HRPROPRIETARY-004 `hrconvert2-messages-cli.php`
 
@@ -122,7 +127,8 @@ The checkers run from the root of an application assembled from the kit by `asse
 - **Limits:**
   - ScanCore has a catalogue of its own, & is not read.
   - A text joined from values it cannot see is read only as far as its literals. A variable given its value by `list()`, or added to with `.=`, is not read.
-- **Status:** PENDING
+- **Calibrated:** 2026-12-10, by the Inspector for REL-HRProprietary-v5.1.2, in a scratch copy of drop-in 44 over `6235cad` & assembled as the Example, where this tool is this commit's byte for byte. It passed the tested tree. With the text of error 29001 changed in `resolveUpdateTarget()`, it reported `UNDOCUMENTED  Resources/Engine/Cores/environmentCore.php:510 raises error 29001 the catalogue has no line for` the new text, & exited `1`. Put back, every check passed.
+- **Status:** CALIBRATED on 2026-12-10. Expires 2027-01-01.
 
 ## T-HRPROPRIETARY-005 `hrconvert2-approvals.py`
 
@@ -137,8 +143,11 @@ The checkers run from the root of an application assembled from the kit by `asse
 - **Limits:**
   - It never answers an audit question. It reports the answers people wrote.
   - It exits `1` whenever any finding stands, so its status alone cannot gate a release. A release compares its counts with the base's.
-  - The v5.1.0 records' approvals lapse on 2027-01-02, so its counts change then without any code changing.
-- **Status:** PENDING
+  - The v5.1.0 records' approvals lapse on 2027-01-02, so its counts change then without any code changing. Seen on 2026-12-10 with the clock moved: 93 findings on 2027-01-01, 136 on 2027-01-02.
+  - It reports an approval only once it has lapsed. Nothing it prints warns of one about to. NCR-0013.
+  - An argument it does not know runs its write mode (NCR-0012), so it is calibrated & run with `--check` or `--states` only.
+- **Calibrated:** 2026-12-10, by the Inspector for REL-HRProprietary-v5.1.2, in a scratch copy of drop-in 44 over `6235cad` & assembled as the Example, where this tool is this commit's byte for byte. It gave the tested tree 93 findings, as this commit. With ScanCore's Expires on, in the ScanCore pipeline's record, set to 12/31/2026 & the clock at 2027-01-01 by libfaketime, it reported that approval `EXPIRED` & `OFFPOLICY`, 95 findings; `--states` gave it `lapsed`; & the Engine's `-v` agreed, 42 of 136 current. Put back, 93 findings, & 43 of 136 current.
+- **Status:** CALIBRATED on 2026-12-10. Expires 2027-01-01.
 
 ## T-HRPROPRIETARY-006 `bisect.sh`
 
@@ -156,6 +165,7 @@ The checkers run from the root of an application assembled from the kit by `asse
   - It is written for LibreOffice. Another tool needs the script edited, as its header says.
   - Its base is its own copy, & does not follow the Engine's `sandboxCommand()`.
   - It leaves its work folder in `/tmp`, mode `0777`, & prints the command that removes it. Its usage line names an older file, `bisectSandbox2.sh`.
+- **Calibrated:** not on 2026-12-10. The v5.1.2 Evidence does not rely on it.
 - **Status:** PENDING
 
 ## T-HRPROPRIETARY-007 `testlib-cli.php`
@@ -171,7 +181,8 @@ The checkers run from the root of an application assembled from the kit by `asse
 - **Limits:**
   - It decides whether a suite may run & how its result is written. What a suite checks is the suite's.
   - A stand-in takes a call's place for one check, so what the real call would have done at that moment is not seen.
-- **Status:** PENDING
+- **Calibrated:** 2026-12-10, by the Inspector for REL-HRProprietary-v5.1.2, in a scratch copy of drop-in 44 over `6235cad` & assembled as the Example, where this tool is this commit's byte for byte. Every suite ran under it. A suite run outside the runners stopped with `STOPPED.` & exit `4` before anything ran. test_kernel, with `locateDependency()` lifted & its `shell_exec` left undeclared, stopped with `STOPPED. The function locateDependency in <file> calls shell_exec, & this suite did not say it expects that.` & exit `4`. Put back, 170 of 170.
+- **Status:** CALIBRATED on 2026-12-10. Expires 2027-01-01.
 
 ## T-HRPROPRIETARY-008 `contained.sh`
 
@@ -186,7 +197,8 @@ The checkers run from the root of an application assembled from the kit by `asse
 - **Limits:**
   - It does not prove itself. Each suite looks at where it is before it runs anything.
   - A tree under test kept in `/mnt`, `/tmp`, `/sys` or `/run` is hidden from the command.
-- **Status:** PENDING
+- **Calibrated:** 2026-12-10, by the Inspector for REL-HRProprietary-v5.1.2, in a scratch copy of drop-in 44 over `6235cad`, where this tool is this commit's byte for byte. Every gate & suite ran in it, & a command's own exit status passed through. It refused without root, `64`, & with no bubblewrap on PATH, `69`, & ran nothing. Inside, a write to the tree & to `/etc` failed with `Read-only file system`, `/mnt/scratch` took one, only `lo` was up, & a connection that succeeds outside failed.
+- **Status:** CALIBRATED on 2026-12-10. Expires 2027-01-01.
 
 ## T-HRPROPRIETARY-009 `contained-install.sh`
 
@@ -201,7 +213,8 @@ The checkers run from the root of an application assembled from the kit by `asse
 - **Limits:**
   - Root inside can write below `/proc/sys`, which it cannot in `contained.sh`. No suite does.
   - The installation is memory, so what a real disk keeps across a restart is not seen.
-- **Status:** PENDING
+- **Calibrated:** 2026-12-10, by the Inspector for REL-HRProprietary-v5.1.2, in a scratch copy of drop-in 44 over `6235cad`, where this tool is this commit's byte for byte. test_starter ran in it. It refused without root, `64`, & with `/DATA` absent, `66`, & ran nothing. Inside, `/DATA` & `/var/www/html` took a write, & nothing reached the machine's own.
+- **Status:** CALIBRATED on 2026-12-10. Expires 2027-01-01.
 
 ## T-HRPROPRIETARY-010 `assemble-example.sh`
 
@@ -216,7 +229,8 @@ The checkers run from the root of an application assembled from the kit by `asse
 - **Limits:**
   - It keeps modes as it finds them. A kit unpacked from `git archive` has group write, & test_starter fails on it with 28008 until `chmod -R go-w` is run. The Canon chat met that on 2026-12-07, & so did the v5.1.2 Inspector.
   - It assembles only the kit's two examples.
-- **Status:** PENDING
+- **Calibrated:** 2026-12-10, by the Inspector for REL-HRProprietary-v5.1.2, in a scratch copy of drop-in 44 over `6235cad`, where this tool is this commit's byte for byte. It assembled both examples from the tested kit & from the base. It refused a folder that exists, `73`, a folder not named from the root, an example it does not know & a run from outside the kit, `64` each, & made nothing.
+- **Status:** CALIBRATED on 2026-12-10. Expires 2027-01-01.
 
 ## How the suites run
 
@@ -252,7 +266,8 @@ test_starter runs from the Starter's assembly inside `contained-install.sh` inst
 - **Can fail:** Not yet shown.
 - **Twin:** none.
 - **Limits:** it holds the core alone. engine.php's loading of it is test_events_load's & test_events_engine's.
-- **Status:** PENDING
+- **Calibrated:** 2026-12-10, by the Inspector for REL-HRProprietary-v5.1.2, in a scratch copy of drop-in 44 over `6235cad` & assembled as the Example, where this tool is this commit's byte for byte. 440 passed on the tested tree. With `eventKindIsValid()` accepting a kind of one word, 4 of 440 failed, among them `a kind with one word is refused`. Put back, 440.
+- **Status:** CALIBRATED on 2026-12-10. Expires 2027-01-01.
 
 ## T-HRPROPRIETARY-012 `test_events_load-cli.php`
 
@@ -265,7 +280,8 @@ test_starter runs from the Starter's assembly inside `contained-install.sh` inst
 - **Can fail:** Not yet shown.
 - **Twin:** none.
 - **Limits:** the loader is a stand-in, so the real load is test_events_engine's to see.
-- **Status:** PENDING
+- **Calibrated:** 2026-12-10, by the Inspector for REL-HRProprietary-v5.1.2, in a scratch copy of drop-in 44 over `6235cad` & assembled as the Example, where this tool is this commit's byte for byte. 27 passed on the tested tree. With `eventCoreStanding()` no longer refusing a core of another version, 1 of 27 failed, `a core of another version is refused, & says what it reports & what is required`. Put back, 27.
+- **Status:** CALIBRATED on 2026-12-10. Expires 2027-01-01.
 
 ## T-HRPROPRIETARY-013 `test_events_engine-cli.php`
 
@@ -278,7 +294,8 @@ test_starter runs from the Starter's assembly inside `contained-install.sh` inst
 - **Can fail:** Not yet shown.
 - **Twin:** none.
 - **Limits:** it holds the load & a round trip. The core's rules are test_events'.
-- **Status:** PENDING
+- **Calibrated:** 2026-12-10, by the Inspector for REL-HRProprietary-v5.1.2, in a scratch copy of drop-in 44 over `6235cad` & assembled as the Example, where this tool is this commit's byte for byte. 17 passed on the tested tree. With `loadEventCore()` naming `eventCores.php`, 4 checks failed, the first `the core is ready, & nothing was said`, & it stopped with exit `4`. Put back, 17.
+- **Status:** CALIBRATED on 2026-12-10. Expires 2027-01-01.
 
 ## T-HRPROPRIETARY-014 `test_kernel-cli.php`
 
@@ -291,7 +308,8 @@ test_starter runs from the Starter's assembly inside `contained-install.sh` inst
 - **Can fail:** Not yet shown.
 - **Twin:** none.
 - **Limits:** the comparison runs only when an earlier tree is named. The "v4.3.0 kit" the Canon chat names is kept outside any repository. The v5.1.2 Inspector named HRProprietary `5e3ebc6`, v4.3.1, & got the same 172.
-- **Status:** PENDING
+- **Calibrated:** 2026-12-10, by the Inspector for REL-HRProprietary-v5.1.2, in a scratch copy of drop-in 44 over `6235cad` & assembled as the Example, where this tool is this commit's byte for byte. 170 passed on the tested tree, & 172 with v4.3.1 named as the earlier Engine. With `printableText()` no longer replacing DEL, 2 of 170 failed, `a control character is shown as a question mark` & the comparison of 4008 samples. Put back, 170.
+- **Status:** CALIBRATED on 2026-12-10. Expires 2027-01-01.
 
 ## T-HRPROPRIETARY-015 `test_kernel_without_engine-cli.php`
 
@@ -304,7 +322,8 @@ test_starter runs from the Starter's assembly inside `contained-install.sh` inst
 - **Can fail:** Not yet shown.
 - **Twin:** none.
 - **Limits:** it holds the kernel's own words. Nothing the Engine does is run.
-- **Status:** PENDING
+- **Calibrated:** 2026-12-10, by the Inspector for REL-HRProprietary-v5.1.2, in a scratch copy of drop-in 44 over `6235cad` & assembled as the Example, where this tool is this commit's byte for byte. 11 passed on the tested tree. With `refuseCommandWithoutEngine()` answering `0`, 2 of 11 failed, among them `a refused command exits 1 & is logged`. Put back, 11.
+- **Status:** CALIBRATED on 2026-12-10. Expires 2027-01-01.
 
 ## T-HRPROPRIETARY-016 `test_install-cli.php`
 
@@ -319,7 +338,8 @@ test_starter runs from the Starter's assembly inside `contained-install.sh` inst
   - Seen on 2026-12-08, on v5.1.2's copy in drop-in 44. Edge fetching `master` again failed 1 of 72, `-u=edge fetches the default branch of HRProtect & of HRConvert2 alike, & names no branch`. A tag that lost its v failed 1 of 72, `-u=v#.#.# still fetches exactly that tag`.
 - **Twin:** none.
 - **Limits:** it lifts the Setup Core's install functions with stand-ins for renaming, running, changing modes & removing, so a failing disk is made, not met. No release is downloaded.
-- **Status:** PENDING
+- **Calibrated:** 2026-12-10, by the Inspector for REL-HRProprietary-v5.1.2, in a scratch copy of drop-in 44 over `6235cad` & assembled as the Example, on v5.1.2's copy, which is not at a commit yet. 72 passed on the tested tree. With edge fetching master again, 1 of 72 failed, `-u=edge fetches the default branch of HRProtect & of HRConvert2 alike, & names no branch`. Put back, 72.
+- **Status:** CALIBRATED on 2026-12-10. Expires 2027-01-01.
 
 ## T-HRPROPRIETARY-017 `test_schedule-cli.php`
 
@@ -332,7 +352,8 @@ test_starter runs from the Starter's assembly inside `contained-install.sh` inst
 - **Can fail:** seen on 2026-12-04, on v5.1.0's copy, this commit's byte for byte. In the timer state v5.1.0 added: `n/a` kept as the last run, Result read with no end anchor, a four-digit Status, & the service asked under the timer's name. Each failed the check written for it.
 - **Twin:** none.
 - **Limits:** no systemd runs inside the runner, so what systemd is asked is held, & a timer firing is not seen.
-- **Status:** PENDING
+- **Calibrated:** 2026-12-10, by the Inspector for REL-HRProprietary-v5.1.2, in a scratch copy of drop-in 44 over `6235cad` & assembled as the Example, where this tool is this commit's byte for byte. 201 passed on the tested tree. With `listener` allowed as an application's timer name, 3 of 201 failed, among them `the Engine's own two names are no application's`. Put back, 201.
+- **Status:** CALIBRATED on 2026-12-10. Expires 2027-01-01.
 
 ## T-HRPROPRIETARY-018 `test_quarantine-cli.php`
 
@@ -345,7 +366,8 @@ test_starter runs from the Starter's assembly inside `contained-install.sh` inst
 - **Can fail:** Not yet shown.
 - **Twin:** none.
 - **Limits:** each race happens at the moment a stand-in chooses, so a race at another moment is not seen.
-- **Status:** PENDING
+- **Calibrated:** 2026-12-10, by the Inspector for REL-HRProprietary-v5.1.2, in a scratch copy of drop-in 44 over `6235cad` & assembled as the Example, where this tool is this commit's byte for byte. 176 passed on the tested tree. With `quarantineIdIsValid()`'s pattern unanchored at its end, 1 of 176 failed, `identifiers`. Put back, 176.
+- **Status:** CALIBRATED on 2026-12-10. Expires 2027-01-01.
 
 ## T-HRPROPRIETARY-019 `test_starter-cli.php`
 
@@ -363,7 +385,8 @@ test_starter runs from the Starter's assembly inside `contained-install.sh` inst
 - **Limits:**
   - It installs the Starter, which accepts no pipeline, so nothing is converted.
   - Its version rows name what the Starter pins, so they move with every stamp.
-- **Status:** PENDING
+- **Calibrated:** 2026-12-10, by the Inspector for REL-HRProprietary-v5.1.2, in a scratch copy of drop-in 44 over `6235cad` & assembled as the Starter, on v5.1.2's copy, which is not at a commit yet. 36 passed on the tested tree. With engine.php's Environment Core pin left at v4.3.3, checks failed & it stopped with exit `4`, & what it printed names the cause: `It reports v5.1.2 & the Engine requires v4.3.3.` Put back, 36.
+- **Status:** CALIBRATED on 2026-12-10. Expires 2027-01-01.
 
 ## T-HRPROPRIETARY-020 `test_identity-cli.php`
 
@@ -376,7 +399,8 @@ test_starter runs from the Starter's assembly inside `contained-install.sh` inst
 - **Can fail:** Not yet shown.
 - **Twin:** none.
 - **Limits:** as in *How the suites run*.
-- **Status:** PENDING
+- **Calibrated:** 2026-12-10, by the Inspector for REL-HRProprietary-v5.1.2, in a scratch copy of drop-in 44 over `6235cad` & assembled as the Example, where this tool is this commit's byte for byte. 50 passed on the tested tree, & 50 on the Starter's. With `findAccountDatabaseEntry()` keeping a carriage return, 1 of 50 failed, `an entry is found by any field, & a carriage return is not part of its last`. Put back, 50.
+- **Status:** CALIBRATED on 2026-12-10. Expires 2027-01-01.
 
 ## T-HRPROPRIETARY-021 `test_depends-cli.php`
 
@@ -389,7 +413,8 @@ test_starter runs from the Starter's assembly inside `contained-install.sh` inst
 - **Can fail:** Not yet shown.
 - **Twin:** none.
 - **Limits:** a stand-in says what is installed. Nothing is installed or removed & no package manager runs, so a real install is not seen.
-- **Status:** PENDING
+- **Calibrated:** 2026-12-10, by the Inspector for REL-HRProprietary-v5.1.2, in a scratch copy of drop-in 44 over `6235cad` & assembled as the Example, where this tool is this commit's byte for byte. 97 passed on the tested tree, & 94 on the Starter's. With `compareVersionMinimum()` refusing an equal patch, 1 of 97 failed, `APT offering exactly the floor installs as before`. Put back, 97.
+- **Status:** CALIBRATED on 2026-12-10. Expires 2027-01-01.
 
 ## T-HRPROPRIETARY-022 `test_approvals-cli.php`
 
@@ -402,7 +427,8 @@ test_starter runs from the Starter's assembly inside `contained-install.sh` inst
 - **Can fail:** seen on 2026-12-04, on v5.1.0's copy, this commit's byte for byte. `hrconvert2-approvals.py`'s `--refresh` writing over a record that names a dependency the manifest does not hold, & `--readme` doing the same, each failed the check written for it.
 - **Twin:** none. It is what holds the two readers of the records to each other.
 - **Limits:** a record both readers take the same wrong way passes.
-- **Status:** PENDING
+- **Calibrated:** 2026-12-10, by the Inspector for REL-HRProprietary-v5.1.2, in a scratch copy of drop-in 44 over `6235cad` & assembled as the Example, where this tool is this commit's byte for byte. 102 passed on the tested tree, & 102 on the Starter's. With `approvalState()` lapsing an approval on the day it expires, 3 of 102 failed, among them `2.2 Current Today is current` & `3.1 the tool & the Engine judge the hard record alike`. Put back, 102.
+- **Status:** CALIBRATED on 2026-12-10. Expires 2027-01-01.
 
 ## T-HRPROPRIETARY-023 `test_gate-cli.php`
 
@@ -414,8 +440,11 @@ test_starter runs from the Starter's assembly inside `contained-install.sh` inst
 - **Checks:** 149 & 149.
 - **Can fail:** Not yet shown.
 - **Twin:** none.
-- **Limits:** it writes its own gate programs, so the gate programs an application ships are not run here.
-- **Status:** PENDING
+- **Limits:**
+  - It writes its own gate programs, so the gate programs an application ships are not run here.
+  - It does not hold the end of the allowlist's version pattern. With the pattern's `$` dropped, all 149 checks passed on 2026-12-10, so a pin with text after its numbers is not held.
+- **Calibrated:** 2026-12-10, by the Inspector for REL-HRProprietary-v5.1.2, in a scratch copy of drop-in 44 over `6235cad` & assembled as the Example, where this tool is this commit's byte for byte. 149 passed on the tested tree, & 149 on the Starter's. With `filterAllowlist()` no longer checking a program's name, 2 of 149 failed, 3.6 & `3.7 getAcceptedGatePrograms() refuses a name that is not plain`. Put back, 149. A first plant, in the version pattern, passed every check: see *Limits*.
+- **Status:** CALIBRATED on 2026-12-10. Expires 2027-01-01.
 
 ## T-HRPROPRIETARY-024 `test_contract-cli.php`
 
@@ -428,7 +457,8 @@ test_starter runs from the Starter's assembly inside `contained-install.sh` inst
 - **Can fail:** Not yet shown.
 - **Twin:** none.
 - **Limits:** it holds the six values strict mode has. A seventh is held only once the suite names it.
-- **Status:** PENDING
+- **Calibrated:** 2026-12-10, by the Inspector for REL-HRProprietary-v5.1.2, in a scratch copy of drop-in 44 over `6235cad` & assembled as the Example, where this tool is this commit's byte for byte. 34 passed on the tested tree, & 34 on the Starter's. With `strictContractNames()` missing `EngineSettingDefaults`, 10 of 34 failed, the first `strictContractNames() lists the six values, in the order they are reported`. Put back, 34.
+- **Status:** CALIBRATED on 2026-12-10. Expires 2027-01-01.
 
 ## T-HRPROPRIETARY-025 `test_pages-cli.php`
 
@@ -441,7 +471,8 @@ test_starter runs from the Starter's assembly inside `contained-install.sh` inst
 - **Can fail:** Not yet shown.
 - **Twin:** none.
 - **Limits:** a page is built as text & no browser renders it, so its HTML's validity & its console are not seen (ASP-0009). No kit example carries the Page Core yet.
-- **Status:** PENDING
+- **Calibrated:** 2026-12-10, by the Inspector for REL-HRProprietary-v5.1.2, in a scratch copy of drop-in 44 over `6235cad` & assembled as the Example, where this tool is this commit's byte for byte. 54 passed on the tested tree, & 54 on the Starter's. With `interfaceNameIsUsable()`'s pattern unanchored at its end, 1 of 54 failed, `an interface is 1 to 64 letters, digits & underscores`. Put back, 54.
+- **Status:** CALIBRATED on 2026-12-10. Expires 2027-01-01.
 
 ## T-HRPROPRIETARY-026 `test_storage-cli.php`
 
@@ -454,7 +485,8 @@ test_starter runs from the Starter's assembly inside `contained-install.sh` inst
 - **Can fail:** Not yet shown.
 - **Twin:** none.
 - **Limits:** each interruption happens at the moment a stand-in chooses. No kit example carries the Storage Core yet, so it runs against libraries it makes, not an application's.
-- **Status:** PENDING
+- **Calibrated:** 2026-12-10, by the Inspector for REL-HRProprietary-v5.1.2, in a scratch copy of drop-in 44 over `6235cad` & assembled as the Example, where this tool is this commit's byte for byte. 237 passed on the tested tree, & 237 on the Starter's. With `storageNameIsUsable()` accepting `..`, 4 of 237 failed, the first naming `accepted ".."`. Put back, 237.
+- **Status:** CALIBRATED on 2026-12-10. Expires 2027-01-01.
 
 ## T-HRPROPRIETARY-027 `test_encryption-cli.php`
 
@@ -467,7 +499,8 @@ test_starter runs from the Starter's assembly inside `contained-install.sh` inst
 - **Can fail:** Not yet shown.
 - **Twin:** none.
 - **Limits:** every key is made in the run, in a Secrets folder the suite makes, so a key from a real installation is not seen.
-- **Status:** PENDING
+- **Calibrated:** 2026-12-10, by the Inspector for REL-HRProprietary-v5.1.2, in a scratch copy of drop-in 44 over `6235cad` & assembled as the Example, where this tool is this commit's byte for byte. 94 passed on the tested tree, & 94 on the Starter's. With `encryptionCountBytes()` writing a count most significant byte first, 4 checks failed, the first `a count is written as eight bytes, least significant first, & read back as it was`, & it stopped with exit `4`. Put back, 94.
+- **Status:** CALIBRATED on 2026-12-10. Expires 2027-01-01.
 
 ## T-HRPROPRIETARY-028 `test_userkeys-cli.php`
 
@@ -479,8 +512,11 @@ test_starter runs from the Starter's assembly inside `contained-install.sh` inst
 - **Checks:** 65 & 65.
 - **Can fail:** seen on 2026-12-07, on v5.1.1's copy, this commit's byte for byte. Disable & enable reverted to leaving an account's Generation alone, so a disabled account's sign ins outlived it, & Part 11's check failed.
 - **Twin:** none.
-- **Limits:** it runs the Authentication Core's functions against accounts it makes, so a sign in over HTTP is not seen.
-- **Status:** PENDING
+- **Limits:**
+  - It runs the Authentication Core's functions against accounts it makes, so a sign in over HTTP is not seen.
+  - It does not hold `--account --password` ending every sign in made with the old password. With the Generation increment taken out of `changeAccountByAdministrator()`'s password branch, all 65 checks passed on 2026-12-10. NCR-0014.
+- **Calibrated:** 2026-12-10, by the Inspector for REL-HRProprietary-v5.1.2, in a scratch copy of drop-in 44 over `6235cad` & assembled as the Example, where this tool is this commit's byte for byte. 65 passed on the tested tree, & 65 on the Starter's. With a disable no longer moving the account's Generation on, 1 of 65 failed, Part 11's `disabling an account & enabling it again ends every sign in it had, & moves its Generation on once for each`. Put back, 65. A first plant, in the password branch, passed every check: see *Limits* & NCR-0014.
+- **Status:** CALIBRATED on 2026-12-10. Expires 2027-01-01.
 
 ## T-HRPROPRIETARY-029 `test_limits-cli.php`
 
@@ -493,4 +529,5 @@ test_starter runs from the Starter's assembly inside `contained-install.sh` inst
 - **Can fail:** Not yet shown.
 - **Twin:** none.
 - **Limits:** `systemd-run` is a stand-in, so a real scope's limits are not seen being enforced.
-- **Status:** PENDING
+- **Calibrated:** 2026-12-10, by the Inspector for REL-HRProprietary-v5.1.2, in a scratch copy of drop-in 44 over `6235cad` & assembled as the Example, where this tool is this commit's byte for byte. 31 passed on the tested tree, & 31 on the Starter's. With a threshold of 0 sweeping after all, 4 of 31 failed, the first `a threshold of 0 sweeps nothing, & is no warning`. Put back, 31.
+- **Status:** CALIBRATED on 2026-12-10. Expires 2027-01-01.
