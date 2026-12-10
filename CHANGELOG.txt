@@ -174,3 +174,9 @@ Re-inspection of HRProprietary v5.1.2.
 -New HOLD-0001: drop-in 44 lacks the WO-0003 renewals its hand-off named, & a matter went to the Owner privately.
 -New NCR-0013: procedure gaps met in the re-inspection. New NCR-0014: no test that --account --password ends sign ins.
 -TR-HRProprietary: 28 tools calibrated, expiring 2027-01-01. Two limits recorded.
+
+--------------------
+COMMIT 12/10/2026
+HOLD-0001 corrected in part.
+
+-Grounds 1 & 2 corrected: the v5.1.4 hand-off was used for v5.1.2 by mistake. Ground 3 open.
