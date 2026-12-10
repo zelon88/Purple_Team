@@ -214,3 +214,12 @@ Inspection of HRProprietary v5.1.4.
 -New REL-HRProprietary-v5.1.4. HOLD on two grounds, with fourteen further findings.
 -New HOLD-0002: no WO-0003 batch is approved by name, & the archive lacks three documents the release changes.
 -New NCR-0016: procedure gaps met in the inspection. New NCR-0017: the Engine & the approvals tool lapse an approval at different times.
+
+--------------------
+COMMIT 12/10/2026
+Claim clearances.
+
+-New RECORDS/CLEARANCES: how a public security or privacy claim is cleared, worded & lapsed.
+-New CLR-0001 (CLM-0011, the sandbox) & CLR-0002 (CLM-0012, no cookies, database, CDN, analytics or telemetry).
+-New NCR-0018: HRConvert2's README & config.php disagree on Docker options.
+-WI-003 step 9: each release re-confirms its product's clearances.
