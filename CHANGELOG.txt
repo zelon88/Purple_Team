@@ -174,3 +174,19 @@ Tags & the release gate.
 -WI-003 step 8: tag-to-tag upgrade test when a tag is planned.
 -New release_gate.py, a release pull request template & a workflow for product repositories.
 -Negative tests now 30.
+
+--------------------
+COMMIT 12/10/2026
+Re-inspection of HRProprietary v5.1.2.
+
+-REL-HRProprietary-v5.1.2: dated note of a full re-inspection under WI-003 & WO-0003. HOLD.
+-New HOLD-0001: drop-in 44 lacks the WO-0003 renewals its hand-off named, & a matter went to the Owner privately.
+-New NCR-0013: procedure gaps met in the re-inspection. New NCR-0014: no test that --account --password ends sign ins.
+-TR-HRProprietary: 28 tools calibrated, expiring 2027-01-01. Two limits recorded.
+
+--------------------
+COMMIT 12/10/2026
+HOLD-0001 corrected in part.
+
+-Grounds 1 & 2 corrected: the v5.1.4 hand-off was used for v5.1.2 by mistake. Ground 3 open.
+-Ground 3 done on the Owner's word. HOLD-0001 lifted by correction.
