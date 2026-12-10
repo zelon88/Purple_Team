@@ -222,3 +222,12 @@ Replacement work orders.
 -New MN-0003: the first dependency approval, final approvals, the December rule.
 -New WO-0004 xorriso, WO-0005 7-Zip proper, WO-0006 RAR, WO-0007 Model pipeline, WO-0008 expiry & clock.
 -WO-0003: correction on its expiry date.
+
+--------------------
+COMMIT 12/10/2026
+Claim clearances.
+
+-New RECORDS/CLEARANCES: how a public security or privacy claim is cleared, worded & lapsed.
+-New CLR-0001 (CLM-0011, the sandbox) & CLR-0002 (CLM-0012, no cookies, database, CDN, analytics or telemetry).
+-New NCR-0018: HRConvert2's README & config.php disagree on Docker options.
+-WI-003 step 9: each release re-confirms its product's clearances.
