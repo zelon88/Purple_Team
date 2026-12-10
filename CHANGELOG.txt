@@ -180,3 +180,4 @@ COMMIT 12/10/2026
 HOLD-0001 corrected in part.
 
 -Grounds 1 & 2 corrected: the v5.1.4 hand-off was used for v5.1.2 by mistake. Ground 3 open.
+-Ground 3 done on the Owner's word. HOLD-0001 lifted by correction.
