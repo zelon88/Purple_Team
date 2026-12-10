@@ -217,6 +217,14 @@ Inspection of HRProprietary v5.1.4.
 
 --------------------
 COMMIT 12/10/2026
+Replacement work orders.
+
+-New MN-0003: the first dependency approval, final approvals, the December rule.
+-New WO-0004 xorriso, WO-0005 7-Zip proper, WO-0006 RAR, WO-0007 Model pipeline, WO-0008 expiry & clock.
+-WO-0003: correction on its expiry date.
+
+--------------------
+COMMIT 12/10/2026
 Claim clearances.
 
 -New RECORDS/CLEARANCES: how a public security or privacy claim is cleared, worded & lapsed.
