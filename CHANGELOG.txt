@@ -209,6 +209,14 @@ Work in progress & design freeze.
 
 --------------------
 COMMIT 12/10/2026
+Inspection of HRProprietary v5.1.4.
+
+-New REL-HRProprietary-v5.1.4. HOLD on two grounds, with fourteen further findings.
+-New HOLD-0002: no WO-0003 batch is approved by name, & the archive lacks three documents the release changes.
+-New NCR-0016: procedure gaps met in the inspection. New NCR-0017: the Engine & the approvals tool lapse an approval at different times.
+
+--------------------
+COMMIT 12/10/2026
 Replacement work orders.
 
 -New MN-0003: the first dependency approval, final approvals, the December rule.
