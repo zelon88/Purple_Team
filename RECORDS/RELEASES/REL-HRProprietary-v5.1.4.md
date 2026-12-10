@@ -255,3 +255,78 @@ Two things stop it, & neither needs a record to change:
 - The archive does not carry the three documents the release changes, so the tree pushed would not be the tree inspected.
 
 Both can be corrected well before 2027-01-01. Separately, four approvals still lapse on 2027-01-02, & that is the Owner's to decide before then (finding 3). The tag waits for the hold to be lifted & for SOP-005's week on the default branch, unless the Owner decides otherwise.
+
+## Re-inspection, 2026-12-10: delivery 2 & the Owner's approval
+
+**The decision is still HOLD, [HOLD-0002](../HOLDS/HOLD-0002.md).** Ground 2 is corrected. The Owner has approved each batch by name. That approval changes records the builder has not delivered yet, so ground 1 waits for them.
+
+- **Inspector:** Claude Opus 5.5 at maximum effort, as the first hand-off stated, in the chat of the first inspection, which built nothing.
+- **Scope:** what changed since delivery 1, the Owner's approval, & WI-003 step 9, which was added after the first inspection.
+- **Received:**
+  - `HRProprietary-dropin-v5.1.4.tar`, SHA-256 `c9c45fb6e822fd921ab750fb60371c54a5503be314e9b66517ede8cd89378a31`. 31 files, mode 644, nothing group or other writable.
+  - The status notes for this delivery, SHA-256 `d64d01f1b8496cc5719c3e240b2697507d01e5310f8ed8530b2aadca59854b8d` as received.
+  - The Owner's approval line, given in the inspection chat at 3:08pm.
+  - The Owner's answers to that line's bracketed decisions, chosen in the chat from options the Inspector put.
+  - The Inspector entered the line & the answers into the notes word for word, which makes their SHA-256 `718d64a58e27d5ed776a121e73a66f0adb76754dbffa4a24655f21efedd6287e`.
+
+### What was checked
+
+- **Replay.** Over `1d5903a` the drop-in changes exactly its 31 files. Its 28 records are delivery 1's, byte for byte.
+- **The three documents,** 25 lines added & none removed:
+  - `ENGINE_CHANGELOG.txt`: an entry above v5.1.3's, dated 12/10/2026. Its counts match the change: 69 sections in 28 records, 40 replacing approvals of 11/02, 11/04 & 11/05 & 29 first approvals, & every answer new but pip 3.14's 3f.
+  - `DEVELOPMENT_NOTES.txt`: the note *A RENEWAL IS ONE ANSWER PER DEPENDENCY. v5.1.4.*, after the note on refreshing a record.
+  - `README.txt`: a history line & an upgrade paragraph, each after v5.1.3's.
+- **Gates & suites.** Each was run by its registered command, inside T-HRPROPRIETARY-008, or T-HRPROPRIETARY-009 for test_starter, on both assemblies. Every gate & all 19 suites gave delivery 1's counts & verdicts, & every output but the doc checker's matched delivery 1's line for line.
+  - T-HRPROPRIETARY-003 passed on the Example, & gave the Starter the base's 38 findings by name, seven line numbers in `DEVELOPMENT_NOTES.txt` moved by ten, as the notes' Evidence says.
+  - T-HRPROPRIETARY-005 gave 132 on the Example & 67 on the Starter, as before.
+- **`README.txt`** is read by no registered tool. It sits at the kit's root, & no assembly carries it (the notes' friction item 24). Read by hand, it has no trailing whitespace, no two blank lines together & nothing but ASCII, & each new line takes the form of v5.1.3's.
+- **Evidence.** The notes now name every tool by register ID with its command, & ran every suite on both assemblies, with the counts the Inspector got.
+- **Drift:** 0 failures, & the same two UNRECON lines.
+- **Embargo.** The three documents & the new notes were read against the Owner's private list. In the Inspector's reading, nothing they add identifies any open embargo.
+- **Step 9, claim clearances.** CLR-0001 & CLR-0002 name HRConvert2. No clearance names HRProprietary, so this release re-confirms none & lapses none.
+
+### The Owner's approval
+
+It names batches A, B, C & D, & settles every open decision:
+
+- **Decision 8.** Genisoimage & Syslinux Utils are bridged to 01/01/2028 as their final approval, & xorriso replaces them under WO-0004. **Records change.**
+- **Decision 9.** As MN-0003 says, Debian 12's `p7zip-full` is approved for 2027 as its final approval, & WO-0005 replaces it. **Records change.**
+- **Decision 10.** RAR is renewed as written, & the choice between a licence & dropping RAR output is WO-0006's. No record changes.
+- **The December rule** is adopted (MN-0003, WO-0008). Every 2028 expiry is now on the Owner's policy. Canon's step 5c & the tool keep the old rule until WO-0008 ships, so `--check` still prints its OFFPOLICY lines.
+- **PyMeshLab.** The 12/10 rewrite is withdrawn, & its 11/05 approval stands, to run out on 01/01/2027. Both rules allow that expiry. **The record changes.**
+- **MeshLab & PyMeshLab** lapse at the start of 2027, & with them the 3D Model pipeline wherever current approvals are required. That is the Owner's decision (MN-0003), & WO-0007 replaces the pipeline.
+
+### What still releases HOLD-0002
+
+A third delivery over `1d5903a`, inspected for its changes alone, carrying:
+
+1. Genisoimage, in the Archive & Archiver records, & Syslinux Utils, in the Archive record, approved to 01/01/2028 as their final approval. Each condition names the approval it binds, such as *Final approval. Not renewed after 01/01/2028.* (MN-0003), & both Genisoimage records give one answer.
+2. 7-Zip, in its four records, approving Debian 12's `p7zip-full` for 2027 as its final approval, with the condition naming it.
+3. PyMeshLab's section in the Model record, as it stands at `1d5903a`, byte for byte.
+4. The three documents brought into line with 1 to 3. The CHANGELOG's counts & its not-renewed line, & the note in DEVELOPMENT_NOTES.txt, still say what delivery 2 holds.
+
+Each changed section's Approved on would read 12/10/2026, the day of the Owner's approval. With all four in place & the clock at 2026-12-10, the Example's assembly should give these results:
+
+- **`--states`:** 136 sections, 73 current & 63 never audited.
+- **`--check`:** 134 findings, 71 of them OFFPOLICY & 63 UNAUDITED, until WO-0008 ships. The Starter's stays at 67.
+- **On 2027-01-02:** only MeshLab & PyMeshLab lapsed.
+
+### Findings, as they stand
+
+| # | Now | Blocks release |
+| :---: | :--- | :---: |
+| 1 | The approval by batch is given. The records it changes are not delivered yet. | Yes, HOLD-0002 |
+| 2 | Corrected by delivery 2. The documents change again with the records. | No |
+| 3 | Archive: settled by decision 8 once delivered. 3D Model: the Owner's decision, MN-0003 & WO-0007. | No |
+| 4 | The conflict is settled by the December rule. Step 5c & the tool lag until WO-0008. | No |
+| 5, 6, 7, 10, 15 & 16 | Unchanged. NCR-0016 & NCR-0017, & WO-0008 answers 5 & 6. | No |
+| 8 | Corrected. The counts change again with the records. | No |
+| 9 | Settled by decision 8 once delivered. | No |
+| 11 | Corrected for delivery 2. | No |
+| 12 | Unchanged. The notes record no design freeze. | No |
+| 13 | Corrected. The notes name `1d5903a`. | No |
+| 14 | Answered. `--setup --output-supply-chain` writes a template of the manifest's facts, & nothing reads the approval records into it. | No |
+
+### Decision
+
+**HOLD, [HOLD-0002](../HOLDS/HOLD-0002.md), unchanged.** Delivery 2 is what its notes say it is: the first archive's 28 records & the three documents, with every gate & suite as before. Ground 2 is corrected. The Owner's approval meets ground 1's first test, approval by batch name, & its decisions rewrite eight sections in five records: Archive, Archiver, Extractor, Identify & Model. The hold is released by correction once a third delivery carries those changes & they pass inspection.
