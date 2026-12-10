@@ -26,4 +26,4 @@
 
 ## Done means
 
-The v5.1.4 renewals pass `--check` with no OFFPOLICY finding, & NCR-0017 closes.
+The v5.1.4 renewals pass `--check` with no OFFPOLICY finding, & NCR-0017 closes. MeshLab's & PyMeshLab's approvals of November expire on 01/01/2027 under both rules. They show as lapsed from that day, which is expected, & are not OFFPOLICY.
