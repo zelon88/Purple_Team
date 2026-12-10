@@ -190,3 +190,11 @@ HOLD-0001 corrected in part.
 
 -Grounds 1 & 2 corrected: the v5.1.4 hand-off was used for v5.1.2 by mistake. Ground 3 open.
 -Ground 3 done on the Owner's word. HOLD-0001 lifted by correction.
+
+--------------------
+COMMIT 12/10/2026
+Inspection of HRProprietary v5.1.3.
+
+-New REL-HRProprietary-v5.1.3. PASS, nine minor findings.
+-TR-HRProprietary: T-HRPROPRIETARY-006, bisect.sh, calibrated, expiring 2027-01-01.
+-New NCR-0015: no stamp rule for a file canon adopts whole, & Purple_Team's own tools are registered nowhere.
