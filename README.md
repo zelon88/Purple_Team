@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="Logos/Purple_Team_banner.png" alt="Purple_Team" width="560"/>
+  <img src="ASSETS/Purple_Team_banner.png" alt="Purple_Team" width="560"/>
 </p>
 
 <h3 align="center">We attack our own software, in public, and write down how we stopped ourselves.</h3>
@@ -56,7 +56,7 @@ No product code lives here. What lives here is everything that keeps the product
 | [`MEETINGS/`](MEETINGS) | Meeting notes: what the Owner & the Purple Team discussed, decided & assigned. |
 | [`WORK_ORDERS/`](WORK_ORDERS) | Jobs ready to hand to the chat that owns the code. |
 | [`ASPIRATIONS/`](ASPIRATIONS) | Ideas & directions, from first sketch to shipped or closed. |
-| [`Logos/`](Logos) | The Purple_Team logo & banner. |
+| [`ASSETS/`](ASSETS) | The Purple_Team logo & banner. |
 | [`CHANGELOG.txt`](CHANGELOG.txt) | Every change to this repository. |
 
 ---

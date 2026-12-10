@@ -159,3 +159,9 @@ Approval renewal.
 
 -New WO-0003: renew the dependency approvals before January 1st, 2027, in four batches.
 -New NCR-0012: the approvals tool runs its write mode on an unknown argument.
+
+--------------------
+COMMIT 12/09/2026
+Assets.
+
+-Logos/ renamed ASSETS/, matching the other top-level folders. README updated.
