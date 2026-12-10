@@ -148,6 +148,13 @@ Findings from tool registration.
 
 --------------------
 COMMIT 12/09/2026
+NCR-0001 published.
+
+-NCR-0001 & CAPA-0001: embargoed stubs replaced by full records after GHSA-m3wr-pvgw-v8p9. NCR-0001 closed.
+-Embargo negative tests now use their own fixture stub. 23 in all.
+
+--------------------
+COMMIT 12/09/2026
 Approval renewal.
 
 -New WO-0003: renew the dependency approvals before January 1st, 2027, in four batches.
