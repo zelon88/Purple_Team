@@ -88,4 +88,30 @@ Before status notes are published with a product, read them against every open e
 
 ## Tags
 
-Tagging is the Owner's decision. A security fix waits on Bleeding Edge until it is tagged, while installations on the default `'latest'` channel stay exposed. See R-009.
+**A tag is the real release.** `'latest'`, the default update channel, installs the newest tag. Pushing to the default branch reaches only Bleeding Edge. Tagging stays the Owner's decision. This section says when it must be decided, & what must be true before the answer can be yes.
+
+### When to decide
+
+- **At once, for a security fix.** Once a version carrying a security fix passes inspection & is pushed, tag it without waiting. Every day it stays untagged, installations on `'latest'` stay exposed. See R-009.
+- **At every planning cycle,** under [SOP-006](SOP-006_PLANNING_AND_QUALITY_CYCLE.md), for every product: is the default branch far enough ahead of the newest tag, & solid enough, to tag?
+
+### What must be true
+
+1. The version **passed inspection**, & no hold is open on it.
+2. The Owner **accepted** it.
+3. It has been on the default branch for **a week with no new Major or Critical NCR**. A security fix skips the week.
+4. **The upgrade from the previous tag was tested**, not only the upgrade from the previous version. An installation on `'latest'` jumps tag to tag, from v5.1.1 straight to v5.1.4, through code paths no single release's upgrade test walks. This is the test users need most.
+
+### Field testing
+
+The tag-to-tag upgrade is best run on a real installation that has been on the previous tag: a field tester's own server, upgraded the way a user would upgrade it. A field tester is any person the Owner trusts to run a real installation & report what happened in their own words. Their report goes into the release pull request's tag section.
+
+### Release pull requests
+
+A release reaches the default branch through a pull request titled `Release <Product> vX.Y.Z`, using [`TOOLS/templates/release_pull_request.md`](../TOOLS/templates/release_pull_request.md). [`TOOLS/release_gate.py`](../TOOLS/release_gate.py) runs on it & fails unless:
+
+- the release record says PASS & no hold is open;
+- every checklist box is ticked;
+- **Owner acceptance says, in the Owner's own words, what was tested by hand.**
+
+The gate cannot prove the Owner tested anything. It makes sure the Owner said what they tested, on the record, so a merge cannot be a rubber stamp without leaving one behind.

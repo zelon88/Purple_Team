@@ -165,3 +165,12 @@ COMMIT 12/09/2026
 Assets.
 
 -Logos/ renamed ASSETS/, matching the other top-level folders. README updated.
+
+--------------------
+COMMIT 12/10/2026
+Tags & the release gate.
+
+-SOP-005: when to tag, what must be true first, field testing, release pull requests.
+-WI-003 step 8: tag-to-tag upgrade test when a tag is planned.
+-New release_gate.py, a release pull request template & a workflow for product repositories.
+-Negative tests now 30.

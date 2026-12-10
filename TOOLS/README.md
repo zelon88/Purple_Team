@@ -42,6 +42,14 @@ python3 TOOLS/link_check.py
 
 Fails when a relative link in any Markdown file here leads to nothing.
 
+## release_gate.py
+
+```
+python3 TOOLS/release_gate.py <Product> <version> [--pr-body <file>] [--purple-team <root>]
+```
+
+Checks that a release may be merged: its release record says PASS, no hold is open, & the release pull request's checklist is ticked with the Owner's acceptance written in their own words. [`templates/`](templates) holds the pull request template & the workflow a product repository copies to run it.
+
 ## Automation
 
 `.github/workflows/checks.yml` runs the embargo check, the negative tests & the link check on every push & pull request. It runs the drift check every Monday, & on demand from the Actions tab. It uses no third party action, not even `actions/checkout`: every step is git & Python against public repositories.
