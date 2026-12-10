@@ -84,22 +84,41 @@ expect 2 "drift: missing clone exits 2" $D "$WORK/clones" "$WORK/manifest.txt"
 
 E="python3 $TOOLS/embargo_check.py"
 
-rm -rf "$WORK/repo"; mkdir -p "$WORK/repo"; cp -r "$REPO/RECORDS" "$WORK/repo/"
-expect 0 "embargo: this repository's stubs pass" $E "$WORK/repo"
+# Build a records folder holding one clean embargoed stub, so the tests never depend on a live embargo.
+makeStub() {
+  rm -rf "$WORK/repo"; mkdir -p "$WORK/repo/RECORDS/NCR"
+  cat > "$WORK/repo/RECORDS/NCR/NCR-9999.md" <<'STUB'
+# NCR-9999
 
-printf 'The attack works by doing X.\n' >> "$WORK/repo/RECORDS/NCR/NCR-0001.md"
+> Embargoed. Details will be published here when the owner releases them.
+
+**ID:** NCR-9999
+**Title:** Security finding (embargoed)
+**Status:** EMBARGOED
+**Opened:** 2026-01-01
+**Owner:** Test fixture
+**Products:** none
+**Private record:** none
+**Release condition:** never
+**Linked:** none
+STUB
+}
+
+expect 0 "embargo: this repository passes" $E "$REPO"
+
+makeStub
+expect 0 "embargo: a clean stub passes" $E "$WORK/repo"
+
+makeStub; printf 'The attack works by doing X.\n' >> "$WORK/repo/RECORDS/NCR/NCR-9999.md"
 expect 1 "embargo: detail in a stub fails" $E "$WORK/repo"
 
-rm -rf "$WORK/repo"; mkdir -p "$WORK/repo"; cp -r "$REPO/RECORDS" "$WORK/repo/"
-printf '**Severity:** Critical\n' >> "$WORK/repo/RECORDS/CAPA/CAPA-0001.md"
+makeStub; printf '**Severity:** Critical\n' >> "$WORK/repo/RECORDS/NCR/NCR-9999.md"
 expect 1 "embargo: a field outside the list fails" $E "$WORK/repo"
 
-rm -rf "$WORK/repo"; mkdir -p "$WORK/repo"; cp -r "$REPO/RECORDS" "$WORK/repo/"
-sed -i 's/^# NCR-0001$/# NCR-0001 A descriptive title/' "$WORK/repo/RECORDS/NCR/NCR-0001.md"
+makeStub; sed -i 's/^# NCR-9999$/# NCR-9999 A descriptive title/' "$WORK/repo/RECORDS/NCR/NCR-9999.md"
 expect 1 "embargo: a heading with a title fails" $E "$WORK/repo"
 
-rm -rf "$WORK/repo"; mkdir -p "$WORK/repo"; cp -r "$REPO/RECORDS" "$WORK/repo/"
-sed -i 's/^> Embargoed\..*/> Embargoed. It concerns the sign in page./' "$WORK/repo/RECORDS/NCR/NCR-0001.md"
+makeStub; sed -i 's/^> Embargoed\..*/> Embargoed. It concerns the sign in page./' "$WORK/repo/RECORDS/NCR/NCR-9999.md"
 expect 1 "embargo: text added to the notice fails" $E "$WORK/repo"
 
 rm -rf "$WORK/repo"; mkdir -p "$WORK/repo"
