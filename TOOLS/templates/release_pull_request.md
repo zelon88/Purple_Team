@@ -12,11 +12,12 @@ or while Owner acceptance is empty or still this template's text.
 
 ## Owner acceptance
 
-Describe, in your own words, what you tested by hand, on which machine, & what you saw. A sentence that could be pasted into any release is not acceptance.
+Describe, in your own words, what you tested by hand, on which machine, & what you saw. A sentence that could be pasted into any release is not acceptance. If the release falls short of what you intended, say what was wanted, what was built, & where the difference went.
 
 ## Checklist
 
 - [ ] The Inspector's release record says PASS, & no hold is open.
+- [ ] I froze this design before it was finalized, under SOP-004.
 - [ ] Every version stamp follows SOP-005's rule, or the status notes name my call.
 - [ ] I read the status notes & CHANGELOG entry against every open embargo.
 - [ ] Every dependency approval this release carries was approved by me, or it carries none.

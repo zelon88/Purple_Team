@@ -29,6 +29,22 @@ Work is paid for in model quota, & quota comes in uneven amounts. Match the job 
 
 Never start a job larger than the quota in hand. A half-finished bite cannot be pushed (convention 15), & the quota spent on it is lost to rollback.
 
+## Work in progress
+
+**At most one built, uninspected version per product.** A product team with a version waiting for inspection does not start its next version. It may do cleanup, tool registration, review, or answer findings while it waits.
+
+This ties the pace of building to the pace of inspection. Quota still decides how much is built, but it can no longer outrun what can be inspected. When the limit is reached across the board, the next job is an inspection, not a build.
+
+## Design freeze
+
+A product team does not finalize a version until the Owner says the design is frozen. Finalizing means stamping the version, running the full suite, & writing the three release documents.
+
+- **Before the freeze**, work is delivered as partials. The Owner can still change the functionality, & nothing is spent on finalizing what is about to change.
+- **The freeze is one sentence from the Owner**, such as *"freeze v5.1.5 as it stands"*, & the status notes record it.
+- **Finalizing without a freeze** is how a version gets accepted because of what it cost, rather than because it is what was wanted.
+
+When the Owner accepts a frozen version that falls short of what was intended, acceptance says so: what was wanted, what was built, & where the difference went, whether that is a later version, a Discussion, or nowhere. Accepting short of intent is allowed. Accepting it without saying so is not.
+
 ## Choosing: the short straw
 
 Take the first rule that applies.
