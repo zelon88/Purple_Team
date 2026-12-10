@@ -206,3 +206,11 @@ Work in progress & design freeze.
 -SOP-004: at most one built, uninspected version per product.
 -SOP-004: no version is finalized before the Owner's design freeze; acceptance short of intent says so.
 -SOP-005 & the release pull request template to match.
+
+--------------------
+COMMIT 12/10/2026
+Replacement work orders.
+
+-New MN-0003: the first dependency approval, final approvals, the December rule.
+-New WO-0004 xorriso, WO-0005 7-Zip proper, WO-0006 RAR, WO-0007 Model pipeline, WO-0008 expiry & clock.
+-WO-0003: correction on its expiry date.

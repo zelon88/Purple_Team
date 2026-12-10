@@ -82,3 +82,5 @@ Do them in this order. The first protects the boundary everything else relies on
 ## Done means
 
 All four batches are approved by the Owner & pushed in canon before January 1st, the products have taken them, & R-001 is closed in the risk register.
+
+2026-12-10, correction. Item 5's expiry of 01/01/2028 conflicted with canon's step 5c, which this order did not check. MN-0003 adopts the December rule, & WO-0008 makes canon match. Conditions on a renewal name the approval they bind, as MN-0003 notes.
