@@ -1,0 +1,27 @@
+<!--
+Release pull request. Title it "Release <Product> vX.Y.Z".
+The release gate checks this description. It fails while any box is unticked,
+or while Owner acceptance is empty or still this template's text.
+-->
+
+## Release
+
+- **Product & version:** <Product> vX.Y.Z
+- **Release record:** RECORDS/RELEASES/REL-<Product>-vX.Y.Z.md in zelon88/Purple_Team
+- **Base:** the commit this drop-in was built on
+
+## Owner acceptance
+
+Describe, in your own words, what you tested by hand, on which machine, & what you saw. A sentence that could be pasted into any release is not acceptance.
+
+## Checklist
+
+- [ ] The Inspector's release record says PASS, & no hold is open.
+- [ ] Every version stamp follows SOP-005's rule, or the status notes name my call.
+- [ ] I read the status notes & CHANGELOG entry against every open embargo.
+- [ ] Every dependency approval this release carries was approved by me, or it carries none.
+- [ ] Tag decision made under SOP-005, & written below.
+
+## Tag
+
+Tag this release: yes or no, & why. If yes, the upgrade from the previous tag was tested on:

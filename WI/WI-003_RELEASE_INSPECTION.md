@@ -40,6 +40,7 @@ If any of these is missing, that is your first finding. Evidence from a tool tha
 5. **Embargo.** Read the status notes, the CHANGELOG entry & any document headed for publication against every open embargo. The Owner lists open embargoes privately. If you have not been told whether any exist, ask before you pass.
 6. **Read the diff.** For each touched file, read the change against the conventions. Look for what the gates cannot see: AUD-0003 lists the conventions with no check. You are sampling, not re-reviewing the whole release, so say what you read.
 7. **Open items.** Every NCR & CAPA that names this product: is anything this release claims to fix actually fixed, & does any open hold block it?
+8. **Tag-to-tag upgrade, when the Owner means to tag this release.** Install the previous tag, then upgrade it to this release, the way an installation on `'latest'` would. Every suite must still pass, & the installation's data & settings must survive. If the Owner has not said whether a tag is planned, ask. A release can pass without this step. It cannot be tagged without it.
 
 ## Deciding
 
