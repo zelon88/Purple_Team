@@ -28,7 +28,7 @@ When they are pushed, three entries change:
 
 No "Can fail" line below is a calibration. Each names a fault the Canon chat planted in a scratch copy, never in a repository, & saw the tool fail on, with the date & the copy it was seen on. Where that copy differs from this commit's, the line says how. Two lines record a failure nobody planted, & say so. Every other line says "Not yet shown."
 
-**Calibrated on 2026-12-10.** The Inspector for REL-HRProprietary-v5.1.2 calibrated, under WI-003, the 28 tools that release's Evidence relies on, every one but `bisect.sh`, in scratch copies of drop-in 44 over `6235cad`. Each was seen to pass the tested tree, to fail on a planted fault it exists to catch, & to pass again with the file put back byte for byte, & each failure named its check & what it saw. Each entry's *Calibrated* line declares its fault, so another Inspector can plant the same one. Every calibration expires on 2027-01-01, under SOP-007.
+**Calibrated on 2026-12-10.** The Inspector for REL-HRProprietary-v5.1.2 calibrated, under WI-003, the 28 tools that release's Evidence relies on, every one but `bisect.sh`, in scratch copies of drop-in 44 over `6235cad`. Each was seen to pass the tested tree, to fail on a planted fault it exists to catch, & to pass again with the file put back byte for byte, & each failure named its check & what it saw. Each entry's *Calibrated* line declares its fault, so another Inspector can plant the same one. The Inspector for REL-HRProprietary-v5.1.3 calibrated `bisect.sh` the same day, in a scratch copy of drop-in 46 over `8b6ee18`. Every calibration expires on 2027-01-01, under SOP-007.
 
 ## Summary
 
@@ -39,7 +39,7 @@ No "Can fail" line below is a calibration. Each names a fault the Canon chat pla
 | T-HRPROPRIETARY-003 | `Documentation/Build/hrconvert2-doccheck.py` | Checker | CALIBRATED | 2027-01-01 |
 | T-HRPROPRIETARY-004 | `Documentation/Build/hrconvert2-messages-cli.php` | Checker | CALIBRATED | 2027-01-01 |
 | T-HRPROPRIETARY-005 | `Documentation/Build/hrconvert2-approvals.py` | Checker | CALIBRATED | 2027-01-01 |
-| T-HRPROPRIETARY-006 | `Documentation/Build/bisect.sh` | Probe | PENDING | |
+| T-HRPROPRIETARY-006 | `Documentation/Build/bisect.sh` | Probe | CALIBRATED | 2027-01-01 |
 | T-HRPROPRIETARY-007 | `Documentation/Build/Tests/testlib-cli.php` | Harness | CALIBRATED | 2027-01-01 |
 | T-HRPROPRIETARY-008 | `Documentation/Build/Tests/contained.sh` | Harness | CALIBRATED | 2027-01-01 |
 | T-HRPROPRIETARY-009 | `Documentation/Build/Tests/contained-install.sh` | Harness | CALIBRATED | 2027-01-01 |
@@ -165,8 +165,8 @@ The checkers run from the root of an application assembled from the kit by `asse
   - It is written for LibreOffice. Another tool needs the script edited, as its header says.
   - Its base is its own copy, & does not follow the Engine's `sandboxCommand()`.
   - It leaves its work folder in `/tmp`, mode `0777`, & prints the command that removes it. Its usage line names an older file, `bisectSandbox2.sh`.
-- **Calibrated:** not on 2026-12-10. The v5.1.2 Evidence does not rely on it.
-- **Status:** PENDING
+- **Calibrated:** 2026-12-10, by the Inspector for REL-HRProprietary-v5.1.3, in a scratch copy of drop-in 46 over `8b6ee18`, on the release's copy, which is HRConvert2's blob `cc66b3c` & not at a canon commit yet. LibreOffice 24.2.7.2 & bubblewrap 0.9.0. As released, stages 1, 3, 5, 6 & 7 converted & 0, 2 & 4 did not, & it ended `FIRST PASS.  1`. With `--ro-bind /usr /usr` taken out of its base, stages 0 to 6 each printed `RESULT   FAIL` & `bwrap: execvp /usr/bin/soffice: No such file or directory`, stage 7, the control, converted, & it ended `FIRST PASS.  7  NO SANDBOX, control`. Put back, as released. A reader acts on each stage's own line, not on `FIRST PASS.`, as *Limits* says.
+- **Status:** CALIBRATED on 2026-12-10. Expires 2027-01-01.
 
 ## T-HRPROPRIETARY-007 `testlib-cli.php`
 

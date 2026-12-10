@@ -41,6 +41,8 @@ Still the Owner's alone: a MINOR or MAJOR, a skipped number, re-stamping anythin
 
 ## What every numbered version must have
 
+A version is numbered & finalized only after the Owner's design freeze, under [SOP-004](SOP-004_ORCHESTRATION.md).
+
 ### 1. The full test suite
 
 Every suite, every time. The Engine is exercised at least ten times per version bump at the product level, & again at its own level in canon.
