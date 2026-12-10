@@ -61,7 +61,7 @@ When a version changes a security control, its status notes come with a short au
 
 The status notes carry an **Evidence** section, which serves as the version's first article inspection. It records:
 
-- each suite & its check count;
+- each suite & its check count, by its register ID in [`REGISTERS/TOOLS/`](../REGISTERS/TOOLS) & with that tool's own command;
 - planted faults: how many, how many were caught, & any that needed a new check;
 - browser & HTML validation runs, where the product serves pages;
 - the upgrade test from the previous version, & any old behaviour it shows;

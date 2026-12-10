@@ -137,3 +137,11 @@ Tool storage.
 -New REG-004 Tool Register, with template.
 -WI-003: tools relinquished at first article inspection; PENDING tools calibrated there.
 -New NCR-0009: bisect.sh documented in two products that lack it.
+
+--------------------
+COMMIT 12/09/2026
+Findings from tool registration.
+
+-New NCR-0010: evidence from tools kept only in chat workspaces.
+-New NCR-0011: HRConvert2's egress test cannot pass its second check.
+-SOP-005: Evidence names each tool by register ID & its own command.
