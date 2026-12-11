@@ -42,7 +42,7 @@ Still the Owner's alone: a MINOR or MAJOR, a skipped number, re-stamping anythin
 
 ## What every numbered version must have
 
-A version is numbered & finalized only after the Owner's design freeze, under [SOP-004](SOP-004_ORCHESTRATION.md).
+A version is stamped, tested in full & documented only after the Owner's design freeze, which comes **before** testing, under [SOP-004](SOP-004_ORCHESTRATION.md).
 
 ### 1. The full test suite
 

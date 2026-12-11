@@ -352,6 +352,14 @@ REL-HRConvert2-v4.4.5: PASS. NCR-0021.
 
 --------------------
 COMMIT 12/11/2026
+The design freeze comes before testing.
+
+-SOP-004 Design freeze: five steps in order. Build, stop & ask, the Owner reviews, the freeze, then finalize. What a freeze is not.
+-SOP-005 & AGENTS.md section 6: stop for the freeze before the full suite.
+-The release pull request template's freeze box says before the full suite ran.
+
+--------------------
+COMMIT 12/11/2026
 R-008, succession.
 
 -R-008: a succession plan exists, held privately by the Owner. The majority stake is held in trust until every heir is 18. A minor's chair is shared with a qualified clerk. A successor trustee & a legal instrument are still to come.

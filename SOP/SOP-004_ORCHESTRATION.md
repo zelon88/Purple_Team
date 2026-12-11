@@ -37,11 +37,23 @@ This ties the pace of building to the pace of inspection. Quota still decides ho
 
 ## Design freeze
 
-A product team does not finalize a version until the Owner says the design is frozen. Finalizing means stamping the version, running the full suite, & writing the three release documents.
+**The freeze comes before testing.** Build it, stop, & ask. Test only once the Owner has frozen it.
 
-- **Before the freeze**, work is delivered as partials. The Owner can still change the functionality, & nothing is spent on finalizing what is about to change.
-- **The freeze is one sentence from the Owner**, such as *"freeze v5.1.5 as it stands"*, & the status notes record it.
-- **Finalizing without a freeze** is how a version gets accepted because of what it cost, rather than because it is what was wanted.
+A version goes through these steps in this order:
+
+1. **Build.** Make the change. Run only what shows the build works: the checkers, & the one suite for the part you changed. Deliver it as a partial.
+2. **Stop & ask for the freeze.** Before stamping, before the full suite, before planted faults, & before the three release documents. Say what was built & what is not done, in a few lines, & ask: *"Freeze vX.Y.Z as it stands?"*
+3. **The Owner reviews.** He may change the functionality now, while a change is cheap. Each change is built & delivered as another partial, & the team stops & asks again.
+4. **The freeze is one sentence from the Owner**, such as *"freeze v5.1.5 as it stands"*. The status notes record it, word for word, with the date & time.
+5. **Then finalize:** stamp the version, run the full suite, plant the faults, & write the three release documents.
+
+What the freeze is **not**:
+
+- **Not a sign-off after testing.** A freeze asked for after the full suite has run is a late freeze. The quota it was meant to save is already spent.
+- **Not a hold or an approval.** It approves nothing & releases nothing. Inspection & the Owner's acceptance still follow.
+- **Not reopened by a defect.** A defect found in testing is fixed within the frozen design, with no new freeze. A change to what the version does needs a new freeze, & testing starts again.
+
+**Finalizing without a freeze** is how a version gets accepted because of what it cost, rather than because it is what was wanted.
 
 When the Owner accepts a frozen version that falls short of what was intended, acceptance says so: what was wanted, what was built, & where the difference went, whether that is a later version, a Discussion, or nowhere. Accepting short of intent is allowed. Accepting it without saying so is not.
 
