@@ -248,3 +248,14 @@ Re-inspection of HRProprietary v5.1.4, delivery 3. HOLD-0002 released.
 -HOLD-0002: released by correction. Both grounds are corrected.
 -WO-0008: dated note. The Owner kept PyMeshLab's approval to 01/01/2027, so the December rule must let a final approval end earlier.
 -NCR-0016: item 10. release_gate.py reads a re-inspected record's first decision, which stays HOLD.
+
+--------------------
+COMMIT 12/10/2026
+Hold closure & the release gate.
+
+-HOLD-0002: the Quality Manager confirms its release by correction.
+-REL-HRProprietary-v5.1.4: a dated Result line, PASS, restating the Inspector's decision on delivery 3.
+-release_gate.py reads a release record's last Result. Two new negative tests, 32 in all.
+-Release records README & WI-003: a re-inspection opens its note with a Result line. The Inspector never changes a hold's Status; the Quality Manager closes a hold after rework.
+-NCR-0013 item 2 & NCR-0016 item 10 corrected.
+-WO-0005: Debian 12's p7zip-full carries 7-Zip's own code. Reason, size, first step & planted test corrected.

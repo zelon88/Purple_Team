@@ -55,3 +55,9 @@ Never hold for taste. Never pass to be helpful.
 Copy [`RECORDS/RELEASES/TEMPLATE.md`](../RECORDS/RELEASES/TEMPLATE.md) to `REL-<product>-<version>.md`, fill it in, & commit it to Purple_Team on a branch with a pull request. Anything systemic, such as a check that should exist or a procedure that failed, becomes an NCR in the same pull request, so the Quality Manager finds it in the repository.
 
 Then stop. A fix is the product team's work, & a re-inspection of the fix is a new, smaller inspection.
+
+## Re-inspection
+
+A re-inspection appends a dated note to the release record. Its first line is a `**Result:**` field with the new decision, as the [release records README](../RECORDS/RELEASES/README.md) says.
+
+**The Inspector never changes a hold's Status.** It records, in the hold's notes, which grounds are corrected & what shows it. The Quality Manager checks that evidence against what the hold says releases it, & closes the hold. A hold that needed rework comes back through the Quality Manager. The Owner decided this on 12/10/2026.
