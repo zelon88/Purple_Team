@@ -27,3 +27,9 @@
 ## Done means
 
 The v5.1.4 renewals pass `--check` with no OFFPOLICY finding, & NCR-0017 closes.
+
+## Notes
+
+2026-12-10, recorded by the Inspector on the Owner's word in the re-inspection of HRProprietary v5.1.4. The Owner kept PyMeshLab's approval of 12/10/2026, which runs to 01/01/2027, as its final approval. Under the December rule as written above, that section is OFFPOLICY, & *Done means* fails on it. The rule as built must let a final approval end on an earlier 1 January.
+
+PyMeshLab's condition says *Approved through 01/01/2027 only. It is not renewed past that date.* It does not open with MN-0003's *Final approval.* So a check keyed on those words would not recognise it. Add a test with that section as it stands.

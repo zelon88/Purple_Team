@@ -330,3 +330,90 @@ Each changed section's Approved on would read 12/10/2026, the day of the Owner's
 ### Decision
 
 **HOLD, [HOLD-0002](../HOLDS/HOLD-0002.md), unchanged.** Delivery 2 is what its notes say it is: the first archive's 28 records & the three documents, with every gate & suite as before. Ground 2 is corrected. The Owner's approval meets ground 1's first test, approval by batch name, & its decisions rewrite eight sections in five records: Archive, Archiver, Extractor, Identify & Model. The hold is released by correction once a third delivery carries those changes & they pass inspection.
+
+## Re-inspection, 2026-12-10: delivery 3
+
+**This re-inspection's decision is PASS, & [HOLD-0002](../HOLDS/HOLD-0002.md) is released by correction.** Record control keeps this record's header, which still reads HOLD. `TOOLS/release_gate.py` reads that header, so it will refuse the release pull request until NCR-0013 item 2 is settled. See *The release gate*, below.
+
+- **Inspector:** Claude Opus 5.5 at maximum effort, as the first hand-off stated, in the chat of the first inspection, which built nothing.
+- **Scope:** what changed since delivery 2, & step 8 run again on this tree.
+- **Received:**
+  - `HRProprietary-dropin-v5.1.4.tar`, SHA-256 `e222b65dc8bdf464de778b3549ad9785307fce94e59fa6d335c29db9ff82b404`. 31 files, mode 644, nothing group or other writable.
+  - The status notes for this delivery, SHA-256 `aa74dda2b6f03be61c6cbbec48788d36293ba81ed01c70979f7ff02084748109` as received. The builder wrote them from Purple_Team at `8ffc994`, which does not hold the note on delivery 2, so they do not carry the Owner's approval of 3:08pm.
+  - The Inspector entered that approval into them word for word, & the Owner's answers as he chose them, which makes their SHA-256 `129faa2c371dcb01345c06cee82f9dbab4a90a872405b2bebdcb3abd74c297a9`.
+  - The Owner's answer on PyMeshLab, given in the chat on this delivery: *Keep delivery 3's PyMeshLab.*
+
+### What was checked
+
+- **Replay.** Over `1d5903a` the drop-in changes exactly its 31 files.
+  - 24 of its records are delivery 2's, byte for byte, the Model record among them.
+  - In Archive, Archiver, Extractor & Identify, exactly seven sections changed, & no facts block, field label, section order or other text.
+  - `README.txt` is delivery 2's, byte for byte.
+- **The seven sections,** read whole:
+  - **Genisoimage**, in Archive & Archiver, & **Syslinux Utils**, in Archive: ADOPTED, approved on 12/10/2026, expiring 01/01/2028. Each condition opens *Final approval. Not renewed after 01/01/2028, as Purple_Team MN-0003 decided, & WO-0004 replaces it with xorriso.* Every answer is new. Both platforms' package versions are named. Genisoimage reads the same in both records.
+  - **7-Zip**, in all four records: only its condition changed. It now says that the `p7zip-full` package, which on Debian 12 carries 7-Zip 26.02, has its final approval & is not renewed after 01/01/2028, as MN-0003 decided, & that WO-0005 replaces it. The four read the same.
+- **The documents.**
+  - The CHANGELOG entry now names Genisoimage & Syslinux Utils among the renewals, & names the three final approvals with MN-0003, WO-0004 & WO-0005.
+  - Its counts match the records: 72 sections in 28 records, 42 replacing approvals of 11/02, 11/04 & 11/05, & 30 first approvals.
+  - The DEVELOPMENT_NOTES note's last sentence records MN-0003's reading of "do not approve again".
+- **Gates & suites.** Each ran by its registered command on both assemblies, inside T-HRPROPRIETARY-008, or T-HRPROPRIETARY-009 for test_starter. All 19 suites gave delivery 2's counts & verdicts, & every gate gave delivery 2's verdict. Two gates' outputs moved:
+  - T-HRPROPRIETARY-005 on the Example gives 134: 63 UNAUDITED & 71 OFFPOLICY. The UNAUDITED line for Genisoimage in Archiver is gone, & three OFFPOLICY lines are added, one for each new 2028 expiry. The Starter's stays at 67.
+  - T-HRPROPRIETARY-003 gives the Starter the base's 38 names, with seven line numbers in `DEVELOPMENT_NOTES.txt` moved by eleven, as the notes say.
+- **States & lapses.** `--states` gives 136 sections, 73 current & 63 never audited, none lapsed & none invalid.
+  - On 2027-01-02, with the clock moved, `--check` on the Example names only MeshLab & PyMeshLab expired.
+  - The Engine's `-v` lapses only the 3D Model pipeline, for MeshLab & PyMeshLab. It gives 73 of 136 current at 18:59:55 on 01/01 in New York, & 71 at 19:00:05 (NCR-0017).
+  - The Archive pipeline no longer lapses.
+- **Step 8, run again on this tree.** The same route as before. The release package, the Example assembled from this tree with its unchanged default `config.php`, has SHA-256 `944abc96261a5d2eefd842c27332e3eaf2699a41f4009df647c2fb3752e05fdb`.
+  - v5.1.1's own `-u` reported `Updated to v5.1.4` & carried over the four settings.
+  - The accounts were the same, line for line. No data file was lost, & the two logs kept every earlier byte.
+  - `-v` reported Engine 5.1.2 & 73 of 136 current.
+  - The upgraded tree is this release's, but for the four settings in `config.php`. From a copy of it, every gate & all 19 suites gave this tree's results line for line.
+  - The route rests on the Inspector's own curl stand-in, so it remains a reading (finding 16).
+- **Drift:** 0 failures, & the same two UNRECON lines. **Step 9:** no clearance names HRProprietary.
+- **Embargo:** the seven sections, the two changed documents & this delivery's notes were read against the open embargoes the Owner listed privately. In the Inspector's reading, nothing they add identifies any of them.
+
+### The Owner's decisions, as the records now carry them
+
+- **Batches A, B, C & D** are approved by name, in the notes.
+- **Decision 8.** Genisoimage & Syslinux Utils carry their final approval to 01/01/2028, & WO-0004 replaces them.
+- **Decision 9.** Debian 12's `p7zip-full` carries its final approval, & WO-0005 replaces it.
+- **Decision 10.** RAR is renewed as written, & WO-0006 decides its future.
+- **The December rule** is adopted, & WO-0008 brings canon's step 5c & tool into line. Until it ships, `--check` prints 71 OFFPOLICY lines on the Example & 30 on the Starter. The Engine is unaffected.
+- **PyMeshLab.** Its approval of 12/10/2026 runs to 01/01/2027. The Owner chose this on delivery 3, in place of the earlier answer that withdrew the rewrite. WO-0008's December rule must therefore let a final approval end before the rule's date, or its *Done means* fails on this section. That is noted in WO-0008.
+- **MeshLab & PyMeshLab** lapse at the start of 2027, & the 3D Model pipeline with them wherever current approvals are required (MN-0003, WO-0007).
+
+### Diff read
+
+- No function, message, setting, input or pin was added, & no security control changed.
+- One matter was sent to the Owner privately on 2026-12-10. Its detail stays out of this repository. It concerns code this release does not change, so it does not block it.
+
+### Findings, as they stand
+
+| # | Now | Blocks release |
+| :---: | :--- | :---: |
+| 1 | Corrected. The notes carry the approval by batch name, & the records carry every decision it makes. | No |
+| 2 | Corrected. The archive carries the three documents, consistent with the records. | No |
+| 3 | Archive: corrected by decision 8. 3D Model: the Owner's decision, under MN-0003 & WO-0007. | No |
+| 4 | The December rule is adopted. Step 5c & the tool lag until WO-0008, which must also allow PyMeshLab's earlier final expiry. | No |
+| 5, 6, 7, 10, 15 & 16 | Unchanged: NCR-0016, NCR-0017 & WO-0008. | No |
+| 8, 9, 11, 13 & 14 | Corrected or answered. | No |
+| 12 | Unchanged. The notes record no design freeze, & the release pull request's checklist asks for one. | No |
+| 17 | A matter sent to the Owner privately on 2026-12-10, as *Diff read* says. | No |
+
+### The release gate
+
+`TOOLS/release_gate.py` reads the first `**Result:**` field in this record, the header's. The header still says HOLD, & record control lets no one edit a decided record. Run on this branch, the gate gives: `REL-HRProprietary-v5.1.4 says "HOLD, [HOLD-0002](../HOLDS/HOLD-0002.md)", not PASS.`
+
+NCR-0013 item 2 asked how a re-inspection that reaches another decision is recorded, & it is still open. Until the Quality Manager settles it, with the Owner's approval, the release pull request will fail the gate on this record's header. HOLD-0002 itself no longer stands in the way. [NCR-0016](../NCR/NCR-0016.md) records it again.
+
+### Decision
+
+**PASS.** Delivery 3 is what its notes say it is, & it carries every decision the Owner made on the renewals.
+- Its seven changed sections name each final approval & the date it ends, as MN-0003 asks, & each dependency reads the same in every record that names it.
+- Its documents match its records.
+- Every gate & suite passes on both assemblies & on an installation upgraded from v5.1.1.
+- Nothing it adds identifies an open embargo.
+
+Both of HOLD-0002's grounds are corrected, & it is released. What remains is non-blocking & assigned, chiefly WO-0007 & WO-0008, & the design freeze is the Owner's sentence to give.
+
+The tag waits for the Owner's acceptance & for SOP-005's week on the default branch, unless the Owner decides otherwise. The record's header has to be settled before the gate can pass.
