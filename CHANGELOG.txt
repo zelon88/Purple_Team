@@ -315,3 +315,11 @@ COMMIT 12/11/2026
 TR-HRConvert2 at its commit.
 
 -TR-HRConvert2: the v4.4.4 entries name commit 2f9473c, whose tree is the inspected tree, b16ff80.
+
+--------------------
+COMMIT 12/11/2026
+Owner approvals.
+
+-QM-001, SOP-002, SOP-003, SOP-005 & WI-003 are EFFECTIVE, approved by the Owner on 12/11.
+-R-002 & R-008 updated. A successor is designated in the Owner's GitHub settings.
+-README: what RECORDS holds, every check, & what a document's Status means.

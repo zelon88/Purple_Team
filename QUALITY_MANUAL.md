@@ -1,8 +1,9 @@
 # Quality Manual
 
 **ID:** QM-001
-**Status:** DRAFT
+**Status:** EFFECTIVE
 **Owner:** Justin Grimes (zelon88)
+**Effective:** 2026-12-11, approved by the Owner
 
 ## 1. Policy
 

@@ -1,8 +1,9 @@
 # SOP-005 Release & Versioning
 
 **ID:** SOP-005
-**Status:** DRAFT
+**Status:** EFFECTIVE
 **Owner:** Justin Grimes (zelon88)
+**Effective:** 2026-12-11, approved by the Owner
 
 ## Purpose
 
