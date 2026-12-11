@@ -387,3 +387,13 @@ TR-HRConvert2: v4.4.6's tools, with the delivery.
 -TR-HRConvert2: T-HRCONVERT2-005 & 010 to 014 name their v4.4.6 copies in the drop in, by its SHA-256 & each tool's blob, & 010 to 014 are PENDING for them. 005 stays PENDING.
 -New T-HRCONVERT2-015, hrconvert2-test-html.py, the page validation tool REL-HRConvert2-v4.4.4 finding 1 asked for. PENDING.
 -REG-003: the HRConvert2 chat's hand inspection of the Default interface at v4.4.6.
+
+--------------------
+COMMIT 12/11/2026
+REL-HRConvert2-v4.4.6: HOLD-0004. NCR-0022.
+
+-New REL-HRConvert2-v4.4.6. HOLD, with ten findings, one blocking: the new Model pipeline runs on dependencies not yet approved, which WO-0007 forbids. Every step, every suite ten rounds, every model route, & the upgrade from v4.4.5 by three routes & from the v4.4.4 tag by one.
+-New HOLD-0004, OPEN. Released by the Owner's approval of trimesh, & of NumPy, Python 3.14 & pip for what they serve now, with the records that change inspected alone.
+-TR-HRConvert2: T-HRCONVERT2-010 to 015's v4.4.6 copies calibrated in the inspection, expiring 2027-01-01. The header names the tree the drop in gives, 2ce2b2b. T-HRCONVERT2-012's Limits gain the two paths it does not check.
+-New NCR-0022: procedure gaps met in the inspection.
+-Dated notes on NCR-0010, NCR-0011, NCR-0016, NCR-0017, NCR-0020, NCR-0021 & CAPA-0001.
