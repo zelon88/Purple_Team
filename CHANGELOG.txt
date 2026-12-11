@@ -379,3 +379,11 @@ COMMIT 12/11/2026
 R-008, succession.
 
 -R-008: a succession plan exists, held privately by the Owner. The majority stake is held in trust until every heir is 18. A minor's chair is shared with a qualified clerk. A successor trustee & a legal instrument are still to come.
+
+--------------------
+COMMIT 12/11/2026
+TR-HRConvert2: v4.4.6's tools, with the delivery.
+
+-TR-HRConvert2: T-HRCONVERT2-005 & 010 to 014 name their v4.4.6 copies in the drop in, by its SHA-256 & each tool's blob, & 010 to 014 are PENDING for them. 005 stays PENDING.
+-New T-HRCONVERT2-015, hrconvert2-test-html.py, the page validation tool REL-HRConvert2-v4.4.4 finding 1 asked for. PENDING.
+-REG-003: the HRConvert2 chat's hand inspection of the Default interface at v4.4.6.
