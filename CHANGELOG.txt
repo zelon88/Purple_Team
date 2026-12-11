@@ -411,3 +411,10 @@ COMMIT 12/11/2026
 REL-HRConvert2-v4.4.6: the embargo read.
 
 -REL-HRConvert2-v4.4.6: a note on the read against the Owner's private list of open embargoes. Nothing the release or the approvals add identifies one. The decision is unchanged.
+
+--------------------
+COMMIT 12/11/2026
+Grep, by the Owner's word.
+
+-HOLD-0004: the Owner's word on Grep. WO-0007 does not hold it. Condition 1 met; the cumulative archive is open.
+-WO-0003: Grep joins the Q1 2027 triage.
