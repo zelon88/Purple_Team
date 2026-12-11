@@ -5,7 +5,7 @@
 **Owning chat:** the HRCloud3 product chat
 **Last updated:** 2026-12-11
 
-Registered under [SOP-007](../../SOP/SOP-007_TEST_AND_TOOL_REGISTRATION.md). T-HRCLOUD3-001 to 005 were registered at commit `8509e30260a9616704eb33893600f8c0abafaac0`, HRCloud3 v1.1.2. v1.1.3 changes 001, 002 & 005, & adds 006 to 015, under [NCR-0010](../../RECORDS/NCR/NCR-0010.md) & [HOLD-0003](../../RECORDS/HOLDS/HOLD-0003.md). Until v1.1.3 is pushed, those entries name the v1.1.3 drop-in over `8509e30`, `HRCloud3-v1.1.3-dropin.tar`, SHA-256 `dfb7ecdee0c071ccd80733a307d6eb3237cae204c4d0972d76f231ae8f56d7e7`, its second delivery, which the Inspector receives, & each names its commit once it is pushed. 003 & 004 are the same at both.
+Registered under [SOP-007](../../SOP/SOP-007_TEST_AND_TOOL_REGISTRATION.md). T-HRCLOUD3-001 to 005 were registered at commit `8509e30260a9616704eb33893600f8c0abafaac0`, HRCloud3 v1.1.2. v1.1.3 changes 001, 002 & 005, & adds 006 to 015, under [NCR-0010](../../RECORDS/NCR/NCR-0010.md) & [HOLD-0003](../../RECORDS/HOLDS/HOLD-0003.md). Those entries are at commit `ad6b07beb8d8238deb6ac4d926840a4f82735f8a`, HRCloud3 v1.1.3, whose tree, `31ad0a97e3930fb5eb1f7fb9ef72766df37b7848`, is the tree REL-HRCloud3-v1.1.3 inspected. Before the push they named the drop-in `HRCloud3-v1.1.3-dropin.tar`, SHA-256 `dfb7ecdee0c071ccd80733a307d6eb3237cae204c4d0972d76f231ae8f56d7e7`. 003 & 004 are the same at both.
 
 Eleven entries are HRCloud3's own: two suites, the suite runner, the browser check, its two runners, the page validation, the fault planter, its two declared lists & the upgrade test. Four are canon's Engine suites that HRCloud3 changed, so they differ from canon v5.1.0, which HRCloud3 carries, & from canon v5.1.1: test_storage, test_encryption & test_userkeys, &, from v1.1.3, test_pages. Every other test, checker & harness under `Documentation/Build` is byte for byte canon v5.1.0's, & is canon's to register. The Tests README differs too, but it is a document, not a tool. Each suite makes its own fixtures as it runs, & the two fixtures are the planter's declared lists.
 
@@ -41,7 +41,7 @@ Every tool here needs a tree that no account but root can write, as a release un
 
 ## T-HRCLOUD3-001 `test_hrcloud3-cli.php`
 
-- **Path:** `Documentation/Build/Tests/test_hrcloud3-cli.php`, in the v1.1.3 drop-in over `8509e30`, `HRCloud3-v1.1.3-dropin.tar`, SHA-256 `dfb7ecdee0c071ccd80733a307d6eb3237cae204c4d0972d76f231ae8f56d7e7`. The commit is named here once v1.1.3 is pushed. HRCloud3's own, from v0.9.8, stamped v1.1.3, & byte for byte as the first delivery held it. Registered first at `8509e30`, where it held 263 checks.
+- **Path:** `Documentation/Build/Tests/test_hrcloud3-cli.php`, at commit `ad6b07beb8d8238deb6ac4d926840a4f82735f8a`, HRCloud3 v1.1.3. HRCloud3's own, from v0.9.8, stamped v1.1.3, & byte for byte as the first delivery held it. Registered first at `8509e30`, where it held 263 checks.
 - **Owner:** the HRCloud3 product chat
 - **Measures:** HRCloud3 installed & run end to end, as root, an administrator & a user would run it, from the command line & through its loader under php-cgi, at every encryption level & with compression. From v1.1.3, every page an account signs in to is drawn with the appearance it keeps.
 - **Run:** from the root of the HRCloud3 tree, as root: `sudo bash Documentation/Build/Tests/contained-install.sh php Documentation/Build/Tests/test_hrcloud3-cli.php`
@@ -67,7 +67,7 @@ Every tool here needs a tree that no account but root can write, as a release un
 
 ## T-HRCLOUD3-002 `test_administration-cli.php`
 
-- **Path:** `Documentation/Build/Tests/test_administration-cli.php`, in the v1.1.3 drop-in over `8509e30`, `HRCloud3-v1.1.3-dropin.tar`, SHA-256 `dfb7ecdee0c071ccd80733a307d6eb3237cae204c4d0972d76f231ae8f56d7e7`. The commit is named here once v1.1.3 is pushed. HRCloud3's own, from v1.1.2, stamped v5.1.0ur as the Engine's suite it is, & byte for byte as the first delivery held it. Registered first at `8509e30`, where it held 50 checks.
+- **Path:** `Documentation/Build/Tests/test_administration-cli.php`, at commit `ad6b07beb8d8238deb6ac4d926840a4f82735f8a`, HRCloud3 v1.1.3. HRCloud3's own, from v1.1.2, stamped v5.1.0ur as the Engine's suite it is, & byte for byte as the first delivery held it. Registered first at `8509e30`, where it held 50 checks.
 - **Owner:** the HRCloud3 product chat
 - **Measures:** what the Engine gives an administrator's page & a user's own page, held to ABOUT_AUTHENTICATION.txt & ABOUT_LOGGING.txt:
   - the four account actions, the password each asks for again, & the order of their refusals;
@@ -129,7 +129,7 @@ Every tool here needs a tree that no account but root can write, as a release un
 
 ## T-HRCLOUD3-005 `test_userkeys-cli.php`
 
-- **Path:** `Documentation/Build/Tests/test_userkeys-cli.php`, in the v1.1.3 drop-in over `8509e30`, `HRCloud3-v1.1.3-dropin.tar`, SHA-256 `dfb7ecdee0c071ccd80733a307d6eb3237cae204c4d0972d76f231ae8f56d7e7`. The commit is named here once v1.1.3 is pushed. Canon's suite, changed by HRCloud3 v1.1.2, where it lifts `checkSignInPassword()`, & by v1.1.3, where it lifts the four functions the `appearance` action added. Stamped v5.1.0ur, & byte for byte as the first delivery held it. Registered first at `8509e30`.
+- **Path:** `Documentation/Build/Tests/test_userkeys-cli.php`, at commit `ad6b07beb8d8238deb6ac4d926840a4f82735f8a`, HRCloud3 v1.1.3. Canon's suite, changed by HRCloud3 v1.1.2, where it lifts `checkSignInPassword()`, & by v1.1.3, where it lifts the four functions the `appearance` action added. Stamped v5.1.0ur, & byte for byte as the first delivery held it. Registered first at `8509e30`.
 - **Owner:** the HRCloud3 product chat, for this copy
 - **Measures:** each user's own encryption keys, as the Authentication Core keeps them, with every key it is handed opened again with sodium alone:
   - given at sign in, kept through each exchange of the key, & wrapped again by a new password;
@@ -151,7 +151,7 @@ Every tool here needs a tree that no account but root can write, as a release un
 
 ## T-HRCLOUD3-006 `test_pages-cli.php`
 
-- **Path:** `Documentation/Build/Tests/test_pages-cli.php`, in the v1.1.3 drop-in over `8509e30`, `HRCloud3-v1.1.3-dropin.tar`, SHA-256 `dfb7ecdee0c071ccd80733a307d6eb3237cae204c4d0972d76f231ae8f56d7e7`. The commit is named here once v1.1.3 is pushed. Canon's suite, changed by HRCloud3 v1.1.3 for the appearance each account keeps, in its Part 9, stamped v5.1.0ur, & byte for byte as the first delivery held it. Until v1.1.3 HRCloud3 carried canon's copy, which T-HRPROPRIETARY-025 registers.
+- **Path:** `Documentation/Build/Tests/test_pages-cli.php`, at commit `ad6b07beb8d8238deb6ac4d926840a4f82735f8a`, HRCloud3 v1.1.3. Canon's suite, changed by HRCloud3 v1.1.3 for the appearance each account keeps, in its Part 9, stamped v5.1.0ur, & byte for byte as the first delivery held it. Until v1.1.3 HRCloud3 carried canon's copy, which T-HRPROPRIETARY-025 registers.
 - **Owner:** the HRCloud3 product chat, for this copy
 - **Measures:** the Page Core, held to ABOUT_PAGES.txt: the interface, the language & the color each page is drawn with, the ladder each climbs from the request's choice to the administrator's default, inheritance from the base interface & version pins, &, from v1.1.3, the choices a signed in account keeps, which stand on the request's rung where they are offered.
 - **Run:** from the root of the tree under test, as root: `sudo bash Documentation/Build/Tests/contained.sh php Documentation/Build/Tests/test_pages-cli.php`
@@ -167,7 +167,7 @@ Every tool here needs a tree that no account but root can write, as a release un
 
 ## T-HRCLOUD3-007 `run-suites.sh`
 
-- **Path:** `Documentation/Build/Tests/run-suites.sh`, in the v1.1.3 drop-in over `8509e30`, `HRCloud3-v1.1.3-dropin.tar`, SHA-256 `dfb7ecdee0c071ccd80733a307d6eb3237cae204c4d0972d76f231ae8f56d7e7`. The commit is named here once v1.1.3 is pushed. HRCloud3's own, from v1.1.3, & byte for byte as the first delivery held it.
+- **Path:** `Documentation/Build/Tests/run-suites.sh`, at commit `ad6b07beb8d8238deb6ac4d926840a4f82735f8a`, HRCloud3 v1.1.3. HRCloud3's own, from v1.1.3, & byte for byte as the first delivery held it.
 - **Owner:** the HRCloud3 product chat
 - **Measures:** nothing by itself. It runs the suites named, or every suite in its folder but `test_starter-cli.php`, each in the runner it needs, for at most 40 minutes each: `test_install-cli.php` & `test_hrcloud3-cli.php` in `contained-install.sh`, & every other in `contained.sh`.
 - **Run:** from the root of the tree under test, as root: `sudo bash Documentation/Build/Tests/run-suites.sh <results folder> [suite ...]`, where a suite is named as its file is without `test_` & `-cli.php`.
@@ -184,7 +184,7 @@ Every tool here needs a tree that no account but root can write, as a release un
 
 ## T-HRCLOUD3-008 The browser check, `browsercheck.py`, with `browsercheck.sh` & `shownames.php`
 
-- **Path:** `Documentation/Build/Browser/browsercheck.py`, `browsercheck.sh` & `shownames.php`, in the v1.1.3 drop-in over `8509e30`, `HRCloud3-v1.1.3-dropin.tar`, SHA-256 `dfb7ecdee0c071ccd80733a307d6eb3237cae204c4d0972d76f231ae8f56d7e7`. The commit is named here once v1.1.3 is pushed. HRCloud3's own, from v0.9.9, & in the repository from v1.1.3. `browsercheck.py` changed in the second delivery: its framing step, a check of the level dialog, & the line naming the browser. `browsercheck.sh` & `shownames.php` are byte for byte as the first delivery held them.
+- **Path:** `Documentation/Build/Browser/browsercheck.py`, `browsercheck.sh` & `shownames.php`, at commit `ad6b07beb8d8238deb6ac4d926840a4f82735f8a`, HRCloud3 v1.1.3. HRCloud3's own, from v0.9.9, & in the repository from v1.1.3. `browsercheck.py` changed in the second delivery: its framing step, a check of the level dialog, & the line naming the browser. `browsercheck.sh` & `shownames.php` are byte for byte as the first delivery held them.
 - **Owner:** the HRCloud3 product chat
 - **Measures:** HRCloud3 installed & driven in headless Chrome as a user & an administrator would drive it: signing in & out, Settings, with every setting saved as it changes & a level changed through its dialog, Files at the level the mode names, rules, the Admin page, a frame of another site refused, & what each step leaves on the disk, with every sealed name opened by `shownames.php` with sodium alone. Every request is answered by php-cgi as the web server account, & a request for any other site is refused, & is a problem. Every console message, page error, failed request & answer of 400 or more is a problem. From the second delivery a frame of another site is judged refused by what the browser reports of the refusal, the sign in page's response blocked as `net::ERR_BLOCKED_BY_RESPONSE` & a console line naming `frame-ancestors` or `X-Frame-Options`, never by how the browser names or addresses the frame.
 - **Run:** from the root of the tree under test, as root, through its runner: `sudo bash Documentation/Build/Browser/run-browsers.sh <results folder> [mode ...]`, where a mode is `none`, `install`, `user`, `choice`, `compress` or `mark`. `browsercheck.sh`'s header gives the command for one mode by hand.
@@ -215,7 +215,7 @@ Every tool here needs a tree that no account but root can write, as a release un
 
 ## T-HRCLOUD3-009 `contained-out.sh`
 
-- **Path:** `Documentation/Build/Browser/contained-out.sh`, in the v1.1.3 drop-in over `8509e30`, `HRCloud3-v1.1.3-dropin.tar`, SHA-256 `dfb7ecdee0c071ccd80733a307d6eb3237cae204c4d0972d76f231ae8f56d7e7`. The commit is named here once v1.1.3 is pushed. HRCloud3's own, from v1.1.3, & byte for byte as the first delivery held it.
+- **Path:** `Documentation/Build/Browser/contained-out.sh`, at commit `ad6b07beb8d8238deb6ac4d926840a4f82735f8a`, HRCloud3 v1.1.3. HRCloud3's own, from v1.1.3, & byte for byte as the first delivery held it.
 - **Owner:** the HRCloud3 product chat
 - **Measures:** nothing by itself. It is canon's `contained-install.sh`, line for line, with one folder of this machine, which `HRC3_OUT` names, bound writable at `/mnt/out` inside, so what the browser check saw stays once the sandbox is gone.
 - **Run:** as root, from the root of the tree under test: `sudo HRC3_OUT=<new, empty folder> bash Documentation/Build/Browser/contained-out.sh COMMAND [ARGUMENT ...]`
@@ -231,7 +231,7 @@ Every tool here needs a tree that no account but root can write, as a release un
 
 ## T-HRCLOUD3-010 `run-browsers.sh`
 
-- **Path:** `Documentation/Build/Browser/run-browsers.sh`, in the v1.1.3 drop-in over `8509e30`, `HRCloud3-v1.1.3-dropin.tar`, SHA-256 `dfb7ecdee0c071ccd80733a307d6eb3237cae204c4d0972d76f231ae8f56d7e7`. The commit is named here once v1.1.3 is pushed. HRCloud3's own, from v1.1.3, & byte for byte as the first delivery held it.
+- **Path:** `Documentation/Build/Browser/run-browsers.sh`, at commit `ad6b07beb8d8238deb6ac4d926840a4f82735f8a`, HRCloud3 v1.1.3. HRCloud3's own, from v1.1.3, & byte for byte as the first delivery held it.
 - **Owner:** the HRCloud3 product chat
 - **Measures:** nothing by itself. It runs the browser check once for each mode named, or all six, each in `contained-out.sh` for at most 30 minutes.
 - **Run:** from the root of the tree under test, as root: `sudo bash Documentation/Build/Browser/run-browsers.sh <results folder> [mode ...]`
@@ -245,7 +245,7 @@ Every tool here needs a tree that no account but root can write, as a release un
 
 ## T-HRCLOUD3-011 `validate-pages.sh`
 
-- **Path:** `Documentation/Build/Browser/validate-pages.sh`, in the v1.1.3 drop-in over `8509e30`, `HRCloud3-v1.1.3-dropin.tar`, SHA-256 `dfb7ecdee0c071ccd80733a307d6eb3237cae204c4d0972d76f231ae8f56d7e7`. The commit is named here once v1.1.3 is pushed. HRCloud3's own, from v1.1.3, & byte for byte as the first delivery held it.
+- **Path:** `Documentation/Build/Browser/validate-pages.sh`, at commit `ad6b07beb8d8238deb6ac4d926840a4f82735f8a`, HRCloud3 v1.1.3. HRCloud3's own, from v1.1.3, & byte for byte as the first delivery held it.
 - **Owner:** the HRCloud3 product chat
 - **Measures:** every page the browser check saved, as the server sent it & as the browser held it once its script had drawn it, validated against the HTML standard by vnu, the Nu Html Checker, errors alone.
 - **Run:** from the root of the tree, after T-HRCLOUD3-010: `bash Documentation/Build/Browser/validate-pages.sh <results folder>`
@@ -262,7 +262,7 @@ Every tool here needs a tree that no account but root can write, as a release un
 
 ## T-HRCLOUD3-012 `plant.py`, the fault planter
 
-- **Path:** `Documentation/Build/Faults/plant.py`, in the v1.1.3 drop-in over `8509e30`, `HRCloud3-v1.1.3-dropin.tar`, SHA-256 `dfb7ecdee0c071ccd80733a307d6eb3237cae204c4d0972d76f231ae8f56d7e7`. The commit is named here once v1.1.3 is pushed. HRCloud3's own, from v1.0.2, in the repository from v1.1.3, & byte for byte as the first delivery held it.
+- **Path:** `Documentation/Build/Faults/plant.py`, at commit `ad6b07beb8d8238deb6ac4d926840a4f82735f8a`, HRCloud3 v1.1.3. HRCloud3's own, from v1.0.2, in the repository from v1.1.3, & byte for byte as the first delivery held it.
 - **Owner:** the HRCloud3 product chat
 - **Measures:** whether each tool catches the faults a declared list says it must. It plants each fault into a copy of the tree, one at a time, runs the tool that must catch it through that tool's own runner, & writes the file back, held to the fingerprint it had before. It is the calibration standard for every other tool here.
 - **Run:** as root, on a copy of the tree, never the tree a person works in, with a new, empty results folder: `sudo python3 -I -B Documentation/Build/Faults/plant.py <copy of the tree> <declared list> <results folder> [fault id ...]`. The upgrade fault needs `HRC3_OLD_TREE` to name the v1.1.2 tree.
@@ -279,7 +279,7 @@ Every tool here needs a tree that no account but root can write, as a release un
 
 ## T-HRCLOUD3-013 `v1.1.3.json`
 
-- **Path:** `Documentation/Build/Faults/v1.1.3.json`, in the v1.1.3 drop-in over `8509e30`, `HRCloud3-v1.1.3-dropin.tar`, SHA-256 `dfb7ecdee0c071ccd80733a307d6eb3237cae204c4d0972d76f231ae8f56d7e7`. The commit is named here once v1.1.3 is pushed. HRCloud3's own, from v1.1.3. The second delivery adds F113-31 & F113-32 to the first delivery's list.
+- **Path:** `Documentation/Build/Faults/v1.1.3.json`, at commit `ad6b07beb8d8238deb6ac4d926840a4f82735f8a`, HRCloud3 v1.1.3. HRCloud3's own, from v1.1.3. The second delivery adds F113-31 & F113-32 to the first delivery's list.
 - **Owner:** the HRCloud3 product chat
 - **Measures:** nothing by itself. It declares the faults v1.1.3's tools were calibrated with, & the tool & check that must catch each: 27 faults & 2 controls. F113-01 to F113-08 are for test_administration, F113-10 for test_hrcloud3, F113-11 to F113-14 for test_pages, F113-15 for test_userkeys, F113-20 to F113-28 & F113-31 for the browser check, in the settings page's script, F113-29 for the upgrade test, F113-30 for vnu, & F113-32, both framing headers taken out of `sendFramingPolicy()`, for the browser check's framing step. The controls C113-01, for test_pages, & C113-02, for the browser check, each change a comment. Each entry says why its fault matters, in `Why`.
 - **Run:** with T-HRCLOUD3-012, as its entry says.
@@ -293,7 +293,7 @@ Every tool here needs a tree that no account but root can write, as a release un
 
 ## T-HRCLOUD3-014 `planter-check.json`
 
-- **Path:** `Documentation/Build/Faults/planter-check.json`, in the v1.1.3 drop-in over `8509e30`, `HRCloud3-v1.1.3-dropin.tar`, SHA-256 `dfb7ecdee0c071ccd80733a307d6eb3237cae204c4d0972d76f231ae8f56d7e7`. The commit is named here once v1.1.3 is pushed. HRCloud3's own, from v1.1.3, & byte for byte as the first delivery held it.
+- **Path:** `Documentation/Build/Faults/planter-check.json`, at commit `ad6b07beb8d8238deb6ac4d926840a4f82735f8a`, HRCloud3 v1.1.3. HRCloud3's own, from v1.1.3, & byte for byte as the first delivery held it.
 - **Owner:** the HRCloud3 product chat
 - **Measures:** nothing by itself. It is the planter's own calibration: five faults, each run by test_administration, which must come out as one of each verdict the planter gives. P113-01 is an equivalent fault & must be `SURVIVED`. P113-02 is a real fault naming a check no suite holds & must be `KILLED ELSEWHERE`. P113-03 is a real fault declared as a control & must be `CAUGHT`. P113-04 names text its file does not hold & must be `NOT PLANTED`. P113-05 is F113-04 as `v1.1.3.json` declares it & must be `KILLED`. The planter must then exit `1`.
 - **Run:** from the root of a copy of the tree, as root: `sudo python3 -I -B Documentation/Build/Faults/plant.py <copy of the tree> Documentation/Build/Faults/planter-check.json <results folder>`
@@ -307,7 +307,7 @@ Every tool here needs a tree that no account but root can write, as a release un
 
 ## T-HRCLOUD3-015 `upgrade-cli.php`
 
-- **Path:** `Documentation/Build/Upgrade/upgrade-cli.php`, in the v1.1.3 drop-in over `8509e30`, `HRCloud3-v1.1.3-dropin.tar`, SHA-256 `dfb7ecdee0c071ccd80733a307d6eb3237cae204c4d0972d76f231ae8f56d7e7`. The commit is named here once v1.1.3 is pushed. HRCloud3's own, from v1.0.4, in the repository from v1.1.3, & byte for byte as the first delivery held it. Each release changes it to begin at the release before.
+- **Path:** `Documentation/Build/Upgrade/upgrade-cli.php`, at commit `ad6b07beb8d8238deb6ac4d926840a4f82735f8a`, HRCloud3 v1.1.3. HRCloud3's own, from v1.0.4, in the repository from v1.1.3, & byte for byte as the first delivery held it. Each release changes it to begin at the release before.
 - **Owner:** the HRCloud3 product chat
 - **Measures:** an installation of v1.1.2 upgraded to v1.1.3 as README.md says: config.php keeps every value, `-v` finds nothing failed, `-fp` publishes what changed, a sign in held under v1.1.2 is traded as it was, every file reads as it was, &, from v1.1.3, an account keeps no appearance until it chooses one, & then every page it signs in to is drawn with it.
 - **Run:** from the root of either tree, as root: `sudo bash Documentation/Build/Tests/contained-install.sh php Documentation/Build/Upgrade/upgrade-cli.php <v1.1.2 tree> <v1.1.3 tree>`, where the v1.1.2 tree is a `git -c tar.umask=022 archive` of `8509e30`.
