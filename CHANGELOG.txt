@@ -352,6 +352,24 @@ REL-HRConvert2-v4.4.5: PASS. NCR-0021.
 
 --------------------
 COMMIT 12/11/2026
+The design freeze comes before testing.
+
+-SOP-004 Design freeze: five steps in order. Build, stop & ask, the Owner reviews, the freeze, then finalize. What a freeze is not.
+-SOP-005 & AGENTS.md section 6: stop for the freeze before the full suite.
+-The release pull request template's freeze box says before the full suite ran.
+
+--------------------
+COMMIT 12/11/2026
+NCR-0019 & NCR-0021 corrections.
+
+-TR-HRProprietary: every entry at 5c3eb01. test_install, test_starter & bisect.sh at their calibrated blobs. Not pushed yet removed.
+-SOP-007: a register pull request comes with the delivery & takes the commit at the merge, by the Quality Manager. Counts come from a checkout. Browser tools name their browser, & a new major version recalibrates.
+-SOP-005: Evidence names the browser. Status notes open with where things stand. A pushed version is tagged before the next is merged.
+-WI-003: the register pull request is given by number. Step 1 holds where things stand against the repositories. Step 8 reads the tags from the repository & covers an untagged previous version.
+-NCR-0019 items 1, 2 & 4 & NCR-0021 items 1 to 3 corrected.
+
+--------------------
+COMMIT 12/11/2026
 TR-HRConvert2 at v4.4.5's commit.
 
 -TR-HRConvert2: T-HRCONVERT2-014 names commit dbf0116, HRConvert2 v4.4.5, whose tree is the inspected tree, 094590f.

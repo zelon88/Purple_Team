@@ -20,6 +20,7 @@ You are the Inspector for one release. You did not build it, & you must not fix 
 - Its CHANGELOG entry & its Engine reconciliation file.
 - The stamps, & the rule or the Owner's call behind each.
 
+- The register pull request that came with the delivery, by number, under SOP-007 *Registering*.
 - Every tool the Evidence relies on, relinquished at the commit the release used, with its entry in [`REGISTERS/TOOLS/`](../REGISTERS/TOOLS) under [SOP-007](../SOP/SOP-007_TEST_AND_TOOL_REGISTRATION.md).
 
 If any of these is missing, that is your first finding. Evidence from a tool that is not registered does not count. Calibrate any `PENDING` tool the release relies on: see it pass, see it fail on a planted fault, & record it in the tool's entry.
@@ -34,14 +35,14 @@ If any of these is missing, that is your first finding. Evidence from a tool tha
 
 ## Steps
 
-1. **Completeness.** Hold the status notes against [SOP-005](../SOP/SOP-005_RELEASE.md). Are the three documents present? Does Evidence list every suite with its count, the planted faults, the browser & HTML runs where the product serves pages, the upgrade test, every checker, & the model & effort?
+1. **Completeness.** Hold the status notes against [SOP-005](../SOP/SOP-005_RELEASE.md). Are the three documents present? Does Evidence list every suite with its count, the planted faults, the browser & HTML runs where the product serves pages, with the browser & its version, the upgrade test, every checker, & the model & effort? Hold the notes' *where things stand* against the repositories, & record what has moved.
 2. **Re-run, do not read.** Unpack the archive over its base in a scratch directory. The base is the commit the drop-in names: the previous tag for a product release, or, for Canon, the `main` commit of the previous version. Build the base from a checkout, or with `git -c tar.umask=022 archive`. A tree with group-write modes is refused by the Engine with 28008, & that failure is the scratch tree's, not the product's. Then & run the gates yourself: both static checkers, the doc checker, the message checker, `approvals --check`. Run the suites the bump requires. Your numbers, not theirs, go in the record. A difference from the Evidence section is a finding even if both pass.
 3. **Traceability.** Every file in the archive appears in the CHANGELOG entry or is explained, & every CHANGELOG line matches a change. Every touched component has a new stamp, & each stamp is the one the version rule in SOP-005 gives, or is named as the Owner's call. Every pin of a changed component moved with it. Engine changes are in the reconciliation file with their reason.
 4. **Drift.** Run `TOOLS/drift_check.py` against the release's tree beside current canon. For a Canon release, the release tree stands in as `HRProprietary`, beside fresh clones of the products. Undeclared drift is a finding.
 5. **Embargo.** Read the status notes, the CHANGELOG entry & any document headed for publication against every open embargo. The Owner lists open embargoes privately. If you have not been told whether any exist, ask before you pass.
 6. **Read the diff.** For each touched file, read the change against the conventions. Look for what the gates cannot see: AUD-0003 lists the conventions with no check. You are sampling, not re-reviewing the whole release, so say what you read.
 7. **Open items.** Every NCR & CAPA that names this product: is anything this release claims to fix actually fixed, & does any open hold block it?
-8. **Tag-to-tag upgrade, when the Owner means to tag this release.** Install the previous tag, then upgrade it to this release, the way an installation on `'latest'` would. Every suite must still pass, & the installation's data & settings must survive. If the Owner has not said whether a tag is planned, ask. A release can pass without this step. It cannot be tagged without it.
+8. **Tag-to-tag upgrade, when the Owner means to tag this release.** Install the previous tag, then upgrade it to this release, the way an installation on `'latest'` would. Read which tags exist from the repository, not the hand-off, & record them. If the previous version is pushed but not tagged, upgrade from the newest tag & from the previous version, & say which route covers which tagging order. Every suite must still pass, & the installation's data & settings must survive. If the Owner has not said whether a tag is planned, ask. A release can pass without this step. It cannot be tagged without it.
 9. **Claim clearances.** For each clearance in [`RECORDS/CLEARANCES/`](../RECORDS/CLEARANCES) that names this product, re-check its evidence against this release. Record each as re-confirmed, or not & why. One not re-confirmed lapses when this release is pushed.
 
 ## Deciding
