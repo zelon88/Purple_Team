@@ -231,3 +231,20 @@ Claim clearances.
 -New CLR-0001 (CLM-0011, the sandbox) & CLR-0002 (CLM-0012, no cookies, database, CDN, analytics or telemetry).
 -New NCR-0018: HRConvert2's README & config.php disagree on Docker options.
 -WI-003 step 9: each release re-confirms its product's clearances.
+
+--------------------
+COMMIT 12/10/2026
+Re-inspection of HRProprietary v5.1.4, delivery 2.
+
+-REL-HRProprietary-v5.1.4: dated note. Delivery 2 corrects HOLD-0002's ground 2; the Owner's approval by batch changes eight sections not yet delivered. Still HOLD.
+-HOLD-0002: dated note listing what the third delivery must carry. Still OPEN.
+-WI-003 step 9: no clearance names HRProprietary.
+
+--------------------
+COMMIT 12/10/2026
+Re-inspection of HRProprietary v5.1.4, delivery 3. HOLD-0002 released.
+
+-REL-HRProprietary-v5.1.4: dated note. Delivery 3 carries the Owner's decisions & its documents match. PASS on re-inspection.
+-HOLD-0002: released by correction. Both grounds are corrected.
+-WO-0008: dated note. The Owner kept PyMeshLab's approval to 01/01/2027, so the December rule must let a final approval end earlier.
+-NCR-0016: item 10. release_gate.py reads a re-inspected record's first decision, which stays HOLD.
