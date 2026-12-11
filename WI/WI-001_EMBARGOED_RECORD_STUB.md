@@ -1,8 +1,9 @@
 # WI-001 Writing an Embargoed Record Stub
 
 **ID:** WI-001
-**Status:** DRAFT
+**Status:** EFFECTIVE
 **Owner:** Justin Grimes (zelon88)
+**Effective:** 2026-12-11, approved by the Owner
 
 Use this when a record concerns a vulnerability still under coordinated disclosure ([SOP-002](../SOP/SOP-002_COORDINATED_DISCLOSURE.md)).
 

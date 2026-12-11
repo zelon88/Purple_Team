@@ -323,3 +323,12 @@ Owner approvals.
 -QM-001, SOP-002, SOP-003, SOP-005 & WI-003 are EFFECTIVE, approved by the Owner on 12/11.
 -R-002 & R-008 updated. A successor is designated in the Owner's GitHub settings.
 -README: what RECORDS holds, every check, & what a document's Status means.
+
+--------------------
+COMMIT 12/11/2026
+Two keys on the quality policy.
+
+-WI-001 & WI-002 are EFFECTIVE, approved by the Owner on 12/11.
+-QM-001 section 7: the Owner & the Quality Manager agree on any change to the quality policy. Replacing the Quality Manager is recorded.
+-New MN-0004. New ASP-0012, stakeholders with a veto.
+-R-002 updated.

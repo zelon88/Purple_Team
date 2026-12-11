@@ -9,7 +9,7 @@ Risks to the products & to the organization that are not yet fully controlled. L
 | ID | Risk | Likelihood | Impact | Control today | Next action |
 | :--- | :--- | :---: | :---: | :--- | :--- |
 | R-001 | Every dependency approval given in 2026 expires on 2027-01-01, at once. | High | High | `hrconvert2-approvals.py --check` reports expiry. | Renewal plan before the date, with the dependency approval chat. 53 findings are already open. |
-| R-002 | Procedures held only in chat memory are lost, or followed differently by different chats. | Medium | High | QM-001, SOP-002, SOP-003, SOP-005 & WI-003 EFFECTIVE on 2026-12-11. The rest are DRAFT. | Owner approves the rest; survey the other chats for more. |
+| R-002 | Procedures held only in chat memory are lost, or followed differently by different chats. | Medium | High | QM-001, SOP-002, SOP-003, SOP-005, WI-001, WI-002 & WI-003 EFFECTIVE on 2026-12-11. The rest are DRAFT, pending work. | Owner approves the rest; survey the other chats for more. |
 | R-003 | An application lags canon on a security fix. | Medium | High | `drift_check.py` shows tool drift; reconciliation files show Engine drift. | Extend the drift check to Engine stamps (see AUD-0001). |
 | R-004 | A documented security behaviour is untrue. | Medium | High | None. | CAPA-0002. |
 | R-005 | Embargoed detail is published here by mistake. | Low | High | WI-001; `embargo_check.py`. | ASP-0004: run the check on every commit. |
