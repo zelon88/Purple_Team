@@ -422,3 +422,67 @@ The other nine findings are minor, & none blocks.
 - Finding 10 is canon's.
 
 The tag waits for HOLD-0004's release, the Owner's acceptance, & SOP-005's week, unless the Owner decides otherwise. The commit pushed should have tree `2ce2b2b`, & TR-HRConvert2's entries take that commit.
+
+## Re-inspection, 2026-12-11: the approvals E1 to E3 & the Owner's approval
+
+**Result:** HOLD, [HOLD-0004](../HOLDS/HOLD-0004.md), on re-inspection of the approvals E1 to E3
+
+HOLD-0004's first ground is corrected: the five sections are approved for what they serve from v4.4.6, & the records carry each. Grep still needs the Owner's word, & the second ground is not met: the approvals come as two files over v4.4.6's archive, & the CHANGELOG line that records them comes to paste.
+
+- **Inspector:** Claude Opus 5.5 at maximum effort, in the chat of the first inspection, which built & audited nothing.
+- **Scope:** HOLD-0004's grounds, & what changed since the first delivery: the approvals & the two records they change.
+- **Received:**
+  - `HRConvert2-v4.4.6-approvals-E1-E3.tar.gz`, SHA-256 `d7ccc7949ab9a3885126f443b1a457a5c6e9110349b32460ccbefcd2e2aa0171`, 16,036 bytes. Two files, `Resources/Pipelines/Model/DEPENDENCY_APPROVALS.txt` & `Resources/Pipelines/Ebook/DEPENDENCY_APPROVALS.txt`, each mode 644 & owned 0/0, under `./`, with no link, no absolute path & no `..`, & dated 2026-12-11 16:32:06 EST.
+  - Its changed-files list, SHA-256 `1c4daba2228061097e6e9d32f18ab7e934a5ace9e739463bbbff0243b4e78270`, which names those two & no other.
+  - The approvals notes, `HRCONVERT2_V446_APPROVALS_STATUS.md`, SHA-256 `f10ea48fb814a76085ab4b5db027d9ad3cacef0ba747ef08b6ffdc11f67b61e9` as received, from the dependency approval chat, Claude Opus 5.5 at maximum effort, one session. With them, its note for canon, SHA-256 `a0ca7343db2a4bed21cd2a9a0394efdbea4c1009fae6da914d63bd5d0f303cf6`, which changes nothing in this release.
+  - **The Owner's approval,** given in the inspection chat on 12/11/2026 at 16:48 EST, word for word: "I approve the included records for the specified purpose and duration."
+- **Where things stand,** read at 16:54 EST, as the approvals notes give it at 16:37: HRConvert2 `master` is `8c1df5a`, the newest tag v4.4.4 & v4.4.5 untagged, & nothing of v4.4.6 is pushed. Purple_Team `main` is `f7b62d2`, & this record's branch is not pushed. Canon's `main` is `5c3eb01`.
+
+### What was checked
+
+- **The tree.** Unpacked over the release tree, `2ce2b2b`, the drop-in changes its two records & nothing else, & gives git tree `65d181d447f4d37a448f05f028a57e9c9d3db86c`, as the notes say.
+- **Every record, section by section,** against v4.4.6's, by the Inspector's comparison script, as in the first inspection. Five sections changed, trimesh, NumPy 3.14, Python 3.14 & pip 3.14 in the Model record & libOpenGL in the Ebook record, each in its approval record & audit answers alone. Every header, every facts block & every other section of all 30 records is v4.4.6's, byte for byte.
+- **Each section against its proposal.** A second script of the Inspector's held each of the five, field by field, to the table the approvals notes propose for it: 125 fields, the six of each approval record & its 19 audit answers, each the same word for word. Both scripts are registered nowhere, so this is a reading of the files.
+- **T-HRPROPRIETARY-005, inside T-HRPROPRIETARY-008:**
+  - `--check`: 129 findings, 56 UNAUDITED & 73 OFFPOLICY, where v4.4.6 gives 58 & 71. Four lines moved: trimesh's & libOpenGL's UNAUDITED became OFFPOLICY, as the notes' Evidence gives them. The 73 OFFPOLICY lines wait on WO-0008.
+  - `--states`: 129 sections, 73 current & 56 never audited. trimesh & libOpenGL move from unaudited to current, expiring 01/01/2028, & every other line is the same, NumPy 3.14's, Python 3.14's & pip 3.14's among them.
+- **A refresh.** `--refresh` & `--readme` in a scratch copy wrote all 29 records & 28 READMEs byte for byte. A reading (NCR-0012).
+- **T-HRPROPRIETARY-003:** every check passed. **T-HRPROPRIETARY-022,** test_approvals: 102 of 102, its Part 3 holding the Engine's reading to `--states` on every record, the five among them.
+- **What the Engine reads.** With the two records on the installation upgraded by route B2, `-v` gave 73 of 129 current, `3D Model NOT YET AUDITED, Grep` & `E-Book NOT YET AUDITED, XZ Utils & libEGL`. With `--Require Current Dependency Approvals--` set TRUE it withheld the Model pipeline for "Grep holds no current approval" alone, & the E-Book pipeline for XZ Utils & libEGL, as the notes' decisions 3 & 4 say. No other line moved. Both records & `config.php` were put back byte for byte.
+- **The clock,** libfaketime, the host in America/New_York & PHP in UTC. By `--states` the five are current at 00:00:05 on 01/02/2027 & at 23:59:55 on 01/01/2028, & lapsed at 00:00:05 on 01/02/2028. The Engine lapses them, with every approval to 01/01/2028, at 19:00:05 on 01/01/2028, midnight UTC (NCR-0017). As the notes say.
+- **The wheel E1 approves,** read again: its SHA-256 is the pin. It holds 144 files, 114 of them Python & 138 in `trimesh/`, none compiled & no `.pth`, every RECORD hash matches, & it needs Python 3.10 & NumPy 1.21 alone. MIT. As E1 says.
+- **Each condition against the code.**
+  - trimesh is pinned by its SHA-256 & installed `--isolated --require-hashes --no-deps`, & the pipeline's program runs with `-I` under the `trimesh` profile, which sets RequireSandbox & AddressSpaceLimit. True.
+  - Python 3.14 is built by `Documentation/Build/hrconvert2-python-build.sh`, which the tree holds, & pip installs itself, NumPy & trimesh by the commands the record names. True.
+  - libOpenGL is loaded only by Calibre, whose `calibre` profile sets RequireSandbox. True.
+  - **Not true of the code:** that trimesh is "never run without a sandbox", & runs "only by the Model pipeline's fixed program". The manifest's version command, `python3.14 -I -c 'import trimesh; print("trimesh " + trimesh.__version__)'`, imports it outside any sandbox. Logged while `-v` ran, it ran as root, from `sh`. It reads nothing an upload holds, & runs the pinned code. NumPy's record says the same of its own version command, & trimesh's says it is never run without a sandbox. Finding 11.
+- **Embargo.** The approvals notes record that the Owner, asked privately for each batch, said none touches an open embargo. The Inspector read the two records' new answers. In that reading nothing they add describes a weakness not already public. The Owner's list for the release as a whole has still not been given to the Inspector, so the read against it waits, as before.
+
+### The Owner's approval
+
+- It approves "the included records", the two the drop-in holds, "for the specified purpose and duration": each section's condition, & its expiry on 01/01/2028.
+- It names no batch & no decision, as NCR-0016 item 5's proposed form would. The records settle what it approves: E1, E2 & E3 as proposed, & decisions 2 & 5 as written, trimesh's 5.2.4 wheel alone, & Approved on 12/11/2026, the day the approval was given.
+- Decisions 3 & 4 change no record. As written they approve nothing, so Grep, libEGL & XZ Utils stay unaudited.
+- The approvals notes say nothing is approved until the Owner approves "by batch, in your own words, in these notes". The line was given in the inspection chat, & this note carries it. The approvals notes should carry it too.
+
+### Against HOLD-0004
+
+- **Item 1: met.** trimesh, NumPy 3.14, Python 3.14 & pip 3.14 are approved for what they serve from v4.4.6, after the fresh audit NumPy's condition asked for, & the records carry each, with the Owner's approval above.
+- **Grep: open.** HOLD-0004 asks the Owner's word on whether WO-0007 holds it, & neither the line nor the notes give it. Grep runs only at setup, reading versions from what Python 3.14's & pip 3.14's version sources print, & reads nothing an upload holds. With current approvals required, it is now the one thing that withholds the Model pipeline.
+- **Item 2: not met.**
+  - The drop-in is two files over v4.4.6's archive. SOP-005 *Delivery* asks for a cumulative archive over the base, which supersedes the rest, & HOLD-0004 for v4.4.6's files with the changed records, "with the rest of v4.4.6 byte for byte".
+  - A document that says otherwise is not delivered. v4.4.6's CHANGELOG entry says the Model record "names trimesh, not yet audited", & the line that records the approvals comes to paste. Pushed as delivered, the tree would hold a CHANGELOG that its own records contradict, in an entry that is never rewritten. HOLD-0002 held for lines to paste (NCR-0016 item 6). The approvals notes say the same, & offer to build the archive.
+  - Everything item 2 asks of the records themselves passed, above.
+
+### What releases it now
+
+1. **The Owner's word on Grep:** that WO-0007 does not hold it, or an audit of it as E4 & his approval.
+2. **One archive over `8c1df5a`:** v4.4.6's 65 files, with these two records as inspected here, byte for byte, & the CHANGELOG entry carrying the approvals line. On it, only the CHANGELOG, & any file that differs from what was inspected, is inspected again, & the tree is confirmed.
+
+Or by concession, in HOLD-0004.
+
+### Finding, on re-inspection
+
+| # | Finding | Severity | Blocks release |
+| :---: | :--- | :--- | :---: |
+| 11 | **E1's record says trimesh is never run without a sandbox, & its condition that it runs only by the Model pipeline's program.** The manifest's version command imports it outside any sandbox, as root under `-v`. It reads no upload, & runs the code the pin approves. Have the version command read the version without importing trimesh, or have the record say what NumPy's says of its own version command, & the Owner approve that wording. | Minor | No |

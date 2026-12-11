@@ -397,3 +397,11 @@ REL-HRConvert2-v4.4.6: HOLD-0004. NCR-0022.
 -TR-HRConvert2: T-HRCONVERT2-010 to 015's v4.4.6 copies calibrated in the inspection, expiring 2027-01-01. The header names the tree the drop in gives, 2ce2b2b. T-HRCONVERT2-012's Limits gain the two paths it does not check.
 -New NCR-0022: procedure gaps met in the inspection.
 -Dated notes on NCR-0010, NCR-0011, NCR-0016, NCR-0017, NCR-0020, NCR-0021 & CAPA-0001.
+
+--------------------
+COMMIT 12/11/2026
+REL-HRConvert2-v4.4.6: re-inspection of the approvals E1 to E3. HOLD-0004 stays open.
+
+-REL-HRConvert2-v4.4.6: a note on the approvals & the Owner's approval. HOLD, with HOLD-0004's first ground corrected. Grep still needs the Owner's word, & the approvals need one cumulative archive with their CHANGELOG line. New finding 11, minor: trimesh's version command imports it outside the sandbox.
+-HOLD-0004: a note on what is corrected & what releases it now. Its Status is the Quality Manager's.
+-Dated note on NCR-0016, items 3, 5 & 6.
