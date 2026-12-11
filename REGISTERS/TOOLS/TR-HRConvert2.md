@@ -7,9 +7,11 @@
 
 Registered under [SOP-007](../../SOP/SOP-007_TEST_AND_TOOL_REGISTRATION.md). T-HRCONVERT2-001 to 008 were registered at commit `84bf0944196fe540d8768d6c09647baec99112ec`, where HRConvert2's v4.4.3 tag points. v4.4.4 changes 001, 003, 004 & 005, adds 009 to 014 under [NCR-0010](../../RECORDS/NCR/NCR-0010.md), & retires 007. Those entries are at commit `2f9473c0b24311bdcc8d4faa96d210f3de2981e4`, HRConvert2 v4.4.4, whose tree, `b16ff80f8c0b0ea47fe19dbb490cbaf783030b22`, is the tree REL-HRConvert2-v4.4.4 inspected, with v4.4.3's file modes kept. Before the push they named the drop in `HRConvert2-v4.4.4.tar.gz`, SHA-256 `7635221666a0dec0ef60ad5b429e8f92546b296fdb15c73d7967ee7e17521d82`, which the Inspector received.
 
-Twelve tools in use are HRConvert2's own, with one fixture, & T-HRCONVERT2-007 is retired. Every other test, checker & harness in the repository is byte for byte canon's at `6235cad`, which holds HRProprietary v5.1.1, the canon HRConvert2 v4.4.3 & v4.4.4 carry. That covers the checkers & approval tools under `Documentation/Build`, & the 19 suites with their library & runners under `Documentation/Build/Tests`. Canon registers those. No tool HRConvert2 carries from canon differs from canon's copy. ScanCore's two tools, bundled under `Resources/Pipelines/ScanCore/ScanCore/Documentation/Build`, are ScanCore's, & canon bundles the same copies.
+v4.4.5 changes 014 alone. Until v4.4.5 is pushed, that entry names the v4.4.5 drop in, `HRConvert2-v4.4.5.tar.gz`, SHA-256 `03fb2edb4b533c660fc052742ae5c4d04469d2116042c89b0cee5f709e676d1a`, & it names its commit once it is pushed. The drop in is cumulative over `84bf094` & carries v4.4.4's 37 files, so it gives the same tree unpacked over `84bf094` or over `2f9473c`. Committed as it stands, that is git tree `13b8bcf675994fdd91dbc2c99055c277340ea4e6`, with 14 mode changes. With the base's file modes kept it is `094590fcdaf1bccce2ce3a834650c6d587d213bc`. Over `2f9473c` it changes 46 files: 35 new to the drop in, & 11 of v4.4.4's changed again.
 
-Three of the four suites, 001 to 003, exercise canon's own code, which HRConvert2 carries unchanged: the Engine's `isPubliclyRoutableIP()`, & the kernel's `parseArgumentVector()` & `redeclare()`. No canon suite tests those three functions at `6235cad`. The fourth suite tests HRConvert2's copy of the OpenSCAD pipeline, which differs from canon's.
+Twelve tools in use are HRConvert2's own, with one fixture, & T-HRCONVERT2-007 is retired. Every other test, checker & harness in the repository is byte for byte canon's at `6235cad`, which holds HRProprietary v5.1.1, the canon HRConvert2 v4.4.3 & v4.4.4 carry. From v4.4.5 they are canon's at `5c3eb01`, which holds v5.1.4, byte for byte. There test_install & test_starter are v5.1.2's, which TR-HRProprietary says they become when v5.1.2 is pushed. That covers the checkers & approval tools under `Documentation/Build`, & the 19 suites with their library & runners under `Documentation/Build/Tests`. Canon registers those. No tool HRConvert2 carries from canon differs from canon's copy. ScanCore's two tools, bundled under `Resources/Pipelines/ScanCore/ScanCore/Documentation/Build`, are ScanCore's, & canon bundles the same copies.
+
+Three of the four suites, 001 to 003, exercise canon's own code, which HRConvert2 carries unchanged: the Engine's `isPubliclyRoutableIP()`, & the kernel's `parseArgumentVector()` & `redeclare()`. No canon suite tests those three functions at `6235cad`, nor at `5c3eb01`. The fourth suite tests HRConvert2's copy of the OpenSCAD pipeline, which differs from canon's.
 
 The repository holds one fixture, T-HRCONVERT2-014, from v4.4.4. Each suite carries its cases in its own file, & each probe works on the host & the file it is given.
 
@@ -34,7 +36,7 @@ No "Can fail" line below is a calibration. Each fault was planted by the HRConve
 | T-HRCONVERT2-011 | `Documentation/Build/hrconvert2-test-dropin.py` | Harness | CALIBRATED | 2027-01-01 |
 | T-HRCONVERT2-012 | `Documentation/Build/hrconvert2-test-signin.py` | Suite | CALIBRATED | 2027-01-01 |
 | T-HRCONVERT2-013 | `Documentation/Build/hrconvert2-plant-faults.py` | Harness | CALIBRATED | 2027-01-01 |
-| T-HRCONVERT2-014 | `Documentation/Build/hrconvert2-faults.txt` | Fixture | CALIBRATED | 2027-01-01 |
+| T-HRCONVERT2-014 | `Documentation/Build/hrconvert2-faults.txt` | Fixture | PENDING | |
 
 The four suites run the same way. Each runs from the root of the tree, beside `convertCore.php`, as any user, & a suite started as root drops its privilege first & says so. Each lifts the functions it tests out of their source file & runs them alone, so it loads no configuration, writes nothing & needs no network. Each exits `0` when every case is right, `1` when any is wrong, & `2` when it cannot find its source file from where it was started.
 
@@ -266,7 +268,7 @@ The four suites run the same way. Each runs from the root of the tree, beside `c
 
 ## T-HRCONVERT2-014 `hrconvert2-faults.txt`
 
-- **Path:** `Documentation/Build/hrconvert2-faults.txt`, at commit `2f9473c0b24311bdcc8d4faa96d210f3de2981e4`, HRConvert2 v4.4.4. HRConvert2's own, stamped v4.4.4.
+- **Path:** `Documentation/Build/hrconvert2-faults.txt`, in the v4.4.5 drop in, `HRConvert2-v4.4.5.tar.gz`, SHA-256 `03fb2edb4b533c660fc052742ae5c4d04469d2116042c89b0cee5f709e676d1a`, where it is blob `c3c0cdc`. HRConvert2's own, stamped v4.4.5. F11 to F13 run T-HRCONVERT2-010 with `--expect-version=4.4.5`, & nothing else changed. The commit is named here once v4.4.5 is pushed. At commit `2f9473c0b24311bdcc8d4faa96d210f3de2981e4`, HRConvert2 v4.4.4, it is blob `79e4938`, stamped v4.4.4.
 - **Owner:** the HRConvert2 product chat
 - **Measures:** nothing itself. It declares the faults T-HRCONVERT2-013 plants: each fault's file, the text it replaces, the tool that must catch it, its command & a line that tool must print.
 - **Run:** read by T-HRCONVERT2-013.
@@ -277,8 +279,9 @@ The four suites run the same way. Each runs from the root of the tree, beside `c
 - **Limits:**
   - It holds the faults written for these tools. A tool is no better calibrated than the faults declared for it.
   - F05 & F07 to F14 name their tool by file alone, though its header asks for the register ID as well. REL-HRConvert2-v4.4.4, finding 4.
+  - F11 to F13 name the version T-HRCONVERT2-010 must see, because it runs only when told one, so each version changes them. On 2026-12-11 v4.4.4's list, planted on an installation upgraded to v4.4.5, gave F11 `NO PASS`: caught, & failing again once taken out, because its Part 1 expected v4.4.4. F12 & F13 run Part 2 alone, which reads no version, & passed. v4.4.5's list then gave `13 faults, 13 caught & passed again, 0 not, 0 skipped.`
 - **Calibrated:** 2026-12-11, by the Inspector for REL-HRConvert2-v4.4.4, where this list is blob `79e4938`, as delivered. Planted by T-HRCONVERT2-013, every fault but F06 was found exactly once & caught by the tool it names, which printed the line it declares. Faults of the Inspector's whose text is in no file, or in its file twice, were refused & never planted.
-- **Status:** CALIBRATED on 2026-12-11. Expires 2027-01-01.
+- **Status:** PENDING, for v4.4.5's copy, blob `c3c0cdc`. The *Calibrated* line above is v4.4.4's copy's, which expires 2027-01-01.
 
 ## Not registered here
 
