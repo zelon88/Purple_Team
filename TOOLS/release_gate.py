@@ -32,6 +32,12 @@ def field(text, name):
   return match.group(1).strip() if match else None
 
 
+# Return the value of the last such field, or None. A re-inspection appends a new decision.
+def lastField(text, name):
+  matches = re.findall(r'^\*\*' + re.escape(name) + r':\*\*\s*(.+)$', text, re.MULTILINE)
+  return matches[-1].strip() if matches else None
+
+
 # Check the release record. Return a list of problems.
 def checkRecord(root, product, version):
   path = os.path.join(root, 'RECORDS', 'RELEASES', 'REL-' + product + '-v' + version + '.md')
@@ -39,7 +45,7 @@ def checkRecord(root, product, version):
     return ['No release record at RECORDS/RELEASES/REL-' + product + '-v' + version + '.md. Have the release inspected under WI-003 first.']
   with open(path, 'r', encoding='utf-8', errors='replace') as handle:
     text = handle.read()
-  result = field(text, 'Result') or ''
+  result = lastField(text, 'Result') or ''
   if not result.upper().startswith('PASS'):
     return ['REL-' + product + '-v' + version + ' says "' + result + '", not PASS. Lift its hold by correction or by a written concession first.']
   return []

@@ -153,6 +153,12 @@ expect 1 "gate: no release record fails" $G Prod 1.2.3 --purple-team "$WORK/pt"
 makeGate; printf '# REL\n\n**Result:** HOLD\n' > "$WORK/pt/RECORDS/RELEASES/REL-Prod-v1.2.3.md"
 expect 1 "gate: a HOLD result fails" $G Prod 1.2.3 --purple-team "$WORK/pt"
 
+makeGate; printf '# REL\n\n**Result:** HOLD\n\n## Re-inspection\n\n**Result:** PASS\n' > "$WORK/pt/RECORDS/RELEASES/REL-Prod-v1.2.3.md"
+expect 0 "gate: a record held, then passed on re-inspection, may merge" $G Prod 1.2.3 --pr-body "$WORK/body.md" --purple-team "$WORK/pt"
+
+makeGate; printf '# REL\n\n**Result:** PASS\n\n## Re-inspection\n\n**Result:** HOLD\n' > "$WORK/pt/RECORDS/RELEASES/REL-Prod-v1.2.3.md"
+expect 1 "gate: a record passed, then held on re-inspection, fails" $G Prod 1.2.3 --purple-team "$WORK/pt"
+
 makeGate; printf '# HOLD-0001\n\n**Status:** OPEN\n**Product:** Prod v1.2.3\n' > "$WORK/pt/RECORDS/HOLDS/HOLD-0001.md"
 expect 1 "gate: an open hold fails" $G Prod 1.2.3 --purple-team "$WORK/pt"
 

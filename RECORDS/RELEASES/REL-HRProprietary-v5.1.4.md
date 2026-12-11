@@ -417,3 +417,9 @@ NCR-0013 item 2 asked how a re-inspection that reaches another decision is recor
 Both of HOLD-0002's grounds are corrected, & it is released. What remains is non-blocking & assigned, chiefly WO-0007 & WO-0008, & the design freeze is the Owner's sentence to give.
 
 The tag waits for the Owner's acceptance & for SOP-005's week on the default branch, unless the Owner decides otherwise. The record's header has to be settled before the gate can pass.
+
+## Quality Manager, 2026-12-10
+
+**Result:** PASS, on re-inspection of delivery 3, `HRProprietary-dropin-v5.1.4.tar`, SHA-256 `e222b65dc8bdf464de778b3549ad9785307fce94e59fa6d335c29db9ff82b404`. [HOLD-0002](../HOLDS/HOLD-0002.md) is released by correction.
+
+This line restates the Inspector's decision on delivery 3, above, in the form [`release_gate.py`](../../TOOLS/release_gate.py) reads, as the [release records README](README.md) now says. It decides nothing new. The header's HOLD stands as the first decision.
