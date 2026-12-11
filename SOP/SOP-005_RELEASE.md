@@ -66,7 +66,7 @@ The status notes carry an **Evidence** section, which serves as the version's fi
 
 - each suite & its check count, by its register ID in [`REGISTERS/TOOLS/`](../REGISTERS/TOOLS) & with that tool's own command;
 - planted faults: how many, how many were caught, & any that needed a new check;
-- browser & HTML validation runs, where the product serves pages;
+- browser & HTML validation runs, where the product serves pages, naming the browser, its build & its mode;
 - the upgrade test from the previous version, & any old behaviour it shows;
 - every checker's result, & any finding carried forward with its reason;
 - the model & effort that did the work. See [WI-002](../WI/WI-002_QUALIFIED_MODELS.md).
@@ -87,6 +87,8 @@ A release is delivered as a cumulative drop-in archive of the files touched sinc
 
 ## Publishing status notes
 
+Status notes open with **where things stand**: each repository, tag & pull request they name, & its state, as of a stated time. The Owner's read before publishing brings that up to date, because notes written at the freeze go stale by the push. ([NCR-0021](../RECORDS/NCR/NCR-0021.md) item 3.)
+
 Before status notes are published with a product, read them against every open embargo. Status notes record evidence in detail, & evidence can describe an attack. Anything embargoed comes out, or the notes wait. The check that keeps this repository clean, `embargo_check.py`, cannot read prose, so this step is the Owner's.
 
 ## Tags
@@ -96,6 +98,7 @@ Before status notes are published with a product, read them against every open e
 ### When to decide
 
 - **At once, for a security fix.** Once a version carrying a security fix passes inspection & is pushed, tag it without waiting. Every day it stays untagged, installations on `'latest'` stay exposed. See R-009.
+- **Before the next version is merged.** A pushed version that is to be tagged is tagged before the next version is merged, so installations on `'latest'` step through it. (NCR-0021 item 2.)
 - **At every planning cycle,** under [SOP-006](SOP-006_PLANNING_AND_QUALITY_CYCLE.md), for every product: is the default branch far enough ahead of the newest tag, & solid enough, to tag?
 
 ### What must be true

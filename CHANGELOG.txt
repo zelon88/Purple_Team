@@ -360,6 +360,16 @@ The design freeze comes before testing.
 
 --------------------
 COMMIT 12/11/2026
+NCR-0019 & NCR-0021 corrections.
+
+-TR-HRProprietary: every entry at 5c3eb01. test_install, test_starter & bisect.sh at their calibrated blobs. Not pushed yet removed.
+-SOP-007: a register pull request comes with the delivery & takes the commit at the merge, by the Quality Manager. Counts come from a checkout. Browser tools name their browser, & a new major version recalibrates.
+-SOP-005: Evidence names the browser. Status notes open with where things stand. A pushed version is tagged before the next is merged.
+-WI-003: the register pull request is given by number. Step 1 holds where things stand against the repositories. Step 8 reads the tags from the repository & covers an untagged previous version.
+-NCR-0019 items 1, 2 & 4 & NCR-0021 items 1 to 3 corrected.
+
+--------------------
+COMMIT 12/11/2026
 R-008, succession.
 
 -R-008: a succession plan exists, held privately by the Owner. The majority stake is held in trust until every heir is 18. A minor's chair is shared with a qualified clerk. A successor trustee & a legal instrument are still to come.
