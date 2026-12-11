@@ -322,3 +322,4 @@ TR-HRConvert2: v4.4.5.
 
 -T-HRCONVERT2-014 changes in v4.4.5, & is PENDING for it. Until the push it names the v4.4.5 drop in by its SHA-256, & the header gives its git tree.
 -HRConvert2's copies of canon's tools are canon's at 5c3eb01, v5.1.4, from v4.4.5.
+-T-HRCONVERT2-012's Limits: the race of REL-HRConvert2-v4.4.4 finding 2, seen in Chrome Headless Shell 158.0.8127.36 too.
