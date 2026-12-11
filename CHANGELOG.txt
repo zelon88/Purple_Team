@@ -259,3 +259,13 @@ Hold closure & the release gate.
 -Release records README & WI-003: a re-inspection opens its note with a Result line. The Inspector never changes a hold's Status; the Quality Manager closes a hold after rework.
 -NCR-0013 item 2 & NCR-0016 item 10 corrected.
 -WO-0005: Debian 12's p7zip-full carries 7-Zip's own code. Reason, size, first step & planted test corrected.
+
+--------------------
+COMMIT 12/10/2026
+Inspection of HRCloud3 v1.1.3.
+
+-New REL-HRCloud3-v1.1.3. HOLD on two grounds, with nine further findings.
+-New HOLD-0003: the tools behind much of the Evidence are registered nowhere, & the browser check fails its framing step in a current Chrome.
+-New NCR-0019: procedure gaps met in the inspection.
+-TR-HRCloud3: all five suites calibrated, expiring 2027-01-01. A note on the tools v1.1.3 commits unregistered.
+-Dated notes on NCR-0010, NCR-0014 & CAPA-0001.
