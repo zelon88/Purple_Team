@@ -24,6 +24,10 @@ A tool is registered by a pull request to this repository that adds or updates i
 
 Registration must stay cheap. An entry can be short, & a tool can be registered as `PENDING` & used at once.
 
+- **With the delivery.** A release's new tools, & every registered tool it changes, are registered by a pull request opened with the delivery, before the inspection. Until the push, each entry names the drop-in by its SHA-256 & its blob in it. ([NCR-0019](../RECORDS/NCR/NCR-0019.md) item 1.)
+- **At the push.** When the release is merged, its entries take the commit in the same step. The Quality Manager does it, at the merge of the release pull request, for every product, Canon included, unless the product's chat has already opened that pull request. ([NCR-0021](../RECORDS/NCR/NCR-0021.md) item 1.)
+- **From a checkout.** An entry's counts & its *Can fail* lines are read from a run on a checkout, or a `git -c tar.umask=022 archive`, of the commit or drop-in it names, not from a workspace tree. (NCR-0019 item 4.)
+
 ## Rogue tests
 
 A test that is run but not registered is a rogue test. **Evidence from a rogue test does not count** toward a release. That is the whole rule. It is not a penalty: register the test & its evidence counts again.
@@ -41,6 +45,8 @@ A tool is `CALIBRATED` when an Inspector, under [WI-003](../WI/WI-003_RELEASE_IN
 3. give an output a less capable model can act on.
 
 A tool that has never been seen to fail is not calibrated, however long it has passed.
+
+**Browser tools.** A tool driven through a browser names, in its entry, the browser, its build & its mode it was calibrated with. A new major version of that browser needs a new calibration, as an expiry does. A probe of a refusal judges what the browser reports about it, such as a response it blocked, & never how the browser names a frame or a page. (NCR-0019 item 2.)
 
 ## Expiry
 
