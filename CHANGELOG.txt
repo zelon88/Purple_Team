@@ -297,6 +297,15 @@ COMMIT 12/11/2026
 Inspection of HRConvert2 v4.4.4.
 
 -New REL-HRConvert2-v4.4.4. PASS, with thirteen minor findings. Every step, every suite ten rounds, & the upgrade from the v4.4.3 tag by three routes.
--T-HRCONVERT2-001 to 004 & 009 to 014 calibrated in the inspection, expiring 2027-01-01, & 012 in Chrome's headless shells only. #25 takes the lines when it is merged. T-HRCONVERT2-005 could not run here.
+-T-HRCONVERT2-001 to 004 & 009 to 014 calibrated in the inspection, expiring 2027-01-01, & 012 in Chrome's headless shells only. T-HRCONVERT2-005 could not run here.
 -New NCR-0020: procedure gaps met in the inspection.
 -Dated notes on NCR-0010, NCR-0011, NCR-0019 & CAPA-0001.
+
+--------------------
+COMMIT 12/11/2026
+TR-HRConvert2: v4.4.4 tools, calibrated.
+
+-Carries #25's commit from the HRConvert2 chat as it is, so merging this merges #25.
+-At the Owner's request, each entry names the v4.4.4 drop-in by its SHA-256, & the header gives its git tree for the push.
+-T-HRCONVERT2-001 to 004 & 009 to 014: Calibrated lines from REL-HRConvert2-v4.4.4, expiring 2027-01-01. 005, 006 & 008 stay PENDING.
+-What the inspection saw added to the Limits of 011 to 014, & 012's Needs corrected.
