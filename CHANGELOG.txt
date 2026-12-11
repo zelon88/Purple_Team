@@ -309,3 +309,9 @@ TR-HRConvert2: v4.4.4 tools, calibrated.
 -At the Owner's request, each entry names the v4.4.4 drop-in by its SHA-256, & the header gives its git tree for the push.
 -T-HRCONVERT2-001 to 004 & 009 to 014: Calibrated lines from REL-HRConvert2-v4.4.4, expiring 2027-01-01. 005, 006 & 008 stay PENDING.
 -What the inspection saw added to the Limits of 011 to 014, & 012's Needs corrected.
+
+--------------------
+COMMIT 12/11/2026
+TR-HRConvert2 at its commit.
+
+-TR-HRConvert2: the v4.4.4 entries name commit 2f9473c, whose tree is the inspected tree, b16ff80.

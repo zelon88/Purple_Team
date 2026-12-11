@@ -5,7 +5,7 @@
 **Owning chat:** the HRConvert2 product chat
 **Last updated:** 2026-12-11
 
-Registered under [SOP-007](../../SOP/SOP-007_TEST_AND_TOOL_REGISTRATION.md). T-HRCONVERT2-001 to 008 were registered at commit `84bf0944196fe540d8768d6c09647baec99112ec`, where HRConvert2's v4.4.3 tag points. v4.4.4 changes 001, 003, 004 & 005, adds 009 to 014 under [NCR-0010](../../RECORDS/NCR/NCR-0010.md), & retires 007. Until v4.4.4 is pushed, those entries name the v4.4.4 drop in over `84bf094`, `HRConvert2-v4.4.4.tar.gz`, SHA-256 `7635221666a0dec0ef60ad5b429e8f92546b296fdb15c73d7967ee7e17521d82`, which the Inspector received, & each names its commit once it is pushed. Unpacked over `84bf094` & committed as it stands, the drop in is git tree `050ac7b98f47063586e2349e182c79122be8d98a`, or `b16ff80f8c0b0ea47fe19dbb490cbaf783030b22` with v4.4.3's file modes kept, so the commit pushed can be held to the tree inspected.
+Registered under [SOP-007](../../SOP/SOP-007_TEST_AND_TOOL_REGISTRATION.md). T-HRCONVERT2-001 to 008 were registered at commit `84bf0944196fe540d8768d6c09647baec99112ec`, where HRConvert2's v4.4.3 tag points. v4.4.4 changes 001, 003, 004 & 005, adds 009 to 014 under [NCR-0010](../../RECORDS/NCR/NCR-0010.md), & retires 007. Those entries are at commit `2f9473c0b24311bdcc8d4faa96d210f3de2981e4`, HRConvert2 v4.4.4, whose tree, `b16ff80f8c0b0ea47fe19dbb490cbaf783030b22`, is the tree REL-HRConvert2-v4.4.4 inspected, with v4.4.3's file modes kept. Before the push they named the drop in `HRConvert2-v4.4.4.tar.gz`, SHA-256 `7635221666a0dec0ef60ad5b429e8f92546b296fdb15c73d7967ee7e17521d82`, which the Inspector received.
 
 Twelve tools in use are HRConvert2's own, with one fixture, & T-HRCONVERT2-007 is retired. Every other test, checker & harness in the repository is byte for byte canon's at `6235cad`, which holds HRProprietary v5.1.1, the canon HRConvert2 v4.4.3 & v4.4.4 carry. That covers the checkers & approval tools under `Documentation/Build`, & the 19 suites with their library & runners under `Documentation/Build/Tests`. Canon registers those. No tool HRConvert2 carries from canon differs from canon's copy. ScanCore's two tools, bundled under `Resources/Pipelines/ScanCore/ScanCore/Documentation/Build`, are ScanCore's, & canon bundles the same copies.
 
@@ -40,7 +40,7 @@ The four suites run the same way. Each runs from the root of the tree, beside `c
 
 ## T-HRCONVERT2-001 `hrconvert2-test-addresses-cli.php`
 
-- **Path:** `Documentation/Build/hrconvert2-test-addresses-cli.php`, in the v4.4.4 drop in over `84bf094`, `HRConvert2-v4.4.4.tar.gz`, SHA-256 `7635221666a0dec0ef60ad5b429e8f92546b296fdb15c73d7967ee7e17521d82`. The commit is named here once v4.4.4 is pushed. HRConvert2's own, stamped v4.4.4, where its header was corrected to name `Resources/Engine/engine.php` & nothing else changed. Registered first at `84bf094`, stamped v4.0.6.
+- **Path:** `Documentation/Build/hrconvert2-test-addresses-cli.php`, at commit `2f9473c0b24311bdcc8d4faa96d210f3de2981e4`, HRConvert2 v4.4.4. HRConvert2's own, stamped v4.4.4, where its header was corrected to name `Resources/Engine/engine.php` & nothing else changed. Registered first at `84bf094`, stamped v4.0.6.
 - **Owner:** the HRConvert2 product chat
 - **Measures:** whether `isPubliclyRoutableIP()`, the Engine's one judge of whether an address is public, gives the answer its table expects for 20 addresses: public, private & reserved, written in IPv4, IPv6 & IPv4-in-IPv6 forms.
 - **Run:** from the root of the tree: `php Documentation/Build/hrconvert2-test-addresses-cli.php`
@@ -74,7 +74,7 @@ The four suites run the same way. Each runs from the root of the tree, beside `c
 
 ## T-HRCONVERT2-003 `hrconvert2-test-redeclare-cli.php`
 
-- **Path:** `Documentation/Build/hrconvert2-test-redeclare-cli.php`, in the v4.4.4 drop in over `84bf094`, `HRConvert2-v4.4.4.tar.gz`, SHA-256 `7635221666a0dec0ef60ad5b429e8f92546b296fdb15c73d7967ee7e17521d82`. The commit is named here once v4.4.4 is pushed. HRConvert2's own, stamped v4.4.4. Registered first at `84bf094`, stamped v4.0.6.
+- **Path:** `Documentation/Build/hrconvert2-test-redeclare-cli.php`, at commit `2f9473c0b24311bdcc8d4faa96d210f3de2981e4`, HRConvert2 v4.4.4. HRConvert2's own, stamped v4.4.4. Registered first at `84bf094`, stamped v4.0.6.
 - **Owner:** the HRConvert2 product chat
 - **Measures:** whether the kernel's `redeclare()` leaves the expected value in four idioms the application uses it in: a chain of string appends, a string built up from empty, an array grown by merges & then de-duplicated, & an array element passed by reference.
 - **Run:** from the root of the tree: `php Documentation/Build/hrconvert2-test-redeclare-cli.php`
@@ -91,7 +91,7 @@ The four suites run the same way. Each runs from the root of the tree, beside `c
 
 ## T-HRCONVERT2-004 `hrconvert2-test-scad-cli.php`
 
-- **Path:** `Documentation/Build/hrconvert2-test-scad-cli.php`, in the v4.4.4 drop in over `84bf094`, `HRConvert2-v4.4.4.tar.gz`, SHA-256 `7635221666a0dec0ef60ad5b429e8f92546b296fdb15c73d7967ee7e17521d82`. The commit is named here once v4.4.4 is pushed. HRConvert2's own, stamped v4.4.4, where its header was corrected to name the pipeline & nothing else changed. Registered first at `84bf094`, stamped v4.0.6. It tests HRConvert2's copy of `Resources/Pipelines/Scad/pipeline.php`.
+- **Path:** `Documentation/Build/hrconvert2-test-scad-cli.php`, at commit `2f9473c0b24311bdcc8d4faa96d210f3de2981e4`, HRConvert2 v4.4.4. HRConvert2's own, stamped v4.4.4, where its header was corrected to name the pipeline & nothing else changed. Registered first at `84bf094`, stamped v4.0.6. It tests HRConvert2's copy of `Resources/Pipelines/Scad/pipeline.php`.
 - **Owner:** the HRConvert2 product chat
 - **Measures:** whether `sanitizeSCAD()` finds every statement that reads a file in 18 OpenSCAD inputs, & whether `rectifySCAD()` leaves none live, verifies itself & keeps the line count in 11 more.
 - **Run:** from the root of the tree: `php Documentation/Build/hrconvert2-test-scad-cli.php`
@@ -108,7 +108,7 @@ The four suites run the same way. Each runs from the root of the tree, beside `c
 
 ## T-HRCONVERT2-005 `hrconvert2-test-egress.sh`
 
-- **Path:** `Documentation/Build/hrconvert2-test-egress.sh`, in the v4.4.4 drop in over `84bf094`, `HRConvert2-v4.4.4.tar.gz`, SHA-256 `7635221666a0dec0ef60ad5b429e8f92546b296fdb15c73d7967ee7e17521d82`. The commit is named here once v4.4.4 is pushed. HRConvert2's own, stamped v4.4.4. Registered first at `84bf094`, stamped v3.9.3.
+- **Path:** `Documentation/Build/hrconvert2-test-egress.sh`, at commit `2f9473c0b24311bdcc8d4faa96d210f3de2981e4`, HRConvert2 v4.4.4. HRConvert2's own, stamped v4.4.4. Registered first at `84bf094`, stamped v3.9.3.
 - **Owner:** the HRConvert2 product chat
 - **Measures:** whether, on this host, pasta & bubblewrap with `Documentation/Build/hrconvert2-egress.sh` as the sandbox's entry point let `curl` reach a pinned address & refuse one that was not pinned.
 - **Run:** as the web server's account, from the root of the tree: `sudo -u www-data bash Documentation/Build/hrconvert2-test-egress.sh`. It changes to the root of the tree itself.
@@ -177,7 +177,7 @@ The four suites run the same way. Each runs from the root of the tree, beside `c
 
 ## T-HRCONVERT2-009 `hrconvert2-run-suites.sh`
 
-- **Path:** `Documentation/Build/hrconvert2-run-suites.sh`, in the v4.4.4 drop in over `84bf094`, `HRConvert2-v4.4.4.tar.gz`, SHA-256 `7635221666a0dec0ef60ad5b429e8f92546b296fdb15c73d7967ee7e17521d82`. HRConvert2's own, stamped v4.4.4. The commit is named here once v4.4.4 is pushed.
+- **Path:** `Documentation/Build/hrconvert2-run-suites.sh`, at commit `2f9473c0b24311bdcc8d4faa96d210f3de2981e4`, HRConvert2 v4.4.4. HRConvert2's own, stamped v4.4.4.
 - **Owner:** the HRConvert2 product chat
 - **Measures:** whether every suite a release of HRConvert2 is tested with passes, from the root of the tree it is in: canon's suites in `Documentation/Build/Tests`, each inside `contained.sh`, & `test_install` inside `contained-install.sh`, for as many rounds as asked, & HRConvert2's own `hrconvert2-test-*-cli.php` once.
 - **Run:** as root, from anywhere: `sudo bash Documentation/Build/hrconvert2-run-suites.sh --rounds=10`. `--logs=FOLDER` names a folder that must not exist yet, & a suite's name, such as `test_gate`, runs that suite alone. `--help` prints its usage.
@@ -194,7 +194,7 @@ The four suites run the same way. Each runs from the root of the tree, beside `c
 
 ## T-HRCONVERT2-010 `hrconvert2-test-e2e.py`
 
-- **Path:** `Documentation/Build/hrconvert2-test-e2e.py`, in the v4.4.4 drop in over `84bf094`, `HRConvert2-v4.4.4.tar.gz`, SHA-256 `7635221666a0dec0ef60ad5b429e8f92546b296fdb15c73d7967ee7e17521d82`. HRConvert2's own, stamped v4.4.4.
+- **Path:** `Documentation/Build/hrconvert2-test-e2e.py`, at commit `2f9473c0b24311bdcc8d4faa96d210f3de2981e4`, HRConvert2 v4.4.4. HRConvert2's own, stamped v4.4.4.
 - **Owner:** the HRConvert2 product chat
 - **Measures:** whether an installation does what every release is checked for, from its command line & over HTTP as a browser sends it: `-v` names the version & counts its failures truly, `-h` is one table by section, `--help-all` holds every option, an option typed alone names its command, `--pipeline --verify` passes, the page gives a session & the framing headers accounts call for, & a file of each kind the installation can convert is uploaded & converted.
 - **Run:** as root, on the machine the installation is on, from the root of a tree: `sudo python3 Documentation/Build/hrconvert2-test-e2e.py --expect-version=4.4.4`. `--url`, `--hosted`, `--data` & `--parts=1,2` name another installation or run one part. `--help` prints its usage.
@@ -211,7 +211,7 @@ The four suites run the same way. Each runs from the root of the tree, beside `c
 
 ## T-HRCONVERT2-011 `hrconvert2-test-dropin.py`
 
-- **Path:** `Documentation/Build/hrconvert2-test-dropin.py`, in the v4.4.4 drop in over `84bf094`, `HRConvert2-v4.4.4.tar.gz`, SHA-256 `7635221666a0dec0ef60ad5b429e8f92546b296fdb15c73d7967ee7e17521d82`. HRConvert2's own, stamped v4.4.4.
+- **Path:** `Documentation/Build/hrconvert2-test-dropin.py`, at commit `2f9473c0b24311bdcc8d4faa96d210f3de2981e4`, HRConvert2 v4.4.4. HRConvert2's own, stamped v4.4.4.
 - **Owner:** the HRConvert2 product chat
 - **Measures:** Part 1, whether a drop in unpacked over the release it was cut against leaves exactly the new release, but for `Resources/config.php`, which a drop in never holds, & carries only files that changed, none reaching outside the folder it is unpacked into. Part 2, whether the upgrade an administrator makes with it works: unpack keeping `config.php`, `--config --repair` where every command refuses with `28000`, `-fp` from `/`, the web server restarted, & `-v` naming the new version.
 - **Run:** Part 1, as any user: `python3 Documentation/Build/hrconvert2-test-dropin.py --archive=FILE --base=FOLDER --release=FOLDER`. Part 2, as root: `sudo python3 Documentation/Build/hrconvert2-test-dropin.py --archive=FILE --installed=FOLDER --hosted=FOLDER --expect-version=V --restart="COMMAND"`. `--help` prints its usage.
@@ -228,7 +228,7 @@ The four suites run the same way. Each runs from the root of the tree, beside `c
 
 ## T-HRCONVERT2-012 `hrconvert2-test-signin.py`
 
-- **Path:** `Documentation/Build/hrconvert2-test-signin.py`, in the v4.4.4 drop in over `84bf094`, `HRConvert2-v4.4.4.tar.gz`, SHA-256 `7635221666a0dec0ef60ad5b429e8f92546b296fdb15c73d7967ee7e17521d82`. HRConvert2's own, stamped v4.4.4.
+- **Path:** `Documentation/Build/hrconvert2-test-signin.py`, at commit `2f9473c0b24311bdcc8d4faa96d210f3de2981e4`, HRConvert2 v4.4.4. HRConvert2's own, stamped v4.4.4.
 - **Owner:** the HRConvert2 product chat
 - **Measures:** whether signing in works in a real browser with accounts on, & holds against the two ways a sign in was lost or stolen: a page left as its key is traded, & a page framed by another site, with the server's headers & with them taken off in the browser. This is the browser probe CAPA-0001 item 3 asks for.
 - **Run:** from anywhere, as any user that can reach the installation: `HRC2_TEST_PASSWORD=... python3 Documentation/Build/hrconvert2-test-signin.py --user=NAME`. `--url` & `--parts=1,2,3,4` name another installation or run some parts. The password is read from the environment, never the command line. `--help` prints its usage.
@@ -249,7 +249,7 @@ The four suites run the same way. Each runs from the root of the tree, beside `c
 
 ## T-HRCONVERT2-013 `hrconvert2-plant-faults.py`
 
-- **Path:** `Documentation/Build/hrconvert2-plant-faults.py`, in the v4.4.4 drop in over `84bf094`, `HRConvert2-v4.4.4.tar.gz`, SHA-256 `7635221666a0dec0ef60ad5b429e8f92546b296fdb15c73d7967ee7e17521d82`. HRConvert2's own, stamped v4.4.4.
+- **Path:** `Documentation/Build/hrconvert2-plant-faults.py`, at commit `2f9473c0b24311bdcc8d4faa96d210f3de2981e4`, HRConvert2 v4.4.4. HRConvert2's own, stamped v4.4.4.
 - **Owner:** the HRConvert2 product chat
 - **Measures:** whether each tool T-HRCONVERT2-014 names catches the fault declared for it & passes again once it is taken out. It is the reference the other tools are calibrated with, as NCR-0010 asks.
 - **Run:** as root, from anywhere: `sudo python3 Documentation/Build/hrconvert2-plant-faults.py --installed=/DATA/HRConvert2/Application --hosted=/var/www/html/HRProprietary/HRConvert2`. `--only=F01,F02` plants some, & `--faults=FILE` names another list. `--help` prints its usage.
@@ -266,7 +266,7 @@ The four suites run the same way. Each runs from the root of the tree, beside `c
 
 ## T-HRCONVERT2-014 `hrconvert2-faults.txt`
 
-- **Path:** `Documentation/Build/hrconvert2-faults.txt`, in the v4.4.4 drop in over `84bf094`, `HRConvert2-v4.4.4.tar.gz`, SHA-256 `7635221666a0dec0ef60ad5b429e8f92546b296fdb15c73d7967ee7e17521d82`. HRConvert2's own, stamped v4.4.4.
+- **Path:** `Documentation/Build/hrconvert2-faults.txt`, at commit `2f9473c0b24311bdcc8d4faa96d210f3de2981e4`, HRConvert2 v4.4.4. HRConvert2's own, stamped v4.4.4.
 - **Owner:** the HRConvert2 product chat
 - **Measures:** nothing itself. It declares the faults T-HRCONVERT2-013 plants: each fault's file, the text it replaces, the tool that must catch it, its command & a line that tool must print.
 - **Run:** read by T-HRCONVERT2-013.
