@@ -486,3 +486,17 @@ Or by concession, in HOLD-0004.
 | # | Finding | Severity | Blocks release |
 | :---: | :--- | :--- | :---: |
 | 11 | **E1's record says trimesh is never run without a sandbox, & its condition that it runs only by the Model pipeline's program.** The manifest's version command imports it outside any sandbox, as root under `-v`. It reads no upload, & runs the code the pin approves. Have the version command read the version without importing trimesh, or have the record say what NumPy's says of its own version command, & the Owner approve that wording. | Minor | No |
+
+## Note, 2026-12-11: the embargo read
+
+The Owner gave his private list of open embargoes in the inspection chat on 12/11/2026 at 17:19 EST, & said none applies to this release.
+
+Read against it:
+- v4.4.6's status notes whole, its changed-files list & its CHANGELOG entry;
+- every added line of the 65 files, UNAPPROVED's README & REACTIVATE.md among them, where a file copied byte for byte from v4.4.5, which is already public, adds nothing;
+- the approvals notes, their note for canon, & the new answers in the two records E1 to E3 change;
+- this record, HOLD-0004, NCR-0022 & the notes this pull request adds.
+
+In the Inspector's reading, nothing v4.4.6 or the approvals add, & nothing these records say, identifies any open embargo. The Inspector's reading of the status notes & the approvals notes went to the Owner privately, in the inspection chat.
+
+This record still names no open embargo, & does not give their count. The decision is unchanged: HOLD-0004 is open, for the Owner's word on Grep & the one cumulative archive.

@@ -405,3 +405,9 @@ REL-HRConvert2-v4.4.6: re-inspection of the approvals E1 to E3. HOLD-0004 stays 
 -REL-HRConvert2-v4.4.6: a note on the approvals & the Owner's approval. HOLD, with HOLD-0004's first ground corrected. Grep still needs the Owner's word, & the approvals need one cumulative archive with their CHANGELOG line. New finding 11, minor: trimesh's version command imports it outside the sandbox.
 -HOLD-0004: a note on what is corrected & what releases it now. Its Status is the Quality Manager's.
 -Dated note on NCR-0016, items 3, 5 & 6.
+
+--------------------
+COMMIT 12/11/2026
+REL-HRConvert2-v4.4.6: the embargo read.
+
+-REL-HRConvert2-v4.4.6: a note on the read against the Owner's private list of open embargoes. Nothing the release or the approvals add identifies one. The decision is unchanged.
