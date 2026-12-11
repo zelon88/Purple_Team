@@ -248,3 +248,138 @@ Two things stop it:
 - In a current Chrome the browser check fails its framing step on the release tree in every mode, though the release refuses the frame. So it cannot be calibrated, & its result differs from the Evidence.
 
 Both are cheap to correct: a register pull request from the HRCloud3 chat, & a delivery that changes the browser check's framing step. Every other tool's reading is recorded above, so the re-inspection should be small. Findings 3 to 11 do not block, & 5 & 8 should be corrected before the notes & the documents are published.
+
+## Re-inspection, 2026-12-11: delivery 2
+
+**Result:** PASS, on re-inspection of delivery 2, `HRCloud3-v1.1.3-complete.tar`, SHA-256 `aca1dd1e83f132a0ebb1ce1636cb9d9ce740ac5ade61a7f123764945b6a4c3c0`
+
+Both of [HOLD-0003](../HOLDS/HOLD-0003.md)'s grounds are corrected, & each of its three items is met, as its note of this date records. The hold stays `OPEN` until the Quality Manager closes it, & while it is open `release_gate.py` refuses v1.1.3 on it.
+
+- **Inspector:** Claude Opus 5.5 at maximum effort, as the first hand-off stated, in the chat of the first inspection, which built nothing. Its context was compacted once between the two inspections, & every reading below was made after that.
+- **Built by,** as the revised notes now say: Claude Opus 5.5 at maximum effort, in one session of the HRCloud3 chat, compacted at least once, the second delivery made in the same chat after a pause.
+- **Scope:** Major, as before. What changed since delivery 1, read whole; every gate & all 20 suites run again; the browser check, page validation, upgrade test & both fault lists run again in a current Chrome; & each tool [Purple_Team #38](https://github.com/zelon88/Purple_Team/pull/38) registers calibrated, as HOLD-0003's item 3 asks. Step 8 skipped, as before.
+- **Received:**
+  - `HRCloud3-v1.1.3-complete.tar`, SHA-256 `aca1dd1e83f132a0ebb1ce1636cb9d9ce740ac5ade61a7f123764945b6a4c3c0`, 12,195,840 bytes, with no top-level folder: 352 files, each 644, & 65 folders, each 755. No link, & nothing group or other writable. Committed as it stands, the tree is git tree `31ad0a97e3930fb5eb1f7fb9ef72766df37b7848`, worked out the way that gives `8509e30`'s own tree, `37867c4`, from that commit's archive.
+  - The revised status notes & brief, read from the Project as `claude/HRCLOUD3_V113_STATUS.md` & `claude/HRCLOUD3_V113_SECURITY_BRIEF.md`, each as last updated at 04:19 UTC on 2026-12-11.
+  - #38, *TR-HRCloud3: v1.1.3 tools*, a draft from the HRCloud3 chat at `aeb395c`.
+  - **Not received:** the second drop-in, `HRCloud3-v1.1.3-dropin.tar`, SHA-256 `dfb7ecdee0c071ccd80733a307d6eb3237cae204c4d0972d76f231ae8f56d7e7`, which the notes & #38 name, & the second CHANGED.txt. Finding 12.
+  - The Owner's list of open embargoes, given privately on 2026-12-10, stands. WI-003 asks again only where the Inspector has not been told.
+
+### What changed, & how it reads
+
+- **Replay.** Against the first delivery's tree, exactly the seven files the notes name differ. Against a `git -c tar.umask=022 archive` of `8509e30`, the tree changes 22 files & adds 14, the same 36 paths as before, & removes none. So a drop-in of those 36 files over `8509e30` gives this tree, as the notes say. Of the tools #38 registers, only `browsercheck.py` & `v1.1.3.json` differ from the first delivery, as #38 says.
+- **`HRC3-Functions.js`.** The level dialog's form closes it as `cancel` where the submit names no button, or one with no value, so only Confirm sends a change. Finding 9 is corrected.
+- **`browsercheck.py`:**
+  - The framing step frames the sign in page from a page of its own, & passes only where the browser reports both the page's response blocked, as `net::ERR_BLOCKED_BY_RESPONSE`, & a console line naming `frame-ancestors` or `X-Frame-Options`. It waits up to five seconds for both, & reads no frame's name or address.
+  - A new check submits the level dialog with `requestSubmit()` & no button, & expects it closed as `cancel` with no level sent.
+  - It prints `browser <version>, run from <path>` before its count, & keeps both in `browsercheck.json`.
+- **`v1.1.3.json`** adds F113-31, the dialog's default put back to `confirm`, & F113-32, both headers taken out of `sendFramingPolicy()`. Its other 27 entries are the first delivery's.
+- **The documents.** ABOUT_AUTHENTICATION.txt sets GHSA-m3wr-pvgw-v8p9's two attacks apart, numbered, & says "the advisory was published" once: finding 8 is corrected. CREATING_INTERFACES.txt adds the dialog's default. Tests/README.txt says that `plant.py` writes into the copy it is handed, which corrects finding 11, & its run record names the second delivery & Chrome for Testing 153. The CHANGELOG's v1.1.3 entry gains two lines, each matching a change.
+- **The Engine is unchanged** since delivery 1, & so is the reconciliation record. No pin, stamp, setting, message or input moved.
+
+### Gates & suites
+
+- **Gates,** each by its registered command inside T-HRPROPRIETARY-008: delivery 1's verdicts & output, line for line, but the tree's path. Both code checkers pass over 105 & 107 PHP files. The message checker passes: 751 warnings & 359 errors, & 757 documented. doccheck gives the same 38 findings, & `approvals --check` the same 53.
+- **Suites,** each by its registered command: all 20 pass, 2,399 checks, each count delivery 1's & the Evidence's. T-HRCLOUD3-007 ran all twenty again with the same counts, & so did the planter's copy once every fault was put back.
+
+### The browser check, in Chrome for Testing 158.0.8127.107
+
+Driven by Playwright 1.63.0 for Python, through T-HRCLOUD3-010 & 009, from the tree's root.
+
+| Mode | As delivered | Both headers taken out of `sendFramingPolicy()`, the first of three runs |
+| :--- | :--- | :--- |
+| none | 206 passed, no problem | 205 passed, 1 problem: the framing step |
+| install | 212 passed, no problem | 148 passed, 3 problems: the framing step, & the found step's race, which ended the run |
+| user | 240 passed, no problem | 239 passed, 2 problems: the framing step, & the found step's race |
+| choice | 270 passed, no problem | 269 passed, 1 problem: the framing step |
+| compress | 224 passed, no problem | 223 passed, 1 problem: the framing step |
+| mark | 206 passed, no problem | 205 passed, 1 problem: the framing step |
+
+- Every run printed `browser 158.0.8127.107, run from /usr/bin/google-chrome`.
+- As delivered, the framing step read the sign in page's `net::ERR_BLOCKED_BY_RESPONSE` & the console's `Framing 'http://localhost/' violates the following Content Security Policy directive: "frame-ancestors 'self'". The request has been blocked.` Without the headers it printed `FAILED  framed  a page of another site that holds the sign in page in a frame is refused it, as the browser reports: nothing`.
+- The new check of the level dialog read `[true, "cancel", 0]`.
+- **vnu,** through T-HRCLOUD3-011: 308 pages, no error.
+- **Each header alone,** a reading in mode none: with `Content-Security-Policy: frame-ancestors 'self'` alone, & with `X-Frame-Options: SAMEORIGIN` alone, the framing step passed, the second reading `Refused to display 'http://localhost/' in a frame because it set 'X-Frame-Options' to 'sameorigin'.` test_administration & test_hrcloud3 each failed 1 check with either header alone, the header checks CAPA-0001 cites. So the step sees a refusal, & the two suites see that both headers are sent.
+- **The found steps' race.** In modes install & user, `found_steps()` reloads the Files page. A reload first draws the sign in page, which trades the key & loads again signed in, as HRC3-SignIn.js says it does. The step waits for that first page's `load`, then reads `document.getElementById('hrc3FilesNote').textContent` with no guard, though only the Files page holds that element. In the first run without the headers the read came first in both modes. User printed `pageerror  user-found  Cannot read properties of null (reading 'textContent')` & went on. Install printed the same with an `exception` line, & ended after 148 checks. Run again, three times as delivered & twice more without the headers, neither mode showed it: as delivered both passed whole, & without the headers each failed the framing step alone. So it showed in one run of seven of the two modes, & is the step's timing, not the headers'. HRC3-Files.js reads `hrc3FilesNote` only on the Files page, so the error is the check's own. Finding 13.
+
+### Faults planted
+
+By T-HRCLOUD3-012, in a scratch copy of the tree, in Chrome for Testing 158.0.8127.107:
+- `planter-check.json`: P113-01 `SURVIVED`, P113-02 `KILLED ELSEWHERE`, P113-03 `CAUGHT`, P113-04 `NOT PLANTED` & P113-05 `KILLED`, each as its `Why` says, then `5 declared, 4 planted.` & exit `1`, as on 2026-12-10.
+- `v1.1.3.json`: `29 declared, 29 planted. 29 as declared: 27 killed by the check named, 2 controls survived. 0 not as declared.`, & exit `0`, as the Evidence says.
+  - F113-31 failed `a submit whose button the browser does not name closes the dialog as cancel, & sends nothing: [true, "confirm", 1]` in mode choice, & three later checks of the level failed after it.
+  - F113-32 failed the framing step in mode none, its one problem.
+  - C113-02, a changed comment, passed 206.
+- The copy matched the tree file for file afterwards. Run again in it, all 20 suites, the upgrade test, modes none & choice, & vnu over their 108 pages passed.
+
+**Upgrade,** T-HRCLOUD3-015, from the archive of `8509e30` to this tree: 11 of 11, as the Evidence says.
+
+### Calibration under SOP-007
+
+Each tool #38 registers, PENDING, as HOLD-0003's item 3 asks. The two that changed were calibrated anew, & the rest were run again too, since every reading was cheap. Each is recorded in its entry, with its blob, in this pull request.
+
+| Tool | Blob | Passed | Failed on | Passed again |
+| :--- | :--- | :--- | :--- | :--- |
+| T-HRCLOUD3-006 test_pages, HRCloud3's copy | `7aaf4c1` | 67 | F113-11 to F113-14, each its named check | 67 |
+| T-HRCLOUD3-007 `run-suites.sh` | `e40f9b8` | 20 suites, 2,399 checks, exit 0 | Every suite fault, exit 1. Refusals 64, 64 & 66, & a suite that is not there | 2,399, exit 0 |
+| T-HRCLOUD3-008 the browser check | `0a87d8d`, `6ab6504`, `0953513` | All six modes | F113-32's change, in all six. F113-31 & F113-20 to F113-28 | none & choice |
+| T-HRCLOUD3-009 `contained-out.sh` | `5c14d5e` | Every browser run | Refusals 64, 64 & 69, & 66 for seven bad `HRC3_OUT`s. Only `/mnt/out` reached the machine | Every browser run after |
+| T-HRCLOUD3-010 `run-browsers.sh` | `ca76631` | All six modes, exit 0 | Both headers out, exit 1. Every browser fault. Refusals 64, 64 & 66, an unknown mode & a mode folder in use | none & choice, exit 0 |
+| T-HRCLOUD3-011 `validate-pages.sh` | `46fa9a8` | 308 pages | F113-30, seven pages. Refusals 64, 66 & 69 | 108 pages |
+| T-HRCLOUD3-012 `plant.py` | `828ec9b` | `v1.1.3.json`, all 29 as declared, exit 0 | `planter-check.json`, each verdict as declared, exit 1. Five refusals, 64 each | The copy matched the tree |
+| T-HRCLOUD3-013 `v1.1.3.json` | `c7984bc` | Both controls survived | All 27 faults killed by the check named | — |
+| T-HRCLOUD3-014 `planter-check.json` | `2a1bf98` | — | Each of its five verdicts, exit 1 | — |
+| T-HRCLOUD3-015 `upgrade-cli.php` | `6cc5fbc` | 11 of 11 | F113-29, its named check | 11 of 11 |
+
+Each failure names its check, or its refusal & why, so a less capable model can act on it, but for finding 13's race. **All ten are CALIBRATED on 2026-12-11, & expire 2027-01-01.** T-HRCLOUD3-001 to 005 are byte for byte as the first delivery held them, so their calibrations of 2026-12-10 stand.
+
+### #38, against what was seen here
+
+- Every entry's command, needs, counts & exits match what was run here, but for two lines: T-HRCLOUD3-011 also exits `64` & `69`, & T-HRCLOUD3-009's *Can fail*, "Not yet shown", is shown now. Each *Calibrated* line says so.
+- Each *Can fail* line is the builder's, in Chrome for Testing 153.0.8010.12. Each failure one names was seen here in 158, in the same words.
+- The header says the Inspector receives the drop-in it names. The Inspector received the complete archive. Finding 12.
+- Every line the first inspection wrote is kept, but one label: T-HRCLOUD3-001's *At this commit* is *At `8509e30`* now, which is right, since its *Path* names the drop-in.
+- This pull request carries #38's two commits unchanged, so merging either brings in both.
+
+### Open items
+
+- **NCR-0010: item 2 is met for HRCloud3,** once #38 is merged, or this pull request. Items 1 & 3 were met in form on 2026-12-10, & each committed tool is calibrated now. Dated note on NCR-0010. It stays open for the other products.
+- **CAPA-0001: item 3's browser probe is registered & calibrated** for HRCloud3: the framing step passes with the headers & fails without them in Chrome for Testing 158. Dated note on CAPA-0001.
+- **NCR-0019** is the Quality Manager's, & unchanged. This delivery does for HRCloud3 what its item 2 proposes: the step judges what the browser reports of a refusal, & each run names its browser.
+- **Unchanged since the first inspection,** & not this delivery's: NCR-0014, NCR-0009, NCR-0016 item 4, R-001 & CAPA-0002.
+- **Holds:** HOLD-0003 alone.
+
+### Drift, embargo & step 9
+
+- **Drift:** `TOOLS/drift_check.py` with this tree as `HRCloud3`, beside HRProprietary `5c3eb01`, HRConvert2 `84bf094`, HRProtect `d650759` & ScanCore `e943097`, each still its repository's head, gave the first inspection's output line for line: 0 failures, & HRProtect's two declared UNRECON lines. The Engine is unchanged, so its comparison with canon v5.1.0 stands.
+- **Embargo:** the seven changed files, the revised notes & brief, & #38's register text were read against the Owner's private list. In the Inspector's reading, nothing they add identifies any open embargo. This note names none, & gives no count.
+- **Step 9:** CLR-0001 & CLR-0002 name HRConvert2. No clearance names HRCloud3.
+
+### Findings, as they stand
+
+| # | Now | Severity | Blocks release |
+| :---: | :--- | :--- | :---: |
+| 1 | Corrected. #38 registers each tool, & each is calibrated here. | Major | No |
+| 2 | Corrected. The browser check passes all six modes in Chrome for Testing 158, & its framing step fails in all six without the headers. | Major | No |
+| 3 | Corrected. The Evidence names the model, the effort & the sessions, each suite by register ID & command, & the browser & its version. | Minor | No |
+| 4 | Unchanged. The notes record no design freeze, & leave it to the Owner. | Minor | No |
+| 5 | Corrected. | Minor | No |
+| 6 | Corrected in form: each stamp names its rule. Which reading of rule 6 to use is the Owner's, decision 7 in the notes & NCR-0019 item 3. | Minor | No |
+| 7 | Unchanged at `8509e30`, & corrected in v1.1.3's copy. #38 labels the line. | Minor | No |
+| 8 | Corrected. | Minor | No |
+| 9 | Corrected. | Minor | No |
+| 10 | Unchanged, by the Owner's choice: v1.1.4 corrects the documents. The notes add a second place, ERROR_DESCRIPTIONS.txt's description of the appearance warning. | Minor | No |
+| 11 | Corrected. | Minor | No |
+| 12 | **The drop-in #38 & the notes name was not received.** The Inspector received the complete archive, so the drop-in's SHA-256 is not confirmed here. The tree is tied to what was inspected instead: it is git tree `31ad0a9`, & each calibrated tool is named by its blob, so the pushed commit can be held to both. Hand the drop-in over, or check the commit's tree at the push. | Minor | No |
+| 13 | **The browser check's found steps race the page a reload first draws.** In modes install & user they read an element only the Files page holds, with no guard, while the sign in page that carries the key on may still be drawn. It showed in both modes in one run of seven, without the framing headers, as a `pageerror` line, & in install as an `exception` line that ended the run. It can fail a tree where nothing is wrong, & cannot pass one where something is, but its line reads as an error the page threw, which it did not. For the HRCloud3 chat: guard those reads, or wait for the Files page's title after each reload, as `go_to()` waits for a page's. A changed browser check is calibrated again. Recorded in T-HRCLOUD3-008's *Limits*. | Minor | No |
+
+### Decision
+
+**PASS.** Delivery 2 is what its notes say it is.
+- It changes the seven files the notes name, & nothing else, & over `8509e30` it is the same 36 paths.
+- Every gate gives delivery 1's result, & all 2,399 suite checks pass.
+- Every tool its Evidence rests on is registered by #38 & calibrated here. Its planted faults come out as declared, its pages validate, & its upgrade passes.
+- In a current Chrome the browser check passes all six modes, & its framing step fails in each without the headers.
+- Nothing it adds identifies an open embargo.
+
+Both of HOLD-0003's grounds are corrected, & its note says what shows it. The Quality Manager closes it. What remains is non-blocking: findings 4, 6, 7 & 10 are as before, & 12 & 13 are new & cheap. The register's entries reach `main` with #38 or this pull request. v1.1.3 is pushed as git tree `31ad0a9`, & #38's entries then name the commit.

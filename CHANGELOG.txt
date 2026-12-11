@@ -269,3 +269,19 @@ Inspection of HRCloud3 v1.1.3.
 -New NCR-0019: procedure gaps met in the inspection.
 -TR-HRCloud3: all five suites calibrated, expiring 2027-01-01. A note on the tools v1.1.3 commits unregistered.
 -Dated notes on NCR-0010, NCR-0014 & CAPA-0001.
+
+--------------------
+COMMIT 12/11/2026
+Re-inspection of HRCloud3 v1.1.3, delivery 2.
+
+-REL-HRCloud3-v1.1.3: dated note. PASS on re-inspection. Both grounds of HOLD-0003 are corrected, & two new minor findings.
+-HOLD-0003: dated note on which grounds are corrected & what shows it. Its Status is left to the Quality Manager.
+-TR-HRCloud3: T-HRCLOUD3-006 to 015 calibrated, expiring 2027-01-01, on the entries Purple_Team #38 adds. This carries #38's two commits.
+-Dated notes on NCR-0010 & CAPA-0001.
+
+--------------------
+COMMIT 12/11/2026
+HOLD-0003 released.
+
+-HOLD-0003: the Quality Manager releases it by correction, on REL-HRCloud3-v1.1.3's re-inspection of delivery 2.
+-Before the release pull request merges, its commit's tree is checked against the inspected tree, 31ad0a9.
