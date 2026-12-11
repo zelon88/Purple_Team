@@ -1,8 +1,9 @@
 # SOP-003 Nonconformance & Corrective / Preventive Action
 
 **ID:** SOP-003
-**Status:** DRAFT
+**Status:** EFFECTIVE
 **Owner:** Justin Grimes (zelon88)
+**Effective:** 2026-12-11, approved by the Owner
 
 ## Purpose
 

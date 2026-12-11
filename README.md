@@ -51,7 +51,7 @@ No product code lives here. What lives here is everything that keeps the product
 | [`WI/`](WI) | Work instructions. Step by step, for one task. |
 | [`CONTROLS/`](CONTROLS) | Each risk, the control against it, & whether that control is automated. |
 | [`REGISTERS/`](REGISTERS) | Controlled documents across every repository, & the risk register. |
-| [`RECORDS/`](RECORDS) | Nonconformance reports, corrective & preventive actions, audits, management reviews. |
+| [`RECORDS/`](RECORDS) | Nonconformance reports, corrective & preventive actions, holds, release records, claim clearances, audits & management reviews. |
 | [`TOOLS/`](TOOLS) | Cross-repository checks. Product QC tools stay canon in the Engine. |
 | [`MEETINGS/`](MEETINGS) | Meeting notes: what the Owner & the Purple Team discussed, decided & assigned. |
 | [`WORK_ORDERS/`](WORK_ORDERS) | Jobs ready to hand to the chat that owns the code. |
@@ -59,13 +59,17 @@ No product code lives here. What lives here is everything that keeps the product
 | [`ASSETS/`](ASSETS) | The Purple_Team logo & banner. |
 | [`CHANGELOG.txt`](CHANGELOG.txt) | Every change to this repository. |
 
+Every document says at its top whether it is in force. `EFFECTIVE` is procedure, approved by the Owner. `DRAFT` is guidance until he approves it.
+
 ---
 
 ## ⚙️ Running The Checks
 
 ```
 python3 TOOLS/embargo_check.py
+python3 TOOLS/link_check.py
 python3 TOOLS/drift_check.py <folder holding clones of the product repositories>
+python3 TOOLS/release_gate.py <Product> <version> --pr-body <file>
 bash TOOLS/tests/run_negative_tests.sh
 ```
 
