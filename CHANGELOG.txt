@@ -349,3 +349,9 @@ REL-HRConvert2-v4.4.5: PASS. NCR-0021.
 -T-HRCONVERT2-014's v4.4.5 copy calibrated in the inspection, expiring 2027-01-01. TR-HRConvert2's header names the tree the drop in gives, 094590f. T-HRCONVERT2-012's Limits gain what the inspection saw.
 -New NCR-0021: procedure gaps met in the inspection.
 -Dated notes on NCR-0009, NCR-0011, NCR-0016, NCR-0017 & NCR-0020.
+
+--------------------
+COMMIT 12/11/2026
+R-008, succession.
+
+-R-008: a succession plan exists, held privately by the Owner. The majority stake is held in trust until every heir is 18. A minor's chair is shared with a qualified clerk. A successor trustee & a legal instrument are still to come.
