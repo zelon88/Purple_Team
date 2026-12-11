@@ -88,7 +88,7 @@ No chat, agent or orchestrator makes these. Reaching one is a halt: stop & ask.
 - Cutting, moving or deleting a tag or a release.
 - The timing & content of any disclosure, & publishing an advisory.
 - Changing a repository's settings, permissions or integrations.
-- Approving an SOP or work instruction, or changing one's status.
+- Approving an SOP or work instruction, or changing one's status. Some changes also need the Quality Manager: see *Changing the quality policy*, below.
 - Approving a dependency, or renewing an approval.
 - Releasing a hold by concession (below).
 - Deleting anything that cannot be restored: a branch with unmerged work, a record, a file outside a working copy.
@@ -106,3 +106,16 @@ A hold is lifted in one of two ways only:
 The Owner keeps the final say, because the Owner is accountable. What the Owner may not do is release quietly: an override that leaves no record is the failure this section exists to prevent. Releasing by concession is allowed. Releasing without a record is not.
 
 The Purple Team may not hold a release for anything but evidence of nonconformance. Not for opinion, for a preference, or to force a priority.
+
+### Changing the quality policy
+
+The Owner & the Quality Manager agree on any change to the quality policy, whoever holds each chair. The quality policy is this manual, & any change to an SOP or work instruction that removes or weakens a control.
+
+- Either may propose a change. Neither can make one alone. Both agreements are written down, in a meeting note or in the pull request that makes the change.
+- **If they disagree, the current text stands.** The disagreement is recorded in a meeting note, with each side's reason.
+- The Quality Manager agrees or refuses on evidence & on this manual, never on preference. A refusal names the control the change would weaken.
+- **Replacing the Quality Manager is recorded**, with the reason, in a meeting note. A change one Quality Manager refused is not put to another until that note exists.
+- Adding a control, or tightening one, needs the Owner's approval alone.
+- This does not touch concessions. A single release can still go out by concession under *Stop-ship*, in public.
+
+Adopted on 2026-12-11 by both: the Owner proposed it, & the Quality Manager agreed. [MN-0004](MEETINGS/MN-0004.md).

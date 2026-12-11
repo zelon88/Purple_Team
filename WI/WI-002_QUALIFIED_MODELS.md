@@ -1,8 +1,9 @@
 # WI-002 Qualified Models & Effort
 
 **ID:** WI-002
-**Status:** DRAFT
+**Status:** EFFECTIVE
 **Owner:** Justin Grimes (zelon88)
+**Effective:** 2026-12-11, approved by the Owner
 
 In manufacturing, a special process such as welding or heat treatment is done only by a qualified operator, because the result cannot be fully inspected afterwards. Code written by a model is the same: no test proves the absence of a subtle regression. So the operator is qualified.
 
