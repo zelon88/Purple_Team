@@ -385,5 +385,6 @@ COMMIT 12/11/2026
 TR-HRConvert2: v4.4.6's tools, with the delivery.
 
 -TR-HRConvert2: T-HRCONVERT2-005 & 010 to 014 name their v4.4.6 copies in the drop in, by its SHA-256 & each tool's blob, & 010 to 014 are PENDING for them. 005 stays PENDING.
+-The drop in they name is HRConvert2-v4.4.6-complete.tar.gz, v4.4.6 with the approvals E1 to E3. It supersedes HRConvert2-v4.4.6.tar.gz, & each tool's blob is unchanged.
 -New T-HRCONVERT2-015, hrconvert2-test-html.py, the page validation tool REL-HRConvert2-v4.4.4 finding 1 asked for. PENDING.
 -REG-003: the HRConvert2 chat's hand inspection of the Default interface at v4.4.6.
