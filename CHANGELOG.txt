@@ -340,3 +340,12 @@ TR-HRConvert2: v4.4.5.
 -T-HRCONVERT2-014 changes in v4.4.5, & is PENDING for it. Until the push it names the v4.4.5 drop in by its SHA-256, & the header gives its git tree.
 -HRConvert2's copies of canon's tools are canon's at 5c3eb01, v5.1.4, from v4.4.5.
 -T-HRCONVERT2-012's Limits: the race of REL-HRConvert2-v4.4.4 finding 2, seen in Chrome Headless Shell 158.0.8127.36 too.
+
+--------------------
+COMMIT 12/11/2026
+REL-HRConvert2-v4.4.5: PASS. NCR-0021.
+
+-New REL-HRConvert2-v4.4.5. PASS, with eight minor findings. Every step, every suite ten rounds, the approvals held section by section to canon v5.1.4's, & the upgrade from v4.4.4 by three routes & from the v4.4.3 tag by two.
+-T-HRCONVERT2-014's v4.4.5 copy calibrated in the inspection, expiring 2027-01-01. TR-HRConvert2's header names the tree the drop in gives, 094590f. T-HRCONVERT2-012's Limits gain what the inspection saw.
+-New NCR-0021: procedure gaps met in the inspection.
+-Dated notes on NCR-0009, NCR-0011, NCR-0016, NCR-0017 & NCR-0020.
