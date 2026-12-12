@@ -19,5 +19,7 @@ shared  Documentation/Build/hrconvert2-doccheck.py
 shared  Documentation/Build/hrconvert2-messages-cli.php
 shared  Documentation/Build/hrconvert2-approvals.py
 shared  Documentation/Build/hrconvert2-release-fetch.sh
+shared  Documentation/CODING_CONVENTIONS.txt
+shared  Documentation/CODING_CONVENTIONS.md
 
 policy  .github/SECURITY.md

@@ -448,3 +448,13 @@ REL-HRCloud3-v1.1.4: PASS. NCR-0023.
 -TR-HRCloud3: T-HRCLOUD3-001, 005, 008 & 015's v1.1.4 copies, & 016 to 018, calibrated in the inspection, expiring 2027-01-01. Carries #53's two commits unchanged.
 -New NCR-0023: two promises of HRCloud3's write action, a locked file never written over & the quota, have no check.
 -Dated notes on NCR-0009, NCR-0010, NCR-0014, NCR-0019, NCR-0020, NCR-0021, CAPA-0001 & CAPA-0002.
+
+--------------------
+COMMIT 12/12/2026
+NCR-0006 closed.
+
+-NCR-0006 closed. The Project instructions point to canon's conventions & keep no copy.
+-Document register: CODING_CONVENTIONS is a pointer, not a copy.
+-drift_manifest: CODING_CONVENTIONS.txt & .md are shared, so drift_check.py watches every product's copy.
+-New NCR-0023: HRConvert2 v4.4.6 merged & tagged past an unfilled release gate. The gate is not installed in any product repository.
+-TR-HRConvert2: the v4.4.6 entries name commit e8b1331, whose tree is the inspected tree, d6bf7a6.
