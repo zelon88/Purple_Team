@@ -433,3 +433,9 @@ COMMIT 12/11/2026
 HOLD-0004 released.
 
 -HOLD-0004: the Quality Manager releases it by correction, on delivery 2. The release pull request's tree is checked against d6bf7a6 before it merges.
+
+--------------------
+COMMIT 12/11/2026
+A freeze given in advance.
+
+-SOP-004: when the Owner gives a version's last instructions & says to test once they are done, that instruction is the freeze. Only the Owner can give one.
