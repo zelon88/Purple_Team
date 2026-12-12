@@ -47,6 +47,8 @@ A version goes through these steps in this order:
 4. **The freeze is one sentence from the Owner**, such as *"freeze v5.1.5 as it stands"*. The status notes record it, word for word, with the date & time.
 5. **Then finalize:** stamp the version, run the full suite, plant the faults, & write the three release documents.
 
+**A freeze given in advance.** The freeze exists to save quota & to keep testing from starting before the Owner is ready to wrap the version up. When the Owner gives what he knows are the last instructions for a version, & says to test once they are done, such as *"add X, then test, no freeze"*, that instruction is the freeze. The team builds it & goes straight to finalizing, & the status notes record the instruction word for word as the freeze. Only the Owner can give a freeze in advance. A team never assumes one.
+
 What the freeze is **not**:
 
 - **Not a sign-off after testing.** A freeze asked for after the full suite has run is a late freeze. The quota it was meant to save is already spent.
