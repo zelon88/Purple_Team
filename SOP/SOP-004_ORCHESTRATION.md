@@ -85,3 +85,4 @@ An idea, whether it starts as a Discussion, a meeting note or a Purple Team prop
 - Work orders with status READY.
 - The risk register, for dates such as the January 1st approval expiry.
 - The quota in hand.
+- The Owner's planner & journal, kept by his Clerk in [zelon88/Town_Hall](https://github.com/zelon88/Town_Hall). Non-binding: it informs the choice & decides nothing.

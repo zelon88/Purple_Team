@@ -458,3 +458,13 @@ NCR-0006 closed.
 -drift_manifest: CODING_CONVENTIONS.txt & .md are shared, so drift_check.py watches every product's copy.
 -New NCR-0023: HRConvert2 v4.4.6 merged & tagged past an unfilled release gate. The gate is not installed in any product repository.
 -TR-HRConvert2: the v4.4.6 entries name commit e8b1331, whose tree is the inspected tree, d6bf7a6.
+
+--------------------
+COMMIT 12/12/2026
+The Owner's rulings of 12/12.
+
+-New MN-0005.
+-AGENTS.md & SOP-004 point to Town_Hall, the Owner's planner & journal, non-binding.
+-MN-0001: actions 7, 9 & 10 closed, in an appended note.
+-WO-0002 DONE. WO-0003 IN PROGRESS.
+-CAPA-0003 CLOSED. R-010 updated.
