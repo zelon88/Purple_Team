@@ -501,3 +501,9 @@ WI-002: plumbing, Town_Hall & Town_Crier.
 
 -WI-002: Fable's rule covers ScanCore's & HRProtect's code & records. Plumbing, owned by the Purple Team, is Opus 5.5 or greater at maximum effort in every repository.
 -Town_Hall's Clerk is Opus 5.5 or greater at maximum. Town_Crier is the latest Sonnet at extra effort.
+
+--------------------
+COMMIT 12/12/2026
+Release gate template.
+
+-Release gate workflow template: it runs on titles starting "Release <Product> ", not "Release ". The gate's own pull requests, titled "Release gate: ...", ran it & failed.
