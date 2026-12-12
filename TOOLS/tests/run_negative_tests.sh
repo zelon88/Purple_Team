@@ -51,9 +51,15 @@ expect 0 "drift: identical copies pass" $D "$WORK/clones" "$WORK/manifest.txt"
 makeClones; printf 'local edit\n' >> "$WORK/clones/AppA/Tools/check.py"
 expect 1 "drift: undeclared change fails" $D "$WORK/clones" "$WORK/manifest.txt"
 
-makeClones; printf 'shared tool v1.0.0ur\n' > "$WORK/clones/AppA/Tools/check.py"
+makeClones; printf '# / v1.0.0ur.\nshared tool\n' > "$WORK/clones/AppA/Tools/check.py"
 expect 0 "drift: change with ur stamp is declared" $D "$WORK/clones" "$WORK/manifest.txt"
 grep -q '^UNRECON' "$WORK/out.txt" && { echo "PASS  drift: ur copy reported UNRECON"; PASS=$((PASS + 1)); } || { echo "FAIL  drift: ur copy not reported UNRECON"; FAIL=$((FAIL + 1)); }
+
+makeClones; for r in Canon AppB; do printf '# / v1.0.0.\nThe ur mark is written as v4.3.1ur.\n' > "$WORK/clones/$r/Tools/check.py"; done; printf '# / v1.0.0.\nThe ur mark is written as v4.3.1ur.\nlocal edit\n' > "$WORK/clones/AppA/Tools/check.py"
+expect 1 "drift: ur stamp in the text declares nothing" $D "$WORK/clones" "$WORK/manifest.txt"
+
+makeClones; printf '<?php\n$ToolVersion = '"'"'v1.0.0ur'"'"';\n' > "$WORK/clones/AppA/Tools/check.py"
+expect 0 "drift: ur version variable is declared" $D "$WORK/clones" "$WORK/manifest.txt"
 
 makeClones; rm "$WORK/clones/AppB/Tools/check.py"
 expect 1 "drift: missing copy fails" $D "$WORK/clones" "$WORK/manifest.txt"

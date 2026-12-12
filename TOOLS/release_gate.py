@@ -75,7 +75,7 @@ def checkBody(text):
   unticked = re.findall(r'^\s*[-*] \[ \] (.+)$', text, re.MULTILINE)
   for item in unticked:
     problems.append('Not ticked: ' + item.strip() + ' Tick it, or say in the description why it does not apply.')
-  if not re.search(r'^\s*[-*] \[[xX]\] ', text, re.MULTILINE):
+  if not re.search(r'^\s*[-*] \[[ xX]\] ', text, re.MULTILINE):
     problems.append('The checklist is missing. Use the release pull request template.')
   section = re.search(r'^#+\s*Owner acceptance[^\n]*\n(.*?)(?=^#+\s|\Z)', text, re.MULTILINE | re.DOTALL)
   if section is None:
