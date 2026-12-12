@@ -468,3 +468,20 @@ The Owner's rulings of 12/12.
 -MN-0001: actions 7, 9 & 10 closed, in an appended note.
 -WO-0002 DONE. WO-0003 IN PROGRESS.
 -CAPA-0003 CLOSED. R-010 updated.
+
+--------------------
+COMMIT 12/12/2026
+TR-HRConvert2: v4.4.7's tools, with the delivery.
+
+-TR-HRConvert2: T-HRCONVERT2-012 & 014 name their v4.4.7 copies in the drop in, by its SHA-256 & each tool's blob, & are PENDING for them.
+-New T-HRCONVERT2-016, HRConvert2's changed copy of canon's test_userkeys-cli.php, for the Authentication Core v5.1.1ur, until canon takes it. PENDING. Canon's copy is T-HRPROPRIETARY-028.
+-The header says the drop in is cumulative over 862857b, holds 24 files & no config.php, & that the repository's config.php comes beside it, with the git tree the two give.
+
+--------------------
+COMMIT 12/12/2026
+REL-HRConvert2-v4.4.7: PASS. NCR-0024.
+
+-New REL-HRConvert2-v4.4.7. PASS, with six minor findings, none blocking. Every step, every suite ten rounds, & the upgrade from the v4.4.6 tag by three routes, on the drop in over 862857b with the repository's config.php, git tree 8c8f8ca.
+-TR-HRConvert2: T-HRCONVERT2-012 & 014's v4.4.7 copies & 016 calibrated in the inspection, expiring 2027-01-01. Carries #60's commit unchanged.
+-New NCR-0024: drift_check.py cannot fail on a product's copy of CODING_CONVENTIONS.txt, because canon's own text carries an example ur stamp.
+-Dated notes on NCR-0006, NCR-0010, NCR-0011, NCR-0014, NCR-0021, NCR-0022, NCR-0023, CAPA-0001 & CAPA-0002.
