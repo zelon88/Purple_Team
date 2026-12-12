@@ -439,3 +439,12 @@ COMMIT 12/11/2026
 A freeze given in advance.
 
 -SOP-004: when the Owner gives a version's last instructions & says to test once they are done, that instruction is the freeze. Only the Owner can give one.
+
+--------------------
+COMMIT 12/11/2026
+REL-HRCloud3-v1.1.4: PASS. NCR-0023.
+
+-New REL-HRCloud3-v1.1.4. PASS, with five minor findings, none blocking. Every step but 8, every suite, the six browser modes in Chrome for Testing 158, the upgrade from v1.1.3, & every declared fault list, on the complete archive, git tree c0f9fba.
+-TR-HRCloud3: T-HRCLOUD3-001, 005, 008 & 015's v1.1.4 copies, & 016 to 018, calibrated in the inspection, expiring 2027-01-01. Carries #53's two commits unchanged.
+-New NCR-0023: two promises of HRCloud3's write action, a locked file never written over & the quota, have no check.
+-Dated notes on NCR-0009, NCR-0010, NCR-0014, NCR-0019, NCR-0020, NCR-0021, CAPA-0001 & CAPA-0002.
