@@ -31,7 +31,7 @@ Controlled documents that live in the product repositories. They stay where they
 
 | Document | Canon source | Owning chat |
 | :--- | :--- | :--- |
-| CODING_CONVENTIONS | HRProprietary | Canon. A copy sits in the claude.ai Project instructions, outside every repository; see NCR-0006. |
+| CODING_CONVENTIONS | HRProprietary | Canon. The claude.ai Project instructions point to it & keep no copy (NCR-0006, closed). Every product carries it byte for byte, & `drift_check.py` watches each copy. |
 | ABOUT_QUALITY_CONTROL & the shared QC tools | HRProprietary | Canon |
 | ABOUT_DEPENDENCIES, DEPENDENCY_APPROVALS | Each repository | Dependency approval chat |
 | SECURITY | Each repository | Each product chat; policy set by [SOP-002](../SOP/SOP-002_COORDINATED_DISCLOSURE.md) |
