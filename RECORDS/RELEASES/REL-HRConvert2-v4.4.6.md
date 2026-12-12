@@ -500,3 +500,43 @@ Read against it:
 In the Inspector's reading, nothing v4.4.6 or the approvals add, & nothing these records say, identifies any open embargo. The Inspector's reading of the status notes & the approvals notes went to the Owner privately, in the inspection chat.
 
 This record still names no open embargo, & does not give their count. The decision is unchanged: HOLD-0004 is open, for the Owner's word on Grep & the one cumulative archive.
+
+## Re-inspection, 2026-12-11: delivery 2, the complete archive
+
+**Result:** PASS, on re-inspection of delivery 2, `HRConvert2-v4.4.6-complete.tar.gz`, SHA-256 `86a70f1d063f6cc549c4e6b90fe29e34383c1643289041cdb944be6353291c61`
+
+Both of HOLD-0004's conditions are met. The Owner's word on Grep is recorded in HOLD-0004 by the Quality Manager, & the one cumulative archive carries the approved records & the CHANGELOG line that records them, & passed every check below. HOLD-0004 is the Quality Manager's to close, & until it is closed the release is not merged.
+
+- **Inspector:** Claude Opus 5.5 at maximum effort, in the chat of the first inspection, which built & audited nothing.
+- **Scope:** HOLD-0004's two conditions, & what delivery 2 changes against what was inspected: the CHANGELOG, & the two records, against the E1 to E3 drop-in's.
+- **Received:**
+  - `HRConvert2-v4.4.6-complete.tar.gz`, SHA-256 `86a70f1d063f6cc549c4e6b90fe29e34383c1643289041cdb944be6353291c61`, 951,339 bytes. 65 files, every name, mode & owner the first archive's: 39 mode 644 & 26 mode 755, owned 0/0, under `./`, with no folder entry, no link, no absolute path & no `..`. Each dated 2026-12-11 18:01:45 EST.
+  - Its changed-files list, SHA-256 `e1c92738c2246d07ea05a6550cc5954ee25d648b4b0f7162affa0f3d6b1f5a27`: 65 entries, 9 new & 56 changed, each mark true against `8c1df5a`, naming the archive's files & no other.
+  - v4.4.6's status notes, updated for delivery 2 at 18:06 EST, SHA-256 `81163ee6f240433b7306d878f927bd8231175d6761c1744e3963cbae9d95c001` as received. Where they say things stand, they match the repositories at their time: Purple_Team #54 was merged at 18:11 EST, after it.
+- **Condition 1, Grep: met.** The Quality Manager recorded the Owner's word in HOLD-0004, given in the Purple Team chat at 17:28 EST: WO-0007 does not hold Grep, & it goes to WO-0003's Q1 2027 triage.
+
+### What was checked
+
+- **Against the first archive,** file by file: exactly three differ, `Documentation/CHANGELOG.txt` & the Model & Ebook records. The other 62 are the first archive's, byte for byte.
+- **The records** are the E1 to E3 drop-in's, byte for byte, the ones inspected in the note above: blobs `0f6d1a2` & `0230f1b`.
+- **The CHANGELOG,** in v4.4.6's unpushed entry alone: one line loses ", & names trimesh, not yet audited", & one follows it, "-trimesh, NumPy 3.14, Python 3.14 & pip 3.14 are approved for the Model pipeline, & libOpenGL for Calibre, to 01/01/2028, by the Owner on 12/11/2026." It is true of the records, & names every change the two records hold. No other line moved, no line gains trailing white space, & the file starts with no BOM.
+- **The tree.** Over a `git -c tar.umask=022 archive` of `8c1df5a`, keeping `config.php`, it gives git tree `d6bf7a6b6f16b354ff97e7a8fc2898b1f94f528d`, as the notes say. Against the E1 to E3 tree, `65d181d`, it differs in the CHANGELOG alone, every mode the same & nothing group or other writable.
+- **T-HRPROPRIETARY-003,** inside T-HRPROPRIETARY-008: every check passed.
+- **T-HRPROPRIETARY-005,** the same way: `--check` 129 findings, 56 UNAUDITED & 73 OFFPOLICY, & `--states` 129 sections, 73 current & 56 never audited, each the E1 to E3 tree's line for line.
+- **T-HRCONVERT2-011:** Part 1, the archive over `8c1df5a` against the tree, 7 of 7, 65 files. Part 2, over the restored v4.4.5 installation with its settings, accounts & data, 7 of 7. That installation is the tree but for `config.php`, which is as it was, byte for byte, & the release's own `DATA/index.html`. `-v` gives 4.4.6, 73 of 129 current & `3D Model NOT YET AUDITED, Grep`.
+- **From that installation,** T-HRCONVERT2-010 gave 31 of 31, a picture skipped, & T-HRCONVERT2-012 27 of 27, in Chrome Headless Shell 158.0.8127.107.
+- **The tools** in the archive are the first's byte for byte, so every calibration of this inspection stands for them. Purple_Team #52, at `155d89f`, names this archive by its SHA-256 & each tool by the blob it holds here.
+- **Everything else** in the first inspection stands for delivery 2, because no code, tool or page changed: the gates, the ten rounds of suites, the model routes & refusals, the sandbox, UNAPPROVED, the sign in rule, step 8 & step 9.
+- **Embargo.** The new CHANGELOG line & the notes' delivery 2 section were read against the Owner's private list. In the Inspector's reading nothing in them identifies any open embargo.
+
+### Findings, as they stand
+
+- **1 is corrected.** The new pipeline's dependencies are approved, & the archive carries them.
+- **2 is partly answered.** The approvals notes carry an audit & security brief for the five dependencies. The sign in rule & the upload refusal still have none, which the product team owes with its next notes.
+- **3 to 11 are minor & open,** each with the reason given where it is recorded, & none blocks.
+
+### Decision
+
+**PASS.** Delivery 2 is the release the first inspection read, with the five approvals the Owner gave, & a CHANGELOG that says so. Both of HOLD-0004's conditions are met, & every check of what changed passed.
+
+The tag waits for the Quality Manager to close HOLD-0004, for the Owner's acceptance, & for SOP-005's week unless the Owner decides otherwise. SOP-005 *Tags* has v4.4.5 tagged before v4.4.6 is merged. The commit pushed should have tree `d6bf7a6`, & TR-HRConvert2's entries take that commit.
