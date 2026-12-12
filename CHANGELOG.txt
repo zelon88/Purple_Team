@@ -457,3 +457,4 @@ NCR-0006 closed.
 -Document register: CODING_CONVENTIONS is a pointer, not a copy.
 -drift_manifest: CODING_CONVENTIONS.txt & .md are shared, so drift_check.py watches every product's copy.
 -New NCR-0023: HRConvert2 v4.4.6 merged & tagged past an unfilled release gate. The gate is not installed in any product repository.
+-TR-HRConvert2: the v4.4.6 entries name commit e8b1331, whose tree is the inspected tree, d6bf7a6.
