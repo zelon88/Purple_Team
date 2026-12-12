@@ -1,7 +1,7 @@
 # WO-0003 Renew the dependency approvals before January 1st, 2027
 
 **ID:** WO-0003
-**Status:** READY
+**Status:** IN PROGRESS
 **For:** The dependency approval chat
 **Size:** Large overall, in four batches that each fit a Medium quota. See *Batches*.
 **Answers:** Risk R-001
@@ -86,3 +86,5 @@ All four batches are approved by the Owner & pushed in canon before January 1st,
 2026-12-10, correction. Item 5's expiry of 01/01/2028 conflicted with canon's step 5c, which this order did not check. MN-0003 adopts the December rule, & WO-0008 makes canon match. Conditions on a renewal name the approval they bind, as MN-0003 notes.
 
 2026-12-11, recorded by the Quality Manager. **Grep joins the Q1 2027 triage**, by the Owner's word in the Purple Team chat: WO-0007 does not hold it (HOLD-0004). It runs only at setup, reading version strings, & reads nothing an upload holds, so it is triaged with the system base, not the parsers.
+
+2026-12-12, recorded by the Quality Manager. **IN PROGRESS.** Canon v5.1.4 carries batches A to D. HRConvert2 (v4.4.5) & HRCloud3 have taken them. HRProtect takes them next week, & the order is DONE then. The Owner's ruling, MN-0005.

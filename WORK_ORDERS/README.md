@@ -44,8 +44,8 @@ A work order for a vulnerability still under disclosure is not written here. It 
 | ID | Title | For | Size | Status |
 | :--- | :--- | :--- | :--- | :--- |
 | [WO-0001](WO-0001_CONVENTION_22_CHECK.md) | A check for convention 22 | Canon | Medium | READY |
-| [WO-0002](WO-0002_EDGE_UPDATE_BRANCH.md) | Bleeding Edge updates follow the default branch | Canon | Small | READY |
-| [WO-0003](WO-0003_APPROVAL_RENEWAL_2027.md) | Renew the dependency approvals before January 1st, 2027 | Dependency approvals | Large, in 4 batches | READY |
+| [WO-0002](WO-0002_EDGE_UPDATE_BRANCH.md) | Bleeding Edge updates follow the default branch | Canon | Small | DONE |
+| [WO-0003](WO-0003_APPROVAL_RENEWAL_2027.md) | Renew the dependency approvals before January 1st, 2027 | Dependency approvals | Large, in 4 batches | IN PROGRESS |
 | [WO-0004](WO-0004_REPLACE_GENISOIMAGE_SYSLINUX.md) | Replace Genisoimage & Syslinux Utils with xorriso | Canon | Medium | READY |
 | [WO-0005](WO-0005_REPLACE_P7ZIP.md) | Replace Debian 12's p7zip-full with 7-Zip proper | Canon | Small to Medium | READY |
 | [WO-0006](WO-0006_RAR_DECISION.md) | RAR: licence it or stop writing RAR | Canon, after the Owner | Small | READY |

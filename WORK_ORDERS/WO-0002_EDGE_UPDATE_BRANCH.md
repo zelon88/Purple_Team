@@ -1,7 +1,7 @@
 # WO-0002 Bleeding Edge updates follow the default branch
 
 **ID:** WO-0002
-**Status:** READY
+**Status:** DONE
 **For:** Canon (the HRProprietary chat)
 **Size:** Small. A low-quota job.
 **Answers:** NCR-0004
@@ -29,3 +29,5 @@ An edge update of a test installation pointed at HRProtect, which has no `master
 ## Done means
 
 The test above is in a suite, ENGINE_CHANGELOG.txt has its line, & NCR-0004 can close once HRProtect takes the canon sync.
+
+2026-12-12, recorded by the Quality Manager. **DONE.** Canon v5.1.2 shipped it: `-u=edge` installs the default branch. REL-HRProprietary-v5.1.2 inspected it, & it held. The Owner's ruling, MN-0005.
