@@ -15,7 +15,10 @@
 # Exit 2: the manifest or the clone folder could not be read.
 #
 # A copy that differs from canon but carries an "ur" Engine stamp (for example v5.0.0ur)
-# is reported as UNRECONCILED. That is declared, expected drift & does not fail the check.
+# as its own stamp is reported as UNRECONCILED. That is declared, expected drift & does not
+# fail the check. A file's own stamp is the first line of its header that holds a version alone,
+# such as "// / v5.1.2ur." or "v5.0.1ur.", or a version variable, such as $EngineVersion = 'v5.1.2ur';.
+# A stamp mentioned in the text, such as "as v4.3.1ur", declares nothing (NCR-0024).
 
 import hashlib
 import os
@@ -25,7 +28,9 @@ import sys
 LINK = re.compile(r'\]\(([^)\s]+)\)')
 BLOB = re.compile(r'^https://github\.com/([^/]+)/([^/]+)/blob/([^/]+)/([^#?]+)')
 
-UR_STAMP = re.compile(r'\bv\d+\.\d+\.\d+ur\b')
+HEADER_STAMP = re.compile(r'^\s*(?:(?://|#|\*)\s*/?\s*)?v\d+\.\d+\.\d+(ur|r)?\.?\s*$')
+VERSION_VARIABLE = re.compile(r'^\s*\$?[A-Za-z_]*[Vv]ersion\s*=\s*[\'"]v\d+\.\d+\.\d+ur[\'"]')
+HEADER_LINES = 40
 
 
 # Return the sha256 of a file, or None when it cannot be read.
@@ -37,13 +42,21 @@ def fileHash(filePath):
     return None
 
 
-# Return True when the file declares itself unreconciled with an "ur" stamp.
+# Return True when the file's own stamp is an "ur" stamp: its header's version line, or a version variable.
 def carriesUrStamp(filePath):
   try:
     with open(filePath, 'r', encoding='utf-8', errors='replace') as handle:
-      return UR_STAMP.search(handle.read()) is not None
+      lines = handle.read().splitlines()
   except OSError:
     return False
+  for line in lines[:HEADER_LINES]:
+    match = HEADER_STAMP.match(line)
+    if match:
+      return match.group(1) == 'ur'
+  for line in lines:
+    if VERSION_VARIABLE.match(line):
+      return True
+  return False
 
 
 # Parse the manifest. Return (canon, repos, shared, mirrors, links, policies, also), or None with a message on stderr.

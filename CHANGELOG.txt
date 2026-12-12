@@ -485,3 +485,12 @@ REL-HRConvert2-v4.4.7: PASS. NCR-0024.
 -TR-HRConvert2: T-HRCONVERT2-012 & 014's v4.4.7 copies & 016 calibrated in the inspection, expiring 2027-01-01. Carries #60's commit unchanged.
 -New NCR-0024: drift_check.py cannot fail on a product's copy of CODING_CONVENTIONS.txt, because canon's own text carries an example ur stamp.
 -Dated notes on NCR-0006, NCR-0010, NCR-0011, NCR-0014, NCR-0021, NCR-0022, NCR-0023, CAPA-0001 & CAPA-0002.
+
+--------------------
+COMMIT 12/12/2026
+NCR-0024, correction 1.
+
+-drift_check.py reads a file's ur mark from its own stamp, its header's version line or a version variable, never from its text.
+-Two new negative tests, 34 in all. The new one was seen to fail on the old check.
+-release_gate.py says the checklist is missing only when it has no boxes at all, ticked or not.
+-NCR-0024 correction 1 made. NCR-0006: its account of HRConvert2's copy corrected.
