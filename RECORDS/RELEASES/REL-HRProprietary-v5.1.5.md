@@ -260,3 +260,7 @@ The nine findings are minor, & none blocks: none is a defect in what v5.1.5 does
 - Finding 5 is corrected here. Findings 1 & 6 add to open NCRs. Finding 7 is the Quality Manager's to weigh against SOP-004, a DRAFT.
 
 The tag needs the Owner's acceptance, written in the release pull request, which canon's release gate reads. SOP-005 has a version carrying a security fix tagged at once once it passes & is pushed, without its week. The commit pushed should have tree `444efbc33732a5bb51dd4d2e7c177b7a7837b52f`, & TR-HRProprietary's entries take that commit.
+
+## Owner's word on finding 1, 2026-12-12
+
+Recorded by the Quality Manager. The Owner, in the Purple Team chat at 22:24 EST: "Stays 427 for 515 and we fix next release". The Example's contract keeps v4.2.7 for v5.1.5 under SOP-005 rule 5, & takes canon's number at its next change. Release pull request: HRProprietary #24.
