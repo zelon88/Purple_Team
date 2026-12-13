@@ -496,3 +496,4 @@ NCR-0024, correction 1.
 -NCR-0024 correction 1 made. NCR-0006: its account of HRConvert2's copy corrected.
 -TR-HRConvert2: the v4.4.7 entries name commit c46f5bb, whose tree is the inspected tree, 8c8f8ca.
 -NCR-0023: a recurrence on HRConvert2 #185, merged with the gate failing, because no branch requires it yet.
+-NCR-0023: HRConvert2 requires the gate through its "Main gate" ruleset. The other three repositories follow at their first release pull request.
