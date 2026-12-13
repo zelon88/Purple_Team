@@ -12,7 +12,13 @@ In manufacturing, a special process such as welding or heat treatment is done on
 | Work | Qualified | Effort |
 | :--- | :--- | :--- |
 | All products, by default | Claude Opus 5.5 or greater | Maximum |
-| ScanCore & HRProtect | Claude Fable 5.2 or greater, only | Maximum |
+| ScanCore & HRProtect: their code & records | Claude Fable 5.2 or greater, only | Maximum |
+| Plumbing, in every repository | Claude Opus 5.5 or greater | Maximum |
+| Town_Hall, the Owner's Clerk | Claude Opus 5.5 or greater | Maximum |
+| Town_Crier, marketing | Claude Sonnet, the latest | Extra |
+
+- **Plumbing** is the repository machinery that is the same in every repository & runs no product code, such as `.github/SECURITY.md` & the release gate workflow. The Purple Team owns it, because the gate judges the product teams, & keeps the template for each piece in Purple_Team. A product team may propose a change to it, by an NCR or a pull request to Purple_Team, & does not edit its own copy. Plumbing in ScanCore & HRProtect is not their code, so Fable is not needed for it.
+- **Town_Crier** writes no code & ships nothing. Every security or privacy claim it publishes is cleared word for word by a CLR record, so its model is the Owner's choice of cost.
 
 - **Canon may extract the Engine from a Fable product.** For any other product, the product chat extracts its own reconciliation kit for Canon. For HRProtect, because Fable costs substantially more quota, the order is reversed: the Owner gives the Canon chat the complete HRProtect drop-in install, & Canon extracts the Engine from it.
   - Canon reads the whole tree but changes **only Engine files**. HRProtect's own code & the bundled ScanCore are out of bounds, as ScanCore's source always is to Canon.
@@ -33,3 +39,5 @@ The rule rests on observation, not data. That is an honest place to start, & che
 ## Contingency
 
 If a qualified model is unavailable, the work it is qualified for pauses. It does not move to an unqualified model. Access can be withdrawn without warning: Fable & Mythos were suspended from June 12th to July 1st 2026. Plan ScanCore & HRProtect work with that in mind, & keep their status notes current enough that a pause costs nothing but time.
+
+2026-12-12, recorded by the Quality Manager. **Plumbing, Town_Hall & Town_Crier added**, by the Owner's words in the Purple Team chat at 19:56 EST: "Plumbing can be Opus work. The minimum model for plumbing is Opus 5.5 maximum … Town hall Opus 5.5 maximum. Town crier is sonnet latest on extra." The Owner asked whether the Purple Team owns plumbing, & the Quality Manager answered that it does, for the reason above. The plumbing rule narrows the Fable rule, so under QM-001 section 7 it took both keys: the Owner ruled, & the Quality Manager agreed. HRProtect #7 & #8 & ScanCore #4, plumbing done on Opus before this note, fall within it.
