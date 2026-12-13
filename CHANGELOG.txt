@@ -494,3 +494,10 @@ NCR-0024, correction 1.
 -Two new negative tests, 34 in all. The new one was seen to fail on the old check.
 -release_gate.py says the checklist is missing only when it has no boxes at all, ticked or not.
 -NCR-0024 correction 1 made. NCR-0006: its account of HRConvert2's copy corrected.
+
+--------------------
+COMMIT 12/12/2026
+WI-002: plumbing, Town_Hall & Town_Crier.
+
+-WI-002: Fable's rule covers ScanCore's & HRProtect's code & records. Plumbing, owned by the Purple Team, is Opus 5.5 or greater at maximum effort in every repository.
+-Town_Hall's Clerk is Opus 5.5 or greater at maximum. Town_Crier is the latest Sonnet at extra effort.
