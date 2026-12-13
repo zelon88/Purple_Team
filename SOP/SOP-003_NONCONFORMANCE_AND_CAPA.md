@@ -29,7 +29,7 @@ A defect caught before it left a working tree is ordinary development & needs no
 4. **Find the escape.** Ask why the defect happened, & then why no control caught it. The second answer is usually the more useful one.
 5. **Act.** Open a CAPA in [`RECORDS/CAPA/`](../RECORDS/CAPA) when the escape needs a new or changed control. *Corrective* stops this defect coming back in this product. *Preventive* stops the same kind of defect in the other products.
 6. **Verify.** The new control must be seen to fail against the old, defective state: a planted fault, a negative test, or an upgrade test that shows the old behaviour. A control that has never failed is not trusted.
-7. **Close.** An NCR closes when the fix has shipped in every affected product & its CAPA, if any, is verified. If no automated control is possible, the record says why.
+7. **Close.** An NCR closes when the fix has shipped in every affected product & its CAPA, if any, is verified. If no automated control is possible, the record says why. Work the closure leaves to be done outside the record, such as a document still to write, becomes a work order or a new NCR first, & the closure names it. A closed record holds nothing open.
 
 ## Severity
 

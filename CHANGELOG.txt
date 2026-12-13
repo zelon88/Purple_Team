@@ -517,3 +517,4 @@ REL-HRProprietary-v5.1.5: PASS. NCR-0025 & NCR-0026.
 -New NCR-0025, a WI-001 stub.
 -New NCR-0026: canon's documents do not carry the published framing advisory that NCR-0001's closure asked for.
 -Dated notes on NCR-0009, NCR-0010, NCR-0014, NCR-0016, NCR-0022 & CAPA-0002.
+-SOP-003 step 7: work a closure leaves outside the record becomes a work order or a new NCR first. NCR-0026, the Quality Manager's part.
