@@ -3,7 +3,7 @@
 **Product:** HRCloud3
 **Repository:** https://github.com/zelon88/HRCloud3
 **Owning chat:** the HRCloud3 product chat
-**Last updated:** 2026-12-11
+**Last updated:** 2026-12-18
 
 Registered under [SOP-007](../../SOP/SOP-007_TEST_AND_TOOL_REGISTRATION.md). T-HRCLOUD3-001 to 005 were registered at commit `8509e30260a9616704eb33893600f8c0abafaac0`, HRCloud3 v1.1.2. v1.1.3 changes 001, 002 & 005, & adds 006 to 015, under [NCR-0010](../../RECORDS/NCR/NCR-0010.md) & [HOLD-0003](../../RECORDS/HOLDS/HOLD-0003.md). Those entries are at commit `ad6b07beb8d8238deb6ac4d926840a4f82735f8a`, HRCloud3 v1.1.3, whose tree, `31ad0a97e3930fb5eb1f7fb9ef72766df37b7848`, is the tree REL-HRCloud3-v1.1.3 inspected. Before the push they named the drop-in `HRCloud3-v1.1.3-dropin.tar`, SHA-256 `dfb7ecdee0c071ccd80733a307d6eb3237cae204c4d0972d76f231ae8f56d7e7`. 003 & 004 are the same at both. v1.1.4 changes 001, 005, 008 & 015, & adds 016 to 018. Until v1.1.4 is pushed, those entries name the v1.1.4 drop-in over `45847f0`, the merge of v1.1.3, `HRCloud3-v1.1.4-dropin.tar`, SHA-256 `fcdc13c22159984a615883548d2271b3eeaec9a4c00c554a2df5f660f88feb81`, & each tool's blob in it, & each names its commit once it is pushed. Every other entry is byte for byte the same in v1.1.4.
 
@@ -13,7 +13,7 @@ Every count & *Can fail* line below that names v1.1.3 was read on 2026-12-10 fro
 
 Every count & *Can fail* line below that names v1.1.4 was read on 2026-12-11 from a run on a `git -c tar.umask=022 archive` of `45847f0`, SHA-256 `b268ac5d873e85acb2fe07d2e0f6f179482bafb0d131ace1c4ee40adfef8df99`, with the drop-in unpacked over it, each suite by its own command below: the suites, the checkers, the upgrade test, `planter-check.json` & the whole of `v1.1.4.json`. The browser runs & the planter's run of `v1.1.3.json` were on the same archive with partial 11's drop-in over it, which differs from the drop-in named here in four files, none of which either reads: Tests/README.txt's run record, a line of the CHANGELOG, the end of one paragraph of ENGINE_RECONCILIATION_HRCLOUD3.txt & the paragraph after it, & F114-24, added to `v1.1.4.json`. Every suite, checker & the upgrade test gave the same results on both. Each fault an `F114-` or `C114-` name gives was planted by T-HRCLOUD3-012 into a copy of that tree, the tool run through its own runner, & the file put back as it was. Each fault's text is in `v1.1.4.json`. From v1.1.4 the browser check answers cloudCore.php through a server on its sandbox's loopback, which Chrome connects to, so PHP is handed the `Sec-Fetch-*` headers Chrome sends, which a route never sees. The browser was Chrome for Testing 153.0.8010.12, headless, driven by Playwright 1.63.0 for Python. Not run by the builder in Chrome for Testing 158, because the builder's workspace cannot download it.
 
-**Calibrated on 2026-12-10.** The Inspector for [REL-HRCloud3-v1.1.3](../../RECORDS/RELEASES/REL-HRCloud3-v1.1.3.md) calibrated all five suites under WI-003, in a scratch copy of the v1.1.3 drop-in over `8509e30`, each by its own command below, run whole. Each passed the tested tree, failed on a planted fault it exists to catch, & passed again with the file put back byte for byte, & each failure named its check & what it saw. T-HRCLOUD3-003 & 004 are this commit's byte for byte. T-HRCLOUD3-001, 002 & 005 were calibrated on v1.1.3's copies, which are not at a commit yet. Each entry's *Calibrated* line declares its fault, so another Inspector can plant the same one. Every calibration expires on 2027-01-01, under SOP-007.
+**Calibrated on 2026-12-10.** The Inspector for [REL-HRCloud3-v1.1.3](../../RECORDS/RELEASES/REL-HRCloud3-v1.1.3.md) calibrated all five suites under WI-003, in a scratch copy of the v1.1.3 drop-in over `8509e30`, each by its own command below, run whole. Each passed the tested tree, failed on a planted fault it exists to catch, & passed again with the file put back byte for byte, & each failure named its check & what it saw. T-HRCLOUD3-003 & 004 are this commit's byte for byte. T-HRCLOUD3-001, 002 & 005 were calibrated on v1.1.3's copies, which are not at a commit yet. Each entry's *Calibrated* line declares its fault, so another Inspector can plant the same one. Every calibration expires on 2028-01-01, under SOP-007 & MN-0006.
 
 **Calibrated on 2026-12-11.** The Inspector for REL-HRCloud3-v1.1.3, re-inspecting its second delivery under WI-003 & [HOLD-0003](../../RECORDS/HOLDS/HOLD-0003.md), calibrated T-HRCLOUD3-006 to 015. The second delivery reached the Inspector as `HRCloud3-v1.1.3-complete.tar`, SHA-256 `aca1dd1e83f132a0ebb1ce1636cb9d9ce740ac5ade61a7f123764945b6a4c3c0`, & not as the drop-in named above, which the Inspector has not seen. Its tree is a `git -c tar.umask=022 archive` of `8509e30` with exactly 36 paths changed or added, & committed as it stands it is git tree `31ad0a97e3930fb5eb1f7fb9ef72766df37b7848`. Each entry's *Calibrated* line names the tool by its git blob, so the commit can be held to what was calibrated once v1.1.3 is pushed. Every run was on that tree or on a scratch copy of it, from the tree's root, as root, with Chrome for Testing 158.0.8127.107 driven by Playwright 1.63.0 for Python, vnu 20.6.30, PHP 8.3.6 & bubblewrap 0.9.0. Each fault an `F113-`, `C113-` or `P113-` name gives was planted by T-HRCLOUD3-012 from its declared list, & each was put back: the copy matched the tree file for file afterwards, & every tool then passed again in that copy. The one exception is F113-32's change in all six modes, which the Inspector made by hand in a scratch copy of its own, with the text `v1.1.3.json` gives it. The second delivery leaves T-HRCLOUD3-001 to 005 byte for byte as the first held them, so their calibrations of 2026-12-10 stand.
 
@@ -21,26 +21,28 @@ Every count & *Can fail* line below that names v1.1.4 was read on 2026-12-11 fro
 
 ## Summary
 
+**Expiry, 2026-12-18.** By [MN-0006](../../MEETINGS/MN-0006.md), a calibration given on or after 1 November expires on 1 January of the year after next. Every calibration here was given in December 2026, so each expires on 2028-01-01.
+
 | ID | Tool | Kind | Status | Expires |
 | :--- | :--- | :--- | :--- | :--- |
-| T-HRCLOUD3-001 | `Documentation/Build/Tests/test_hrcloud3-cli.php` | Suite | CALIBRATED, v1.1.4's copy & v1.1.3's | 2027-01-01 |
-| T-HRCLOUD3-002 | `Documentation/Build/Tests/test_administration-cli.php` | Suite | CALIBRATED, v1.1.3's copy | 2027-01-01 |
-| T-HRCLOUD3-003 | `Documentation/Build/Tests/test_storage-cli.php` | Suite | CALIBRATED | 2027-01-01 |
-| T-HRCLOUD3-004 | `Documentation/Build/Tests/test_encryption-cli.php` | Suite | CALIBRATED | 2027-01-01 |
-| T-HRCLOUD3-005 | `Documentation/Build/Tests/test_userkeys-cli.php` | Suite | CALIBRATED, v1.1.4's copy & v1.1.3's | 2027-01-01 |
-| T-HRCLOUD3-006 | `Documentation/Build/Tests/test_pages-cli.php` | Suite | CALIBRATED | 2027-01-01 |
-| T-HRCLOUD3-007 | `Documentation/Build/Tests/run-suites.sh` | Harness | CALIBRATED | 2027-01-01 |
-| T-HRCLOUD3-008 | `Documentation/Build/Browser/browsercheck.py`, with `browsercheck.sh` & `shownames.php` | Suite | CALIBRATED, v1.1.4's `browsercheck.py` & v1.1.3's | 2027-01-01 |
-| T-HRCLOUD3-009 | `Documentation/Build/Browser/contained-out.sh` | Harness | CALIBRATED | 2027-01-01 |
-| T-HRCLOUD3-010 | `Documentation/Build/Browser/run-browsers.sh` | Harness | CALIBRATED | 2027-01-01 |
-| T-HRCLOUD3-011 | `Documentation/Build/Browser/validate-pages.sh` | Checker | CALIBRATED | 2027-01-01 |
-| T-HRCLOUD3-012 | `Documentation/Build/Faults/plant.py` | Harness | CALIBRATED | 2027-01-01 |
-| T-HRCLOUD3-013 | `Documentation/Build/Faults/v1.1.3.json` | Fixture | CALIBRATED | 2027-01-01 |
-| T-HRCLOUD3-014 | `Documentation/Build/Faults/planter-check.json` | Fixture | CALIBRATED | 2027-01-01 |
-| T-HRCLOUD3-015 | `Documentation/Build/Upgrade/upgrade-cli.php` | Suite | CALIBRATED, v1.1.4's copy & v1.1.3's | 2027-01-01 |
-| T-HRCLOUD3-016 | `Documentation/Build/Tests/test_apps-cli.php` | Suite | CALIBRATED | 2027-01-01 |
-| T-HRCLOUD3-017 | `Documentation/Build/Faults/v1.1.4.json` | Fixture | CALIBRATED | 2027-01-01 |
-| T-HRCLOUD3-018 | `Documentation/Build/hrconvert2-check.sh`, HRCloud3's copy | Checker | CALIBRATED | 2027-01-01 |
+| T-HRCLOUD3-001 | `Documentation/Build/Tests/test_hrcloud3-cli.php` | Suite | CALIBRATED, v1.1.4's copy & v1.1.3's | 2028-01-01 |
+| T-HRCLOUD3-002 | `Documentation/Build/Tests/test_administration-cli.php` | Suite | CALIBRATED, v1.1.3's copy | 2028-01-01 |
+| T-HRCLOUD3-003 | `Documentation/Build/Tests/test_storage-cli.php` | Suite | CALIBRATED | 2028-01-01 |
+| T-HRCLOUD3-004 | `Documentation/Build/Tests/test_encryption-cli.php` | Suite | CALIBRATED | 2028-01-01 |
+| T-HRCLOUD3-005 | `Documentation/Build/Tests/test_userkeys-cli.php` | Suite | CALIBRATED, v1.1.4's copy & v1.1.3's | 2028-01-01 |
+| T-HRCLOUD3-006 | `Documentation/Build/Tests/test_pages-cli.php` | Suite | CALIBRATED | 2028-01-01 |
+| T-HRCLOUD3-007 | `Documentation/Build/Tests/run-suites.sh` | Harness | CALIBRATED | 2028-01-01 |
+| T-HRCLOUD3-008 | `Documentation/Build/Browser/browsercheck.py`, with `browsercheck.sh` & `shownames.php` | Suite | CALIBRATED, v1.1.4's `browsercheck.py` & v1.1.3's | 2028-01-01 |
+| T-HRCLOUD3-009 | `Documentation/Build/Browser/contained-out.sh` | Harness | CALIBRATED | 2028-01-01 |
+| T-HRCLOUD3-010 | `Documentation/Build/Browser/run-browsers.sh` | Harness | CALIBRATED | 2028-01-01 |
+| T-HRCLOUD3-011 | `Documentation/Build/Browser/validate-pages.sh` | Checker | CALIBRATED | 2028-01-01 |
+| T-HRCLOUD3-012 | `Documentation/Build/Faults/plant.py` | Harness | CALIBRATED | 2028-01-01 |
+| T-HRCLOUD3-013 | `Documentation/Build/Faults/v1.1.3.json` | Fixture | CALIBRATED | 2028-01-01 |
+| T-HRCLOUD3-014 | `Documentation/Build/Faults/planter-check.json` | Fixture | CALIBRATED | 2028-01-01 |
+| T-HRCLOUD3-015 | `Documentation/Build/Upgrade/upgrade-cli.php` | Suite | CALIBRATED, v1.1.4's copy & v1.1.3's | 2028-01-01 |
+| T-HRCLOUD3-016 | `Documentation/Build/Tests/test_apps-cli.php` | Suite | CALIBRATED | 2028-01-01 |
+| T-HRCLOUD3-017 | `Documentation/Build/Faults/v1.1.4.json` | Fixture | CALIBRATED | 2028-01-01 |
+| T-HRCLOUD3-018 | `Documentation/Build/hrconvert2-check.sh`, HRCloud3's copy | Checker | CALIBRATED | 2028-01-01 |
 
 Every suite reports the same way. It prints `FAIL  <label>  [<detail>]` for each check that fails, & ends with `<suite>: N checks, P passed, F failed.` It exits `0` only when every check passed, `1` when any failed, & `4` after `STOPPED.` & a reason when it could not run. Outside its runner, or anywhere it could write this machine, it stops before it runs anything. A fault run sets `HRP_STOP_AT_FIRST_FAILURE=1`, so the suite ends at its first `FAIL` line.
 
@@ -72,7 +74,7 @@ Every tool here needs a tree that no account but root can write, as a release un
 - **At `8509e30`:** run from a `git -c tar.umask=022 archive` of `8509e30`, it fails 2 of 263 checks, `the installed copy publishes the loader & the interface's 16 files a browser fetches  [.github DATA UI cloudCore.php]` & `the installed copy's -v reports the installation & the hosted location as they are`, & exits `1`. The repository's `.github` folder is copied into the hosted location, & `-fp` keeps it there by canon's design. v1.1.3's copy installs the tree without `.git` & `.github`. Seen by the Inspector for REL-HRCloud3-v1.1.3 on 2026-12-10.
 - **Calibrated:** 2026-12-10, by the Inspector for REL-HRCloud3-v1.1.3, on v1.1.3's copy, which is not at a commit yet & holds 271 checks. 271 passed on the tested tree. With `adoptAuthenticationIdentity()` naming no appearance, `'Appearance' => array());` in place of `'Appearance' => accountAppearance($accountRecord));`, which is v1.1.3's declared fault F113-10, 3 of 271 failed, the first `every page she is signed in to is drawn with them, whatever its request carries`, & it exited `1`. Put back, 271.
 - **Calibrated:** 2026-12-11, by the Inspector for [REL-HRCloud3-v1.1.4](../../RECORDS/RELEASES/REL-HRCloud3-v1.1.4.md), on v1.1.4's copy, blob `4e310b3`, which holds 285 checks. 285 passed on the tested tree, by its own command through T-HRCLOUD3-007. Through T-HRCLOUD3-012, F114-15 to F114-18 & F114-24 each failed the check `v1.1.4.json` names & exited `1`, F114-18 with `FAIL  every page HRCloud3 draws is kept out of every frame, its own too, beside the Engine's policy, the App Launcher & the app page alike, & Notes's page is not`, & so did v1.1.3's F113-10. Of the Inspector's own faults, I114-04, the app page sent no `frame-src 'self'`, failed `& is sent a policy that keeps its frames on this site, beside the one that keeps it out of another site's frame`, & I114-06, `frame-ancestors 'none'` sent in place of the Engine's policy & not beside it, failed `every page is sent with a policy that keeps it out of a frame of a page of another site, beside its opener policy, bob's Home & alice's Admin page alike`. Run again in the planter's copy once every fault was put back, 285.
-- **Status:** CALIBRATED on 2026-12-11, for v1.1.4's copy, & on 2026-12-10, for v1.1.3's. Expires 2027-01-01.
+- **Status:** CALIBRATED on 2026-12-11, for v1.1.4's copy, & on 2026-12-10, for v1.1.3's. Expires 2028-01-01.
 
 ## T-HRCLOUD3-002 `test_administration-cli.php`
 
@@ -95,7 +97,7 @@ Every tool here needs a tree that no account but root can write, as a release un
   - It reads logfiles it writes, & not a live server's.
   - PHP frees a lock with the handle that holds it, so a release left out just before a function returns cannot be seen. P113-01 is that fault.
 - **Calibrated:** 2026-12-10, by the Inspector for REL-HRCloud3-v1.1.3, on v1.1.3's copy, which is not at a commit yet & holds 60 checks. 60 passed on the tested tree. With `appearanceChoiceIsUsable()` taking dots & slashes, v1.1.3's F113-01, 4 of 60 failed, the first `an account keeps no choice where its record keeps none, keeps something that is no choice, or keeps no list of them`. With `($languageWasSent && !$languageIsUsable) or ` taken out of the appearance action, F113-05, 5 of 60 failed, the first `a page that sends no choice, or one that is not a choice beside one that is, is appearance-invalid, & nothing of either is kept`. Each exited `1`, & put back, 60.
-- **Status:** CALIBRATED on 2026-12-10, for v1.1.3's copy. Expires 2027-01-01.
+- **Status:** CALIBRATED on 2026-12-10, for v1.1.3's copy. Expires 2028-01-01.
 
 ## T-HRCLOUD3-003 `test_storage-cli.php`
 
@@ -112,7 +114,7 @@ Every tool here needs a tree that no account but root can write, as a release un
   - It reads compressed files with the Encryption Core's own readers. `test_encryption-cli.php` holds those to the format.
   - Its filesystems are memory, so no NAS & no other filesystem is seen.
 - **Calibrated:** 2026-12-10, by the Inspector for REL-HRCloud3-v1.1.3, where this tool & the Storage Core are this commit's byte for byte. 255 passed on the tested tree. With the refusal its *Can fail* line names turned off, `< 1` made `< 0` in `readLibraryCompression()`'s test of `storageLevelRank()`, 1 of 255 failed, `a library's Compression is off, on or offered, offered by a personal library alone, & only where its files are encrypted, & one that cannot be used compresses nothing & is a warning`, & it exited `1`. Put back, 255.
-- **Status:** CALIBRATED on 2026-12-10. Expires 2027-01-01.
+- **Status:** CALIBRATED on 2026-12-10. Expires 2028-01-01.
 
 ## T-HRCLOUD3-004 `test_encryption-cli.php`
 
@@ -134,7 +136,7 @@ Every tool here needs a tree that no account but root can write, as a release un
   - Timing & other side channels are not measured.
   - It runs with one sodium & one zlib.
 - **Calibrated:** 2026-12-10, by the Inspector for REL-HRCloud3-v1.1.3, where this tool & the Encryption Core are this commit's byte for byte. 115 passed on the tested tree. With the fault its *Can fail* line names, `$chunkIndex % 16` made `$chunkIndex % 8` in `writeEncryptedStream()`, 1 of 115 failed, `after four chunks in a row that do not shrink only every sixteenth is tried, & once one shrinks each is tried again, so text after noise still shrinks`, & it exited `1`. Put back, 115.
-- **Status:** CALIBRATED on 2026-12-10. Expires 2027-01-01.
+- **Status:** CALIBRATED on 2026-12-10. Expires 2028-01-01.
 
 ## T-HRCLOUD3-005 `test_userkeys-cli.php`
 
@@ -158,7 +160,7 @@ Every tool here needs a tree that no account but root can write, as a release un
   - Like canon's copy, T-HRPROPRIETARY-028, it does not hold `--account --password` ending every sign in made with the old password. With the Generation increment taken out of `changeAccountByAdministrator()`'s password branch in v1.1.3, it passed 60 of 60, & so did test_administration, & test_hrcloud3 271 of 271. NCR-0014.
 - **Calibrated:** 2026-12-10, by the Inspector for REL-HRCloud3-v1.1.3, on v1.1.3's copy, which is not at a commit yet, lifts v1.1.3's four new functions & holds 60 checks. 60 passed on the tested tree. With `required` taken out of the values `readRecoveryKeySetting()` accepts, the fault its *Can fail* line names & v1.1.3's F113-15, 1 of 60 failed, `--Recovery Keys-- is read as offered, required or forbidden, & anything else is offered, with one warning in a process, & -v says which`, & it exited `1`. Put back, 60.
 - **Calibrated:** 2026-12-11, by the Inspector for [REL-HRCloud3-v1.1.4](../../RECORDS/RELEASES/REL-HRCloud3-v1.1.4.md), on v1.1.4's copy, blob `c22974f`, which holds 65 checks. 65 passed on the tested tree. Through T-HRCLOUD3-012, F114-01, F114-03 & F114-04 each failed the check `v1.1.4.json` names & exited `1`, F114-04 with `FAIL  a page is sent Content-Security-Policy frame-ancestors 'self' & X-Frame-Options SAMEORIGIN, & then its opener policy, & nothing more`, & so did v1.1.3's F113-15. With the control C114-01 it passed 65. Run again in the planter's copy once every fault was put back, 65. NCR-0014's fault, the password branch's Generation increment taken out, still passes it, 65 of 65, & test_administration 60 & test_hrcloud3 285, as its *Limits* say.
-- **Status:** CALIBRATED on 2026-12-11, for v1.1.4's copy, & on 2026-12-10, for v1.1.3's. Expires 2027-01-01.
+- **Status:** CALIBRATED on 2026-12-11, for v1.1.4's copy, & on 2026-12-10, for v1.1.3's. Expires 2028-01-01.
 
 ## T-HRCLOUD3-006 `test_pages-cli.php`
 
@@ -174,7 +176,7 @@ Every tool here needs a tree that no account but root can write, as a release un
   - It builds pages from interfaces it writes itself, not from HRCloud3's own, which `test_hrcloud3-cli.php` & T-HRCLOUD3-008 draw.
   - It names the signed in account as the Authentication Core would, through `$SignedInAccount`, & runs no sign in.
 - **Calibrated:** 2026-12-11, by the Inspector for REL-HRCloud3-v1.1.3, on its re-inspection, in the second delivery's tree or a scratch copy of it, where this tool is blob `7aaf4c1`, byte for byte as the first delivery held it. 67 passed on the tested tree, by its own command. With F113-11 planted, which has `preparePages()` pass over the interface an account keeps, it printed `FAIL  each choice the account keeps is drawn with, in place of the request's` & exited `1`, & F113-12 to F113-14 each failed the check `v1.1.3.json` names, each run by T-HRCLOUD3-007 as the planter runs it. With the control C113-01 it passed 67. Run again in the planter's copy once every fault was put back, 67. On 2026-12-10 F113-11, planted by hand, failed 3 of 67, as REL-HRCloud3-v1.1.3 records.
-- **Status:** CALIBRATED on 2026-12-11. Expires 2027-01-01.
+- **Status:** CALIBRATED on 2026-12-11. Expires 2028-01-01.
 
 ## T-HRCLOUD3-007 `run-suites.sh`
 
@@ -191,7 +193,7 @@ Every tool here needs a tree that no account but root can write, as a release un
   - A suite stopped after 40 minutes reports exit `124`.
   - A suite that ended at its first failure leaves no count on its summary line. Its log holds the `FAIL` line.
 - **Calibrated:** 2026-12-11, by the Inspector for REL-HRCloud3-v1.1.3, on its re-inspection, in the second delivery's tree or a scratch copy of it, where this tool is blob `e40f9b8`, byte for byte as the first delivery held it. With no suite named it ran all twenty, 2,399 checks, each `exit=0` with its own command's count, & exited `0`. Through T-HRCLOUD3-012, with F113-01 planted, its summary read `administration exit=1` & it exited `1`, & every other suite fault in `v1.1.3.json` ended it with `1`. With C113-01 it read `pages exit=0 seconds=0 test_pages: 67 checks, 67 passed, 0 failed.` & exited `0`. It refused, running nothing, with no results folder named, `64`, from outside a tree's root, `64`, & with a results folder that is not one, `66`. A suite named that is not there was summarized `nosuch exit=66 seconds=0 there is no such suite`, & it exited `1`. Run again in the planter's copy once every fault was put back, all twenty passed & it exited `0`.
-- **Status:** CALIBRATED on 2026-12-11. Expires 2027-01-01.
+- **Status:** CALIBRATED on 2026-12-11. Expires 2028-01-01.
 
 ## T-HRCLOUD3-008 The browser check, `browsercheck.py`, with `browsercheck.sh` & `shownames.php`
 
@@ -226,7 +228,7 @@ Every tool here needs a tree that no account but root can write, as a release un
   - It judges that a frame was refused, & not which header refused it. With either header alone the framing step passed. The header checks of T-HRCLOUD3-001 & 002 each failed with either alone, & hold both. From v1.1.4 every page HRCloud3 draws is also sent `frame-ancestors 'none'`, so with both of the Engine's headers taken out, F113-32's fault, the step still passes, as it should. T-HRCLOUD3-001 catches that fault, as `v1.1.4.json`'s F114-24.
 - **Calibrated:** 2026-12-11, by the Inspector for REL-HRCloud3-v1.1.3, on its re-inspection, in the second delivery's tree or a scratch copy of it, in Chrome for Testing 158.0.8127.107 driven by Playwright 1.63.0 for Python. `browsercheck.py` is blob `0a87d8d`, changed in the second delivery, & `browsercheck.sh` & `shownames.php` are blobs `6ab6504` & `0953513`, byte for byte as the first delivery held them. Run by T-HRCLOUD3-010 on the tested tree, it passed every mode whole, none 206, install 212, user 240, choice 270, compress 224 & mark 206, & each run printed `browser 158.0.8127.107, run from /usr/bin/google-chrome`. Its framing step read the sign in page's `net::ERR_BLOCKED_BY_RESPONSE` & the console's `frame-ancestors` line, & the new check of the level dialog read `[true, "cancel", 0]`. With both headers taken out of `sendFramingPolicy()`, F113-32's change, every mode printed `FAILED  framed  a page of another site that holds the sign in page in a frame is refused it, as the browser reports: nothing` & exited `1`. That was each mode's only problem, but that in one of the three runs of install & user each also met the race in its *Limits*. Through T-HRCLOUD3-012, F113-31 failed the dialog's check, `[true, "confirm", 1]`, F113-32 the framing step, & F113-20 to F113-28 each the check `v1.1.3.json` names, & with the control C113-02 it passed 206. Run again in the planter's copy once every fault was put back, modes none & choice passed whole, 206 & 270.
 - **Calibrated:** 2026-12-11, by the Inspector for [REL-HRCloud3-v1.1.4](../../RECORDS/RELEASES/REL-HRCloud3-v1.1.4.md), on v1.1.4's `browsercheck.py`, blob `b6ede11`, with `browsercheck.sh` & `shownames.php`, blobs `6ab6504` & `0953513`, in Chrome for Testing 158.0.8127.107 in its new headless mode, driven by Playwright 1.63.0 for Python, a major version past the 153 its *Can fail* lines name. Run by T-HRCLOUD3-010 on the tested tree it passed every mode whole, none 238, install 242, user 271, choice 300, compress 254 & mark 238, & each run printed `browser 158.0.8127.107, run from /usr/bin/google-chrome`. Through T-HRCLOUD3-012, F114-14, F114-19, F114-21 & F114-22 each failed the check `v1.1.4.json` names in mode none, F114-21 with `FAILED  signout  signing out waits while a trade of its key is under way, & sends nothing`, & F114-23 in mode user, & v1.1.3's F113-20 to F113-28 & F113-31 each failed theirs in their modes. With the control C113-02 it passed 238. With F113-32 it passed 238 as well, as v1.1.4 expects, its framing step reading the blocked response & one console line, naming `frame-ancestors 'none'`. Of the Inspector's own faults, I114-04, the app page sent no `frame-src 'self'`, failed `apps-escape  Notes cannot send its frame to another site, because the app page keeps its frames on this site` in mode none, & I114-05, v1.1.3's `signOut()` word for word, failed the sign out step there. The found steps passed in three runs of mode install & five of mode user, & none printed a `pageerror` or an `exception` line. Run again in the planter's copy once every fault was put back, modes none & user passed whole, 238 & 271.
-- **Status:** CALIBRATED on 2026-12-11, for v1.1.4's `browsercheck.py`, in Chrome for Testing 158.0.8127.107, & on 2026-12-11, for v1.1.3's. Expires 2027-01-01.
+- **Status:** CALIBRATED on 2026-12-11, for v1.1.4's `browsercheck.py`, in Chrome for Testing 158.0.8127.107, & on 2026-12-11, for v1.1.3's. Expires 2028-01-01.
 
 ## T-HRCLOUD3-009 `contained-out.sh`
 
@@ -242,7 +244,7 @@ Every tool here needs a tree that no account but root can write, as a release un
   - It does not prove itself. The browser check looks at where it is before it runs anything.
   - Whatever the command writes into `HRC3_OUT` stays, so it must be a folder of its own.
 - **Calibrated:** 2026-12-11, by the Inspector for REL-HRCloud3-v1.1.3, on its re-inspection, in the second delivery's tree or a scratch copy of it, where this tool is blob `5c14d5e`, byte for byte as the first delivery held it. Every browser run of this re-inspection ran in it, & a command's own status passed through: `bash -c 'exit 3'` exited `3`. It refused, running nothing: with no command, `64`; not as root, `64`; with no bubblewrap on PATH, `69`; & with `HRC3_OUT` unset, naming a file, naming a link to a folder, naming `/`, `/tmp` or `/var/www`, or naming `/etc` by way of `..`, `66` each. Inside, a write to `/mnt/out` stayed on the machine, writes to `/DATA`, `/var/www/html` & `/tmp` were taken in memory & did not reach the machine's own, writes to `/etc`, the tree & the folder above it failed with `Read-only file system`, & there was no network. Its `66` where `/DATA` or `/var/www/html` is not a folder, & its `70` where a first step inside fails, were not provoked here.
-- **Status:** CALIBRATED on 2026-12-11. Expires 2027-01-01.
+- **Status:** CALIBRATED on 2026-12-11. Expires 2028-01-01.
 
 ## T-HRCLOUD3-010 `run-browsers.sh`
 
@@ -256,7 +258,7 @@ Every tool here needs a tree that no account but root can write, as a release un
 - **Twin:** none.
 - **Limits:** as T-HRCLOUD3-008's.
 - **Calibrated:** 2026-12-11, by the Inspector for REL-HRCloud3-v1.1.3, on its re-inspection, in the second delivery's tree or a scratch copy of it, where this tool is blob `ca76631`, byte for byte as the first delivery held it. On the tested tree `browsers.txt` read each of the six modes `exit=0` with its count, & it exited `0`. With both framing headers taken out of `sendFramingPolicy()` it read each mode `exit=1`, mode none `none exit=1 205 check(s) passed, 1 problem(s).`, & exited `1`. Through T-HRCLOUD3-012 every browser fault in `v1.1.3.json` ended it with `1`, & C113-02 with `0`. It refused, running no browser: with no results folder named, `64`; from outside a tree's root, `64`; & with a results folder that is not one, `66`. It ran nothing & exited `1` for a mode it does not know, & for a mode whose folder already held a file. Run again in the planter's copy once every fault was put back, modes none & choice, `0`.
-- **Status:** CALIBRATED on 2026-12-11. Expires 2027-01-01.
+- **Status:** CALIBRATED on 2026-12-11. Expires 2028-01-01.
 
 ## T-HRCLOUD3-011 `validate-pages.sh`
 
@@ -273,7 +275,7 @@ Every tool here needs a tree that no account but root can write, as a release un
   - It validates the pages one run of the browser check saved, so a page no mode draws is not seen.
   - vnu 20.6.30 holds a page to the HTML standard as it was in 2020.
 - **Calibrated:** 2026-12-11, by the Inspector for REL-HRCloud3-v1.1.3, on its re-inspection, in the second delivery's tree or a scratch copy of it, where this tool is blob `46fa9a8`, byte for byte as the first delivery held it, with vnu 20.6.30 & Java 21. Over the 308 pages the six passing modes saved, it printed `vnu read 308 page(s), & exited 0.` & exited `0`. Through T-HRCLOUD3-012, with F113-30 planted, vnu reported `error: Element “div” not allowed as child of element “button” in this context.` for each of the seven settings pages mode none saved, the first `08-settings.html`, & it exited `1`. It refused with no folder named, `64`, with a folder that holds no saved page, `66`, & with `HRC3_VNU` naming no file, `69`, which its *Checks* line does not name. Over the pages modes none & choice saved in the planter's copy once every fault was put back, no error, & `0`.
-- **Status:** CALIBRATED on 2026-12-11. Expires 2027-01-01.
+- **Status:** CALIBRATED on 2026-12-11. Expires 2028-01-01.
 
 ## T-HRCLOUD3-012 `plant.py`, the fault planter
 
@@ -290,7 +292,7 @@ Every tool here needs a tree that no account but root can write, as a release un
   - It judges by the words of the check a list names, so a list's words must match the tool's.
   - Its first run, on a draft of v1.1.3, found one fault of its own, the suite `pages` read as the page validation `pages:<mode>`, & writing `planter-check.json` found another, a fault it could not plant counted as planted. Both were fixed before the first delivery.
 - **Calibrated:** 2026-12-11, by the Inspector for REL-HRCloud3-v1.1.3, on its re-inspection, in the second delivery's tree or a scratch copy of it, where this tool is blob `828ec9b`, byte for byte as the first delivery held it, in Chrome for Testing 158.0.8127.107. With T-HRCLOUD3-014 it printed `SURVIVED` for P113-01, `KILLED ELSEWHERE` for P113-02, `CAUGHT` for P113-03, `NOT PLANTED` for P113-04 & `KILLED` for P113-05, then `5 declared, 4 planted. 1 as declared: 1 killed by the check named, 0 controls survived. 4 not as declared.`, & exited `1`, as each fault's `Why` says it must. With T-HRCLOUD3-013 it printed `29 declared, 29 planted. 29 as declared: 27 killed by the check named, 2 controls survived. 0 not as declared.` & exited `0`. Each time the copy it planted in matched the tree file for file afterwards. It stopped with `STOPPED.` & `64`, planting nothing, with too few arguments, not as root, on a folder that is not an HRCloud3 tree, with a results folder that already held a file, & with a list that names one fault twice.
-- **Status:** CALIBRATED on 2026-12-11. Expires 2027-01-01.
+- **Status:** CALIBRATED on 2026-12-11. Expires 2028-01-01.
 
 ## T-HRCLOUD3-013 `v1.1.3.json`
 
@@ -304,7 +306,7 @@ Every tool here needs a tree that no account but root can write, as a release un
 - **Twin:** none.
 - **Limits:** a fault is only as strong as the check it names. Each release adds its own list.
 - **Calibrated:** 2026-12-11, by the Inspector for REL-HRCloud3-v1.1.3, on its re-inspection, in the second delivery's tree or a scratch copy of it, where this list is blob `c7984bc`, changed in the second delivery. Planted by T-HRCLOUD3-012 in Chrome for Testing 158.0.8127.107, its 29 entries came out as declared, & every file was put back. F113-31, new here, failed `a submit whose button the browser does not name closes the dialog as cancel, & sends nothing: [true, "confirm", 1]` in mode choice, & F113-32, new here, failed the framing step, `as the browser reports: nothing`, in mode none.
-- **Status:** CALIBRATED on 2026-12-11. Expires 2027-01-01.
+- **Status:** CALIBRATED on 2026-12-11. Expires 2028-01-01.
 
 ## T-HRCLOUD3-014 `planter-check.json`
 
@@ -318,7 +320,7 @@ Every tool here needs a tree that no account but root can write, as a release un
 - **Twin:** none.
 - **Limits:** it calibrates how the planter judges & exits, with the fastest suite. How each runner fails is calibrated by the faults `v1.1.3.json` runs through it.
 - **Calibrated:** 2026-12-11, by the Inspector for REL-HRCloud3-v1.1.3, on its re-inspection, in the second delivery's tree or a scratch copy of it, where this list is blob `2a1bf98`, byte for byte as the first delivery held it. With it T-HRCLOUD3-012 gave each fault the verdict it declares, & exited `1`, as its *Calibrated* line says, & as on 2026-12-10.
-- **Status:** CALIBRATED on 2026-12-11. Expires 2027-01-01.
+- **Status:** CALIBRATED on 2026-12-11. Expires 2028-01-01.
 
 ## T-HRCLOUD3-015 `upgrade-cli.php`
 
@@ -335,7 +337,7 @@ Every tool here needs a tree that no account but root can write, as a release un
   - Mail goes to `/bin/true`.
 - **Calibrated:** 2026-12-11, by the Inspector for REL-HRCloud3-v1.1.3, on its re-inspection, in the second delivery's tree or a scratch copy of it, where this tool is blob `6cc5fbc`, byte for byte as the first delivery held it, from a `git -c tar.umask=022 archive` of `8509e30`. 11 of 11 passed. Through T-HRCLOUD3-012, with F113-29 planted, it printed `FAIL  once she keeps green, every page she is signed in to is green whatever it carries, & dana's, kept by no choice, are as each carries` & exited `1`. Run again in the planter's copy once the file was put back, 11 of 11.
 - **Calibrated:** 2026-12-11, by the Inspector for [REL-HRCloud3-v1.1.4](../../RECORDS/RELEASES/REL-HRCloud3-v1.1.4.md), on v1.1.4's copy, blob `f50eb2c`, from a `git -c tar.umask=022 archive` of `45847f0`. 13 of 13 passed. Through T-HRCLOUD3-012, with `HRC3_OLD_TREE` naming that archive, F114-06 to F114-08 each failed the check `v1.1.4.json` names & exited `1`, F114-08 with `FAIL  her sign in from v1.1.3 is traded, & every page she is signed in to is still green whatever it carries, & dana's, kept by no choice, are as each carries`. With the control C114-02 it passed 13. Run again in the planter's copy once every fault was put back, 13 of 13.
-- **Status:** CALIBRATED on 2026-12-11, for v1.1.4's copy & for v1.1.3's. Expires 2027-01-01.
+- **Status:** CALIBRATED on 2026-12-11, for v1.1.4's copy & for v1.1.3's. Expires 2028-01-01.
 
 ## T-HRCLOUD3-016 `test_apps-cli.php`
 
@@ -351,7 +353,7 @@ Every tool here needs a tree that no account but root can write, as a release un
   - It lifts the core into one process, so no browser runs. T-HRCLOUD3-008 holds what Chrome does with what the core sends.
   - It judges each header by its value, & not what a browser makes of it. `same-origin` on an app's files passed every check of the first draft, & stopped Notes in Chrome, which is why the check of that header names what a page of no site needs.
 - **Calibrated:** 2026-12-11, by the Inspector for [REL-HRCloud3-v1.1.4](../../RECORDS/RELEASES/REL-HRCloud3-v1.1.4.md), where this tool is blob `ca0321c`. 80 passed on the tested tree. Through T-HRCLOUD3-012, F114-09 to F114-13 & F114-20 each failed the check `v1.1.4.json` names & exited `1`, F114-20 with `FAIL  & nosniff, no-store, loadable by the page of no site it runs as, & with no referrer`, & with the control C114-03 it passed 80. Of the Inspector's own faults, I114-01, the frame gate reading `Sec-Fetch-Dest` alone, failed `an app's page asked for into a frame of another site is refused, 403, in a sentence in a sandbox` & named the 200 it was answered. Run again in the planter's copy once every fault was put back, 80.
-- **Status:** CALIBRATED on 2026-12-11. Expires 2027-01-01.
+- **Status:** CALIBRATED on 2026-12-11. Expires 2028-01-01.
 
 ## T-HRCLOUD3-017 `v1.1.4.json`
 
@@ -367,7 +369,7 @@ Every tool here needs a tree that no account but root can write, as a release un
   - A fault is only as strong as the check it names.
   - v1.1.4's changes to the browser check's steps that waited too little end races, & have no fault: no fault planted in one fails every run.
 - **Calibrated:** 2026-12-11, by the Inspector for [REL-HRCloud3-v1.1.4](../../RECORDS/RELEASES/REL-HRCloud3-v1.1.4.md), where this list is blob `c2083ec`. Planted by T-HRCLOUD3-012 in Chrome for Testing 158.0.8127.107, its 27 entries came out as declared: every fault was killed by the check it names, & the three controls survived. The workspace restarted while F114-14 ran, & the planter stopped there, with F114-01 to F114-13, C114-01 & C114-02 as declared. HRC3-Apps.js was put back from the archive, the copy then matched the tree, & the planter, given F114-14 to F114-24 & C114-03, printed `12 declared, 12 planted. 12 as declared: 11 killed by the check named, 1 controls survived. 0 not as declared.` & exited `0`.
-- **Status:** CALIBRATED on 2026-12-11. Expires 2027-01-01.
+- **Status:** CALIBRATED on 2026-12-11. Expires 2028-01-01.
 
 ## T-HRCLOUD3-018 `hrconvert2-check.sh`, HRCloud3's copy
 
@@ -381,7 +383,7 @@ Every tool here needs a tree that no account but root can write, as a release un
 - **Twin:** `hrconvert2-check.py`, T-HRPROPRIETARY-001, which reads the lists the same way.
 - **Limits:** as T-HRPROPRIETARY-002's. Reconciliation is canon's: ENGINE_RECONCILIATION_HRCLOUD3.txt proposes the change.
 - **Calibrated:** 2026-12-11, by the Inspector for [REL-HRCloud3-v1.1.4](../../RECORDS/RELEASES/REL-HRCloud3-v1.1.4.md), where this tool is blob `66acf50`, by its own command inside T-HRPROPRIETARY-008. On the tested tree it checked 109 PHP files & printed `Every check passed.`, exit `0`. With `$EngineAcceptedPipelines = array('Fake' => 'v1.0.0');` on its one line it printed `PIN  the contract pins Fake & Resources/Pipelines/Fake/pipelineConfig.php is not installed` & exited `1`. With `$RequiredAppCoreVersion` moved to `v5.1.3ur` it printed `PIN  AppCore is pinned at 5.1.3ur & appCore.php declares 5.1.4ur` & exited `1`, & its twin, T-HRPROPRIETARY-001, said the same in the same words. Put back, every check passed, exit `0`. Canon's copy, T-HRPROPRIETARY-002 at `5c3eb01`, printed its *Can fail* line's PIN finding on the tested tree, the fault this copy corrects.
-- **Status:** CALIBRATED on 2026-12-11. Expires 2027-01-01.
+- **Status:** CALIBRATED on 2026-12-11. Expires 2028-01-01.
 
 ## Outside this register
 

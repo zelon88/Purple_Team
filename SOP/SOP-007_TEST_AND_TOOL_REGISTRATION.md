@@ -50,7 +50,7 @@ A tool that has never been seen to fail is not calibrated, however long it has p
 
 ## Expiry
 
-Every calibration expires on **January 1st** of the year after it was given, the same day as dependency approvals, so approval & calibration are renewed in one season. Expiries are batched by product, so each product team handles its whole batch in one exchange with the Purple Team. An expired tool is used as `PENDING` until it is calibrated again.
+Every calibration expires on **January 1st**, the same day as dependency approvals & claim clearances, so all three are renewed in one season, November & December. A calibration given on or after November 1st expires on January 1st of the year after next. One given earlier in the year expires on the next January 1st. ([MN-0006](../MEETINGS/MN-0006.md).) Expiries are batched by product, so each product team handles its whole batch in one exchange with the Purple Team. An expired tool is used as `PENDING` until it is calibrated again.
 
 ## Status
 
