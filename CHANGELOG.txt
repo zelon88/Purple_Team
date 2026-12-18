@@ -578,3 +578,11 @@ COMMIT 12/18/2026
 TR-HRCloud3 at v1.1.4's commit.
 
 -TR-HRCloud3: entries 001, 005, 008 & 015 to 018 name commit b86982c, HRCloud3 v1.1.4, whose tree is the inspected tree, c0f9fba.
+
+--------------------
+COMMIT 12/18/2026
+TR-HRCloud3: v1.1.5's tools, with the delivery.
+
+-TR-HRCloud3: T-HRCLOUD3-001, 002, 005, 008 & 015 name their v1.1.5 copies in the drop in, by its SHA-256 & each tool's blob, & are PENDING for them. Each keeps every line the Inspector wrote.
+-New T-HRCLOUD3-019, v1.1.5.json, the faults v1.1.5 is calibrated with. PENDING.
+-What v1.1.5's counts were read from, & that every test, checker & harness of canon's in v1.1.5 is canon v5.1.5's but the four suites & the checker HRCloud3 changed.
