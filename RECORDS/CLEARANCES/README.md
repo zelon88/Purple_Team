@@ -23,6 +23,14 @@ A clearance is `CLEARED` only while all of these hold:
 
 A lapsed or suspended claim comes down from public pages until it is cleared again. A dispute over wording goes to the Owner.
 
+## Renewal
+
+The Purple Team renews a clearance by re-checking its evidence against the product's latest pushed release, & appends a dated note to the record naming the version & commit it read & the day the clearance next lapses. A release record's re-confirmation may be the re-check. Without that note, a clearance past its 1 January is `LAPSED`.
+
+## When a linked record closes
+
+When an NCR, CAPA or hold linked to a clearance closes, the commit that closes it appends a dated note to the clearance, saying what changes: its status, its wording, its barred wording, or nothing. Town_Crier reads it there.
+
 ## Embargo
 
 A claim that touches an open embargo is decided in private records. Here it appears only as *held*.
