@@ -19,13 +19,13 @@ A clearance is `CLEARED` only while all of these hold:
 
 1. **Each release re-confirms it.** When a release of the product is inspected, the Inspector re-checks every clearance of that product (WI-003 step 9), & the release record says re-confirmed or not. A clearance not re-confirmed by a release that has been pushed is `LAPSED`.
 2. **Nothing open contradicts it.** An NCR, CAPA or hold that bears on the claim makes it `SUSPENDED` from the day it opens until it closes. The Purple Team marks it.
-3. **It is within its year.** Every clearance lapses on 1 January, with tool calibrations & dependency approvals, & is renewed in that season.
+3. **It is within its year.** Every clearance lapses on 1 January, with tool calibrations & dependency approvals. One given or renewed on or after 1 November lapses on 1 January of the year after next, so the work of November & December counts for the year ahead ([MN-0006](../../MEETINGS/MN-0006.md)). One given earlier in the year lapses on the next 1 January.
 
 A lapsed or suspended claim comes down from public pages until it is cleared again. A dispute over wording goes to the Owner.
 
 ## Renewal
 
-The Purple Team renews a clearance by re-checking its evidence against the product's latest pushed release, & appends a dated note to the record naming the version & commit it read & the day the clearance next lapses. A release record's re-confirmation may be the re-check. Without that note, a clearance past its 1 January is `LAPSED`.
+Renewal is done in November or December. The Purple Team renews a clearance by re-checking its evidence against the product's latest pushed release, & appends a dated note to the record naming the version & commit it read & the day the clearance next lapses. A release record's re-confirmation may be the re-check. Without that note, a clearance past its 1 January is `LAPSED`.
 
 ## When a linked record closes
 

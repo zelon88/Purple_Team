@@ -3,7 +3,7 @@
 **Product:** HRConvert2
 **Repository:** https://github.com/zelon88/HRConvert2
 **Owning chat:** the HRConvert2 product chat
-**Last updated:** 2026-12-12
+**Last updated:** 2026-12-18
 
 Registered under [SOP-007](../../SOP/SOP-007_TEST_AND_TOOL_REGISTRATION.md). T-HRCONVERT2-001 to 008 were registered at commit `84bf0944196fe540d8768d6c09647baec99112ec`, where HRConvert2's v4.4.3 tag points. v4.4.4 changes 001, 003, 004 & 005, adds 009 to 014 under [NCR-0010](../../RECORDS/NCR/NCR-0010.md), & retires 007. Those entries are at commit `2f9473c0b24311bdcc8d4faa96d210f3de2981e4`, HRConvert2 v4.4.4, whose tree, `b16ff80f8c0b0ea47fe19dbb490cbaf783030b22`, is the tree REL-HRConvert2-v4.4.4 inspected, with v4.4.3's file modes kept. Before the push they named the drop in `HRConvert2-v4.4.4.tar.gz`, SHA-256 `7635221666a0dec0ef60ad5b429e8f92546b296fdb15c73d7967ee7e17521d82`, which the Inspector received.
 
@@ -21,7 +21,7 @@ The repository holds one fixture, T-HRCONVERT2-014, from v4.4.4. Each suite carr
 
 No "Can fail" line below is a calibration. Each fault was planted by the HRConvert2 chat, which maintains these tools. From v4.4.4 each is declared in T-HRCONVERT2-014 & planted by T-HRCONVERT2-013, in a copy of the tree or in an installation kept for testing, never in the repository, so an Inspector plants the same faults & sees the same failures.
 
-**Calibrated on 2026-12-11.** The Inspector for [REL-HRConvert2-v4.4.4](../../RECORDS/RELEASES/REL-HRConvert2-v4.4.4.md) calibrated T-HRCONVERT2-001 to 004 & 009 to 014 under WI-003, each by its own command below: in the drop in unpacked over a `git -c tar.umask=022 archive` of `84bf094`, in scratch copies of that tree, & in an installation of the v4.4.3 tag upgraded to it. Each passed the tested tree, failed on the fault T-HRCONVERT2-014 declares for it or on one the Inspector planted, & passed again with the file put back byte for byte, & each failure named its check & what it saw. Each entry's *Calibrated* line names the tool's blob as delivered. T-HRCONVERT2-012 is calibrated in Chrome Headless Shell 158.0.8127.107 & 160.0.8195.19, driven by Playwright 1.63.0 for Python, & not in Chrome for Testing 160.0.8195.19's new headless mode, where it failed a good tree. T-HRCONVERT2-005 could not run in the Inspector's workspace, & 006 & 008 were not run, so those three stay PENDING. Every calibration expires on 2027-01-01.
+**Calibrated on 2026-12-11.** The Inspector for [REL-HRConvert2-v4.4.4](../../RECORDS/RELEASES/REL-HRConvert2-v4.4.4.md) calibrated T-HRCONVERT2-001 to 004 & 009 to 014 under WI-003, each by its own command below: in the drop in unpacked over a `git -c tar.umask=022 archive` of `84bf094`, in scratch copies of that tree, & in an installation of the v4.4.3 tag upgraded to it. Each passed the tested tree, failed on the fault T-HRCONVERT2-014 declares for it or on one the Inspector planted, & passed again with the file put back byte for byte, & each failure named its check & what it saw. Each entry's *Calibrated* line names the tool's blob as delivered. T-HRCONVERT2-012 is calibrated in Chrome Headless Shell 158.0.8127.107 & 160.0.8195.19, driven by Playwright 1.63.0 for Python, & not in Chrome for Testing 160.0.8195.19's new headless mode, where it failed a good tree. T-HRCONVERT2-005 could not run in the Inspector's workspace, & 006 & 008 were not run, so those three stay PENDING. Every calibration expires on 2028-01-01, under SOP-007 & MN-0006.
 
 **Calibrated on 2026-12-11, for v4.4.5.** The Inspector for [REL-HRConvert2-v4.4.5](../../RECORDS/RELEASES/REL-HRConvert2-v4.4.5.md) calibrated T-HRCONVERT2-014's v4.4.5 copy under WI-003, & found every other entry's file to be the blob calibrated above, byte for byte. T-HRCONVERT2-005 again could not run, & 006 & 008 were not run.
 
@@ -33,24 +33,26 @@ No "Can fail" line below is a calibration. Each fault was planted by the HRConve
 
 ## Summary
 
+**Expiry, 2026-12-18.** By [MN-0006](../../MEETINGS/MN-0006.md), a calibration given on or after 1 November expires on 1 January of the year after next. Every calibration here was given in December 2026, so each expires on 2028-01-01.
+
 | ID | Tool | Kind | Status | Expires |
 | :--- | :--- | :--- | :--- | :--- |
-| T-HRCONVERT2-001 | `Documentation/Build/hrconvert2-test-addresses-cli.php` | Suite | CALIBRATED | 2027-01-01 |
-| T-HRCONVERT2-002 | `Documentation/Build/hrconvert2-test-cliargs-cli.php` | Suite | CALIBRATED | 2027-01-01 |
-| T-HRCONVERT2-003 | `Documentation/Build/hrconvert2-test-redeclare-cli.php` | Suite | CALIBRATED | 2027-01-01 |
-| T-HRCONVERT2-004 | `Documentation/Build/hrconvert2-test-scad-cli.php` | Suite | CALIBRATED | 2027-01-01 |
+| T-HRCONVERT2-001 | `Documentation/Build/hrconvert2-test-addresses-cli.php` | Suite | CALIBRATED | 2028-01-01 |
+| T-HRCONVERT2-002 | `Documentation/Build/hrconvert2-test-cliargs-cli.php` | Suite | CALIBRATED | 2028-01-01 |
+| T-HRCONVERT2-003 | `Documentation/Build/hrconvert2-test-redeclare-cli.php` | Suite | CALIBRATED | 2028-01-01 |
+| T-HRCONVERT2-004 | `Documentation/Build/hrconvert2-test-scad-cli.php` | Suite | CALIBRATED | 2028-01-01 |
 | T-HRCONVERT2-005 | `Documentation/Build/hrconvert2-test-egress.sh` | Harness | PENDING | |
 | T-HRCONVERT2-006 | `.github/workflows/docker-build.yml`, step `Smoke test` | Harness | PENDING | |
 | T-HRCONVERT2-007 | `Documentation/Build/bisect.sh` | Probe | RETIRED | |
 | T-HRCONVERT2-008 | `Documentation/Build/diagnose-bwrap.sh` | Probe | PENDING | |
-| T-HRCONVERT2-009 | `Documentation/Build/hrconvert2-run-suites.sh` | Harness | CALIBRATED | 2027-01-01 |
-| T-HRCONVERT2-010 | `Documentation/Build/hrconvert2-test-e2e.py` | Harness | CALIBRATED | 2027-01-01 |
-| T-HRCONVERT2-011 | `Documentation/Build/hrconvert2-test-dropin.py` | Harness | CALIBRATED | 2027-01-01 |
-| T-HRCONVERT2-012 | `Documentation/Build/hrconvert2-test-signin.py` | Suite | CALIBRATED | 2027-01-01 |
-| T-HRCONVERT2-013 | `Documentation/Build/hrconvert2-plant-faults.py` | Harness | CALIBRATED | 2027-01-01 |
-| T-HRCONVERT2-014 | `Documentation/Build/hrconvert2-faults.txt` | Fixture | CALIBRATED | 2027-01-01 |
-| T-HRCONVERT2-015 | `Documentation/Build/hrconvert2-test-html.py` | Harness | CALIBRATED | 2027-01-01 |
-| T-HRCONVERT2-016 | `Documentation/Build/Tests/test_userkeys-cli.php`, HRConvert2's copy | Suite | CALIBRATED | 2027-01-01 |
+| T-HRCONVERT2-009 | `Documentation/Build/hrconvert2-run-suites.sh` | Harness | CALIBRATED | 2028-01-01 |
+| T-HRCONVERT2-010 | `Documentation/Build/hrconvert2-test-e2e.py` | Harness | CALIBRATED | 2028-01-01 |
+| T-HRCONVERT2-011 | `Documentation/Build/hrconvert2-test-dropin.py` | Harness | CALIBRATED | 2028-01-01 |
+| T-HRCONVERT2-012 | `Documentation/Build/hrconvert2-test-signin.py` | Suite | CALIBRATED | 2028-01-01 |
+| T-HRCONVERT2-013 | `Documentation/Build/hrconvert2-plant-faults.py` | Harness | CALIBRATED | 2028-01-01 |
+| T-HRCONVERT2-014 | `Documentation/Build/hrconvert2-faults.txt` | Fixture | CALIBRATED | 2028-01-01 |
+| T-HRCONVERT2-015 | `Documentation/Build/hrconvert2-test-html.py` | Harness | CALIBRATED | 2028-01-01 |
+| T-HRCONVERT2-016 | `Documentation/Build/Tests/test_userkeys-cli.php`, HRConvert2's copy | Suite | CALIBRATED | 2028-01-01 |
 
 The four suites run the same way. Each runs from the root of the tree, beside `convertCore.php`, as any user, & a suite started as root drops its privilege first & says so. Each lifts the functions it tests out of their source file & runs them alone, so it loads no configuration, writes nothing & needs no network. Each exits `0` when every case is right, `1` when any is wrong, & `2` when it cannot find its source file from where it was started.
 
@@ -69,7 +71,7 @@ The four suites run the same way. Each runs from the root of the tree, beside `c
   - It judges addresses as written. A host name, & what it resolves to, is not seen.
   - It lifts `isPubliclyRoutableIP()` & `addressIsInRange()` out of `engine.php` with a stand-in for `purgeSensitiveMemory()`, so the code that calls them is not seen.
 - **Calibrated:** 2026-12-11, by the Inspector for REL-HRConvert2-v4.4.4, in a scratch copy of the drop in over `84bf094`, where this tool is blob `0015cf2`, as delivered. On the tested tree it printed `20 addresses tested, 0 wrong` & exited `0`. With F01 planted by T-HRCONVERT2-013 it printed `20 addresses tested, 5 wrong` & exited `1`, & so it did with the same fault under another name, the Inspector's own. Put back, it passed again.
-- **Status:** CALIBRATED on 2026-12-11. Expires 2027-01-01.
+- **Status:** CALIBRATED on 2026-12-11. Expires 2028-01-01.
 
 ## T-HRCONVERT2-002 `hrconvert2-test-cliargs-cli.php`
 
@@ -86,7 +88,7 @@ The four suites run the same way. Each runs from the root of the tree, beside `c
   - Agreement with the inline parser shows that nothing changed when the kernel's parser replaced it, not that either is right. The table written by hand is what holds the parser to its intent.
   - It lifts `parseArgumentVector()` alone, with a stand-in for `purgeSensitiveMemory()`, so what the kernel does with the answer is not seen.
 - **Calibrated:** 2026-12-11, by the Inspector for REL-HRConvert2-v4.4.4, in a scratch copy of the drop in over `84bf094`, where this tool is blob `5e26624`, this commit's byte for byte. On the tested tree it printed its counts with nothing wrong, `the comparison caught 5 of 5 planted wrong answers` & `PASS`, & exited `0`. With F02 planted it printed `16 vectors re-parsed upper cased, 14 case sensitivities` & exited `1`. Put back, it passed again.
-- **Status:** CALIBRATED on 2026-12-11. Expires 2027-01-01.
+- **Status:** CALIBRATED on 2026-12-11. Expires 2028-01-01.
 
 ## T-HRCONVERT2-003 `hrconvert2-test-redeclare-cli.php`
 
@@ -103,7 +105,7 @@ The four suites run the same way. Each runs from the root of the tree, beside `c
   - It covers four idioms, with `redeclare()`, `purgeSensitiveMemory()` & `getChildFunction()` lifted out of the kernel, so the callers themselves are not seen.
   - Until v4.4.4, a fault that emptied an array stopped it before its count line, as the first fault above did. From v4.4.4 an idiom that stops PHP is reported failing & the idioms after it still run.
 - **Calibrated:** 2026-12-11, by the Inspector for REL-HRConvert2-v4.4.4, in a scratch copy of the drop in over `84bf094`, where this tool is blob `1ca3853`, as delivered. On the tested tree it printed `4 idioms tested, 0 failing` & exited `0`. With F03 planted it printed four `FAIL` lines, the array merge's as `stopped by TypeError, array_merge(): Argument #1 must be of type array, null given`, & `4 idioms tested, 4 failing`, & exited `1`, as *Can fail* says. Put back, it passed again.
-- **Status:** CALIBRATED on 2026-12-11. Expires 2027-01-01.
+- **Status:** CALIBRATED on 2026-12-11. Expires 2028-01-01.
 
 ## T-HRCONVERT2-004 `hrconvert2-test-scad-cli.php`
 
@@ -120,7 +122,7 @@ The four suites run the same way. Each runs from the root of the tree, beside `c
   - OpenSCAD never runs, so what OpenSCAD itself would read is not seen.
   - It lifts three functions out of the pipeline, with stand-ins for `errorEntry()`, `getExtension()` & `purgeSensitiveMemory()`, so the rest of the pipeline is not seen.
 - **Calibrated:** 2026-12-11, by the Inspector for REL-HRConvert2-v4.4.4, in a scratch copy of the drop in over `84bf094`, where this tool is blob `74c1536`, as delivered. On the tested tree it printed `18 evasions tested, 0 wrong` & `11 rewrites tested, 0 wrong` & exited `0`. With F04 planted it printed `18 evasions tested, 8 wrong` & exited `1`. Put back, it passed again.
-- **Status:** CALIBRATED on 2026-12-11. Expires 2027-01-01.
+- **Status:** CALIBRATED on 2026-12-11. Expires 2028-01-01.
 
 ## T-HRCONVERT2-005 `hrconvert2-test-egress.sh`
 
@@ -206,7 +208,7 @@ The four suites run the same way. Each runs from the root of the tree, beside `c
   - It runs no tool that needs more than a tree: the end to end, drop in, sign in & egress tests are run on their own.
   - It runs the tree it is in. It does not check that the tree is the release.
 - **Calibrated:** 2026-12-11, by the Inspector for REL-HRConvert2-v4.4.4, in the drop in's tree over `84bf094` & a scratch copy of it outside `/tmp`, where this tool is blob `75be6d2`, as delivered. With `--rounds=10` it printed `ALL PASSED. 174 suite runs.` & exited `0`. With F05 planted it printed `FAIL  hrconvert2-test-addresses` & exited `1`. With `printableText()` no longer replacing DEL in `Resources/Kernel/kernel.php`, T-HRPROPRIETARY-014's declared fault, `--rounds=2 test_kernel test_pages` printed `FAIL  test_kernel` with `test_kernel: 170 checks, 168 passed, 2 failed.` in each round, test_pages passing, & `2 of 4 suite runs FAILED.`, & exited `1`. Put back, it printed `ALL PASSED. 4 suite runs.` & exited `0`.
-- **Status:** CALIBRATED on 2026-12-11. Expires 2027-01-01.
+- **Status:** CALIBRATED on 2026-12-11. Expires 2028-01-01.
 
 ## T-HRCONVERT2-010 `hrconvert2-test-e2e.py`
 
@@ -225,7 +227,7 @@ The four suites run the same way. Each runs from the root of the tree, beside `c
   - A model route through trimesh is converted only where `-v` reports 3D models ready, which from v4.4.6 needs trimesh installed by `--setup --install-depends --subsystem="3D Models"`. Each route converts one small solid, & the ply & glb are judged by their first bytes, the stl by its size.
 - **Calibrated:** 2026-12-11, by the Inspector for REL-HRConvert2-v4.4.4, against an installation of the v4.4.3 tag upgraded to the drop in, with accounts on, where this tool is blob `05b027c`, as delivered. Upgraded each of three ways, the installation passed it: `hrconvert2-test-e2e: 28 checks, 28 passed, 0 failed.`, exit `0`, a picture & a model skipped because `-v` reported neither ready on that host. With F11 planted it printed `FAIL  1.8 --help-all exits 0`, & with F12 & F13 `FAIL  2.3 with accounts on`, & exited `1` each. Put back, each passed again.
 - **Calibrated, v4.4.6's copy:** 2026-12-11, by the Inspector for [REL-HRConvert2-v4.4.6](../../RECORDS/RELEASES/REL-HRConvert2-v4.4.6.md), where this tool is blob `911432c`, as delivered. On installations of v4.4.5 upgraded to the drop in by T-HRCONVERT2-011 & by hand, & of the v4.4.4 tag upgraded by its own `-u`, with accounts on & trimesh installed, it printed `hrconvert2-test-e2e: 31 checks, 31 passed, 0 failed.`, a picture skipped. trimesh ran in the Inspector's stand-in for Python 3.14, CPython 3.13.18, because this workspace could not reach `www.python.org`. Planted by T-HRCONVERT2-013, F11 printed `FAIL  1.8`, F12 & F13 `FAIL  2.3`, & F19 `FAIL  2.5 a model in stl converts over HTTP to ply`, & a fault of the Inspector's, the bridge's middle file written as a 3ds, `FAIL  2.5`. Each exited `1` & passed again once taken out.
-- **Status:** CALIBRATED, for v4.4.6's copy, blob `911432c`, on 2026-12-11. Expires 2027-01-01. The first *Calibrated* line is v4.4.4's copy's, which expires 2027-01-01 too.
+- **Status:** CALIBRATED, for v4.4.6's copy, blob `911432c`, on 2026-12-11. Expires 2028-01-01. The first *Calibrated* line is v4.4.4's copy's, which expires 2028-01-01 too.
 
 ## T-HRCONVERT2-011 `hrconvert2-test-dropin.py`
 
@@ -243,7 +245,7 @@ The four suites run the same way. Each runs from the root of the tree, beside `c
   - Until v4.4.6 Part 2 unpacked without `--touch` & restarted the web server, so it did not walk the documented route. REL-HRConvert2-v4.4.4, finding 11. From v4.4.6 it does, & a command of the host's own is `--restart`'s.
 - **Calibrated:** 2026-12-11, by the Inspector for REL-HRConvert2-v4.4.4, where this tool is blob `7078c03`, as delivered. Part 1, the drop in over a `git -c tar.umask=022 archive` of `84bf094` against the release tree, passed 7 of 7, 37 files. It failed on three of the Inspector's: an archive without `hrconvert2-test-signin.py`, `FAIL  1.5`; an archive holding `Resources/config.php`, `FAIL  1.1` & `FAIL  1.3`; & a release folder with a line added to `Documentation/CHANGELOG.txt`, `FAIL  1.7`, naming that file. Each exited `1`. Part 2, over an installation of the v4.4.3 tag with accounts on, passed 6 of 6. With an archive whose `convertCore.php` does not parse it printed `FAIL  2.4 -fp from / finishes` & `FAIL  2.6 -v names 4.4.4`, each with PHP's parse error, & exited `1`. Over the v4.4.3 installation restored, it passed 6 of 6 again.
 - **Calibrated, v4.4.6's copy:** 2026-12-11, by the Inspector for [REL-HRConvert2-v4.4.6](../../RECORDS/RELEASES/REL-HRConvert2-v4.4.6.md), where this tool is blob `d83c2cc`, as delivered. Part 1, the drop in over a `git -c tar.umask=022 archive` of `8c1df5a` against the release tree, passed 7 of 7, 65 files. It failed on three of the Inspector's: an archive without `hrconvert2-test-html.py`, `FAIL  1.5`; one holding `Resources/config.php`, `FAIL  1.1` & `FAIL  1.3`; & a release folder with a line added to `Documentation/CHANGELOG.txt`, `FAIL  1.7`. Each exited `1`, & the real pair passed 7 of 7 again. Part 2, over an installation of v4.4.5 with accounts on, passed 7 of 7. With an archive whose `convertCore.php` does not parse it printed `FAIL  2.4`, `FAIL  2.5` & `FAIL  2.8` & exited `1`. From the restored installation, the real archive passed 7 of 7 again.
-- **Status:** CALIBRATED, for v4.4.6's copy, blob `d83c2cc`, on 2026-12-11. Expires 2027-01-01. The first *Calibrated* line is v4.4.4's copy's, which expires 2027-01-01 too.
+- **Status:** CALIBRATED, for v4.4.6's copy, blob `d83c2cc`, on 2026-12-11. Expires 2028-01-01. The first *Calibrated* line is v4.4.4's copy's, which expires 2028-01-01 too.
 
 ## T-HRCONVERT2-012 `hrconvert2-test-signin.py`
 
@@ -278,7 +280,7 @@ The four suites run the same way. Each runs from the root of the tree, beside `c
 - **Calibrated:** 2026-12-11, by the Inspector for REL-HRConvert2-v4.4.4, against an installation of the v4.4.3 tag upgraded to the drop in, in Chrome Headless Shell 158.0.8127.107 & 160.0.8195.19 driven by Playwright 1.63.0 for Python, where this tool is blob `5a38185`, as delivered. On installations upgraded by the drop in & by v4.4.3's own `-u` it printed `hrconvert2-test-signin: 23 checks, 23 passed, 0 failed.` & exited `0`, in each of three browsers. Planted by T-HRCONVERT2-013, F07 printed `FAIL  2.5`, F08 `FAIL  2.2`, F09 `FAIL  2.8`, F10 `FAIL  3.4` & F14 `FAIL  3.1`, each exiting `1` & passing again once taken out, in both shells. Against the installed v4.4.3 it failed 10 of 23, 2.2 to 2.6, 2.8 & 3.4 to 3.7, in each browser. Not calibrated in Chrome for Testing 160.0.8195.19's new headless mode, where it failed a good tree, as *Limits* says.
 - **Calibrated, v4.4.6's copy:** 2026-12-11, by the Inspector for [REL-HRConvert2-v4.4.6](../../RECORDS/RELEASES/REL-HRConvert2-v4.4.6.md), where this tool is blob `64fef1b`, as delivered, through Playwright 1.63.0 for Python. On installations of v4.4.5 & of the v4.4.4 tag upgraded to the drop in, it printed `hrconvert2-test-signin: 27 checks, 27 passed, 0 failed.` in Chrome Headless Shell 158.0.8127.107, & in 6 of 6 runs in Chrome for Testing 158.0.8127.107's new headless mode. Planted by T-HRCONVERT2-013, F07 to F10 & F14 printed their declared lines, F15 `FAIL  2.9` & F16 `FAIL  2.11`, each exiting `1` & passing again once taken out. Two faults of the Inspector's were `MISSED`: see *Limits*.
 - **Calibrated, v4.4.7's copy:** 2026-12-12, by the Inspector for [REL-HRConvert2-v4.4.7](../../RECORDS/RELEASES/REL-HRConvert2-v4.4.7.md), where this tool is blob `79f37a8`, as delivered, through Playwright 1.63.0 for Python in Chrome Headless Shell 158.0.8127.107. On an installation of the v4.4.6 tag upgraded to the drop in by T-HRCONVERT2-011, it printed `hrconvert2-test-signin: 50 checks, 50 passed, 0 failed.` in three whole runs, & once each on installations upgraded by hand & by v4.4.6's own `-u`. Planted by T-HRCONVERT2-013, F07 printed `FAIL  2.5`, F21 `FAIL  4.3`, F22 `FAIL  5.2`, F23 `FAIL  4.6`, F24 `FAIL  6.2`, F25 `FAIL  7.3`, F26 `FAIL  6.3` & F27 `FAIL  7.4`, F08 to F10 & F14 to F16 their declared lines, & three faults of the Inspector's `FAIL  6.6`, `FAIL  7.5` & `FAIL  7.3`, each exiting `1` & passing again once taken out. Two faults of the Inspector's were `MISSED`: see *Limits*.
-- **Status:** CALIBRATED, for v4.4.7's copy, blob `79f37a8`, on 2026-12-12. Expires 2027-01-01. The earlier *Calibrated* lines are v4.4.4's & v4.4.6's copies', which expire 2027-01-01 too.
+- **Status:** CALIBRATED, for v4.4.7's copy, blob `79f37a8`, on 2026-12-12. Expires 2028-01-01. The earlier *Calibrated* lines are v4.4.4's & v4.4.6's copies', which expire 2028-01-01 too.
 
 ## T-HRCONVERT2-013 `hrconvert2-plant-faults.py`
 
@@ -296,7 +298,7 @@ The four suites run the same way. Each runs from the root of the tree, beside `c
   - Until v4.4.6 it kept no output of a run with the fault taken out, so a `NO PASS` could not be explained afterwards. REL-HRConvert2-v4.4.4, finding 2. From v4.4.6 it keeps each run's output, with the fault & with it taken out, in a new folder of its own in `/tmp`, & a `NO PASS` line says how the run taken out ended.
 - **Calibrated:** 2026-12-11, by the Inspector for REL-HRConvert2-v4.4.4, where this tool is blob `1c98658`, as delivered. With every fault of T-HRCONVERT2-014 but F06, in a scratch copy of the drop in over `84bf094` & an installation of the v4.4.3 tag upgraded to it, it printed `hrconvert2-plant-faults: 13 faults, 13 caught & passed again, 0 not, 0 skipped.` & exited `0`, & every file of the installation matched its list afterwards. With a list of the Inspector's, a comment changed, a text in no file, a text in its file twice, F01's fault under another name & each framing header taken out alone, it printed `MISSED`, `REFUSED`, `REFUSED`, `CAUGHT`, & `MISSED` for each header alone, ended `6 faults, 1 caught & passed again, 5 not, 0 skipped.` & exited `1`, every file written back byte for byte.
 - **Calibrated, v4.4.6's copy:** 2026-12-11, by the Inspector for [REL-HRConvert2-v4.4.6](../../RECORDS/RELEASES/REL-HRConvert2-v4.4.6.md), where this tool is blob `e75c268`, as delivered. With every fault of T-HRCONVERT2-014 but F06, on an installation of v4.4.5 upgraded to the drop in, it printed `hrconvert2-plant-faults: 19 faults, 19 caught & passed again, 0 not, 0 skipped.` With seven faults of the Inspector's it printed `MISSED` for the page's base target no longer read & for `submit()` no longer taking out a stale key, both missed by T-HRCONVERT2-012, `MISSED` for a comment, `REFUSED` for a text in no file, & `CAUGHT` for F19's fault under another name, for the Original taskbar's Start Over given its name & for the bridge's middle file written as a 3ds, ended `7 faults, 3 caught & passed again, 4 not, 0 skipped.` & exited `1`. With F15 to F20 alone, on an installation of v4.4.5 updated to v4.4.6 by its own `-u`, it ended `6 faults, 6 caught & passed again, 0 not, 0 skipped.` Every file of each installation matched its list afterwards, & each run's output was kept in a folder of its own in `/tmp`.
-- **Status:** CALIBRATED, for v4.4.6's copy, blob `e75c268`, on 2026-12-11. Expires 2027-01-01. The first *Calibrated* line is v4.4.4's copy's, which expires 2027-01-01 too.
+- **Status:** CALIBRATED, for v4.4.6's copy, blob `e75c268`, on 2026-12-11. Expires 2028-01-01. The first *Calibrated* line is v4.4.4's copy's, which expires 2028-01-01 too.
 
 ## T-HRCONVERT2-014 `hrconvert2-faults.txt`
 
@@ -319,7 +321,7 @@ The four suites run the same way. Each runs from the root of the tree, beside `c
   - 2026-12-11, by the Inspector for [REL-HRConvert2-v4.4.5](../../RECORDS/RELEASES/REL-HRConvert2-v4.4.5.md), where this list is blob `c3c0cdc`, SHA-256 `c4f8a0072fa460cdddc85989c81b0235b213e49c98d5746bae4b6b1a2ee3bee8`, as delivered in the v4.4.5 drop in. Planted by T-HRCONVERT2-013 on an installation of v4.4.4 upgraded to the drop in, every fault but F06 was found exactly once & caught by the tool it names, which printed the line it declares: `13 faults, 13 caught & passed again, 0 not, 0 skipped.`, exit `0`. v4.4.4's list on the same installation gave F11 `NO PASS`, exit `1`. A list of the Inspector's gave `MISSED` for a comment no tool reads, `REFUSED` for a text in no file & for one in its file 203 times, `MISSED` for F01's fault with an Expect line the tool never prints, `NO PASS` for F11's with v4.4.4 expected, & `CAUGHT` for F01's under another name, exit `1`. Every file of the installation was written back byte for byte.
   - 2026-12-11, by the Inspector for [REL-HRConvert2-v4.4.6](../../RECORDS/RELEASES/REL-HRConvert2-v4.4.6.md), where this list is blob `f41e116`, as delivered in the v4.4.6 drop in. Planted by T-HRCONVERT2-013 on an installation of v4.4.5 upgraded to the drop in, every fault but F06 was found exactly once & caught by the tool it names, which printed the line it declares: `19 faults, 19 caught & passed again, 0 not, 0 skipped.` F15 to F20 alone, on another installation, gave `6 faults, 6 caught & passed again, 0 not, 0 skipped.` A fault of the Inspector's whose text is in no file was `REFUSED` & never planted.
   - 2026-12-12, by the Inspector for [REL-HRConvert2-v4.4.7](../../RECORDS/RELEASES/REL-HRConvert2-v4.4.7.md), where this list is blob `b2d0868`, as delivered in the v4.4.7 drop in. Planted by T-HRCONVERT2-013 on an installation of the v4.4.6 tag upgraded to the drop in, every fault but F06 was found exactly once, & each but F19 was caught by the tool it names, which printed the line it declares: `26 faults, 25 caught & passed again, 1 not, 0 skipped.` F19 was `MISSED` because that host has no 3D models: see *Limits*. A fault of the Inspector's whose text is in no file was `REFUSED` & never planted.
-- **Status:** CALIBRATED, for v4.4.7's copy, blob `b2d0868`, on 2026-12-12. Expires 2027-01-01. The earlier *Calibrated* lines are v4.4.4's, v4.4.5's & v4.4.6's copies', which expire 2027-01-01 too.
+- **Status:** CALIBRATED, for v4.4.7's copy, blob `b2d0868`, on 2026-12-12. Expires 2028-01-01. The earlier *Calibrated* lines are v4.4.4's, v4.4.5's & v4.4.6's copies', which expire 2028-01-01 too.
 
 ## T-HRCONVERT2-015 `hrconvert2-test-html.py`
 
@@ -338,7 +340,7 @@ The four suites run the same way. Each runs from the root of the tree, beside `c
   - An error in the console is charged to the next page kept, so an error on the way to a page is named by that page, & one after the last page, signing out, is not seen.
   - Each page is drawn with the nine files it uploads, in one session, & signed in with what the account holds. A page drawn from other files is not seen.
 - **Calibrated:** 2026-12-11, by the Inspector for [REL-HRConvert2-v4.4.6](../../RECORDS/RELEASES/REL-HRConvert2-v4.4.6.md), where this tool is blob `9d4e703`, as delivered, through Playwright 1.63.0 for Python in Chrome Headless Shell 158.0.8127.107, & OpenJDK 21.0.13.1. On an installation of v4.4.5 upgraded to the drop in, with an account named, it printed `hrconvert2-test-html: 36 checks, 36 passed, 0 failed.` in the installation's own language, with vnu 26.01.03 & again with 26.12.9, & 936 of 936 with `--languages=all`. Planted by T-HRCONVERT2-013, F17 printed `FAIL  2.1` as sent, F18 `FAIL  3.2` as drawn & F20 `FAIL  1.3`, & a fault of the Inspector's, the Original taskbar's Start Over given its name, `FAIL  2.1` in Original. Each exited `1` & passed again once taken out.
-- **Status:** CALIBRATED on 2026-12-11, blob `9d4e703`. Expires 2027-01-01.
+- **Status:** CALIBRATED on 2026-12-11, blob `9d4e703`. Expires 2028-01-01.
 
 ## T-HRCONVERT2-016 `test_userkeys-cli.php`, HRConvert2's copy
 
@@ -358,7 +360,7 @@ The four suites run the same way. Each runs from the root of the tree, beside `c
   - Its check that a pass signs nothing in once its sign in is over signs out first, which removes the record, so the pass is never found. A sign in that ended with its record still on disk, as a disabled account's or one given a new password, is not tried: `spendUploadPass()` taking every sign in for live, planted by the Inspector for [REL-HRConvert2-v4.4.7](../../RECORDS/RELEASES/REL-HRConvert2-v4.4.7.md), was `MISSED`. That release's finding 6.
   - It does not see `issueUploadPass()`'s check under the lock that the key asking is the current or the previous one: that check taken out was `MISSED`. `presentSignInKey()` refuses such a key a moment before.
 - **Calibrated:** 2026-12-12, by the Inspector for [REL-HRConvert2-v4.4.7](../../RECORDS/RELEASES/REL-HRConvert2-v4.4.7.md), in the drop in over a `git -c tar.umask=022 archive` of `862857b` & a scratch copy of it outside `/tmp`, where this suite is blob `d012138`, as delivered. Through T-HRCONVERT2-009 it printed `test_userkeys: 83 checks, 83 passed, 0 failed.` in each of ten rounds. With twelve mutations of the Authentication Core, each put back byte for byte, it caught nine, each exiting non-zero: a claim not counted, 7 failing, Part 13's first check among them; a claim never taken back, exit `4`; a pass spent by a request that carries no upload, a trade asked again whatever the new key's life, a spent key with any number taken for a trade asked again, an attempt whose record cannot be opened refused with no warning, a sign in keeping 17 passes, & a pass signing in an upload whenever it began, each failing its own check; & a sign in's record handed back as its account's, failing Part 14's first. Two were `MISSED`, see *Limits*, & a comment changed was `MISSED`, as it should be. Put back, it passed 83 of 83.
-- **Status:** CALIBRATED, for v4.4.7's copy, blob `d012138`, on 2026-12-12. Expires 2027-01-01.
+- **Status:** CALIBRATED, for v4.4.7's copy, blob `d012138`, on 2026-12-12. Expires 2028-01-01.
 
 ## Not registered here
 

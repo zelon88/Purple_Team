@@ -554,3 +554,14 @@ Town_Crier in the Quality Manual. NCR-0029. NCR-0028 closed.
 -NCR-0018: a dated note. Still open at d0c9b12.
 -New NCR-0029: HRConvert2's README & instructions claim an unconditional sandbox, that nothing leaves the server, & a Raspberry Pi, with no record behind them.
 -NCR-0028 closed. The record check passed on main at 0036151.
+
+--------------------
+COMMIT 12/18/2026
+MN-0006: one renewal date, & claim clearances on Opus.
+
+-New MN-0006, the Owner's rulings of 12/18. Approvals, calibrations & clearances all come up on 1 January, & what is given on or after 1 November runs to 1 January of the year after next. Opus clears claims about ScanCore & HRProtect. Town_Crier changes the Owner's profile README by pull request.
+-SOP-007 Expiry & the Clearances README carry the one date. TR-HRCloud3, TR-HRConvert2 & TR-HRProprietary: every calibration of December 2026 expires 2028-01-01.
+-CLR-0001 & CLR-0002: lapse on 2028-01-01, & need no renewal this season.
+-WI-002: claim clearances, for every product, on Opus 5.5 or greater at maximum.
+-WO-0008: builds the November start, as a latest date.
+-Dated notes on MN-0003, MN-0005 & NCR-0013. NCR-0013 item 4 is corrected.
