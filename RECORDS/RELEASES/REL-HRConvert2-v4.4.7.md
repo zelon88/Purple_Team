@@ -309,3 +309,7 @@ This record names no open embargo, & does not give their count.
 The six findings are minor, & none blocks: none is a defect in what v4.4.7 does, & each says why. Finding 1 is systemic, & goes to NCR-0024. Finding 3 is systemic, & goes to NCR-0022. Findings 1, 2, 4, 5 & 6 are the product team's to correct in a later release, finding 6's check canon's too when it takes the core, & the drift check in finding 1 is the Quality Manager's.
 
 The tag needs the Owner's acceptance, written in the release pull request, which the release gate now reads. SOP-005 has a security fix tagged at once once it passes & is pushed, without its week. The commit pushed should have tree `8c8f8ca`, & TR-HRConvert2's entries take that commit.
+
+## Correction, 2026-12-18
+
+Recorded by the Quality Manager. The tags paragraph & the dated note on NCR-0023, & the NCR-0023 in this record's links mean the release gate record, which was issued as NCR-0023 in error & is now [NCR-0027](../NCR/NCR-0027.md). NCR-0023 is again the HRCloud3 write action's, as it was first. [NCR-0028](../NCR/NCR-0028.md) records how it happened. The rest of this record stands as written.
