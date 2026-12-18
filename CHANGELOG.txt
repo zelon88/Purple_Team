@@ -519,3 +519,9 @@ REL-HRProprietary-v5.1.5: PASS. NCR-0025 & NCR-0026.
 -Dated notes on NCR-0009, NCR-0010, NCR-0014, NCR-0016, NCR-0022 & CAPA-0002.
 -SOP-003 step 7: work a closure leaves outside the record becomes a work order or a new NCR first. NCR-0026, the Quality Manager's part.
 -REL-HRProprietary-v5.1.5: the Owner's word on finding 1. The Example's contract stays v4.2.7 for v5.1.5.
+
+--------------------
+COMMIT 12/18/2026
+WI-002: dependency approval audits.
+
+-WI-002: a dependency approval audit, for any product, is Opus 5.5 or greater at maximum. It reads ScanCore's & HRProtect's code & changes none. Fable's rule covers their code & the records their product chats write.
