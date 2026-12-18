@@ -42,6 +42,14 @@ python3 TOOLS/link_check.py
 
 Fails when a relative link in any Markdown file here leads to nothing.
 
+## publish_check.py
+
+```
+python3 TOOLS/publish_check.py
+```
+
+Fails when a product's newest GitHub release is not on Docker Hub, or Docker Hub's `latest` is another image, once six hours have passed since the release. It reads GitHub & Docker Hub, & runs every day in the checks. `--from DIR` reads saved answers instead, for the negative tests. ([NCR-0030](../RECORDS/NCR/NCR-0030.md).)
+
 ## record_check.py
 
 ```

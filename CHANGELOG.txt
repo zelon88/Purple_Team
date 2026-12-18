@@ -572,3 +572,12 @@ NCR-0029's scope. WO-0009.
 
 -NCR-0029: a dated note. It covers the README & the two instructions only. The hardware line in 180 other files' headers is canon's template.
 -New WO-0009, for Canon: the header template makes no hardware claim of its own & points to the README, & a header is updated when its file next changes for another reason.
+
+--------------------
+COMMIT 12/18/2026
+NCR-0030. publish_check.py.
+
+-New NCR-0030: HRConvert2 v4.4.7 was tagged, & its Docker image was never published. The Docker Hub token had expired.
+-New TOOLS/publish_check.py: fails when a product's newest GitHub release is not on Docker Hub as its latest, six hours after it is published. Runs every day in the checks. Five negative tests, one of them today's fault as it stood.
+-The drift job keeps its Monday run only.
+-New R-011: a credential a release depends on expires unnoticed.

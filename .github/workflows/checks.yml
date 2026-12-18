@@ -1,6 +1,6 @@
 # Purple Team checks.
-# Runs the repository's own checks on every push & pull request, & the cross-repository
-# drift check every Monday & on demand.
+# Runs the repository's own checks on every push & pull request, the cross-repository
+# drift check every Monday & on demand, & the publish check every day & on demand.
 # No third party action is used, not even actions/checkout. Every step is a shell command
 # against public repositories, so nothing outside GitHub's runner & git is trusted.
 
@@ -11,6 +11,7 @@ on:
   pull_request:
   schedule:
     - cron: '17 9 * * 1'
+    - cron: '41 13 * * *'
   workflow_dispatch:
 
 permissions:
@@ -38,7 +39,7 @@ jobs:
 
   drift:
     name: Drift across the product repositories
-    if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
+    if: github.event.schedule == '17 9 * * 1' || github.event_name == 'workflow_dispatch'
     runs-on: ubuntu-latest
     steps:
       - name: Fetch this commit & the products
@@ -52,3 +53,18 @@ jobs:
           done
       - name: Drift check
         run: python3 purple_team/TOOLS/drift_check.py clones
+
+  publish:
+    name: Releases reached Docker Hub
+    if: github.event.schedule == '41 13 * * *' || github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Fetch this commit
+        run: |
+          git init -q purple_team
+          git -C purple_team fetch -q --depth 1 "$GITHUB_SERVER_URL/$GITHUB_REPOSITORY" "$GITHUB_SHA"
+          git -C purple_team checkout -q FETCH_HEAD
+      - name: Publish check
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python3 purple_team/TOOLS/publish_check.py
