@@ -586,3 +586,12 @@ TR-HRCloud3: v1.1.5's tools, with the delivery.
 -TR-HRCloud3: T-HRCLOUD3-001, 002, 005, 008 & 015 name their v1.1.5 copies in the drop in, by its SHA-256 & each tool's blob, & are PENDING for them. Each keeps every line the Inspector wrote.
 -New T-HRCLOUD3-019, v1.1.5.json, the faults v1.1.5 is calibrated with. PENDING.
 -What v1.1.5's counts were read from, & that every test, checker & harness of canon's in v1.1.5 is canon v5.1.5's but the four suites & the checker HRCloud3 changed.
+
+--------------------
+COMMIT 12/18/2026
+REL-HRCloud3-v1.1.5: PASS. NCR-0031.
+
+-New REL-HRCloud3-v1.1.5. PASS, with three minor findings, none blocking. Every step but 8 & every suite, the browser check in all six modes in Chrome for Testing 158, & every declared fault, on the drop-in over c4d20bd, git tree 46e1b3c.
+-TR-HRCloud3: T-HRCLOUD3-001, 002, 005, 008 & 015's v1.1.5 copies & 019 calibrated in the inspection, expiring 2028-01-01. 001's & 005's limits name a pass whose account was disabled since. Carries #72's two commits unchanged.
+-New NCR-0031: two releases in a row were stamped & documented before the freeze.
+-Dated notes on NCR-0010, NCR-0014, NCR-0019, NCR-0021, NCR-0023 & CAPA-0002.
