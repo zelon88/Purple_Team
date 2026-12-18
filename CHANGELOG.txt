@@ -507,3 +507,15 @@ COMMIT 12/12/2026
 Release gate template.
 
 -Release gate workflow template: it runs on titles starting "Release <Product> ", not "Release ". The gate's own pull requests, titled "Release gate: ...", ran it & failed.
+
+--------------------
+COMMIT 12/12/2026
+REL-HRProprietary-v5.1.5: PASS. NCR-0025 & NCR-0026.
+
+-New REL-HRProprietary-v5.1.5. PASS, with nine minor findings, none blocking. Every step, every suite on both assemblies & on the base, test_userkeys ten more rounds, & the upgrade from the v5.1.4 tag by two routes, on the drop-in over 5b21cc6, git tree 444efbc.
+-TR-HRProprietary: T-HRPROPRIETARY-019 & 028's v5.1.5 copies calibrated in the inspection, expiring 2027-01-01, with their limits. 028 names pcntl among its needs. Carries #63's commit unchanged.
+-New NCR-0025, a WI-001 stub.
+-New NCR-0026: canon's documents do not carry the published framing advisory that NCR-0001's closure asked for.
+-Dated notes on NCR-0009, NCR-0010, NCR-0014, NCR-0016, NCR-0022 & CAPA-0002.
+-SOP-003 step 7: work a closure leaves outside the record becomes a work order or a new NCR first. NCR-0026, the Quality Manager's part.
+-REL-HRProprietary-v5.1.5: the Owner's word on finding 1. The Example's contract stays v4.2.7 for v5.1.5.

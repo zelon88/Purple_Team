@@ -3,11 +3,11 @@
 **Product:** HRProprietary, the canon Engine kit
 **Repository:** https://github.com/zelon88/HRProprietary
 **Owning chat:** Canon, the HRProprietary chat
-**Last updated:** 2026-12-12
+**Last updated:** 2026-12-12, by the Inspector for REL-HRProprietary-v5.1.5
 
 Registered under [SOP-007](../../SOP/SOP-007_TEST_AND_TOOL_REGISTRATION.md). Every entry is at commit `5c3eb017bbd68326851e852eef17d58e34956db6`, `main`, the merge of canon v5.1.4. Each tool's file at that commit is byte for byte the copy calibrated. Canon's v5.1.2, v5.1.3 & v5.1.4 were pushed on 2026-12-10, as `eaf8d29`, `85e2236` & `5c3eb01`.
 
-**v5.1.5, delivered & not pushed,** changes two tools, T-HRPROPRIETARY-019 & T-HRPROPRIETARY-028. Under SOP-007 *Registering*, their entries name `HRProprietary-dropin-v5.1.5-final.tar`, SHA-256 `cb273bb08b5471b34c8cff3e15cd651dc3f7d3b4c52d42e7a701a491b4ef161e`, & each tool's blob in it, until the push.
+**v5.1.5, delivered & not pushed,** changes two tools, T-HRPROPRIETARY-019 & T-HRPROPRIETARY-028. Under SOP-007 *Registering*, their entries name `HRProprietary-dropin-v5.1.5-final.tar`, SHA-256 `cb273bb08b5471b34c8cff3e15cd651dc3f7d3b4c52d42e7a701a491b4ef161e`, & each tool's blob in it, until the push. The Inspector for [REL-HRProprietary-v5.1.5](../../RECORDS/RELEASES/REL-HRProprietary-v5.1.5.md) calibrated both copies on 2026-12-12, in scratch copies of the drop-in over `5b21cc6`, whose tree is git tree `444efbc`.
 
 Canon owns the shared Engine tools, so this register holds every test & tool a product carries as a canon copy: five checkers, a sandbox probe, the suites' library, two contained runners, the example assembler & 19 suites. That is 29 tools. A product registers none of them for its own copy.
 
@@ -52,7 +52,7 @@ No "Can fail" line below is a calibration. Each names a fault the Canon chat pla
 | T-HRPROPRIETARY-016 | `Documentation/Build/Tests/test_install-cli.php` | Suite | CALIBRATED | 2027-01-01 |
 | T-HRPROPRIETARY-017 | `Documentation/Build/Tests/test_schedule-cli.php` | Suite | CALIBRATED | 2027-01-01 |
 | T-HRPROPRIETARY-018 | `Documentation/Build/Tests/test_quarantine-cli.php` | Suite | CALIBRATED | 2027-01-01 |
-| T-HRPROPRIETARY-019 | `Documentation/Build/Tests/test_starter-cli.php` | Suite | CALIBRATED; v5.1.5's copy PENDING | 2027-01-01 |
+| T-HRPROPRIETARY-019 | `Documentation/Build/Tests/test_starter-cli.php` | Suite | CALIBRATED, this commit's copy & v5.1.5's | 2027-01-01 |
 | T-HRPROPRIETARY-020 | `Documentation/Build/Tests/test_identity-cli.php` | Suite | CALIBRATED | 2027-01-01 |
 | T-HRPROPRIETARY-021 | `Documentation/Build/Tests/test_depends-cli.php` | Suite | CALIBRATED | 2027-01-01 |
 | T-HRPROPRIETARY-022 | `Documentation/Build/Tests/test_approvals-cli.php` | Suite | CALIBRATED | 2027-01-01 |
@@ -61,7 +61,7 @@ No "Can fail" line below is a calibration. Each names a fault the Canon chat pla
 | T-HRPROPRIETARY-025 | `Documentation/Build/Tests/test_pages-cli.php` | Suite | CALIBRATED | 2027-01-01 |
 | T-HRPROPRIETARY-026 | `Documentation/Build/Tests/test_storage-cli.php` | Suite | CALIBRATED | 2027-01-01 |
 | T-HRPROPRIETARY-027 | `Documentation/Build/Tests/test_encryption-cli.php` | Suite | CALIBRATED | 2027-01-01 |
-| T-HRPROPRIETARY-028 | `Documentation/Build/Tests/test_userkeys-cli.php` | Suite | CALIBRATED; v5.1.5's copy PENDING | 2027-01-01 |
+| T-HRPROPRIETARY-028 | `Documentation/Build/Tests/test_userkeys-cli.php` | Suite | CALIBRATED, this commit's copy & v5.1.5's | 2027-01-01 |
 | T-HRPROPRIETARY-029 | `Documentation/Build/Tests/test_limits-cli.php` | Suite | CALIBRATED | 2027-01-01 |
 
 The checkers run from the root of an application assembled from the kit by `assemble-example.sh`, or of an installation. A release runs them inside `contained.sh`, as written below. Counts are this commit's, from a full run on 2026-12-09.
@@ -386,7 +386,8 @@ test_starter runs from the Starter's assembly inside `contained-install.sh` inst
   - It installs the Starter, which accepts no pipeline, so nothing is converted.
   - Its version rows name what the Starter pins, so they move with every stamp.
 - **Calibrated:** 2026-12-10, by the Inspector for REL-HRProprietary-v5.1.2, in a scratch copy of drop-in 44 over `6235cad` & assembled as the Starter, on v5.1.2's copy, which is not at a commit yet. 36 passed on the tested tree. With engine.php's Environment Core pin left at v4.3.3, checks failed & it stopped with exit `4`, & what it printed names the cause: `It reports v5.1.2 & the Engine requires v4.3.3.` Put back, 36.
-- **Status:** PENDING for v5.1.5's copy, blob `5a1dc8a`. This commit's copy: CALIBRATED on 2026-12-10, for v5.1.2's copy, blob `c9baa21`, which is this commit's. Expires 2027-01-01.
+  - 2026-12-12, by the Inspector for REL-HRProprietary-v5.1.5, on v5.1.5's copy, blob `5a1dc8a`, in scratch copies of the drop-in over `5b21cc6` assembled as the Starter. 36 passed on the tested tree. With the Starter's Authentication Core pin left at v5.1.1, 3 of 36 failed & it exited `1`. The first is `each of the Engine's cores is the version the Starter pins`, & what it printed names the cause: `Authentication Core FAILED, reports 5.1.5, requires 5.1.1`. With `engine.php` declaring v5.1.4 against the Starter's pin of v5.1.5, 8 failed & it stopped with exit `4`, & what it printed says `The Engine component reports v5.1.4 & this core requires v5.1.5.` Put back, 36.
+- **Status:** CALIBRATED on 2026-12-12, for v5.1.5's copy, blob `5a1dc8a`. This commit's copy: CALIBRATED on 2026-12-10, for v5.1.2's copy, blob `c9baa21`, which is this commit's. Both expire 2027-01-01.
 
 ## T-HRPROPRIETARY-020 `test_identity-cli.php`
 
@@ -508,16 +509,18 @@ test_starter runs from the Starter's assembly inside `contained-install.sh` inst
 - **Owner:** Canon, the HRProprietary chat
 - **Measures:** each user's own key, through the Authentication Core's own functions, against accounts it makes: given at sign in, kept, wrapped again, locked, recovered & never written over; `--Recovery Keys--`; the terms of service & the privacy policy; & from v5.1.1, an account disabled & enabled again.
 - **Run:** from the Example's assembly & from the Starter's, as in *How the suites run*.
-- **Needs:** as in *How the suites run*, with PHP's sodium extension.
+- **Needs:** as in *How the suites run*, with PHP's sodium extension, & from v5.1.5's copy its pcntl extension as well. Without pcntl, one check fails, & its detail says why.
 - **Checks:** 65 & 65. In v5.1.5's copy, 83 & 83: Parts 13 & 14 hold the limit on attempts, a trade asked again & a pass for an upload.
 - **Can fail:** seen on 2026-12-07, on v5.1.1's copy, this commit's byte for byte. Disable & enable reverted to leaving an account's Generation alone, so a disabled account's sign ins outlived it, & Part 11's check failed.
   - Seen on 2026-12-12, on v5.1.5's copy in the drop-in above, each in a copy of the Example's assembly run with T-HRPROPRIETARY-008: two faults in the limit on attempts failed 6 & 1 of 83; a trade asked again making a new key failed 3; a pass not spent failed 3; & a pass's window ignored failed 1. Each exited `1`.
 - **Twin:** none.
 - **Limits:**
   - It runs the Authentication Core's functions against accounts it makes, so a sign in over HTTP is not seen.
-  - It does not hold `--account --password` ending every sign in made with the old password. With the Generation increment taken out of `changeAccountByAdministrator()`'s password branch, all 65 checks passed on 2026-12-10. NCR-0014.
+  - It does not hold `--account --password` ending every sign in made with the old password. With the Generation increment taken out of `changeAccountByAdministrator()`'s password branch, all 65 checks passed on 2026-12-10, & all 83 on v5.1.5's copy on 2026-12-12. NCR-0014.
+  - v5.1.5's copy does not hold that a pass signs nothing in once its account is disabled or given a new password. With `spendUploadPass()` taking every sign in for live, all 83 checks passed on 2026-12-12. Its check for an ended sign in signs out first, which removes the record, so the pass is never found. The core calls `signInIsLive()`, so nothing is exposed. REL-HRProprietary-v5.1.5 finding 4, & REL-HRConvert2-v4.4.7 finding 6 for HRConvert2's copy.
 - **Calibrated:** 2026-12-10, by the Inspector for REL-HRProprietary-v5.1.2, in a scratch copy of drop-in 44 over `6235cad` & assembled as the Example, where this tool is this commit's byte for byte. 65 passed on the tested tree, & 65 on the Starter's. With a disable no longer moving the account's Generation on, 1 of 65 failed, Part 11's `disabling an account & enabling it again ends every sign in it had, & moves its Generation on once for each`. Put back, 65. A first plant, in the password branch, passed every check: see *Limits* & NCR-0014.
-- **Status:** PENDING for v5.1.5's copy, blob `85e3b09`. This commit's copy: CALIBRATED on 2026-12-10. Expires 2027-01-01.
+  - 2026-12-12, by the Inspector for REL-HRProprietary-v5.1.5, on v5.1.5's copy, blob `85e3b09`, in scratch copies of the drop-in over `5b21cc6` assembled as the Example, each fault in a copy of its own. 83 passed on the tested tree & 83 on the Starter's, & 83 in each of ten more rounds on each. Each of the canon chat's five faults failed it as its *Can fail* line says, 6, 1, 3, 3 & 1 of 83, each with exit `1`. Of the Inspector's own: canon's optional number made required again stopped it at its first trade sent with the key alone, `STOPPED. Nothing caught ArgumentCountError, "Too few arguments to function exchangeSignInKey(), 1 passed … and exactly 2 expected"`, exit `4`; two more faults in the limit on attempts failed 2 & 1 of 83; & `tradeSecret()` keyed with a constant in place of the sign in's random bytes failed 1, `a trade's number is read only as 32 lower case hexadecimal digits, & the secret it makes needs all three of its parts`. Put back, 83. Two more passed every check: see *Limits*. The exact edits went to the Owner privately.
+- **Status:** CALIBRATED on 2026-12-12, for v5.1.5's copy, blob `85e3b09`. This commit's copy: CALIBRATED on 2026-12-10. Both expire 2027-01-01.
 
 ## T-HRPROPRIETARY-029 `test_limits-cli.php`
 
