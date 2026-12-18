@@ -565,3 +565,10 @@ MN-0006: one renewal date, & claim clearances on Opus.
 -WI-002: claim clearances, for every product, on Opus 5.5 or greater at maximum.
 -WO-0008: builds the November start, as a latest date.
 -Dated notes on MN-0003, MN-0005 & NCR-0013. NCR-0013 item 4 is corrected.
+
+--------------------
+COMMIT 12/18/2026
+NCR-0029's scope. WO-0009.
+
+-NCR-0029: a dated note. It covers the README & the two instructions only. The hardware line in 180 other files' headers is canon's template.
+-New WO-0009, for Canon: the header template makes no hardware claim of its own & points to the README, & a header is updated when its file next changes for another reason.
