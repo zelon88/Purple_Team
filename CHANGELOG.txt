@@ -532,3 +532,13 @@ COMMIT 12/18/2026
 WI-002: dependency approval audits.
 
 -WI-002: a dependency approval audit, for any product, is Opus 5.5 or greater at maximum. It reads ScanCore's & HRProtect's code & changes none. Fable's rule covers their code & the records their product chats write.
+
+--------------------
+COMMIT 12/18/2026
+NCR-0023 restored. NCR-0027 & NCR-0028.
+
+-NCR-0023 restored word for word from 0ca4d83, the HRCloud3 write action's, with a dated note. c692844 had written another record over it under the same number.
+-New NCR-0027: the release gate record, issued as NCR-0023 in error, renumbered with its text & notes as they were.
+-New NCR-0028: NCR-0023 was issued twice, & the first record written over.
+-REL-HRConvert2-v4.4.7 & REL-HRProprietary-v5.1.5: dated corrections. Their NCR-0023 means NCR-0027.
+-New TOOLS/record_check.py: an ID used twice, a file named for another ID, or a record whose identity differs from the commit that made it, fails. Runs in the checks, which now fetch the full history. Nine negative tests.

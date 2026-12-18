@@ -264,3 +264,7 @@ The tag needs the Owner's acceptance, written in the release pull request, which
 ## Owner's word on finding 1, 2026-12-12
 
 Recorded by the Quality Manager. The Owner, in the Purple Team chat at 22:24 EST: "Stays 427 for 515 and we fix next release". The Example's contract keeps v4.2.7 for v5.1.5 under SOP-005 rule 5, & takes canon's number at its next change. Release pull request: HRProprietary #24.
+
+## Correction, 2026-12-18
+
+Recorded by the Quality Manager. The dated note on NCR-0023 mean the release gate record, which was issued as NCR-0023 in error & is now [NCR-0027](../NCR/NCR-0027.md). NCR-0023 is again the HRCloud3 write action's, as it was first. [NCR-0028](../NCR/NCR-0028.md) records how it happened. The rest of this record stands as written.

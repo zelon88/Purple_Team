@@ -42,6 +42,14 @@ python3 TOOLS/link_check.py
 
 Fails when a relative link in any Markdown file here leads to nothing.
 
+## record_check.py
+
+```
+python3 TOOLS/record_check.py
+```
+
+Fails when two records share an ID, when a record's file is named for another ID, or when a record's heading, ID, title, opened date or date differs from the commit that added it. Notes, a new Status & a new Result may be added. An embargoed stub's heading & title may change when it is published in full. It reads the git history, so it needs a full clone, & exits 2 on a shallow one.
+
 ## release_gate.py
 
 ```

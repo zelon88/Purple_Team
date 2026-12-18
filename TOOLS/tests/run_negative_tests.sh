@@ -177,6 +177,44 @@ expect 1 "gate: template text as acceptance fails" $G Prod 1.2.3 --pr-body "$WOR
 makeGate
 expect 2 "gate: a bad version exits 2" $G Prod banana --purple-team "$WORK/pt"
 
+R="python3 $TOOLS/record_check.py"
+
+# Build a records repository with one committed record, so each case changes it & commits again.
+makeRecords() {
+  rm -rf "$WORK/rec"; mkdir -p "$WORK/rec/RECORDS/NCR"
+  printf '# NCR-0001 First finding\n\n**ID:** NCR-0001\n**Title:** First finding\n**Status:** OPEN\n**Opened:** 2026-01-01\n' > "$WORK/rec/RECORDS/NCR/NCR-0001.md"
+  printf '# NCR-0002\n\n**ID:** NCR-0002\n**Title:** Security finding (embargoed)\n**Status:** EMBARGOED\n**Opened:** 2026-01-02\n' > "$WORK/rec/RECORDS/NCR/NCR-0002.md"
+  git -C "$WORK/rec" init -q && git -C "$WORK/rec" add -A && git -C "$WORK/rec" -c user.name=t -c user.email=t@t commit -q -m first
+}
+commitRecords() { git -C "$WORK/rec" add -A && git -C "$WORK/rec" -c user.name=t -c user.email=t@t commit -q -m next; }
+
+expect 0 "records: this repository passes" $R "$REPO"
+
+makeRecords; printf '\n## Notes\n\nA dated note.\n' >> "$WORK/rec/RECORDS/NCR/NCR-0001.md"; sed -i 's/OPEN/CLOSED/' "$WORK/rec/RECORDS/NCR/NCR-0001.md"; commitRecords
+expect 0 "records: a note & a new status pass" $R "$WORK/rec"
+
+makeRecords; printf '# NCR-0001 Another finding\n\n**ID:** NCR-0001\n**Title:** Another finding\n**Status:** OPEN\n**Opened:** 2026-01-05\n' > "$WORK/rec/RECORDS/NCR/NCR-0001.md"; commitRecords
+expect 1 "records: a record written over under its own number fails" $R "$WORK/rec"
+
+makeRecords; sed -i 's/^\*\*Opened:\*\* .*/**Opened:** 2026-02-02/' "$WORK/rec/RECORDS/NCR/NCR-0001.md"; commitRecords
+expect 1 "records: a changed opened date fails" $R "$WORK/rec"
+
+makeRecords; printf '# NCR-0001 A second record\n\n**ID:** NCR-0001\n**Title:** A second record\n**Opened:** 2026-01-09\n' > "$WORK/rec/RECORDS/NCR/NCR-0001_SECOND.md"; commitRecords
+expect 1 "records: an ID used twice fails" $R "$WORK/rec"
+
+makeRecords; printf '# NCR-0001 Misfiled\n\n**ID:** NCR-0001\n**Title:** Misfiled\n**Opened:** 2026-01-09\n' > "$WORK/rec/RECORDS/NCR/NCR-0003.md"; git -C "$WORK/rec" rm -q RECORDS/NCR/NCR-0001.md; commitRecords
+expect 1 "records: a file named for another ID fails" $R "$WORK/rec"
+
+makeRecords; printf '# NCR-0002 The published title\n\n**ID:** NCR-0002\n**Title:** The published title\n**Status:** CLOSED\n**Opened:** 2026-01-02\n' > "$WORK/rec/RECORDS/NCR/NCR-0002.md"; commitRecords
+expect 0 "records: a stub published in full passes" $R "$WORK/rec"
+
+makeRecords; sed -i 's/^\*\*Opened:\*\* .*/**Opened:** 2026-03-03/' "$WORK/rec/RECORDS/NCR/NCR-0002.md"; commitRecords
+expect 1 "records: a stub's opened date changed fails" $R "$WORK/rec"
+
+makeRecords; git -C "$WORK/rec" clone -q --depth 1 "file://$WORK/rec" "$WORK/rec-shallow"
+expect 2 "records: a shallow history exits 2" $R "$WORK/rec-shallow"
+rm -rf "$WORK/rec-shallow"
+
 echo
 echo "$PASS passed, $FAIL failed."
 [ "$FAIL" = 0 ]
