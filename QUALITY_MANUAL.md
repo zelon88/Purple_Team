@@ -39,8 +39,11 @@ Every product released under the HonestRepair name, & the processes that build, 
 | Purple Team: Inspector | A fresh chat for each release | Inspects one release under [WI-003](WI/WI-003_RELEASE_INSPECTION.md) & records PASS or HOLD. Has not seen the build. Fixes nothing. |
 | Canon | The HRProprietary chat | Engine development & reconciliation of Engine changes made in the application chats. |
 | Process owners | Each application chat, the ScanCore chat & the dependency approval chat | Carry out corrective actions in the code they own. |
+| Town_Crier: marketing manager | The "Town_Crier" chat, under its charter, TC-001, in [zelon88/Town_Crier](https://github.com/zelon88/Town_Crier) | Drafts what HonestRepair says in public, & works only from its Claims Register. States a security or privacy claim only in the words of a clearance record here, word for word, & never clears its own. Sends nothing: the Owner sends, posts & submits, as himself. Holds its own work when a claim, a hold or an embargo says so. Changes no product code & no record here. |
 
 The Purple Team finds & specifies. The chat that owns the code makes the change. This keeps one source of Engine changes & one source of product changes, & keeps this repository from becoming another fork to reconcile.
+
+Town_Crier tells. It reads the products' release documents & this repository's records, & changes neither. A security or privacy claim it may make is cleared here, in a [`CLR-` record](RECORDS/CLEARANCES), & the record says when the claim must come down.
 
 ## 4. Document control
 
@@ -67,6 +70,7 @@ This is a map, not a certification claim. It shows where each clause's intent li
 | 7.5 | Documented information | §4, §5 above, [document register](REGISTERS/DOCUMENT_REGISTER.md) |
 | 8.1.2 (AS9100) | Configuration management | Engine canon, `r` / `ur` stamps, reconciliation files, [`drift_check.py`](TOOLS/drift_check.py) |
 | 8.1.4 (AS9100) | Counterfeit & suspect parts | Dependency approvals, supply chain audit, [SOP-001](SOP/SOP-001_UPSTREAM_DEFECTS.md) |
+| 8.2.1 | Customer communication | Town_Crier's charter & Claims Register; claim clearances in [RECORDS/CLEARANCES/](RECORDS/CLEARANCES) |
 | 8.4 | Externally provided products | Dependency manifests & approvals, [SOP-001](SOP/SOP-001_UPSTREAM_DEFECTS.md) |
 | 7.1.5 | Monitoring & measuring resources | [SOP-007](SOP/SOP-007_TEST_AND_TOOL_REGISTRATION.md), [REG-004](REGISTERS/TOOLS) |
 | 7.2 | Competence | [WI-002](WI/WI-002_QUALIFIED_MODELS.md): qualified models & effort |

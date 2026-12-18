@@ -542,3 +542,15 @@ NCR-0023 restored. NCR-0027 & NCR-0028.
 -New NCR-0028: NCR-0023 was issued twice, & the first record written over.
 -REL-HRConvert2-v4.4.7 & REL-HRProprietary-v5.1.5: dated corrections. Their NCR-0023 means NCR-0027.
 -New TOOLS/record_check.py: an ID used twice, a file named for another ID, or a record whose identity differs from the commit that made it, fails. Runs in the checks, which now fetch the full history. Nine negative tests.
+
+--------------------
+COMMIT 12/18/2026
+Town_Crier in the Quality Manual. NCR-0029. NCR-0028 closed.
+
+-QM-001: Town_Crier named as a role in section 3, & customer communication added to the ISO map. A change to the quality policy, so it takes both keys.
+-WI-003 step 9: the Inspector also reads the product's README & installation documents against each clearance.
+-Clearances README: how a clearance is renewed, & a dated note on the clearance when a record linked to it closes.
+-CLR-0001 & CLR-0002: dated notes. Re-confirmed by v4.4.4 to v4.4.7, lapsing 2027-01-01 unless renewed. NCR-0029 suspends neither.
+-NCR-0018: a dated note. Still open at d0c9b12.
+-New NCR-0029: HRConvert2's README & instructions claim an unconditional sandbox, that nothing leaves the server, & a Raspberry Pi, with no record behind them.
+-NCR-0028 closed. The record check passed on main at 0036151.
