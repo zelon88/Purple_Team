@@ -526,3 +526,9 @@ TR-HRProprietary at v5.1.5's commit.
 
 -TR-HRProprietary: every entry at b8c53ea, HRProprietary v5.1.5, whose tree is the inspected tree, 444efbc. T-HRPROPRIETARY-019 & 028 are their v5.1.5 copies.
 -NCR-0023: a note on HRProprietary #24, accepted in comments before the merge, with the gate not re-run.
+
+--------------------
+COMMIT 12/18/2026
+WI-002: dependency approval audits.
+
+-WI-002: a dependency approval audit, for any product, is Opus 5.5 or greater at maximum. It reads ScanCore's & HRProtect's code & changes none. Fable's rule covers their code & the records their product chats write.
