@@ -83,7 +83,7 @@ The Owner's hand test is acceptance, not inspection, & does not count as testing
 
 ## Delivery
 
-A release is delivered in Town_Archive as a tagged commit, `<product>/v<version>-final`, whose tree is the whole application. Its base is the commit there with the public base's tree: the last tag for a product, or the previous version's `main` commit for Canon, which pushes each version untagged. Git names a tree by its content, so the tree the record names is the tree the public release gets. Town_Archive's README says how candidates & notes are kept.
+A release is delivered in Town_Archive as a commit whose tree is the whole application, marked by the branch `<product>/v<version>-final`. Its base is the commit there with the public base's tree: the last tag for a product, or the previous version's `main` commit for Canon, which pushes each version untagged. Git names a tree by its content, so the tree the record names is the tree the public release gets. Town_Archive's README says how candidates & notes are kept.
 
 A chat that cannot use Town_Archive delivers a cumulative drop-in archive of the files touched since the base, as before. So does a release inspected before 2026-12-18, when Town_Archive began, & it goes out as it was inspected. The drop-in names its base. Once touched, a file stays in every later archive, so the newest archive supersedes the rest.
 
@@ -122,6 +122,6 @@ A release reaches the default branch through a pull request titled `Release <Pro
 - every checklist box is ticked;
 - **Owner acceptance says, in the Owner's own words, what was tested by hand.**
 
-The Quality Manager makes the pull request from one commit on the default branch, whose tree is the delivery's: the final tag's tree, or the drop-in over its base. Its message says nothing private. No candidate, commit message, branch or note from Town_Archive goes with it.
+The Quality Manager makes the pull request from one commit on the default branch, whose tree is the delivery's: the final commit's tree, or the drop-in over its base. Its message says nothing private. No candidate, commit message, branch or note from Town_Archive goes with it.
 
 The gate cannot prove the Owner tested anything. It makes sure the Owner said what they tested, on the record, so a merge cannot be a rubber stamp without leaving one behind.
