@@ -215,6 +215,30 @@ makeRecords; git -C "$WORK/rec" clone -q --depth 1 "file://$WORK/rec" "$WORK/rec
 expect 2 "records: a shallow history exits 2" $R "$WORK/rec-shallow"
 rm -rf "$WORK/rec-shallow"
 
+P="python3 $TOOLS/publish_check.py"
+
+# Save Docker Hub's & GitHub's answers as they stood on 2026-12-18, when v4.4.7 was tagged & never published.
+makePublish() {
+  rm -rf "$WORK/pub"; mkdir -p "$WORK/pub/HRConvert2"
+  printf '{"tag_name": "v4.4.7", "published_at": "2026-12-18T09:06:57Z"}\n' > "$WORK/pub/HRConvert2/release.json"
+  printf '{"name": "latest", "digest": "sha256:40610456368c539bf6606f6fee901eabc59ab34342f3795e04a03b82c2eafe54"}\n' > "$WORK/pub/HRConvert2/latest.json"
+}
+
+makePublish
+expect 1 "publish: the release Docker Hub never got fails" $P --from "$WORK/pub" --now 2026-12-18T17:46:00Z
+
+makePublish
+expect 0 "publish: a release still within its grace period waits" $P --from "$WORK/pub" --now 2026-12-18T10:00:00Z
+
+makePublish; printf '{"name": "v4.4.7", "digest": "sha256:aaaa"}\n' > "$WORK/pub/HRConvert2/v4.4.7.json"
+expect 1 "publish: a release that is not latest fails" $P --from "$WORK/pub" --now 2026-12-19T12:00:00Z
+
+makePublish; printf '{"name": "v4.4.7", "digest": "sha256:aaaa"}\n' > "$WORK/pub/HRConvert2/v4.4.7.json"; printf '{"name": "latest", "digest": "sha256:aaaa"}\n' > "$WORK/pub/HRConvert2/latest.json"
+expect 0 "publish: a release that is latest passes" $P --from "$WORK/pub" --now 2026-12-19T12:00:00Z
+
+makePublish; printf '{"tag_name": "v4.4.7", "published_at": ' > "$WORK/pub/HRConvert2/release.json"
+expect 2 "publish: an answer it cannot read exits 2" $P --from "$WORK/pub"
+
 echo
 echo "$PASS passed, $FAIL failed."
 [ "$FAIL" = 0 ]

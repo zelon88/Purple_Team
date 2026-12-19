@@ -595,3 +595,12 @@ REL-HRCloud3-v1.1.5: PASS. NCR-0031.
 -TR-HRCloud3: T-HRCLOUD3-001, 002, 005, 008 & 015's v1.1.5 copies & 019 calibrated in the inspection, expiring 2028-01-01. 001's & 005's limits name a pass whose account was disabled since. Carries #72's two commits unchanged.
 -New NCR-0031: two releases in a row were stamped & documented before the freeze.
 -Dated notes on NCR-0010, NCR-0014, NCR-0019, NCR-0021, NCR-0023 & CAPA-0002.
+
+--------------------
+COMMIT 12/18/2026
+NCR-0030. publish_check.py.
+
+-New NCR-0030: HRConvert2 v4.4.7 was tagged, & its Docker image was never published. The Docker Hub token had expired.
+-New TOOLS/publish_check.py: fails when a product's newest GitHub release is not on Docker Hub as its latest, six hours after it is published. Runs every day in the checks. Five negative tests, one of them today's fault as it stood.
+-The drift job keeps its Monday run only.
+-New R-011: a credential a release depends on expires unnoticed.
