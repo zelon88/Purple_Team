@@ -622,3 +622,11 @@ HRCloud3 v1.1.5 pushed.
 -TR-HRCloud3: the six entries that named v1.1.5's drop-in now name commit 32d0d3d, HRCloud3 v1.1.5, each blob checked there.
 -NCR-0023 closed. Both checks were pushed with v1.1.5.
 -NCR-0025: HRCloud3 v1.1.5 fixed.
+
+--------------------
+COMMIT 12/19/2026
+HRConvert2 v4.4.8's tools, with the delivery.
+
+-TR-HRConvert2: T-HRCONVERT2-010, 013, 014 & 016 name their v4.4.8 copies in the delivery, Town_Archive commit f3716ed, tree 9c6b9fb, & are PENDING for them. 010 gains Part 3, for Blender, 014 F28 to F36, & 016 the two checks REL-HRConvert2-v4.4.7 finding 6 asked for.
+-TR-HRConvert2: v4.4.7's three entries name its commit, c46f5bb, a week after the push.
+-NCR-0021: item 1 was missed once, for v4.4.7. The register's move now opens with the release pull request.
