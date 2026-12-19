@@ -56,7 +56,7 @@ Running less is allowed only in an emergency, & the status notes must say what w
 | :--- | :--- | :--- |
 | **CHANGELOG** | Every code change, itemized, terse. Never rewritten. | `Documentation/CHANGELOG.txt`, or `ENGINE_CHANGELOG.txt` in canon |
 | **Engine reconciliation** | What this version changed in the Engine & why, so canon can merge it & keep its intent. | `Documentation/ENGINE_RECONCILIATION_<APP>.txt`. For Canon, which reconciles rather than being reconciled: the version's section in `DEVELOPMENT_NOTES.txt` & the status notes. |
-| **Status notes** | The Owner's ledger: what was done, the evidence, what is open, what comes next. | Project docs, published with the product when the Owner chooses |
+| **Status notes** | The Owner's ledger: what was done, the evidence, what is open, what comes next. | `NOTES/<Product>/v<version>/STATUS.md` in [Town_Archive](https://github.com/zelon88/Town_Archive), the private development repository, published with the product when the Owner chooses. Notes from before 2026-12-18 are Project docs. |
 
 When a version changes a security control, its status notes come with a short audit & security brief. A brief about an embargoed finding stays private.
 
@@ -76,14 +76,16 @@ The status notes carry an **Evidence** section, which serves as the version's fi
 A numbered version goes through three hands, in this order:
 
 1. **The product team** works & tests until it declares the version production-worthy, with its three documents & its Evidence.
-2. **The Purple Team Inspector**, in a fresh chat under [WI-003](../WI/WI-003_RELEASE_INSPECTION.md), re-runs the gates & suites on that exact archive & records PASS or HOLD in [`RECORDS/RELEASES/`](../RECORDS/RELEASES).
+2. **The Purple Team Inspector**, in a fresh chat under [WI-003](../WI/WI-003_RELEASE_INSPECTION.md), re-runs the gates & suites on that exact delivery & records PASS or HOLD in [`RECORDS/RELEASES/`](../RECORDS/RELEASES).
 3. **The Owner** tests by hand, then pushes or tags. Something the Owner finds goes back to step 1, & only the change is re-inspected.
 
 The Owner's hand test is acceptance, not inspection, & does not count as testing. A version with an open hold is not pushed, except by concession under the Quality Manual, section 7.
 
 ## Delivery
 
-A release is delivered as a cumulative drop-in archive of the files touched since its base: the last tag for a product, or the previous version's `main` commit for Canon, which pushes each version untagged. The drop-in names its base. Once touched, a file stays in every later archive, so the newest archive supersedes the rest.
+A release is delivered in Town_Archive as a commit whose tree is the whole application, marked by the branch `<product>/v<version>-final`. Its base is the commit there with the public base's tree: the last tag for a product, or the previous version's `main` commit for Canon, which pushes each version untagged. Git names a tree by its content, so the tree the record names is the tree the public release gets. Town_Archive's README says how candidates & notes are kept.
+
+A chat that cannot use Town_Archive delivers a cumulative drop-in archive of the files touched since the base, as before. So does a release inspected before 2026-12-18, when Town_Archive began, & it goes out as it was inspected. The drop-in names its base. Once touched, a file stays in every later archive, so the newest archive supersedes the rest.
 
 ## Publishing status notes
 
@@ -119,5 +121,7 @@ A release reaches the default branch through a pull request titled `Release <Pro
 - the release record says PASS & no hold is open;
 - every checklist box is ticked;
 - **Owner acceptance says, in the Owner's own words, what was tested by hand.**
+
+The Quality Manager makes the pull request from one commit on the default branch, whose tree is the delivery's: the final commit's tree, or the drop-in over its base. Its message says nothing private. No candidate, commit message, branch or note from Town_Archive goes with it.
 
 The gate cannot prove the Owner tested anything. It makes sure the Owner said what they tested, on the record, so a merge cannot be a rubber stamp without leaving one behind.

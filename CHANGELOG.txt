@@ -604,3 +604,13 @@ NCR-0030. publish_check.py.
 -New TOOLS/publish_check.py: fails when a product's newest GitHub release is not on Docker Hub as its latest, six hours after it is published. Runs every day in the checks. Five negative tests, one of them today's fault as it stood.
 -The drift job keeps its Monday run only.
 -New R-011: a credential a release depends on expires unnoticed.
+
+--------------------
+COMMIT 12/18/2026
+Town_Archive in the procedures.
+
+-SOP-005: a release is delivered as a commit in Town_Archive, marked by a branch, the private development repository, & status notes live there. A chat that cannot use it delivers a drop-in archive as before. The release pull request is one commit with the delivery's tree, & nothing private goes with it.
+-WI-003: the Inspector checks out the final commit & checks its tree. What the record may not say goes in Town_Archive.
+-SOP-007: a registered entry names its delivery by commit & tree, or a drop-in by its SHA-256.
+-SOP-004: handoffs between chats go through Town_Archive, & no chat keeps notes in the Project.
+-AGENTS.md: Town_Archive in Read the state.
