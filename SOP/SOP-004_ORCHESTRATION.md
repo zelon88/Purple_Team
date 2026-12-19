@@ -74,6 +74,12 @@ The Owner may override any of these at any time. An override is a decision, & is
 
 A job goes to the chat that owns the code as a **work order** in [`WORK_ORDERS/`](../WORK_ORDERS). It must stand on its own: why, what, the tests that prove it, & what done means. A chat that has never seen this repository can carry it out. Under quota pressure, that is what keeps a new chat from re-deriving everything, & what lets a future orchestrator hand work out without the Owner in the loop.
 
+## Handoffs between chats
+
+Chats hand work to each other through [Town_Archive](https://github.com/zelon88/Town_Archive), the private development repository: code as tagged candidates, & notes in `NOTES/`. Its README says where each thing goes, & when & how. The Owner gives direction, decisions & approvals, & carries nothing between chats.
+
+The Project holds what rarely changes: its instructions & its plans. A write to a Project doc resets every chat's cache, so no chat keeps its notes there.
+
 ## Ideas & their lifecycle
 
 An idea, whether it starts as a Discussion, a meeting note or a Purple Team proposal, usually changes a great deal before it is built. That is expected & good. See the lifecycle in [`ASPIRATIONS/README.md`](../ASPIRATIONS/README.md). An aspiration closed unfinished is a normal outcome: it was superseded, overtaken, or wrong, & the record of why is worth keeping.

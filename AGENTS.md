@@ -31,6 +31,7 @@ The team that builds is never the team that verifies.
 - READY work orders in [`WORK_ORDERS/`](WORK_ORDERS).
 - The risk register in [`REGISTERS/RISK_REGISTER.md`](REGISTERS/RISK_REGISTER.md), for dates.
 - The short-straw board, once [ASP-0011](ASPIRATIONS/ASP-0011_SHORT_STRAW_BOARD.md) exists.
+- Work in progress, status notes & private briefs, in [zelon88/Town_Archive](https://github.com/zelon88/Town_Archive), the private development repository. Read its README.md before you write there. Notes from before 2026-12-18 are the Project's `claude/*.md`, frozen.
 - The Owner's planner & journal, kept by his Clerk in [zelon88/Town_Hall](https://github.com/zelon88/Town_Hall). **Non-binding:** context only, never a ruling or an approval.
 
 ## 5. Choose work that fits your quota
