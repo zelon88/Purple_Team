@@ -614,3 +614,11 @@ Town_Archive in the procedures.
 -SOP-007: a registered entry names its delivery by commit & tree, or a drop-in by its SHA-256.
 -SOP-004: handoffs between chats go through Town_Archive, & no chat keeps notes in the Project.
 -AGENTS.md: Town_Archive in Read the state.
+
+--------------------
+COMMIT 12/18/2026
+HRCloud3 v1.1.5 pushed.
+
+-TR-HRCloud3: the six entries that named v1.1.5's drop-in now name commit 32d0d3d, HRCloud3 v1.1.5, each blob checked there.
+-NCR-0023 closed. Both checks were pushed with v1.1.5.
+-NCR-0025: HRCloud3 v1.1.5 fixed.
