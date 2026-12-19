@@ -85,7 +85,7 @@ The Owner's hand test is acceptance, not inspection, & does not count as testing
 
 A release is delivered in Town_Archive as a tagged commit, `<product>/v<version>-final`, whose tree is the whole application. Its base is the commit there with the public base's tree: the last tag for a product, or the previous version's `main` commit for Canon, which pushes each version untagged. Git names a tree by its content, so the tree the record names is the tree the public release gets. Town_Archive's README says how candidates & notes are kept.
 
-A chat that cannot use Town_Archive delivers a cumulative drop-in archive of the files touched since the base, as before. The drop-in names its base. Once touched, a file stays in every later archive, so the newest archive supersedes the rest.
+A chat that cannot use Town_Archive delivers a cumulative drop-in archive of the files touched since the base, as before. So does a release inspected before 2026-12-18, when Town_Archive began, & it goes out as it was inspected. The drop-in names its base. Once touched, a file stays in every later archive, so the newest archive supersedes the rest.
 
 ## Publishing status notes
 
