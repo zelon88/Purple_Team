@@ -648,3 +648,4 @@ A sweep of the open NCRs.
 
 -NCR-0030 is closed: Docker Hub serves v4.4.7 as latest, & the publish check passed on its schedule.
 -NCR-0025: HRProtect is recorded as not exposed, so every product it names is fixed or not exposed. It waits only on the Owner's disclosure.
+-NCR-0019 is closed: SOP-005 rule 6 says `ur` follows each file's own number, as the Owner ruled.
