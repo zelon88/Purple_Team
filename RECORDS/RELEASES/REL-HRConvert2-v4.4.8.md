@@ -349,15 +349,15 @@ By HOLD-0006's *What releases it*, in the same chat, from 10:14 PM EST, at the O
 
 **The documents' checker,** T-HRPROPRIETARY-003, blob `f9551c1`, inside `contained.sh` on the new tree: `Checking 74 plain text & 11 markdown documents`, `Every check passed.`, exit `0`. No code, tool or record changed, so nothing else was run again & no tool is calibrated again.
 
-**Step 9's read of the security section, again.** Line by line against the product's own documents, as at candidate 5, with line 223 now as above. Each line is borne out. CLR-0001 & CLR-0002 stay re-confirmed: no line about either changed.
+**Step 9's read of the security section, again.** Line 223 was read whole against the product's own documents. Its manifest is as above. An approval record ships beside every pipeline, the two parked in `UNAPPROVED` included. Each approval in them expires on a 1 January, so every dependency comes up for audit together, as ABOUT_DEPENDENCIES' *The Approval Record* says. The 83 given in December 2026 expire on 01/01/2028, by [MN-0006](../../MEETINGS/MN-0006.md)'s ruling 2, & their OFFPOLICY lines wait on WO-0008, as above. Each of the four builds it names is pinned in its build script, 7-Zip by checksum & the others by commit. The section's other lines are byte for byte candidate 5's, which the first re-inspection read line by line. Each line is borne out. CLR-0001 & CLR-0002 stay re-confirmed: no line about either changed.
 
 **The embargo read,** of the changed line, against the Owner's answers on open embargoes, given privately. It describes none, & neither does anything this pull request adds. The reading went to the Owner privately, in the inspection chat & in Town_Archive. This record names no open embargo, & does not give their count.
 
 **Decision.** PASS.
-- **Every Major finding is answered.** Finding 1 is released by the Owner's concession in HOLD-0005, & v4.4.9 corrects it. Findings 2 & 8 are corrected, & HOLD-0005 & HOLD-0006 are met. HOLD-0006's status is the Quality Manager's.
+- **Every Major finding is answered.** Finding 1 is released by the Owner's concession in HOLD-0005, & v4.4.9 corrects it. Findings 2 & 8 are corrected. HOLD-0005 is released, & HOLD-0006 is met. Its status is the Quality Manager's to set, before the release pull request.
 - **Findings 3 & 4 are corrected.** Findings 5 to 7 are minor, & stand with the reasons given: none is a defect in what v4.4.8 does to a user's file. Finding 5 is NCR-0022's, finding 7 CAPA-0002's, & findings 6 & 7 are the product team's, listed for v4.4.9 in its notes.
-- **Everything else stands** as the first inspection recorded it: every gate, every suite, the four tools calibrated, the upgrade from the v4.4.7 tag by three routes, & both clearances. Candidate 6 differs from the tree they ran on, `9c6b9fb`, in three documents alone.
+- **Everything else stands** as the first inspection recorded it: every gate, every suite, the four tools calibrated, the upgrade from the v4.4.7 tag by three routes, & both clearances. Candidate 6 differs from the tree they ran on, `9c6b9fb`, in two documents alone, the README & ABOUT_THE_GATE.
 
-The tag follows the release pull request & the Owner's acceptance under SOP-005. The commit pushed should have tree `375616c`, & TR-HRConvert2's entries take that commit.
+What follows is SOP-005's, from the release pull request on. Its one commit should have tree `375616c`. Candidate 6 changes no tool, so each blob TR-HRConvert2 names for the four is the blob pushed.
 
 **Result:** PASS, on re-inspection of candidate 6, Town_Archive's `142f19e`, git tree `375616c`
