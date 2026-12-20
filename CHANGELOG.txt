@@ -640,3 +640,4 @@ REL-HRConvert2-v4.4.8: HOLD, HOLD-0005. NCR-0032.
 -TR-HRConvert2: T-HRCONVERT2-010, 013, 014 & 016's v4.4.8 copies calibrated in the inspection, expiring 2028-01-01. 010's & 016's limits gain what the inspection saw. Builds on #77, merged.
 -New NCR-0032: three procedure gaps that let the two Major findings reach the inspection.
 -Dated notes on NCR-0010, NCR-0011, NCR-0016, NCR-0021, NCR-0022, NCR-0024, NCR-0029, NCR-0031, CAPA-0001 & CAPA-0002.
+-HOLD-0005: the Owner's concession for item 1, the NumPy install, & his choice to correct item 2 by its documents.
