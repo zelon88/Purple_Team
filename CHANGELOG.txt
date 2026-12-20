@@ -668,3 +668,12 @@ A sweep of the open NCRs.
 -NCR-0030 is closed: Docker Hub serves v4.4.7 as latest, & the publish check passed on its schedule.
 -NCR-0025: HRProtect is recorded as not exposed, so every product it names is fixed or not exposed. It waits only on the Owner's disclosure.
 -NCR-0019 is closed: SOP-005 rule 6 says `ur` follows each file's own number, as the Owner ruled.
+
+--------------------
+COMMIT 12/19/2026
+HRConvert2 v4.4.8 pushed: register, NCR-0021 & NCR-0024 closed, NCR-0033.
+
+-TR-HRConvert2: v4.4.8's four entries take the release pull request's commit, a95040a, whose tree is the tree the re-inspection passed.
+-NCR-0021 is closed: the register's move came beside the release pull request.
+-NCR-0024 is closed: HRConvert2's conventions are canon's, with v4.4.8.
+-New NCR-0033: v4.4.7's OBJ gate passed a model naming itself as its material library. Fixed in v4.4.8, & published openly by the Owner's decision.
