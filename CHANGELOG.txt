@@ -658,3 +658,5 @@ REL-HRConvert2-v4.4.8 re-inspected again: PASS.
 -REL-HRConvert2-v4.4.8 gains its re-inspection of candidate 6, Town_Archive's 142f19e, git tree 375616c, which changes one line of the README against candidate 5. Finding 8 is corrected, HOLD-0006 is met, & the result is PASS.
 -Finding 8's counts are corrected in place, before merging: the whole manifest is 73 dependencies, 43 with a minimum & six with a maximum.
 -A dated note on HOLD-0006, whose status is the Quality Manager's.
+-HOLD-0006 is released by correction, so no hold is open on v4.4.8.
+-NCR-0029 stays open for README line 223's heading, which v4.4.9 corrects first, by the Owner's word.
