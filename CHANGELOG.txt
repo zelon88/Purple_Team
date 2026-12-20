@@ -641,3 +641,12 @@ REL-HRConvert2-v4.4.8: HOLD, HOLD-0005. NCR-0032.
 -New NCR-0032: three procedure gaps that let the two Major findings reach the inspection.
 -Dated notes on NCR-0010, NCR-0011, NCR-0016, NCR-0021, NCR-0022, NCR-0024, NCR-0029, NCR-0031, CAPA-0001 & CAPA-0002.
 -HOLD-0005: the Owner's concession for item 1, the NumPy install, & his choice to correct item 2 by its documents.
+
+--------------------
+COMMIT 12/19/2026
+HRConvert2 v4.4.8 pushed: register, NCR-0021 & NCR-0024 closed, NCR-0033.
+
+-TR-HRConvert2: v4.4.8's four entries take the release pull request's commit, a95040a, whose tree is the tree the re-inspection passed.
+-NCR-0021 is closed: the register's move came beside the release pull request.
+-NCR-0024 is closed: HRConvert2's conventions are canon's, with v4.4.8.
+-New NCR-0033: v4.4.7's OBJ gate passed a model naming itself as its material library. Fixed in v4.4.8, & published openly by the Owner's decision.
