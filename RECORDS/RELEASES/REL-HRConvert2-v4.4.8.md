@@ -8,7 +8,7 @@
 **Inspector:** Claude Opus 5.5 at maximum effort, as the Owner stated in the hand-off, in a fresh chat
 **Built by:** Claude Opus 5.5 at maximum effort, in the HRConvert2 chat, & the two dependency approval records by the dependency approval chat, Claude Opus 5.5 at maximum effort, as the status notes say. They do not say how many sessions. Finding 6.
 **Scope:** Major, by WI-003's table. v4.4.8 changes security controls, two gate programs & a new sandbox profile, so every step was done & every suite re-run, ten rounds. A tag is planned, so step 8 was done from the v4.4.7 tag by three routes.
-**Linked:** [HOLD-0005](../HOLDS/HOLD-0005.md), [NCR-0032](../NCR/NCR-0032.md), [NCR-0029](../NCR/NCR-0029.md), [NCR-0024](../NCR/NCR-0024.md), [NCR-0010](../NCR/NCR-0010.md), [NCR-0011](../NCR/NCR-0011.md), [NCR-0016](../NCR/NCR-0016.md), [NCR-0021](../NCR/NCR-0021.md), [NCR-0022](../NCR/NCR-0022.md), [NCR-0031](../NCR/NCR-0031.md), [CAPA-0001](../CAPA/CAPA-0001.md), [CAPA-0002](../CAPA/CAPA-0002.md), [CLR-0001](../CLEARANCES/CLR-0001.md), [CLR-0002](../CLEARANCES/CLR-0002.md), [TR-HRConvert2](../../REGISTERS/TOOLS/TR-HRConvert2.md), [REL-HRConvert2-v4.4.7](REL-HRConvert2-v4.4.7.md), [Purple_Team #77](https://github.com/zelon88/Purple_Team/pull/77)
+**Linked:** [HOLD-0005](../HOLDS/HOLD-0005.md), [HOLD-0006](../HOLDS/HOLD-0006.md), [NCR-0032](../NCR/NCR-0032.md), [NCR-0029](../NCR/NCR-0029.md), [NCR-0024](../NCR/NCR-0024.md), [NCR-0010](../NCR/NCR-0010.md), [NCR-0011](../NCR/NCR-0011.md), [NCR-0016](../NCR/NCR-0016.md), [NCR-0021](../NCR/NCR-0021.md), [NCR-0022](../NCR/NCR-0022.md), [NCR-0031](../NCR/NCR-0031.md), [CAPA-0001](../CAPA/CAPA-0001.md), [CAPA-0002](../CAPA/CAPA-0002.md), [CLR-0001](../CLEARANCES/CLR-0001.md), [CLR-0002](../CLEARANCES/CLR-0002.md), [TR-HRConvert2](../../REGISTERS/TOOLS/TR-HRConvert2.md), [REL-HRConvert2-v4.4.7](REL-HRConvert2-v4.4.7.md), [Purple_Team #77](https://github.com/zelon88/Purple_Team/pull/77)
 
 ## Received
 
@@ -302,3 +302,37 @@ It is held for findings 1 & 2. Each is Major by SOP-003: the documented install 
 Findings 3 to 7 are minor, & none blocks: none is a defect in what v4.4.8 does to a user's file, & each says why. Finding 5 is systemic & goes to NCR-0022, & finding 7 to CAPA-0002. Findings 3, 4, 6 & 7 are the product team's to correct, & finding 6's mode recurs from v4.4.7. NCR-0032 records how findings 1 & 2 reached the inspection.
 
 The tag waits for HOLD-0005's release & the Owner's acceptance in the release pull request. The commit pushed should have tree `9c6b9fb` if nothing changes, & a correction gives a new tree, which its re-inspection names. TR-HRConvert2's entries take that commit.
+
+## Re-inspection, 2026-12-19
+
+By `INSPECTION_PROMPT.md`'s *Re-inspection*, in the same chat, from 9:54 PM EST. The Owner chose at 9:29 PM to correct HOLD-0005's item 2 by its documents & to release item 1 by concession. His hand-off gives the answer on open embargoes the first inspection asked for.
+
+**The concession, item 1.** On Purple_Team's `main`, HOLD-0005's *Release* section carries the Owner's concession for the NumPy install, written by the Quality Manager in `ac69172` & given by the Owner's merge of #79, `38a3206`, at 9:51 PM. Finding 1 stands, & v4.4.9 corrects it, as the concession says.
+
+**The tree.** `hrconvert2/v4.4.8-final` & `hrconvert2/v4.4.8-c5` name candidate 5, `cf78f6028b24b5dfe4e32fbe7c80de2f40ea0839`, git tree `e91b481c37a86afcd52a7ce1c9924a7c2535e77c`, whose parent is `f3716ed`. Against `f3716ed` it changes `README.md` & `Documentation/ABOUT_THE_GATE.txt` alone: 9 lines added & 7 removed, no mode & nothing else. No line of the CHANGELOG changes. Against the base it changes the same 104 paths. Its `git -c tar.umask=022 archive`, SHA-256 `aa33657524e16c26cda1cc3c20a1b88bce9b5d95da3437dbb0f1eaad54c51f82`, holds 924 files, 637 mode 644 & 287 mode 755, & nothing group or other writable.
+
+**Item 2, & findings 3 & 4: corrected.**
+- **README line 222** says every model but an fbx, an x3d, a wrl or a dxf is judged by a gate program for its format before the reader that converts it opens it, & that from v4.4.8 Blender reads those four with no gate program, inside the sandbox. That is what the pipelines declare: the Model pipeline's `$PipelineGates` names a program for each input but fbx, & ModelBlender's & Preview's for each but x3d, wrl, dxf & fbx. Together their inputs are the eleven the README's 3D row offers. ABOUT_THE_GATE says the same at lines 160 to 165. HOLD-0005's item 2 is met.
+- **README line 221** carries CLR-0001's cleared wording, word for word as the promise table's line 40, with "and" for "&". Each converter's view is no longer claimed. Finding 3 is corrected.
+- **ABOUT_THE_GATE's program list** is exact: the Model pipeline names five programs, Blender reads 3ds for ModelBlender & Preview, judged by 3ds.php, dae.php judges nothing, & fbx is read by the Model pipeline's Assimp & by Blender, with x3d, wrl & dxf, which no program names. Finding 4 is corrected.
+
+**The documents' checker,** T-HRPROPRIETARY-003, blob `f9551c1`, inside `contained.sh` on the new tree: `Checking 74 plain text & 11 markdown documents`, `Every check passed.`, exit `0`. No code, tool or record changed, so nothing else was run again & no tool is calibrated again.
+
+**Step 9, again.**
+- **CLR-0001 & CLR-0002** stay re-confirmed: their lines in the README & both instructions are unchanged but line 221, which now is CLR-0001's cleared wording. No line says more than either cleared wording, or what either bars.
+- **The README's security section, read line by line against the product's own documents.** Each line is borne out by a document, the sandbox & the gate as above, the archives by ABOUT_PIPELINE_COMPONENTS & DEVELOPMENT_NOTES, a stream's address by ABOUT_NETWORK_ISOLATION, a fetched file by the CHANGELOG, the accounts & the install secret by ABOUT_AUTHENTICATION, updates by ABOUT_COMMAND_LINE_ARGUMENTS, & reports by the Security Policy, **but one.**
+- **The supply chain line,** line 223: "Every dependency is declared in one manifest with minimum and maximum versions." The manifest, `Resources/Contract/depends.php`, declares 49 dependencies, each with a minimum, & six with a maximum: Python 3.14, trimesh, Blender, Python 3.12, Dasel & yq. ABOUT_DEPENDENCIES line 89 calls the maximum optional. The line is older than v4.4.8, & v4.4.7's manifest gave four of its 45 a maximum. The first inspection read this section for the gate & the sandbox, & did not hold this line to the manifest. The reading this re-inspection asks for finds it. Finding 8.
+
+**The embargo read,** of the changed lines alone, against the Owner's answers on open embargoes, given privately. They describe none, & neither does anything this pull request adds. The Inspector's reading went to the Owner privately, in the inspection chat & in Town_Archive. This record names no open embargo, & does not give their count.
+
+**Findings of the re-inspection:**
+
+| # | Finding | Severity | Blocks release |
+| :---: | :--- | :--- | :---: |
+| 8 | **The README says every dependency is declared with minimum & maximum versions, & the manifest gives six of its 49 a maximum.** Line 223, in the security section, *An audited supply chain*. ABOUT_DEPENDENCIES calls the maximum optional. It is the README misleading its reader about a control, the kind of HOLD-0005's item 2, in the same section. v4.4.8's CHANGELOG headline says the README & instructions claim only what is recorded, & its notes say the headline holds of candidate 5. The line was in v4.4.7 too. | Major | Yes, HOLD-0006 |
+
+Findings 1 to 7 stand as written. Item 1 is conceded, & findings 2, 3 & 4 are corrected. [NCR-0032](../NCR/NCR-0032.md) item 3 covers how finding 8 reached here: a dated note records it.
+
+**Decision.** HOLD-0005's own grounds are met, & its status is the Quality Manager's. Finding 8 is Major by SOP-003, as item 2 was, & is a release claim that does not hold, so v4.4.8 is held again, by [HOLD-0006](../HOLDS/HOLD-0006.md), which says exactly what releases it. Its correction is one line of a document. The commit pushed should have the tree a re-inspection names, `e91b481` if the Owner concedes finding 8 & nothing else changes.
+
+**Result:** HOLD, [HOLD-0006](../HOLDS/HOLD-0006.md), on re-inspection of candidate 5, Town_Archive's `cf78f60`, git tree `e91b481`

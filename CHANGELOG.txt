@@ -641,3 +641,11 @@ REL-HRConvert2-v4.4.8: HOLD, HOLD-0005. NCR-0032.
 -New NCR-0032: three procedure gaps that let the two Major findings reach the inspection.
 -Dated notes on NCR-0010, NCR-0011, NCR-0016, NCR-0021, NCR-0022, NCR-0024, NCR-0029, NCR-0031, CAPA-0001 & CAPA-0002.
 -HOLD-0005: the Owner's concession for item 1, the NumPy install, & his choice to correct item 2 by its documents.
+
+--------------------
+COMMIT 12/19/2026
+REL-HRConvert2-v4.4.8 re-inspected: HOLD, HOLD-0006.
+
+-REL-HRConvert2-v4.4.8 gains its re-inspection, of candidate 5, Town_Archive's cf78f60, git tree e91b481. HOLD-0005's item 2 & findings 3 & 4 are corrected, & item 1 is released by the Owner's concession. The README's security section, read against the product's own documents, says every dependency is declared with minimum & maximum versions, & the manifest gives six of its 49 a maximum: finding 8, Major.
+-New HOLD-0006, which says what releases it.
+-Dated notes on HOLD-0005, whose status is the Quality Manager's, & NCR-0032.
