@@ -641,3 +641,10 @@ REL-HRConvert2-v4.4.8: HOLD, HOLD-0005. NCR-0032.
 -New NCR-0032: three procedure gaps that let the two Major findings reach the inspection.
 -Dated notes on NCR-0010, NCR-0011, NCR-0016, NCR-0021, NCR-0022, NCR-0024, NCR-0029, NCR-0031, CAPA-0001 & CAPA-0002.
 -HOLD-0005: the Owner's concession for item 1, the NumPy install, & his choice to correct item 2 by its documents.
+
+--------------------
+COMMIT 12/19/2026
+A sweep of the open NCRs.
+
+-NCR-0030 is closed: Docker Hub serves v4.4.7 as latest, & the publish check passed on its schedule.
+-NCR-0025: HRProtect is recorded as not exposed, so every product it names is fixed or not exposed. It waits only on the Owner's disclosure.
