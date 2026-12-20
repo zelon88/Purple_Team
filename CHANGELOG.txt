@@ -644,6 +644,25 @@ REL-HRConvert2-v4.4.8: HOLD, HOLD-0005. NCR-0032.
 
 --------------------
 COMMIT 12/19/2026
+REL-HRConvert2-v4.4.8 re-inspected: HOLD, HOLD-0006.
+
+-REL-HRConvert2-v4.4.8 gains its re-inspection, of candidate 5, Town_Archive's cf78f60, git tree e91b481. HOLD-0005's item 2 & findings 3 & 4 are corrected, & item 1 is released by the Owner's concession. The README's security section, read against the product's own documents, says every dependency is declared with minimum & maximum versions, & the manifest gives six of its 73 a maximum & 43 a minimum: finding 8, Major.
+-New HOLD-0006, which says what releases it.
+-Dated notes on HOLD-0005, whose status is the Quality Manager's, & NCR-0032.
+-HOLD-0005 is released, item 2 by correction & item 1 by the Owner's concession. HOLD-0006 still holds v4.4.8.
+
+--------------------
+COMMIT 12/19/2026
+REL-HRConvert2-v4.4.8 re-inspected again: PASS.
+
+-REL-HRConvert2-v4.4.8 gains its re-inspection of candidate 6, Town_Archive's 142f19e, git tree 375616c, which changes one line of the README against candidate 5. Finding 8 is corrected, HOLD-0006 is met, & the result is PASS.
+-Finding 8's counts are corrected in place, before merging: the whole manifest is 73 dependencies, 43 with a minimum & six with a maximum.
+-A dated note on HOLD-0006, whose status is the Quality Manager's.
+-HOLD-0006 is released by correction, so no hold is open on v4.4.8.
+-NCR-0029 stays open for README line 223's heading, which v4.4.9 corrects first, by the Owner's word.
+
+--------------------
+COMMIT 12/19/2026
 A sweep of the open NCRs.
 
 -NCR-0030 is closed: Docker Hub serves v4.4.7 as latest, & the publish check passed on its schedule.
