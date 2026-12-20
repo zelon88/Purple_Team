@@ -649,3 +649,4 @@ REL-HRConvert2-v4.4.8 re-inspected: HOLD, HOLD-0006.
 -REL-HRConvert2-v4.4.8 gains its re-inspection, of candidate 5, Town_Archive's cf78f60, git tree e91b481. HOLD-0005's item 2 & findings 3 & 4 are corrected, & item 1 is released by the Owner's concession. The README's security section, read against the product's own documents, says every dependency is declared with minimum & maximum versions, & the manifest gives six of its 49 a maximum: finding 8, Major.
 -New HOLD-0006, which says what releases it.
 -Dated notes on HOLD-0005, whose status is the Quality Manager's, & NCR-0032.
+-HOLD-0005 is released, item 2 by correction & item 1 by the Owner's concession. HOLD-0006 still holds v4.4.8.
