@@ -321,7 +321,7 @@ By `INSPECTION_PROMPT.md`'s *Re-inspection*, in the same chat, from 9:54 PM EST.
 **Step 9, again.**
 - **CLR-0001 & CLR-0002** stay re-confirmed: their lines in the README & both instructions are unchanged but line 221, which now is CLR-0001's cleared wording. No line says more than either cleared wording, or what either bars.
 - **The README's security section, read line by line against the product's own documents.** Each line is borne out by a document, the sandbox & the gate as above, the archives by ABOUT_PIPELINE_COMPONENTS & DEVELOPMENT_NOTES, a stream's address by ABOUT_NETWORK_ISOLATION, a fetched file by the CHANGELOG, the accounts & the install secret by ABOUT_AUTHENTICATION, updates by ABOUT_COMMAND_LINE_ARGUMENTS, & reports by the Security Policy, **but one.**
-- **The supply chain line,** line 223: "Every dependency is declared in one manifest with minimum and maximum versions." The manifest, `Resources/Contract/depends.php`, declares 49 dependencies, each with a minimum, & six with a maximum: Python 3.14, trimesh, Blender, Python 3.12, Dasel & yq. ABOUT_DEPENDENCIES line 89 calls the maximum optional. The line is older than v4.4.8, & v4.4.7's manifest gave four of its 45 a maximum. The first inspection read this section for the gate & the sandbox, & did not hold this line to the manifest. The reading this re-inspection asks for finds it. Finding 8.
+- **The supply chain line,** line 223: "Every dependency is declared in one manifest with minimum and maximum versions." The manifest is two halves, the Engine's `Resources/Engine/depends.php` & HRConvert2's `Resources/Contract/depends.php`, which declare 73 dependencies. 43 give a minimum version & 30 leave it empty, which ABOUT_DEPENDENCIES line 78 says means any version will do. Six give a maximum, all HRConvert2's: Python 3.14, trimesh, Blender, Python 3.12, Dasel & yq. Its line 89 calls the maximum optional. The line is older than v4.4.8: HRConvert2's half gave four of its 45 a maximum in v4.4.7. The first inspection read this section for the gate & the sandbox, & did not hold this line to the manifest. The reading this re-inspection asks for finds it. Finding 8.
 
 **The embargo read,** of the changed lines alone, against the Owner's answers on open embargoes, given privately. They describe none, & neither does anything this pull request adds. The Inspector's reading went to the Owner privately, in the inspection chat & in Town_Archive. This record names no open embargo, & does not give their count.
 
@@ -329,10 +329,35 @@ By `INSPECTION_PROMPT.md`'s *Re-inspection*, in the same chat, from 9:54 PM EST.
 
 | # | Finding | Severity | Blocks release |
 | :---: | :--- | :--- | :---: |
-| 8 | **The README says every dependency is declared with minimum & maximum versions, & the manifest gives six of its 49 a maximum.** Line 223, in the security section, *An audited supply chain*. ABOUT_DEPENDENCIES calls the maximum optional. It is the README misleading its reader about a control, the kind of HOLD-0005's item 2, in the same section. v4.4.8's CHANGELOG headline says the README & instructions claim only what is recorded, & its notes say the headline holds of candidate 5. The line was in v4.4.7 too. | Major | Yes, HOLD-0006 |
+| 8 | **The README says every dependency is declared with minimum & maximum versions, & the manifest gives six of its 73 a maximum & 43 a minimum.** Line 223, in the security section, *An audited supply chain*. ABOUT_DEPENDENCIES calls the maximum optional, & an empty minimum any version. It is the README misleading its reader about a control, the kind of HOLD-0005's item 2, in the same section. v4.4.8's CHANGELOG headline says the README & instructions claim only what is recorded, & its notes say the headline holds of candidate 5. The line was in v4.4.7 too. | Major | Yes, HOLD-0006 |
 
 Findings 1 to 7 stand as written. Item 1 is conceded, & findings 2, 3 & 4 are corrected. [NCR-0032](../NCR/NCR-0032.md) item 3 covers how finding 8 reached here: a dated note records it.
 
 **Decision.** HOLD-0005's own grounds are met, & its status is the Quality Manager's. Finding 8 is Major by SOP-003, as item 2 was, & is a release claim that does not hold, so v4.4.8 is held again, by [HOLD-0006](../HOLDS/HOLD-0006.md), which says exactly what releases it. Its correction is one line of a document. The commit pushed should have the tree a re-inspection names, `e91b481` if the Owner concedes finding 8 & nothing else changes.
 
 **Result:** HOLD, [HOLD-0006](../HOLDS/HOLD-0006.md), on re-inspection of candidate 5, Town_Archive's `cf78f60`, git tree `e91b481`
+
+## Re-inspection of candidate 6, 2026-12-19
+
+By HOLD-0006's *What releases it*, in the same chat, from 10:14 PM EST, at the Owner's word that candidate 6 is marked for it.
+
+**Finding 8's counts, corrected before this pull request merged.** The first re-inspection counted HRConvert2's half of the manifest alone, & counted the `MinimumVersion` field where 11 of its 49 leave it empty. Finding 8, HOLD-0006, NCR-0032's note & the CHANGELOG line now give the whole manifest: 73 dependencies, 43 with a minimum & six with a maximum. The finding stands as it was: the line said more than the manifest.
+
+**The tree.** `hrconvert2/v4.4.8-final` & `hrconvert2/v4.4.8-c6` name candidate 6, `142f19e29f3b8a01c5aa330266a6ac80b2be9808`, git tree `375616c50e3d04cfbed7f8081cce0754cc41f75f`, whose parent is candidate 5, `cf78f60`. Against it, it changes one line of `README.md` & nothing else, no mode & no CHANGELOG line. Against the base it changes the same 104 paths. Its `git -c tar.umask=022 archive`, SHA-256 `d0b0fe5469cbf721711812c76238ce3b3d0b65271e6d0191c69d09befd2bde60`, holds 924 files, 637 mode 644 & 287 mode 755, & nothing group or other writable.
+
+**Finding 8: corrected.** README line 223 says every dependency is declared in one manifest, "many with a minimum version and some with a maximum". The manifest's two halves declare 73, 43 with a minimum & six with a maximum, as ABOUT_DEPENDENCIES lines 51 to 78 & 89 describe them. The line says of the manifest only what the manifest & ABOUT_DEPENDENCIES say, & the CHANGELOG's headline holds of it. HOLD-0006 is met.
+
+**The documents' checker,** T-HRPROPRIETARY-003, blob `f9551c1`, inside `contained.sh` on the new tree: `Checking 74 plain text & 11 markdown documents`, `Every check passed.`, exit `0`. No code, tool or record changed, so nothing else was run again & no tool is calibrated again.
+
+**Step 9's read of the security section, again.** Line by line against the product's own documents, as at candidate 5, with line 223 now as above. Each line is borne out. CLR-0001 & CLR-0002 stay re-confirmed: no line about either changed.
+
+**The embargo read,** of the changed line, against the Owner's answers on open embargoes, given privately. It describes none, & neither does anything this pull request adds. The reading went to the Owner privately, in the inspection chat & in Town_Archive. This record names no open embargo, & does not give their count.
+
+**Decision.** PASS.
+- **Every Major finding is answered.** Finding 1 is released by the Owner's concession in HOLD-0005, & v4.4.9 corrects it. Findings 2 & 8 are corrected, & HOLD-0005 & HOLD-0006 are met. HOLD-0006's status is the Quality Manager's.
+- **Findings 3 & 4 are corrected.** Findings 5 to 7 are minor, & stand with the reasons given: none is a defect in what v4.4.8 does to a user's file. Finding 5 is NCR-0022's, finding 7 CAPA-0002's, & findings 6 & 7 are the product team's, listed for v4.4.9 in its notes.
+- **Everything else stands** as the first inspection recorded it: every gate, every suite, the four tools calibrated, the upgrade from the v4.4.7 tag by three routes, & both clearances. Candidate 6 differs from the tree they ran on, `9c6b9fb`, in three documents alone.
+
+The tag follows the release pull request & the Owner's acceptance under SOP-005. The commit pushed should have tree `375616c`, & TR-HRConvert2's entries take that commit.
+
+**Result:** PASS, on re-inspection of candidate 6, Town_Archive's `142f19e`, git tree `375616c`
