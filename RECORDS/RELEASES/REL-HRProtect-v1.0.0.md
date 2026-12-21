@@ -350,3 +350,7 @@ The eight findings are minor, & none blocks: none is a defect in what v1.0.0 doe
 ## Note, 2026-12-21: the Owner's own machine
 
 By the Quality Manager. The release pull request asked the Owner to run `sudo php protectCore.php --app-coverage --probe` on his own machine, for a path this inspection did not see: the Engine's own copy of bubblewrap under its own AppArmor profile. He reported at the push: "--probe was successful." That is the Owner's report, not a run by the Inspector.
+
+## Note, 2026-12-21: which model answered
+
+By the Quality Manager. A safeguard can hand a flagged request to an older model in the middle of a session, & the launcher this inspection ran under did not print that. So the Owner read the sessions' own transcripts on the machine, at 4:51 PM EST. The inspection's names `claude-fable-5-2` on every one of the 1,241 lines that name a model, & records no switch. Two short sessions from the same folder, of 4 such lines each, name Fable 5.2 alone as well. The *Inspector* line above stands. A transcript was not read for the effort, which is as the Owner stated it.
