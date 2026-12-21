@@ -3,8 +3,8 @@
 **ID:** WO-0014
 **Status:** READY
 **For:** HRDyno's own chat, which hands each part to Canon
-**Size:** Large, in four parts. Each part ships in a canon release of its own, & is worth having if the next one never comes.
-**Waits for:** [WO-0012](WO-0012_CANON_KIT_MATCHES_ITS_APPROVALS.md), shipped
+**Size:** Large, in four parts. Each part can ship by itself, & is worth having if the next one never comes.
+**Waits for:** [WO-0012](WO-0012_CANON_KIT_MATCHES_ITS_APPROVALS.md), which settles what it starts from
 **Answers:** [ASP-0013](../ASPIRATIONS/ASP-0013_QC_APPLICATION.md), [NCR-0016](../RECORDS/NCR/NCR-0016.md) item 7, & the cause of [NCR-0036](../RECORDS/NCR/NCR-0036.md)
 **Opened:** 2026-12-21
 **Measured against:** HRProprietary `main` at `fc58f42`, v5.1.6
@@ -77,12 +77,12 @@ Each fault is planted in a scratch copy.
 - **Part 3.** With the bench not started, stopped by hand & killed outright, every page refuses & nothing runs. With it started, each of these is refused & nothing runs: a request from another address, one carrying a proxy's header, one for another host name, one without the key, a name not on the list, & a listed name with anything added to it.
 - **Every part.** Installed & run in full beside an installation of HRConvert2, it leaves every file of that installation & its data as it was. `approval_check.py` on the tree gives 0 `OUTSIDE` & 0 `FAIL`. Each new tool says what it needs of its host, & stops with a reason where that is missing, as [NCR-0034](../RECORDS/NCR/NCR-0034.md) asks.
 
-## Order
+## Advice on order
 
-The Owner may change any of these.
+The Owner may set any of these aside.
 
 - **After WO-0012, & beside WO-0016.** HRDyno starts from the library, profiles & approvals WO-0012 settles, & WO-0016 changes other files.
-- **Parts 1 & 2 before canon's next new feature after WO-0016,** as the Quality Manager recommends. Until part 2 ships, each canon release is accepted untried.
+- **Parts 1 & 2 early.** Until part 2 ships, each canon release is accepted untried.
 - **Part 1 before November 2027,** when the audit season opens & the report is wanted.
 
 ## The Quality Manager's part

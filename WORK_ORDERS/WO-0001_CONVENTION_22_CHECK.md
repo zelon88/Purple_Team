@@ -1,7 +1,7 @@
 # WO-0001 A check for convention 22
 
 **ID:** WO-0001
-**Status:** READY
+**Status:** IN PROGRESS
 **For:** Canon (the HRProprietary chat)
 **Size:** Medium. One new check in each checker, its negative tests, & one pass over the call sites it reports.
 **Answers:** AUD-0003, ASP-0008
