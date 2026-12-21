@@ -767,3 +767,5 @@ Canon's next two versions, the fallback & HRDyno, as work orders. MN-0009.
 -WORK_ORDERS/README.md says what each order waits for.
 -NCR-0012, NCR-0014 & NCR-0026: canon's part of each is in an order now. NCR-0033: its closure left a CHANGELOG line in no order, the Quality Manager's miss. It is in WO-0015.
 -New MN-0009.
+-WO-0006 is closed, by the Owner: our setup never installs RAR. Whoever runs the server does, & the licence is theirs.
+-SOP-008: what an administrator installs by hand is approved from a floor, because nothing of ours fetches it. RAR leaves the list of approvals that say more than the rule allows.
