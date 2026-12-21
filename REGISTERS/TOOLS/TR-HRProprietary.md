@@ -3,7 +3,7 @@
 **Product:** HRProprietary, the canon Engine kit
 **Repository:** https://github.com/zelon88/HRProprietary
 **Owning chat:** Canon, the HRProprietary chat
-**Last updated:** 2026-12-21, by the Canon chat, with v5.1.6's delivery. Before that 2026-12-18, by the Quality Manager, at v5.1.5's push, & its expiries by MN-0006 the same day
+**Last updated:** 2026-12-21, by the Inspector for [REL-HRProprietary-v5.1.6](../../RECORDS/RELEASES/REL-HRProprietary-v5.1.6.md), with the calibrations of T-HRPROPRIETARY-019's v5.1.6 copy, 030 & 031. Before that 2026-12-21, by the Canon chat, with v5.1.6's delivery, & 2026-12-18, by the Quality Manager, at v5.1.5's push, & its expiries by MN-0006 the same day
 
 Registered under [SOP-007](../../SOP/SOP-007_TEST_AND_TOOL_REGISTRATION.md). Every entry is at commit `5c3eb017bbd68326851e852eef17d58e34956db6`, `main`, the merge of canon v5.1.4. Each tool's file at that commit is byte for byte the copy calibrated. Canon's v5.1.2, v5.1.3 & v5.1.4 were pushed on 2026-12-10, as `eaf8d29`, `85e2236` & `5c3eb01`.
 
@@ -56,7 +56,7 @@ No "Can fail" line below is a calibration. Each names a fault the Canon chat pla
 | T-HRPROPRIETARY-016 | `Documentation/Build/Tests/test_install-cli.php` | Suite | CALIBRATED | 2028-01-01 |
 | T-HRPROPRIETARY-017 | `Documentation/Build/Tests/test_schedule-cli.php` | Suite | CALIBRATED | 2028-01-01 |
 | T-HRPROPRIETARY-018 | `Documentation/Build/Tests/test_quarantine-cli.php` | Suite | CALIBRATED | 2028-01-01 |
-| T-HRPROPRIETARY-019 | `Documentation/Build/Tests/test_starter-cli.php` | Suite | CALIBRATED, v5.1.5's copy, this commit's. v5.1.6's copy PENDING | 2028-01-01 |
+| T-HRPROPRIETARY-019 | `Documentation/Build/Tests/test_starter-cli.php` | Suite | CALIBRATED, v5.1.5's copy, this commit's, & v5.1.6's copy, in the delivery | 2028-01-01 |
 | T-HRPROPRIETARY-020 | `Documentation/Build/Tests/test_identity-cli.php` | Suite | CALIBRATED | 2028-01-01 |
 | T-HRPROPRIETARY-021 | `Documentation/Build/Tests/test_depends-cli.php` | Suite | CALIBRATED | 2028-01-01 |
 | T-HRPROPRIETARY-022 | `Documentation/Build/Tests/test_approvals-cli.php` | Suite | CALIBRATED | 2028-01-01 |
@@ -67,8 +67,8 @@ No "Can fail" line below is a calibration. Each names a fault the Canon chat pla
 | T-HRPROPRIETARY-027 | `Documentation/Build/Tests/test_encryption-cli.php` | Suite | CALIBRATED | 2028-01-01 |
 | T-HRPROPRIETARY-028 | `Documentation/Build/Tests/test_userkeys-cli.php` | Suite | CALIBRATED, v5.1.5's copy, this commit's | 2028-01-01 |
 | T-HRPROPRIETARY-029 | `Documentation/Build/Tests/test_limits-cli.php` | Suite | CALIBRATED | 2028-01-01 |
-| T-HRPROPRIETARY-030 | `Documentation/Build/Tests/test_gate_programs-cli.php` | Suite | PENDING, v5.1.6's, in the delivery | — |
-| T-HRPROPRIETARY-031 | `Documentation/Build/Tests/test_sandbox_root-cli.php` | Suite | PENDING, v5.1.6's, in the delivery | — |
+| T-HRPROPRIETARY-030 | `Documentation/Build/Tests/test_gate_programs-cli.php` | Suite | CALIBRATED, v5.1.6's, in the delivery | 2028-01-01 |
+| T-HRPROPRIETARY-031 | `Documentation/Build/Tests/test_sandbox_root-cli.php` | Suite | CALIBRATED, v5.1.6's, in the delivery | 2028-01-01 |
 
 The checkers run from the root of an application assembled from the kit by `assemble-example.sh`, or of an installation. A release runs them inside `contained.sh`, as written below. Counts are this commit's, from a full run on 2026-12-09.
 
@@ -393,7 +393,8 @@ test_starter runs from the Starter's assembly inside `contained-install.sh` inst
   - Its version rows name what the Starter pins, so they move with every stamp.
 - **Calibrated:** 2026-12-10, by the Inspector for REL-HRProprietary-v5.1.2, in a scratch copy of drop-in 44 over `6235cad` & assembled as the Starter, on v5.1.2's copy, which is not at a commit yet. 36 passed on the tested tree. With engine.php's Environment Core pin left at v4.3.3, checks failed & it stopped with exit `4`, & what it printed names the cause: `It reports v5.1.2 & the Engine requires v4.3.3.` Put back, 36.
   - 2026-12-12, by the Inspector for REL-HRProprietary-v5.1.5, on v5.1.5's copy, blob `5a1dc8a`, in scratch copies of the drop-in over `5b21cc6` assembled as the Starter. 36 passed on the tested tree. With the Starter's Authentication Core pin left at v5.1.1, 3 of 36 failed & it exited `1`. The first is `each of the Engine's cores is the version the Starter pins`, & what it printed names the cause: `Authentication Core FAILED, reports 5.1.5, requires 5.1.1`. With `engine.php` declaring v5.1.4 against the Starter's pin of v5.1.5, 8 failed & it stopped with exit `4`, & what it printed says `The Engine component reports v5.1.4 & this core requires v5.1.5.` Put back, 36.
-- **Status:** CALIBRATED on 2026-12-12, for v5.1.5's copy, blob `5a1dc8a`, which is this commit's. Expires 2028-01-01.
+  - 2026-12-21, by the Inspector for REL-HRProprietary-v5.1.6, on v5.1.6's copy, blob `94d3181`, in scratch copies of the delivery's archive assembled as the Starter, each fault in a copy of its own. 36 passed on the tested tree. With the Starter's Engine pin left at v5.1.5, 8 of 36 failed, the first `-v names the Starter & each tier, at the version each pin requires`, & what it printed names the cause: `The Engine component reports v5.1.6 & this core requires v5.1.5. It was refused.` With `engine.php` declaring v5.1.5 against the Starter's pin of v5.1.6, 8 failed, the same first, & what it printed says `The Engine component reports v5.1.5 & this core requires v5.1.6.` Each then stopped with exit `4`, PHP raising `chdir(): No such file or directory` at line 37. Put back, 36. The exact edits went to the Owner privately.
+- **Status:** CALIBRATED on 2026-12-12, for v5.1.5's copy, blob `5a1dc8a`, which is this commit's, & on 2026-12-21, for v5.1.6's copy, blob `94d3181`, in the delivery. Each expires 2028-01-01.
 
 ## T-HRPROPRIETARY-020 `test_identity-cli.php`
 
@@ -555,8 +556,8 @@ test_starter runs from the Starter's assembly inside `contained-install.sh` inst
 - **Limits:**
   - The OBJ program alone is held to its rules. The other six are loaded, & opened directly, & nothing more.
   - No reader runs, so what Assimp, MeshLab or Blender would make of a copy is not seen.
-- **Calibrated:** Not yet.
-- **Status:** PENDING on 2026-12-21.
+- **Calibrated:** 2026-12-21, by the Inspector for REL-HRProprietary-v5.1.6, on the delivery's copy, blob `50ee321`, in scratch copies of the delivery's archive assembled as the Example, & for F34 as the Starter too, each fault in a copy of its own. 45 passed on each tested tree. HRConvert2's F34 failed 11 of 45 on each assembly, & its F35 4 of 45, each as *Can fail* says. Of the Inspector's own: the OBJ's own name compared in its own case only failed 1 of 45, 2.2 `a library named as the OBJ itself in another case is left out, & the gate says it left 1 out`; & `off.php`'s guard naming HRConvert2 again failed 1, 3.3 `off.php opened directly stops, & says Application-34000, because nothing has named the application`. Each exited `1`. Put back, 45 on each. Added to v5.1.5's assembly, it stopped at once with exit `4`, saying the tree holds no OBJ gate program. The exact edits went to the Owner privately.
+- **Status:** CALIBRATED on 2026-12-21, for the delivery's copy, blob `50ee321`. Expires 2028-01-01.
 
 ## T-HRPROPRIETARY-031 `test_sandbox_root-cli.php`
 
@@ -564,7 +565,7 @@ test_starter runs from the Starter's assembly inside `contained-install.sh` inst
 - **Owner:** Canon, the HRProprietary chat
 - **Measures:** `sandboxCommand()`, lifted out of `engine.php` with stand-ins for what it asks of the host, as `test_limits-cli.php` lifts it, & the command it returns run through the machine's bubblewrap. Built by root: `/proc/sys` bound read only once, straight after `--proc /proc`, a tool refused a kernel setting it opens to write, `Read-only file system`, & still reading it. Built by another account: root's command but for the flag, & the same open refused, `Permission denied`, as it is in root's sandbox run by that account. Last, the setting is what it was.
 - **Run:** from the Example's assembly & from the Starter's: `sudo bash Documentation/Build/Tests/contained-install.sh php Documentation/Build/Tests/test_sandbox_root-cli.php`
-- **Needs:** what `contained-install.sh` needs, bubblewrap & `setpriv`, the account `nobody`, 65534, & a `/proc/sys/kernel/panic` to read. It stops outside `contained-install.sh`, where a sandbox cannot make a `/proc` of its own.
+- **Needs:** what `contained-install.sh` needs, bubblewrap & `setpriv`, the account `nobody`, 65534, & a `/proc/sys/kernel/panic` to read. It stops outside `contained-install.sh`, where a sandbox cannot make a `/proc` of its own. It needs a host where `nobody` may build a user namespace with bubblewrap inside the runner, which Ubuntu 24.04's default does not allow: there 2.2, 2.3 & 2.4 fail with bubblewrap's `loopback: Failed RTM_NEWADDR: Operation not permitted`, & it does not stop to say why. REL-HRProprietary-v5.1.6 records the arrangement it passed under on such a host. [NCR-0034](../../RECORDS/NCR/NCR-0034.md).
 - **Checks:** 8 & 8.
 - **Can fail:** Seen on 2026-12-21, on the delivery's copy, in a scratch copy of the delivery's archive assembled as the Example. With the flag taken out of `sandboxCommand()`, as HRProtect's F100-17 takes it, 2 of 8 failed, 1.1 & 1.2. The tool's open was let through, & 3.1 found the setting unchanged.
 - **Twin:** HRProtect's `hrprotect-e2e.sh`, part 25, which holds the same flag through a scan, with F100-17.
@@ -572,5 +573,5 @@ test_starter runs from the Starter's assembly inside `contained-install.sh` inst
   - The stand-ins build the sandbox with no identity, account, profile or overlay flags of an application's, & `limitCommand()` hands the command back as it was.
   - Root may write beneath `/proc/sys` inside `contained-install.sh`. The tool opens one setting & writes nothing.
   - It does not hold the other files of `/proc` that NCR-0035's correction 2 names.
-- **Calibrated:** Not yet.
-- **Status:** PENDING on 2026-12-21.
+- **Calibrated:** 2026-12-21, by the Inspector for REL-HRProprietary-v5.1.6, on the delivery's copy, blob `0c1a34f`, in scratch copies of the delivery's archive assembled as the Example, each fault in a copy of its own, each run by this command & again under the arrangement the record gives, on Ubuntu 24.04.5 with its default restriction. Under the arrangement 8 passed on the tested tree, & on the Starter's. HRProtect's F100-17 failed 2 of 8, 1.1 & 1.2, the open let through, & 3.1 found the setting unchanged. Of the Inspector's own: the flag placed before `--proc /proc` failed 1.1 & 1.2, the open let through; & the flag set where `$RunningAsRoot` is not TRUE failed 3, 1.1, 1.2 & 2.1. Each exited `1`. By this command each failed those & 2.2 to 2.4 as well. Put back, 8 under the arrangement. Added to v5.1.5's assembly, 1.1 & 1.2 failed under the arrangement, the open let through. The host's `kernel.panic` was what it was before every run & after. The exact edits went to the Owner privately.
+- **Status:** CALIBRATED on 2026-12-21, for the delivery's copy, blob `0c1a34f`. Expires 2028-01-01.

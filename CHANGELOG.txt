@@ -712,3 +712,12 @@ WI-002: two rules for a change of model. MN-0007.
 -WI-002: after a change of model, the effort is set to maximum before the first message. Automatic model switching stays off in the Claude app, in Claude Code & in any script on the Agent SDK, because a flagged request is otherwise answered by a model that is not qualified.
 -New MN-0007: Claude Opus 5.6 holds the Quality Manager's chair, after Claude Opus 5.5, who held it from the first day. No product changes model before its next version, & HRProtect & ScanCore stay on Fable.
 -REL-HRProtect-v1.0.0: notes that the Owner's own probe of the installed sandbox was successful, & that Fable 5.2 answered throughout the inspection.
+
+--------------------
+COMMIT 12/21/2026
+REL-HRProprietary-v5.1.6: PASS.
+
+-New REL-HRProprietary-v5.1.6. PASS, with six minor findings, none blocking. Every step, & every suite on both assemblies, on the base & from an installation that v5.1.5's own -u upgraded from the v5.1.5 tag, on Town_Archive's d2bfa7d, git tree 1fb43ca, on Ubuntu 24.04.5 with systemd & AppArmor.
+-TR-HRProprietary: T-HRPROPRIETARY-019's v5.1.6 copy, 030 & 031 calibrated in the inspection, expiring 2028-01-01. 031 names what it needs of its host. Carries #86's commit unchanged.
+-Dated notes on NCR-0010, NCR-0022, NCR-0033, NCR-0034, NCR-0035 & CAPA-0002. NCR-0033's closure & canon's part of NCR-0035 are met at v5.1.6's push.
+-REL-HRProprietary-v5.1.6 finding 1, two of the Example's stamps, waits on the Owner's word before the push.
