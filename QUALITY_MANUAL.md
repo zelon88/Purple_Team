@@ -53,7 +53,7 @@ Town_Crier tells. It reads the products' release documents & this repository's r
 - Status: `DRAFT` → `EFFECTIVE` → `SUPERSEDED`. A document becomes `EFFECTIVE` only when the Owner approves it. Until then it is guidance, not procedure.
 - Revision history is the git history plus [`CHANGELOG.txt`](CHANGELOG.txt). A superseded document stays in place with its status changed & a pointer to its replacement.
 - Documents controlled in the product repositories (CODING_CONVENTIONS, ABOUT_QUALITY_CONTROL, SECURITY & the rest) stay where they are. This repository lists them in the [document register](REGISTERS/DOCUMENT_REGISTER.md) & does not copy them.
-- **Dependency approvals are the exception, & are controlled here,** in the [dependency register](REGISTERS/DEPENDENCIES/README.md), from the day [SOP-008](SOP/SOP-008_DEPENDENCY_APPROVAL.md) is `EFFECTIVE`. Each is written once, for a stated use. The `DEPENDENCY_APPROVALS.txt` files a product ships are copies the Engine reads on the user's server, filled from the register & never written by hand. No product fetches them. Agreed by both on 2026-12-21: [MN-0008](MEETINGS/MN-0008.md).
+- **Dependency approvals are the exception, & are controlled here,** in the [dependency register](REGISTERS/DEPENDENCIES/README.md), under [SOP-008](SOP/SOP-008_DEPENDENCY_APPROVAL.md), since 2026-12-21. Each is written once, for a stated use. The `DEPENDENCY_APPROVALS.txt` files a product ships are copies the Engine reads on the user's server, filled from the register & never written by hand. No product fetches them. Agreed by both on 2026-12-21: [MN-0008](MEETINGS/MN-0008.md).
 
 ## 5. Record control
 

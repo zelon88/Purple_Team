@@ -23,6 +23,8 @@ After v5.1.6. It touches the same document & tool as [WO-0008](WO-0008_APPROVAL_
 
 6. **An answer for the Owner, in the status notes: can everything we fetch ourselves be pinned?** SOP-008 lets an approval say "or later" only for a package from the distribution's own signed archive. Today the manifest takes the newest Python 3.14, pip & NumPy on the day of the install. Say what pinning each by version & hash would cost, on x86_64, on arm64 & on 32 bit arm, where PyPI has no NumPy wheel. Weigh the other side as well: a pin means a security fix in one of them reaches a user only with our next release. The Owner decides the rule again on that answer.
 
+7. **What v5.1.6's inspection left for canon,** in [REL-HRProprietary-v5.1.6](../RECORDS/RELEASES/REL-HRProprietary-v5.1.6.md): finding 2, a sentence of `ABOUT_THE_GATE.txt` that is HRConvert2's & not canon's; finding 3, what `test_sandbox_root-cli.php` needs of its host, in the tests' `README.txt`; & finding 1, the stamps of the Example's contract & `convertCore.php`, unless the Owner settles them before v5.1.6's push. Items 1 & 2 change both files, so both take the release's number.
+
 ## Tests, including the ones that must fail
 
 - `python3 TOOLS/approval_check.py HRProprietary <tree>` prints 0 `OUTSIDE` & 0 `FAIL`.

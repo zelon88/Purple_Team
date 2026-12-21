@@ -1,8 +1,9 @@
 # SOP-008 Dependency Approval
 
 **ID:** SOP-008
-**Status:** DRAFT
+**Status:** EFFECTIVE
 **Owner:** Justin Grimes (zelon88)
+**Effective:** 2026-12-21, approved by the Owner
 
 ## Purpose
 
@@ -121,7 +122,7 @@ HRConvert2 prints it, because its manifest names every dependency HRCloud3 & HRP
 
 ## Moving from the old way
 
-- **It starts, for each product, with the first version begun after this SOP is EFFECTIVE.** HRProprietary v5.1.6 was built & is inspected under the old way. Until then the register is a true copy of what the products ship, & canon's procedure governs.
+- **It starts, for each product, with the first version begun after 2026-12-21.** HRProprietary v5.1.6 was built & inspected under the old way.
 - **No approval was given, renewed or withdrawn by making the register.** Every text in it is one the Owner had approved, word for word.
 - **`CARRIED` lines are debts.** Each is judged when its product's next version touches that pipeline, & all of them before 1 January 2028.
 - **Canon's `ABOUT_DEPENDENCIES.txt` still holds the old steps,** until [WO-0012](../WORK_ORDERS/WO-0012_CANON_KIT_MATCHES_ITS_APPROVALS.md) points them here. Where the two differ, this one wins.

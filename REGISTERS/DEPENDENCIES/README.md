@@ -1,8 +1,9 @@
 # Dependency Register
 
 **ID:** REG-005
-**Status:** DRAFT
+**Status:** EFFECTIVE
 **Owner:** Justin Grimes (zelon88)
+**Effective:** 2026-12-21, with SOP-008, which the Owner approved
 
 Every dependency a HonestRepair product runs, & whether it is approved, for what use & until when, under [SOP-008](../../SOP/SOP-008_DEPENDENCY_APPROVAL.md). One file per dependency, `DR-<Dependency>.md`. An approval is written here once. The `DEPENDENCY_APPROVALS.txt` files the products ship are copies of it, which [`approval_check.py`](../../TOOLS/approval_check.py) writes & holds to this register.
 
