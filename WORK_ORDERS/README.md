@@ -52,3 +52,4 @@ A work order for a vulnerability still under disclosure is not written here. It 
 | [WO-0007](WO-0007_MODEL_PIPELINE_WITHOUT_MESHLAB.md) | A Model pipeline without MeshLab & PyMeshLab | HRConvert2 & Canon | Large | IN PROGRESS |
 | [WO-0008](WO-0008_APPROVAL_EXPIRY_AND_TIME.md) | One expiry rule & one clock for approvals | Canon | Small to Medium | READY |
 | [WO-0009](WO-0009_HEADER_HARDWARE_LINE.md) | A header that makes no hardware claim of its own | Canon | Small | READY |
+| [WO-0010](WO-0010_MODEL_PIPELINE_GATE.md) | The pipeline library's Model pipeline asks the gate | Canon | Medium | READY |

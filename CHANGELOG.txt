@@ -677,3 +677,10 @@ HRConvert2 v4.4.8 pushed: register, NCR-0021 & NCR-0024 closed, NCR-0033.
 -NCR-0021 is closed: the register's move came beside the release pull request.
 -NCR-0024 is closed: HRConvert2's conventions are canon's, with v4.4.8.
 -New NCR-0033: v4.4.7's OBJ gate passed a model naming itself as its material library. Fixed in v4.4.8, & published openly by the Owner's decision.
+
+--------------------
+COMMIT 12/21/2026
+NCR-0033: HRCloud3 not exposed. WO-0010 for canon.
+
+-NCR-0033: HRCloud3 is recorded not exposed, because it accepts no pipeline, & takes the gated pipeline from canon. HRProprietary is the last product open.
+-New WO-0010: canon's pipeline library takes HRConvert2's seven gate programs, & its Model pipeline names them, with a suite that fails on HRConvert2's faults F34 & F35.
