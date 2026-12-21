@@ -74,6 +74,8 @@ The Owner may override any of these at any time. An override is a decision, & is
 
 A job goes to the chat that owns the code as a **work order** in [`WORK_ORDERS/`](../WORK_ORDERS). It must stand on its own: why, what, the tests that prove it, & what done means. A chat that has never seen this repository can carry it out. Under quota pressure, that is what keeps a new chat from re-deriving everything, & what lets a future orchestrator hand work out without the Owner in the loop.
 
+**An order is a floor, not a ceiling.** What goes into each release, & which release carries an order, stay the Orchestrator's to decide. The orders' [README](../WORK_ORDERS/README.md) says what that asks of a chat.
+
 ## Handoffs between chats
 
 Chats hand work to each other through [Town_Archive](https://github.com/zelon88/Town_Archive), the private development repository: code as tagged candidates, & notes in `NOTES/`. Its README says where each thing goes, & when & how. The Owner gives direction, decisions & approvals, & carries nothing between chats.

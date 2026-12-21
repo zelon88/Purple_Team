@@ -769,3 +769,12 @@ Canon's next two versions, the fallback & HRDyno, as work orders. MN-0009.
 -New MN-0009.
 -WO-0006 is closed, by the Owner: our setup never installs RAR. Whoever runs the server does, & the licence is theirs.
 -SOP-008: what an administrator installs by hand is approved from a floor, because nothing of ours fetches it. RAR leaves the list of approvals that say more than the rule allows.
+
+--------------------
+COMMIT 12/21/2026
+A work order is a floor & not a ceiling. The Owner decides what goes into each release.
+
+-WORK_ORDERS/README.md says it first: an order says what must be true when it is done. A chat builds what the Owner asks for, whether or not an order mentions it. SOP-004 points to it.
+-WO-0012, WO-0014, WO-0015 & WO-0016: every line that limited what a version may hold is out, or is marked as advice. They were the Quality Manager's advice, written as rules, & the product teams pushed back on the Owner because of them.
+-WO-0001 is in progress.
+-MN-0009: ruling 3.
