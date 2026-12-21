@@ -693,3 +693,14 @@ REL-HRProtect-v1.0.0: PASS. NCR-0034.
 -T-HRPROTECT-001 to 020 are calibrated in the record, expiring 2028-01-01. TR-HRProtect is not changed here: its update, with these calibrations, is opened when v1.0.0 is pushed.
 -New NCR-0034: the three installing tests cannot pass by their own commands on a host that restricts user namespaces, three of the Engine's suites need two PHP extensions no entry names, & nothing says so. The record gives the arrangement the tests passed under.
 -Step 8 is done from v0.0.9, the one earlier version. HRProtect has no tag yet.
+
+--------------------
+COMMIT 12/21/2026
+HRProtect v1.0.0 pushed: register, NCR-0035, WO-0011, NCR-0004 closed, WO-0003 done.
+
+-TR-HRProtect, which #78 registered on 12/19 with twenty entries PENDING on candidate 5, takes v1.0.0's release commit, c7d3936, with REL-HRProtect-v1.0.0's twenty calibrations.
+-New NCR-0035: a sandbox root built for a scanner left the host's kernel settings open to it. Mended in HRProtect v1.0.0, & published openly by the Owner's decision. HRProprietary is open.
+-New WO-0011: canon takes HRProtect's Change 16, which binds /proc/sys read only where root builds a sandbox.
+-NCR-0004 is closed: HRProtect carries canon's fix for -u=edge.
+-NCR-0009 & NCR-0010: HRProtect's parts are met.
+-WO-0003 is done: every product carries the renewed approvals. R-001 waits on WO-0008.
