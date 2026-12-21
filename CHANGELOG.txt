@@ -755,3 +755,15 @@ WO-0014: HRDyno, an application of canon's own that runs the whole Engine.
 -REL-HRProprietary-v5.1.6: the Owner's acceptance & tag decision. He accepted it untried by hand, because canon holds nothing to try, & said so.
 -NCR-0016: item 7 takes in the Owner's hand test of a canon release. WO-0014 answers it.
 -TR-HRProprietary: v5.1.6 was merged as fc58f42.
+
+--------------------
+COMMIT 12/21/2026
+Canon's next two versions, the fallback & HRDyno, as work orders. MN-0009.
+
+-WO-0012 takes in the reconciliation of HRConvert2 v4.4.8. Both change the same files. Canon's first bite.
+-New WO-0015: HRConvert2 builds the fallback from one pipeline to the next. Up to 38 more conversions get a second converter behind them, once Blender is judged for it.
+-New WO-0016: canon takes the fallback, with WO-0008, NCR-0012 & an event the kernel can lose. Canon's second bite.
+-WO-0014: a chat of its own builds HRDyno, in canon's repository.
+-WORK_ORDERS/README.md says what each order waits for.
+-NCR-0012, NCR-0014 & NCR-0026: canon's part of each is in an order now. NCR-0033: its closure left a CHANGELOG line in no order, the Quality Manager's miss. It is in WO-0015.
+-New MN-0009.

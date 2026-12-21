@@ -540,3 +540,7 @@ Both of HOLD-0004's conditions are met. The Owner's word on Grep is recorded in 
 **PASS.** Delivery 2 is the release the first inspection read, with the five approvals the Owner gave, & a CHANGELOG that says so. Both of HOLD-0004's conditions are met, & every check of what changed passed.
 
 The tag waits for the Quality Manager to close HOLD-0004, for the Owner's acceptance, & for SOP-005's week unless the Owner decides otherwise. SOP-005 *Tags* has v4.4.5 tagged before v4.4.6 is merged. The commit pushed should have tree `d6bf7a6`, & TR-HRConvert2's entries take that commit.
+
+## Note, 2026-12-21: finding 10
+
+By the Quality Manager. The event canon's kernel can lose was in this record & in HRConvert2's reconciliation record, & in no work order. It is item 3 of [WO-0016](../../WORK_ORDERS/WO-0016_CANON_TAKES_THE_FALLBACK.md) now.

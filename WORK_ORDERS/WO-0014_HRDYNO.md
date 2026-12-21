@@ -2,8 +2,9 @@
 
 **ID:** WO-0014
 **Status:** READY
-**For:** Canon
+**For:** HRDyno's own chat, which hands each part to Canon
 **Size:** Large, in four parts. Each part ships in a canon release of its own, & is worth having if the next one never comes.
+**Waits for:** [WO-0012](WO-0012_CANON_KIT_MATCHES_ITS_APPROVALS.md), shipped
 **Answers:** [ASP-0013](../ASPIRATIONS/ASP-0013_QC_APPLICATION.md), [NCR-0016](../RECORDS/NCR/NCR-0016.md) item 7, & the cause of [NCR-0036](../RECORDS/NCR/NCR-0036.md)
 **Opened:** 2026-12-21
 **Measured against:** HRProprietary `main` at `fc58f42`, v5.1.6
@@ -18,6 +19,14 @@
 - **Nothing takes its updates from canon.** So each Inspector tests the upgrade with a stand-in of his own, & it counts as a reading, NCR-0016 item 7.
 
 HRDyno is canon's own application. A dyno is the stand where an engine is bolted down & run flat out with no car around it. HRDyno accepts everything the library holds, so a canon release is tried on what it ships: by the suites, by an Inspector & by the Owner.
+
+## Who builds it
+
+**A chat of its own builds HRDyno, & canon's repository holds it.** The Owner asked which it should be on 2026-12-21, & this is the Quality Manager's answer ([MN-0009](../MEETINGS/MN-0009.md)).
+
+- **A chat of its own,** because the chat that builds the Engine should not also build the stand that passes it. It would carry the same assumptions into both. A chat that has never seen the Engine has to work from the kit's README, which is a real test of that README. It also leaves the canon chat free for [WO-0016](WO-0016_CANON_TAKES_THE_FALLBACK.md).
+- **Canon's repository,** because a pipeline added to canon needs its line in HRDyno's contract in the same commit. A product of its own would need a release & an inspection for every canon release, for an application no user installs.
+- **So it works as a product's kit does.** It builds on canon's newest tag, & delivers under `hrdyno/` in Town_Archive. Canon takes each part into its next version, & that version's inspection covers both. From then on the canon chat keeps the contract's lists & the manifest up to date, as it does the Example's today. Part 4 is canon's own.
 
 ## What must hold, in every part
 
@@ -38,7 +47,7 @@ HRDyno is canon's own application. A dyno is the stand where an engine is bolted
 
 1. `Example/HRDyno`, begun from `Example/Starter`, with the entry point `dynoCore.php`. `assemble-example.sh` takes it as a third name.
 2. Its contract accepts every pipeline, shared module & gate program in the library. It pins every core but the Page Core, which comes with part 3.
-3. Its manifest names every dependency the library runs, with the sandbox profiles & build scripts [WO-0012](WO-0012_CANON_KIT_MATCHES_ITS_APPROVALS.md) settles. `--setup --output-supply-chain` from it is canon's supply chain report.
+3. Its manifest names every dependency the library runs, with the sandbox profiles & build scripts WO-0012 settles. `--setup --output-supply-chain` from it is canon's supply chain report.
 4. A suite that fails, by name, where the library or the Engine holds something HRDyno does not accept. So nothing is added to canon & left untried.
 
 ### Part 2. The bench, in a terminal
@@ -72,8 +81,8 @@ Each fault is planted in a scratch copy.
 
 The Owner may change any of these.
 
-- **After WO-0012, with [WO-0008](WO-0008_APPROVAL_EXPIRY_AND_TIME.md).** HRDyno starts from the profiles, scripts & approvals those two settle, so nothing in them is thrown away.
-- **Parts 1 & 2 before canon's next new feature,** as the Quality Manager recommends. Until part 2 ships, each canon release is accepted untried.
+- **After WO-0012, & beside WO-0016.** HRDyno starts from the library, profiles & approvals WO-0012 settles, & WO-0016 changes other files.
+- **Parts 1 & 2 before canon's next new feature after WO-0016,** as the Quality Manager recommends. Until part 2 ships, each canon release is accepted untried.
 - **Part 1 before November 2027,** when the audit season opens & the report is wanted.
 
 ## The Quality Manager's part

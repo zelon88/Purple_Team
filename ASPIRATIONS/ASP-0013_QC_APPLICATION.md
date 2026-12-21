@@ -44,4 +44,4 @@ At 17:49 EST the Owner took the name **HRDyno** & asked for the order: [WO-0014]
 - **Where it runs.** Rule 1 kept it inside canon's test container. The Owner has to try canon by hand on a machine of his own, as his acceptance of v5.1.6 says. So it may be installed, & its pages answer that machine alone, only while root runs the bench.
 - **Updates.** It cannot take them from HRProprietary's tags. The updater looks for the application at the top of the package, & the kit is not one. A registered tool packs one & runs the upgrade.
 - **The report.** Its manifest names what canon's library runs, & not what a product holds ahead of canon, so rule 5 becomes a check that names the difference.
-- **The questions.** `Example/HRConvert2` goes, in the last part. The terminal comes first & the buttons after. It follows WO-0008 & WO-0012.
+- **The questions.** `Example/HRConvert2` goes, in the last part. The terminal comes first & the buttons after. It follows WO-0012, & a chat of its own builds it, in canon's repository.

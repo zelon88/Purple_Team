@@ -35,3 +35,5 @@ The v5.1.4 renewals pass `--check` with no OFFPOLICY finding, & NCR-0017 closes.
 PyMeshLab's condition says *Approved through 01/01/2027 only. It is not renewed past that date.* It does not open with MN-0003's *Final approval.* So a check keyed on those words would not recognise it. Add a test with that section as it stands.
 
 2026-12-18, recorded by the Quality Manager. [MN-0006](../MEETINGS/MN-0006.md) moves the window's start from 1 December to 1 November, & the rule & tests above now say so. Built as a latest date, it also answers the note above: a final approval, or any approval, may end on an earlier 1 January. No date in an approval record changes.
+
+2026-12-21, recorded by the Quality Manager. Built in the same version as [WO-0016](WO-0016_CANON_TAKES_THE_FALLBACK.md), canon's second bite, with NCR-0012, which is in the same tool.
