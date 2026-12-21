@@ -680,6 +680,13 @@ HRConvert2 v4.4.8 pushed: register, NCR-0021 & NCR-0024 closed, NCR-0033.
 
 --------------------
 COMMIT 12/21/2026
+NCR-0033: HRCloud3 not exposed. WO-0010 for canon.
+
+-NCR-0033: HRCloud3 is recorded not exposed, because it accepts no pipeline, & takes the gated pipeline from canon. HRProprietary is the last product open.
+-New WO-0010: canon's pipeline library takes HRConvert2's seven gate programs, & its Model pipeline names them, with a suite that fails on HRConvert2's faults F34 & F35.
+
+--------------------
+COMMIT 12/21/2026
 REL-HRProtect-v1.0.0: PASS. NCR-0034.
 
 -New REL-HRProtect-v1.0.0, HRProtect's first release inspection. PASS, with eight minor findings, none blocking. Every step of WI-003 & every suite, ten rounds, on Town_Archive's 2418f19, git tree 94b67ad, on Ubuntu 24.04.5 with systemd & AppArmor.
