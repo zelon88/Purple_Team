@@ -38,7 +38,7 @@ Controlled documents that live in the product repositories. They stay where they
 | SECURITY | Each repository | Each product chat; policy set by [SOP-002](../SOP/SOP-002_COORDINATED_DISCLOSURE.md) |
 | ERROR_DESCRIPTIONS, CHANGELOG, DEVELOPMENT_NOTES | Each repository | Each product chat |
 | ENGINE_CHANGELOG, ENGINE_RECONCILIATION_* | HRProprietary | Canon |
-| 2026_SUPPLY_CHAIN_AUDIT.xlsx | HRConvert2 | Dependency approval chat (to confirm) |
+| 2026_SUPPLY_CHAIN_AUDIT.xlsx | HRConvert2 | Dependency approval chat. HRConvert2 v3.9.9 printed it with `--setup --output-supply-chain`, & the audit was then written into its blank columns. From 2027 it is kept as printed ([SOP-008](../SOP/SOP-008_DEPENDENCY_APPROVAL.md), *The season*). |
 
 ## Procedures held outside any repository
 

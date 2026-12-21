@@ -29,7 +29,7 @@ Every dependency a product's manifest names, in `Resources/Engine/depends.php` o
 
 ## Adopting a dependency
 
-*Adopting* means: we approve this dependency for use as it is. The dependency approval chat does steps 1 to 5.
+*Adopting* means: we approve this dependency for use as it is. The dependency approval chat does steps 1 to 6.
 
 **1. Ask the Owner about embargoes, privately, before writing anything.** If the dependency is under an embargoed report, its record says no more than [SOP-002](SOP-002_COORDINATED_DISCLOSURE.md) allows. A condition is written in words that do not identify the report.
 
@@ -57,7 +57,11 @@ Every dependency a product's manifest names, in `Resources/Engine/depends.php` o
 | 3e | Sanity check of the build system | Whose machine built it? |
 | 3f | Build script provided | Which, & does it pin what it fetches? |
 
-**3. Judge each use.** For every product & pipeline that will run it, answer these five from that product's own code, not from another's:
+**3. Name what was read.** The audit gives the exact version it read on each reference platform, Ubuntu 24.04 & the base of HRConvert2's Docker image. The [supply chain report](#the-season) of an installation there says what that is. Ubuntu Pro is not assumed, so a flaw fixed only for its subscribers is an open flaw.
+
+An approval says **"or later"** only where the distribution's own signed archive brings the later version. A build of ours, or anything fetched from elsewhere, is approved by its pin alone. The Owner settled this on 2026-12-21, & looks at it again once canon has answered [WO-0012](../WORK_ORDERS/WO-0012_CANON_KIT_MATCHES_ITS_APPROVALS.md), if there is a technical reason to. An approval given before then keeps its wording until its next audit. Four say more than this allows: NumPy 3.14, pip 3.14, Python 3.14 & RAR.
+
+**4. Judge each use.** For every product & pipeline that will run it, answer these five from that product's own code, not from another's:
 
 - Are its facts the ones being approved? `python3 TOOLS/approval_check.py <Product> <tree> --facts "<Dependency>" <profile>` prints them.
 - Which sandbox profile holds it, & what happens where no sandbox can be built?
@@ -65,11 +69,11 @@ Every dependency a product's manifest names, in `Resources/Engine/depends.php` o
 - Whose files does it read: a stranger's upload, the server's own, or only ours?
 - Is every condition of the approval true there?
 
-**4. Write the approval** in the register, with its facts, a scope line for each product, & its answers. The register's README says what each standing means. Conditions name the approval they bind & the event that calls for a fresh audit.
+**5. Write the approval** in the register, with its facts, a scope line for each product, & its answers. The register's README says what each standing means. Conditions name the approval they bind & the event that calls for a fresh audit.
 
-**5. Open one pull request here.** Its description lists each approval by dependency & number, what is new in it, & every decision it leaves to the Owner, each with a recommendation. `python3 TOOLS/approval_check.py` passes first.
+**6. Open one pull request here.** Its description lists each approval by dependency & number, what is new in it, & every decision it leaves to the Owner, each with a recommendation. `python3 TOOLS/approval_check.py` passes first.
 
-**6. The Owner's merge is the approval** of what the description lists, & of nothing else. If he answers a decision another way, the chat changes the pull request before he merges it. `Approved on` is the day of the merge, & the chat moves the date first if that day passes.
+**7. The Owner's merge is the approval** of what the description lists, & of nothing else. If he answers a decision another way, the chat changes the pull request before he merges it. `Approved on` is the day of the merge, & the chat moves the date first if that day passes.
 
 ## Putting it in a product
 
@@ -101,6 +105,10 @@ Then either **audit it again**, which makes the next approval, or **judge that i
 
 Every approval expires on 1 January, with every calibration & every claim clearance. One given on or after 1 November runs to the 1 January after next, one given earlier runs to the next, & a final approval may end on an earlier one ([MN-0006](../MEETINGS/MN-0006.md)). The work is done in November & December. The register's own check names each approval that has 60 days or less to run.
 
+**The season opens with the supply chain report.** `--setup --output-supply-chain`, run in an installation, writes a sheet of every dependency its manifest names, with the version the host really has. It is run on each reference platform, & kept as printed, in `REGISTERS/DEPENDENCIES/REPORTS/`, named for the application, the platform & the year. It is evidence of what the audit read, so nobody edits it. Its eight blank columns were the audit until 2026, & are left blank, because the register is the audit now.
+
+HRConvert2 prints it, because its manifest names every dependency HRCloud3 & HRProtect run. The day a product declares one HRConvert2 does not, that product prints its own as well, until an application that carries them all exists ([ASP-0013](../ASPIRATIONS/ASP-0013_QC_APPLICATION.md)).
+
 ## Retiring & replacing
 
 - **A condition that says "switch to something else" becomes a work order the day it is written** ([NCR-0016](../RECORDS/NCR/NCR-0016.md) item 9).
@@ -117,9 +125,3 @@ Every approval expires on 1 January, with every calibration & every claim cleara
 - **No approval was given, renewed or withdrawn by making the register.** Every text in it is one the Owner had approved, word for word.
 - **`CARRIED` lines are debts.** Each is judged when its product's next version touches that pipeline, & all of them before 1 January 2028.
 - **Canon's `ABOUT_DEPENDENCIES.txt` still holds the old steps,** until [WO-0012](../WORK_ORDERS/WO-0012_CANON_KIT_MATCHES_ITS_APPROVALS.md) points them here. Where the two differ, this one wins.
-
-## Proposed, awaiting the Owner
-
-1. **Reference platforms** ([NCR-0016](../RECORDS/NCR/NCR-0016.md) item 2). An audit names the exact version it read on Ubuntu 24.04 & on the base of HRConvert2's Docker image, & assumes no Ubuntu Pro.
-2. **"Or later".** An approval may cover a later version only where the distribution's own signed archive brings it. A build of ours, or anything fetched from elsewhere, is approved by its pin alone.
-3. **`2026_SUPPLY_CHAIN_AUDIT.xlsx`** stays in HRConvert2 as 2026's record, & no 2027 workbook is made. The register holds what it held.

@@ -21,6 +21,8 @@ After v5.1.6. It touches the same document & tool as [WO-0008](WO-0008_APPROVAL_
 4. **`ABOUT_DEPENDENCIES.txt`** keeps the manifest, the record's format, the commands & what the Engine does with a lapse. *Adopting*, *Owning*, *Removing* & *Auditing* give way to a short section that names SOP-008 & where to find it. The records' headers keep naming this document, so no record is rewritten for it.
 5. **The register's scope lines** for canon change with 1 to 3, by a pull request to Purple_Team, which the Quality Manager reads.
 
+6. **An answer for the Owner, in the status notes: can everything we fetch ourselves be pinned?** SOP-008 lets an approval say "or later" only for a package from the distribution's own signed archive. Today the manifest takes the newest Python 3.14, pip & NumPy on the day of the install. Say what pinning each by version & hash would cost, on x86_64, on arm64 & on 32 bit arm, where PyPI has no NumPy wheel. Weigh the other side as well: a pin means a security fix in one of them reaches a user only with our next release. The Owner decides the rule again on that answer.
+
 ## Tests, including the ones that must fail
 
 - `python3 TOOLS/approval_check.py HRProprietary <tree>` prints 0 `OUTSIDE` & 0 `FAIL`.
