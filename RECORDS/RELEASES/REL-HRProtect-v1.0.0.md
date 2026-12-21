@@ -42,7 +42,7 @@ The notes' *Where things stand* was held to the four repositories, line by line.
 - **Town_Archive:** every marker, commit & tree as above. `main` was `645df44` at both readings.
 - **Public HRProtect:** `main` is `4ea61b5`, whose tree is the base's. It has no tag & no v1.0.0. Nothing is merged in since the candidates were cut.
 - **HRProprietary:** `main` is `5775f81`, canon v5.1.5, the commit the Engine in the tree is taken from.
-- **Purple_Team:** `main` was `fbc76c8` when the inspection began. `TR-HRProtect.md` holds twenty entries, each `PENDING`, & is the file Town_Archive keeps beside the notes, byte for byte. No hold is open: HOLD-0001 to HOLD-0006 are each released.
+- **Purple_Team:** `main` was `fbc76c8` from the hand-off until 1:05 AM EST on 12/21, when #83 merged & it became `38e02b2`, under two minutes before this record's pull request was opened. #83 changes `CHANGELOG.txt`, NCR-0033 & `WORK_ORDERS/README.md`, & adds WO-0010. It changes no tool, register, SOP or WI, so what was run from `fbc76c8` stands. `main` is merged into this record's branch, & what #83 brought is in *Open items*. `TR-HRProtect.md` holds twenty entries, each `PENDING`, & is the file Town_Archive keeps beside the notes, byte for byte. No hold is open: HOLD-0001 to HOLD-0006 are each released.
 - **Stamp:** as the notes' stamp line says. See *Traceability*.
 - **Tested, & declared production-worthy** by the product chat, with the one limit the notes name. This record's *The installing tests on this machine* bears on that limit.
 - The Owner's words the notes quote, for the freeze & for candidates 7 & 8, are the product chat's to vouch for. Nothing in the repositories speaks against them.
@@ -301,6 +301,7 @@ Every file of HRProtect's own that changed or was added was read: the five files
 | [NCR-0026](../NCR/NCR-0026.md) | It calls HRProtect not exposed, & the tree agrees: HRProtect signs nobody in & answers a browser with one sentence. The documents the record waits on are canon's |
 | [NCR-0025](../NCR/NCR-0025.md), a stub | Its *Products* line calls HRProtect not exposed. It was held to the tree privately. See *Embargo read* |
 | [WO-0009](../../WORK_ORDERS/WO-0009_HEADER_HARDWARE_LINE.md) | The header's hardware line is canon's template. No finding |
+| [NCR-0033](../NCR/NCR-0033.md) & [WO-0010](../../WORK_ORDERS/WO-0010_MODEL_PIPELINE_GATE.md), as #83 left them on 12/21 | NCR-0033 has never named HRProtect, & its note of 12/21 says HRProtect carries no Model pipeline. The tree agrees: the contract accepts ScanCore, ClamAV & Quarantine, `Resources/Pipelines` holds those three & no other, & the contract accepts no gate program & the tree holds none. WO-0010 is canon's. Nothing in either is for v1.0.0 |
 | Holds | None is open. None has named HRProtect |
 | Every other record naming HRProtect | NCR-0001, NCR-0002, NCR-0005 & NCR-0006 are closed. The first two record HRProtect as not exposed, or as having no accounts in use. NCR-0005's private reporting is on for HRProtect, read again on 12/21. NCR-0006's conventions are NCR-0024's. No CAPA names it. AUD-0001 & AUD-0002 name it in what NCR-0001, NCR-0003 & NCR-0004 carried forward. MN-0001, MN-0005 & MN-0006 name it in passing |
 
