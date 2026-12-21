@@ -242,3 +242,9 @@ At 17:35 EST the Quality Manager asked the Owner, in the Purple Team chat, wheth
 
 - **Finding 1.** Under SOP-005 rule 5, the Example's contract keeps v4.2.7 & its `convertCore.php` v4.3.0 for v5.1.6. [WO-0012](../../WORK_ORDERS/WO-0012_CANON_KIT_MATCHES_ITS_APPROVALS.md) changes both files, & gives both that release's number. **Why his word of 12/12 was missed:** it was written in REL-HRProprietary-v5.1.5, in NCR-0022 & in release pull request #24, & not in WO-0010, the order that changed the contract next. The Quality Manager wrote that order, & the miss is the Quality Manager's.
 - **Bubblewrap's approval holds as given.** v5.1.6's flag is added only where root builds the sandbox, & only takes something away, so it is not a change to "the flags every sandbox carries".
+
+## The Owner's acceptance, 2026-12-21
+
+Recorded by the Quality Manager. The Owner merged HRProprietary #26 at 17:48 EST, as `fc58f42`, whose tree is `1fb43ca`, the tree inspected. The release gate had passed on it. His acceptance: "Approved for release. Cannot test engine fully without first pushing back to a capable product. We will create a "Dyno" app soon to ease the logistics of pre-release engine-level testing." His tag decision: "Yes, tag as v5.1.6."
+
+So he accepted it on this inspection, untried by hand, & said so. SOP-005 asks him to try each release, & canon holds nothing to try. The first hand test of v5.1.6 comes with the first product that takes it. [WO-0014](../../WORK_ORDERS/WO-0014_HRDYNO.md) is written to close that gap.

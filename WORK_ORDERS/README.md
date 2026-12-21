@@ -56,3 +56,4 @@ A work order for a vulnerability still under disclosure is not written here. It 
 | [WO-0011](WO-0011_ROOT_SANDBOX_PROC_SYS.md) | A sandbox root builds shows its tool /proc/sys read only | Canon | Small | DONE |
 | [WO-0012](WO-0012_CANON_KIT_MATCHES_ITS_APPROVALS.md) | Canon's kit runs what its approvals approve | Canon | Small to Medium | READY |
 | [WO-0013](WO-0013_NO_SCANNER_SANDBOX_AS_ROOT.md) | HRProtect never builds a scanner's sandbox as root | HRProtect | Large | READY |
+| [WO-0014](WO-0014_HRDYNO.md) | HRDyno, an application that runs the whole Engine | Canon | Large, in 4 parts | READY |

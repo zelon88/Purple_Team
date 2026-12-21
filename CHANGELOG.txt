@@ -746,3 +746,12 @@ HRProprietary v5.1.6 pushed: register, NCR-0033 & NCR-0035 closed, WO-0010 & WO-
 -New WO-0013: HRProtect never builds a scanner's sandbox as root. It is the Owner's decision of 12/19, the rest of NCR-0035's fix, in an order of its own.
 -REL-HRProprietary-v5.1.6 & NCR-0022: the Owner's word. Two of the Example's stamps stay for v5.1.6 & move with WO-0012, which now carries the ruling. His word of 12/12 was in no work order, which was the Quality Manager's miss.
 -REL-HRProprietary-v5.1.6 & DR-Bubblewrap: the Owner's word that v5.1.6's flag asks for no fresh audit of Bubblewrap.
+
+--------------------
+COMMIT 12/21/2026
+WO-0014: HRDyno, an application of canon's own that runs the whole Engine.
+
+-New WO-0014, in four parts: the application, the bench in a terminal, the buttons, & the old example taken out. The Owner asked for it, & named it. ASP-0013 is READY.
+-REL-HRProprietary-v5.1.6: the Owner's acceptance & tag decision. He accepted it untried by hand, because canon holds nothing to try, & said so.
+-NCR-0016: item 7 takes in the Owner's hand test of a canon release. WO-0014 answers it.
+-TR-HRProprietary: v5.1.6 was merged as fc58f42.

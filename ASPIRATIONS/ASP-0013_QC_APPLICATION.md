@@ -1,10 +1,11 @@
 # ASP-0013 A QC application that runs the whole Engine
 
 **ID:** ASP-0013
-**Status:** IDEA
+**Status:** READY
 **Product:** HRProprietary
 **Answers:** NCR-0036, NCR-0016 item 7
 **Discussion:** MN-0008
+**Work order:** [WO-0014](../WORK_ORDERS/WO-0014_HRDYNO.md)
 
 ## As conceived
 
@@ -35,3 +36,12 @@ By *this stuff* he means the supply chain report. HRConvert2 prints it today, be
 - **What becomes of `Example/HRConvert2`,** which is also the worked example a new application is written from. `Example/Starter` may be enough.
 - **Pages, or the command line first?** The suites need only the command line. Buttons can follow.
 - **When.** Not before WO-0008 & WO-0012. HRConvert2's manifest names all 28 dependencies HRProtect declares & all 25 of HRCloud3's, as of 2026-12-21, so its report is still whole & nothing waits on this. It is wanted before the audit season opens in November 2027.
+
+## The work order, 2026-12-21
+
+At 17:49 EST the Owner took the name **HRDyno** & asked for the order: [WO-0014](../WORK_ORDERS/WO-0014_HRDYNO.md). What changed from the note above:
+
+- **Where it runs.** Rule 1 kept it inside canon's test container. The Owner has to try canon by hand on a machine of his own, as his acceptance of v5.1.6 says. So it may be installed, & its pages answer that machine alone, only while root runs the bench.
+- **Updates.** It cannot take them from HRProprietary's tags. The updater looks for the application at the top of the package, & the kit is not one. A registered tool packs one & runs the upgrade.
+- **The report.** Its manifest names what canon's library runs, & not what a product holds ahead of canon, so rule 5 becomes a check that names the difference.
+- **The questions.** `Example/HRConvert2` goes, in the last part. The terminal comes first & the buttons after. It follows WO-0008 & WO-0012.

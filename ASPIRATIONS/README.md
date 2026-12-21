@@ -50,4 +50,4 @@ Added when DONE.
 | [ASP-0010](ASP-0010_CHANGELOG_AT_COMMIT.md) | Every code change reaches the changelog | SHAPED |
 | [ASP-0011](ASP-0011_SHORT_STRAW_BOARD.md) | The short-straw board | SHAPED |
 | [ASP-0012](ASP-0012_STAKEHOLDER_VETO.md) | Stakeholders with a veto, chosen by election | IDEA |
-| [ASP-0013](ASP-0013_QC_APPLICATION.md) | A QC application that runs the whole Engine | IDEA |
+| [ASP-0013](ASP-0013_QC_APPLICATION.md) | A QC application that runs the whole Engine | READY |
