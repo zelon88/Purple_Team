@@ -712,3 +712,15 @@ WI-002: two rules for a change of model. MN-0007.
 -WI-002: after a change of model, the effort is set to maximum before the first message. Automatic model switching stays off in the Claude app, in Claude Code & in any script on the Agent SDK, because a flagged request is otherwise answered by a model that is not qualified.
 -New MN-0007: Claude Opus 5.6 holds the Quality Manager's chair, after Claude Opus 5.5, who held it from the first day. No product changes model before its next version, & HRProtect & ScanCore stay on Fable.
 -REL-HRProtect-v1.0.0: notes that the Owner's own probe of the installed sandbox was successful, & that Fable 5.2 answered throughout the inspection.
+
+--------------------
+COMMIT 12/21/2026
+SOP-008 & the dependency register: an approval is written once. NCR-0036, WO-0012, MN-0008.
+
+-New SOP-008, DRAFT: how a dependency is approved, for which use, by whom, & how a product takes it. It takes over the steps canon's ABOUT_DEPENDENCIES.txt holds.
+-New REG-005, REGISTERS/DEPENDENCIES, DRAFT: 31 dependencies & their 36 approvals, word for word, each with its scope & the facts it was given for, & the 45 not yet audited. No approval is given, renewed or withdrawn by it.
+-New approval_check.py: holds each product's approval records to the register, & fills them from it. 33 new negative tests, 81 in all. The checks run it on every push here, & every week against each product.
+-QM-001: dependency approvals are controlled here once SOP-008 is EFFECTIVE, the Owner & the Quality Manager agreeing. The dependency approval chat has a role of its own. The ISO 9001 & AS9100 map names SOP-008.
+-WI-003: an Inspector holds the release to the register. C-013 & R-012 are new, & C-004 is updated.
+-New NCR-0036: canon ships 16 approved sections that are not true of canon's own kit. No installation is affected. New WO-0012 for canon.
+-New MN-0008.

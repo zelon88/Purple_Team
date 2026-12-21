@@ -1,8 +1,22 @@
 # Tools
 
-Cross-repository checks. They read & report; they change nothing. Product QC tools stay canon in the HRProprietary Engine & are not copied here.
+Cross-repository checks. They read & report. One of them writes, & only when told to: `approval_check.py`. Product QC tools stay canon in the HRProprietary Engine & are not copied here.
 
 Every tool exits `0` when clean, `1` when it finds something, & `2` when it could not run. Every message says what to do next.
+
+## approval_check.py
+
+```
+python3 TOOLS/approval_check.py                                  Check the dependency register itself.
+python3 TOOLS/approval_check.py <Product> <tree>                 Hold a product's approval records to the register.
+python3 TOOLS/approval_check.py <Product> <tree> --fill          Write the register's approvals into those records.
+python3 TOOLS/approval_check.py <Product> <tree> --facts "<Dependency>" [profile ...]
+python3 TOOLS/approval_check.py --index [folder of clones]       Write the register's index.
+```
+
+Holds the `DEPENDENCY_APPROVALS.txt` files a product ships to the [dependency register](../REGISTERS/DEPENDENCIES/README.md), under [SOP-008](../SOP/SOP-008_DEPENDENCY_APPROVAL.md). It fails where a product ships an approval the register never gave, ships one for a use no scope names, or runs something other than what was approved: another version, build, build script, package, source, licence or sandbox profile. It reads PHP as text & runs none of it. `--fill` never writes where the facts differ. `--facts` prints what an approval would be given for.
+
+It cannot read an approval's conditions, & cannot see which account runs a dependency or whose files reach it. Those are judged by a person, & written on the register's scope line.
 
 ## embargo_check.py
 
@@ -68,8 +82,8 @@ Checks that a release may be merged: its release record says PASS, no hold is op
 
 ## Automation
 
-`.github/workflows/checks.yml` runs the embargo check, the negative tests & the link check on every push & pull request. It runs the drift check every Monday, & on demand from the Actions tab. It uses no third party action, not even `actions/checkout`: every step is git & Python against public repositories.
+`.github/workflows/checks.yml` runs the embargo check, the negative tests, the link check, the record check & the dependency register's own check on every push & pull request. It runs the drift check every Monday, & holds each product's approvals to the register with it, & on demand from the Actions tab. It uses no third party action, not even `actions/checkout`: every step is git & Python against public repositories.
 
 ## Negative tests
 
-Both tools were seen to fail before they were trusted. See `tests/run_negative_tests.sh`.
+Every tool was seen to fail before it was trusted. See `tests/run_negative_tests.sh`.

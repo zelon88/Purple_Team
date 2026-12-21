@@ -50,7 +50,7 @@ No product code lives here. What lives here is everything that keeps the product
 | [`SOP/`](SOP) | Standard operating procedures. What we do & who does it. |
 | [`WI/`](WI) | Work instructions. Step by step, for one task. |
 | [`CONTROLS/`](CONTROLS) | Each risk, the control against it, & whether that control is automated. |
-| [`REGISTERS/`](REGISTERS) | Controlled documents across every repository, & the risk register. |
+| [`REGISTERS/`](REGISTERS) | Every [approved dependency](REGISTERS/DEPENDENCIES/README.md), controlled documents across every repository, & the risk register. |
 | [`RECORDS/`](RECORDS) | Nonconformance reports, corrective & preventive actions, holds, release records, claim clearances, audits & management reviews. |
 | [`TOOLS/`](TOOLS) | Cross-repository checks. Product QC tools stay canon in the Engine. |
 | [`MEETINGS/`](MEETINGS) | Meeting notes: what the Owner & the Purple Team discussed, decided & assigned. |
@@ -70,6 +70,7 @@ python3 TOOLS/embargo_check.py
 python3 TOOLS/link_check.py
 python3 TOOLS/drift_check.py <folder holding clones of the product repositories>
 python3 TOOLS/release_gate.py <Product> <version> --pr-body <file>
+python3 TOOLS/approval_check.py [<Product> <clone>]
 bash TOOLS/tests/run_negative_tests.sh
 ```
 

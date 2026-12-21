@@ -239,6 +239,151 @@ expect 0 "publish: a release that is latest passes" $P --from "$WORK/pub" --now 
 makePublish; printf '{"tag_name": "v4.4.7", "published_at": ' > "$WORK/pub/HRConvert2/release.json"
 expect 2 "publish: an answer it cannot read exits 2" $P --from "$WORK/pub"
 
+A="python3 $TOOLS/approval_check.py --register $WORK/appr/register"
+RECORD="$WORK/appr/tree/Resources/Pipelines/Scan/DEPENDENCY_APPROVALS.txt"
+ENTRY="$WORK/appr/register/DR-Tool.md"
+
+# Run a command, & compare its exit code & one thing it says with what is expected, so a case cannot fail for another reason.
+expectSaying() {
+  local want="$1" name="$2" words="$3"; shift 3
+  "$@" > "$WORK/out.txt" 2>&1
+  local got=$?
+  if [ "$got" = "$want" ] && grep -q -F -- "$words" "$WORK/out.txt"; then
+    echo "PASS  $name (exit $got)"; PASS=$((PASS + 1))
+  else
+    echo "FAIL  $name (wanted $want saying \"$words\", got $got)"; sed 's/^/      /' "$WORK/out.txt"; FAIL=$((FAIL + 1))
+  fi
+}
+
+# Build a product that ships one approved dependency & one not yet audited, & the register it was filled from.
+makeApprovals() {
+  rm -rf "$WORK/appr"; mkdir -p "$WORK/appr/register" "$WORK/appr/tree/Resources/Pipelines/Scan" "$WORK/appr/tree/Resources/Contract" "$WORK/appr/tree/Documentation/Build"
+  cat > "$WORK/appr/tree/Resources/Contract/depends.php" <<'EOT'
+<?php
+$Depends = array(
+  array('Name' => 'Tool', 'Binary' => 'tool', 'Type' => 'source', 'MinimumVersion' => '1.0', 'MaximumVersion' => '2.0',
+    'BuildCommand' => 'bash '.escapeshellarg('build-tool.sh'), 'Purpose' => 'Scans.'),
+  array('Name' => 'Other', 'Binary' => 'other', 'Type' => 'apt', 'MinimumVersion' => '', 'Purpose' => 'Waits.'));
+EOT
+  cat > "$WORK/appr/tree/protectCore.php" <<'EOT'
+<?php
+function getSandboxProfiles() {
+  $SandboxProfiles = array();
+  $SandboxProfiles = array(
+    'tool' => array('OperationType' => 'Scan', 'RequireSandbox' => TRUE, 'Reason' => 'It reads what a user sends.'));
+  return $SandboxProfiles; }
+EOT
+  printf '#!/bin/bash\n# / bisect.sh is only named here.\nTOOL_COMMIT="aaaa"\n' > "$WORK/appr/tree/Documentation/Build/build-tool.sh"
+  python3 - "$TOOLS" "$WORK/appr" <<'EOT'
+import sys
+sys.path.insert(0, sys.argv[1])
+sys.dont_write_bytecode = True
+import approval_check as check
+root, rule = sys.argv[2], '-' * 40
+def section(name, status, approved, expires, answer):
+  field = lambda label, value: '    ' + label.ljust(46) + value
+  return [rule, '--' + name + '--', '', '  Approval record', field('Status', status), field('Approved on', approved), field('Expires on', expires), '',
+          '  Manifest facts, read from Resources/Contract/depends.php', field('Binary', name.lower()), field('Minimum version', '1.0'), field('Purpose', 'Scans.'), '',
+          '  Audit answers. Every one is a judgement a person records here.', field('1a Security design is amenable to ours', answer), ' ' * 50 + 'It runs over a second line.', rule, '']
+lines = [rule, '--About This Record--', '', 'What it covers.', rule, ''] + section('Tool', 'ADOPTED', '12/10/2026', '01/01/2028', 'Yes.') + section('Other', 'NOT YET AUDITED', 'NOT YET AUDITED', 'NOT YET AUDITED', 'NOT YET ANSWERED')
+path = root + '/tree/Resources/Pipelines/Scan/DEPENDENCY_APPROVALS.txt'
+check.writeText(path, '\n'.join(lines))
+lines, sections = check.readRecord(path)
+text = check.sectionText(lines, sections['Tool'])
+facts = check.readFacts(root + '/tree', check.readManifest(root + '/tree'), check.readProfiles(root + '/tree'), lines, sections['Tool'], 'Tool', ['tool'])
+check.writeText(root + '/register/DR-Tool.md', '\n'.join(['# DR-Tool', '', '**ID:** DR-Tool', '**Dependency:** Tool', '', '## Approval 2', '',
+  '| Product | Records | Standing | Facts of its own | How it was judged |', '| :--- | :--- | :--- | :--- | :--- |', '| HRProtect | Scan | AUDITED | – | – |', '',
+  '```text', check.renderFacts(facts), '```', '', '```text', text, '```', '', '## History', '', '| Approval | Approved on | Expires on | Text | State |', '| :--- | :--- | :--- | :--- | :--- |',
+  '| 1 | 11/04/2026 | 01/01/2099 | `' + check.digest(text.replace('Yes.', 'Yes, once.')) + '` | SUPERSEDED by 2 |', '| 2 | 12/10/2026 | 01/01/2028 | `' + check.digest(text) + '` | CURRENT |', '']))
+check.writeText(root + '/register/README.md', '# Register\n\n' + check.INDEX_START + '\n' + check.INDEX_END + '\n\n## Not yet audited\n\n| Dependency | HRProtect |\n| :--- | :---: |\n| Other | 1 |\n')
+EOT
+  $A --index > /dev/null
+}
+
+makeApprovals
+expectSaying 0 "approvals: a sound register passes" "0 failure(s)" $A
+expectSaying 0 "approvals: a product that ships what the register holds passes" "1 OK, 0 BEHIND, 0 OUTSIDE, 1 OPEN, 0 FAIL" $A HRProtect "$WORK/appr/tree"
+
+makeApprovals; sed -i 's/     Yes\.$/     Yes, always./' "$ENTRY"
+expectSaying 1 "approvals: a text changed under its number fails" "A new text is a new approval" $A
+
+makeApprovals; sed -i 's|01/01/2028|06/01/2028|' "$ENTRY"
+expectSaying 1 "approvals: an expiry that is not a 1 January fails" "no later than 01/01/2028" $A
+
+makeApprovals; sed -i 's|01/01/2028|01/01/2029|' "$ENTRY"
+expectSaying 1 "approvals: an expiry past the season's fails" "no later than 01/01/2028" $A
+
+makeApprovals; sed -i 's/     01\/01\/2028$/     NOT APPLICABLE/' "$ENTRY"
+expectSaying 1 "approvals: an adopted dependency that never expires fails" "which is not a date" $A
+
+makeApprovals; sed -i 's/^| HRProtect | Scan | AUDITED.*$/&\n&/' "$ENTRY"
+expectSaying 1 "approvals: a section covered twice fails" "already covers" $A
+
+makeApprovals; sed -i 's/| AUDITED |/| JUDGED |/' "$ENTRY"
+expectSaying 1 "approvals: a judgement with no evidence fails" "does not say how it was judged" $A
+
+makeApprovals; sed -i 's/| AUDITED |/| APPROVED |/' "$ENTRY"
+expectSaying 1 "approvals: an unknown standing fails" "which is none of" $A
+
+makeApprovals; sed -i 's/| 2 | 12\/10\/2026 |/| 3 | 12\/10\/2026 |/' "$ENTRY"
+expectSaying 1 "approvals: an approval its History does not hold fails" "has no line in its History" $A
+
+makeApprovals; sed -i 's/^| \[Tool\].*$/| [Tool](DR-Tool.md) | 1 | 01\/01\/2027 | – | – | – | AUDITED 1 |/' "$WORK/appr/register/README.md"
+expectSaying 1 "approvals: a stale index fails" "Its index is not the register's" $A
+
+makeApprovals; sed -i 's/     Yes\.$/     Yes, trust me./' "$RECORD"
+expectSaying 1 "approvals: an answer changed in the product fails" "Reads as no approval the register has given" $A HRProtect "$WORK/appr/tree"
+expectSaying 0 "approvals: --fill puts the register's answer back" "Filled 1 section(s)" $A HRProtect "$WORK/appr/tree" --fill
+
+makeApprovals; sed -i 's/     Yes\.$/     Yes, once./' "$RECORD"
+expectSaying 0 "approvals: an older approval still in date is BEHIND" "Holds approval 1" $A HRProtect "$WORK/appr/tree"
+sed -i 's|01/01/2099|01/01/2026|' "$ENTRY"
+expectSaying 1 "approvals: an older approval past its date fails" "Reads as no approval the register has given" $A HRProtect "$WORK/appr/tree"
+
+makeApprovals; sed -i '0,/^    Minimum version  *1\.0$/s/1\.0$/0.9/' "$RECORD"
+expectSaying 1 "approvals: a minimum version the approval never saw fails" 'its Minimum version is "0.9"' $A HRProtect "$WORK/appr/tree"
+
+makeApprovals; sed -i "s/'MaximumVersion' => '2.0'/'MaximumVersion' => '9.0'/" "$WORK/appr/tree/Resources/Contract/depends.php"
+expectSaying 1 "approvals: a maximum version only the manifest holds fails" 'its Maximum version is "9.0"' $A HRProtect "$WORK/appr/tree"
+
+makeApprovals; sed -i "s/'bash '/'sh '/" "$WORK/appr/tree/Resources/Contract/depends.php"
+expectSaying 1 "approvals: a new way of building fails" "its Build is" $A HRProtect "$WORK/appr/tree"
+
+makeApprovals; sed -i 's/aaaa/bbbb/' "$WORK/appr/tree/Documentation/Build/build-tool.sh"
+expectSaying 1 "approvals: a build script that moved its pin fails" "its Build files is" $A HRProtect "$WORK/appr/tree"
+
+makeApprovals; sed -i "s/'RequireSandbox' => TRUE, //" "$WORK/appr/tree/protectCore.php"
+expectSaying 1 "approvals: a sandbox profile that lost RequireSandbox fails" "its Sandbox profile is" $A HRProtect "$WORK/appr/tree"
+sed -i 's/     Yes\.$/     No./' "$RECORD"; cp "$RECORD" "$WORK/appr/before.txt"
+expectSaying 1 "approvals: --fill leaves a section whose facts differ" "Filled 0 section(s)" $A HRProtect "$WORK/appr/tree" --fill
+expect 0 "approvals: & changes nothing in it" cmp "$RECORD" "$WORK/appr/before.txt"
+
+makeApprovals; sed -i 's/It reads what a user sends/It reads an upload/; s/$SandboxProfiles = array($/&\n    \/\/ \/ A comment./' "$WORK/appr/tree/protectCore.php"
+expectSaying 0 "approvals: a Reason or a comment reworded passes" "1 OK" $A HRProtect "$WORK/appr/tree"
+
+makeApprovals; sed -i "s/^\$Depends = array($/&\n  \/\/ \/ array('Name' => 'Tool', 'MaximumVersion' => '9.0')/" "$WORK/appr/tree/Resources/Contract/depends.php"
+expectSaying 0 "approvals: an old entry left in a comment is not read" "1 OK" $A HRProtect "$WORK/appr/tree"
+
+makeApprovals; sed -i 's/| – | – |$/| Sandbox profile: tool none | It never runs it |/' "$ENTRY"; sed -i "s/'tool' => array/'renamed' => array/" "$WORK/appr/tree/protectCore.php"
+expectSaying 0 "approvals: a difference the register records passes" "1 OK" $A HRProtect "$WORK/appr/tree"
+
+makeApprovals; sed -i 's/| Scan | AUDITED | – | – |/| Scan | OUTSIDE | – | It runs another build |/' "$ENTRY"
+expectSaying 0 "approvals: a declared OUTSIDE is told & does not fail" "It runs another build" $A HRProtect "$WORK/appr/tree"
+sed -i 's/     Yes\.$/     No./' "$RECORD"
+expectSaying 0 "approvals: --fill writes no approval that is OUTSIDE" "Filled 0 section(s)" $A HRProtect "$WORK/appr/tree" --fill
+
+makeApprovals; sed -i 's/^| HRProtect | Scan |/| HRProtect | Other |/' "$ENTRY"
+expectSaying 1 "approvals: an approval whose scope does not name the record fails" "the register covers it with no approval" $A HRProtect "$WORK/appr/tree"
+
+makeApprovals; sed -i '/^| Other |/d' "$WORK/appr/register/README.md"
+expectSaying 1 "approvals: a dependency in no list fails" "Is in no list of the register" $A HRProtect "$WORK/appr/tree"
+
+makeApprovals; sed -i 's/     Yes\.$/     No./' "$RECORD"; cp "$RECORD" "$WORK/appr/before.txt"
+expectSaying 2 "approvals: an argument it does not know is refused" "Nothing was written" $A HRProtect "$WORK/appr/tree" --fil
+expectSaying 2 "approvals: --help writes nothing" "Nothing was written" $A --help
+expect 0 "approvals: & the record is as it was" cmp "$RECORD" "$WORK/appr/before.txt"
+expectSaying 2 "approvals: a tree with no record exits 2" "holds no dependency approval record" $A HRProtect "$WORK/appr/register"
+
 echo
 echo "$PASS passed, $FAIL failed."
 [ "$FAIL" = 0 ]
