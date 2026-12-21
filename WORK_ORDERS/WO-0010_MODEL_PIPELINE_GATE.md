@@ -1,7 +1,7 @@
 # WO-0010 The pipeline library's Model pipeline asks the gate
 
 **ID:** WO-0010
-**Status:** READY
+**Status:** DONE
 **For:** Canon
 **Size:** Medium: seven programs taken from HRConvert2, one pipeline & one example changed, one Engine document, & a suite of canon's own
 **Answers:** NCR-0033
@@ -35,3 +35,8 @@ If [WO-0007](WO-0007_MODEL_PIPELINE_WITHOUT_MESHLAB.md)'s Model pipeline comes t
 ## Done means
 
 A canon release carries items 1 to 5, & its inspection under WI-003 saw the suite pass & fail as above. NCR-0033 then closes.
+
+2026-12-21, recorded by the Quality Manager. **Done in HRProprietary v5.1.6,** release pull request #26, inspected in [REL-HRProprietary-v5.1.6](../RECORDS/RELEASES/REL-HRProprietary-v5.1.6.md). The suite is `test_gate_programs-cli.php`, T-HRPROPRIETARY-030, which failed on F34 & F35 as asked. What changed from the order:
+- All seven programs take v5.1.6, canon's number, whatever each was stamped in HRConvert2.
+- [WO-0007](WO-0007_MODEL_PIPELINE_WITHOUT_MESHLAB.md)'s Model pipeline did not come with it, so item 2 was met as written.
+- Item 4's document says more of canon's Model pipeline than its code does, finding 2. WO-0012 item 7 has it.

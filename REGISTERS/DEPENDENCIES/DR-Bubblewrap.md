@@ -15,7 +15,7 @@ Under [SOP-008](../../SOP/SOP-008_DEPENDENCY_APPROVAL.md). [The register](README
 
 | Product | Records | Standing | Facts of its own | How it was judged |
 | :--- | :--- | :--- | :--- | :--- |
-| HRProprietary | Application, Archive, Archiver, Audio, ClamAV, Data, Document, Drawing, Ebook, Email, Extractor, Graph, Identify, Image, LaTeX, Markup, Metadata, Model, OCR, PDF, SVG, Scad, ScanCore, Stream, Subtitle, Trace, Video | AUDITED | – | – |
+| HRProprietary | Application, Archive, Archiver, Audio, ClamAV, Data, Document, Drawing, Ebook, Email, Extractor, Graph, Identify, Image, LaTeX, Markup, Metadata, Model, OCR, PDF, SVG, Scad, ScanCore, Stream, Subtitle, Trace, Video | AUDITED | – | The Owner, 2026-12-21: v5.1.6 binds `/proc/sys` read only where root builds the sandbox, which is not a change to the flags every sandbox carries, so no fresh audit is due. [REL-HRProprietary-v5.1.6](../../RECORDS/RELEASES/REL-HRProprietary-v5.1.6.md) |
 | HRConvert2 | Application, Archive, Archiver, Audio, ClamAV, Data, Document, Drawing, Ebook, Email, Extractor, Graph, Identify, Image, LaTeX, Markup, Metadata, Model, OCR, PDF, SVG, Scad, ScanCore, Stream, Subtitle, Trace, Video | AUDITED | – | – |
 | HRCloud3 | Application | CARRIED | – | – |
 | HRCloud3 | Archive, Archiver, Audio, ClamAV, Data, Document, Drawing, Ebook, Email, Extractor, Graph, Identify, Image, LaTeX, Markup, Metadata, Model, OCR, PDF, SVG, Scad, ScanCore, Stream, Subtitle, Trace, Video | NOT RUN | – | – |
