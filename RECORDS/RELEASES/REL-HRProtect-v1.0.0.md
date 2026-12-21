@@ -346,3 +346,11 @@ The eight findings are minor, & none blocks: none is a defect in what v1.0.0 doe
 **The date.** The CHANGELOG entry reads `COMMIT 12/20/2026`, & the tree holds that date nowhere else. A tree that differs from `94b67ad` in that line's date alone is still the tree inspected. The Inspector made one for 12/21: only the doc checker reads the CHANGELOG, & it, the message checker & `check_adoption.py` passed on it as on the release tree. Such a tree is `753e4b3eb25fbe1963f463d10bf1e49c061bbdcc` for `COMMIT 12/21/2026`, `a50f73b3849900a0f5c50b240630a8f84fd816ad` for 12/22 & `998912481d014a19df7a9419289c551425d5f329` for 12/23. Check the release pull request's tree against `94b67ad2cb6c468d1984867173b0d84a482f7958` or the one of these for its date before the merge. Any other tree is another candidate, & is re-inspected for what it changes.
 
 **The tag.** Under SOP-005, this record is the inspection it asks for, & no hold is open. The Owner's acceptance is written in the release pull request. There is no earlier tag to upgrade from, & the route from v0.0.9 was tested. The week on the default branch is the Owner's to count. TR-HRProtect's entries take the pushed commit, with the calibrations above.
+
+## Note, 2026-12-21: the Owner's own machine
+
+By the Quality Manager. The release pull request asked the Owner to run `sudo php protectCore.php --app-coverage --probe` on his own machine, for a path this inspection did not see: the Engine's own copy of bubblewrap under its own AppArmor profile. He reported at the push: "--probe was successful." That is the Owner's report, not a run by the Inspector.
+
+## Note, 2026-12-21: which model answered
+
+By the Quality Manager. A safeguard can hand a flagged request to an older model in the middle of a session, & the launcher this inspection ran under did not print that. So the Owner read the sessions' own transcripts on the machine, at 4:51 PM EST. The inspection's names `claude-fable-5-2` on every one of the 1,241 lines that name a model, & records no switch. Two short sessions from the same folder, of 4 such lines each, name Fable 5.2 alone as well. The *Inspector* line above stands. A transcript was not read for the effort, which is as the Owner stated it.
