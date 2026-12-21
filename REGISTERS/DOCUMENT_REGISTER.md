@@ -33,11 +33,12 @@ Controlled documents that live in the product repositories. They stay where they
 | :--- | :--- | :--- |
 | CODING_CONVENTIONS | HRProprietary | Canon. The claude.ai Project instructions point to it & keep no copy (NCR-0006, closed). Every product carries it byte for byte, & `drift_check.py` watches each copy. |
 | ABOUT_QUALITY_CONTROL & the shared QC tools | HRProprietary | Canon |
-| ABOUT_DEPENDENCIES, DEPENDENCY_APPROVALS | Each repository | Dependency approval chat |
+| ABOUT_DEPENDENCIES | HRProprietary | Canon, for what the Engine does with a record. How a dependency is approved is [SOP-008](../SOP/SOP-008_DEPENDENCY_APPROVAL.md)'s. |
+| DEPENDENCY_APPROVALS | [REG-005](DEPENDENCIES/README.md), in this repository | Dependency approval chat. The products' files are copies, filled by `approval_check.py`. |
 | SECURITY | Each repository | Each product chat; policy set by [SOP-002](../SOP/SOP-002_COORDINATED_DISCLOSURE.md) |
 | ERROR_DESCRIPTIONS, CHANGELOG, DEVELOPMENT_NOTES | Each repository | Each product chat |
 | ENGINE_CHANGELOG, ENGINE_RECONCILIATION_* | HRProprietary | Canon |
-| 2026_SUPPLY_CHAIN_AUDIT.xlsx | HRConvert2 | Dependency approval chat (to confirm) |
+| 2026_SUPPLY_CHAIN_AUDIT.xlsx | HRConvert2 | Dependency approval chat. HRConvert2 v3.9.9 printed it with `--setup --output-supply-chain`, & the audit was then written into its blank columns. From 2027 it is kept as printed ([SOP-008](../SOP/SOP-008_DEPENDENCY_APPROVAL.md), *The season*). |
 
 ## Procedures held outside any repository
 
