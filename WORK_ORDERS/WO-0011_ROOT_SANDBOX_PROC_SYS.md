@@ -1,7 +1,7 @@
 # WO-0011 A sandbox root builds shows its tool /proc/sys read only
 
 **ID:** WO-0011
-**Status:** READY
+**Status:** DONE
 **For:** Canon
 **Size:** Small: seven lines of one function, a changelog line & a test
 **Answers:** NCR-0035
@@ -25,3 +25,5 @@ Where root builds a sandbox, the Engine's `sandboxCommand()` leaves the host's k
 ## Done means
 
 A canon release carries it, & its inspection under WI-003 saw the suite pass & fail as above. NCR-0035 then closes. It can ship in the same release as [WO-0010](WO-0010_MODEL_PIPELINE_GATE.md).
+
+2026-12-21, recorded by the Quality Manager. **Done in HRProprietary v5.1.6,** release pull request #26, inspected in [REL-HRProprietary-v5.1.6](../RECORDS/RELEASES/REL-HRProprietary-v5.1.6.md). Change 16 is taken byte for byte. The suite is `test_sandbox_root-cli.php`, T-HRPROPRIETARY-031, which failed with the flag taken out as asked. Nothing changed from the order.

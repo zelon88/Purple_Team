@@ -233,3 +233,12 @@ The six findings are minor, & none blocks: none is a defect in what v5.1.6 does.
 - Findings 3, 4 & 6 are the tests', the notes' & the register's, & 3 is corrected in its entry here. Findings 1, 3 & 4 add to open NCRs. Finding 5 is the Quality Manager's to weigh.
 
 The tag needs the Owner's acceptance, written in the release pull request, which canon's release gate reads. SOP-005 has a version carrying a security fix tagged once it passes & is pushed, without its week. The commit pushed should have tree `1fb43ca477b0f365f875faf1d3c7e0b3fa5be229`, or one of *The date*'s, & TR-HRProprietary's entries take that commit. NCR-0033 & NCR-0035's parts for canon close by it.
+
+## Owner's word on finding 1 & on Bubblewrap's approval, 2026-12-21
+
+Recorded by the Quality Manager. Release pull request: HRProprietary #26, commit `85ba8d5d424cee804874f5924de875a8434c38df`, tree `1fb43ca477b0f365f875faf1d3c7e0b3fa5be229`, the tree inspected.
+
+At 17:35 EST the Quality Manager asked the Owner, in the Purple Team chat, whether to leave the two stamps for WO-0012 & to go without a fresh audit of Bubblewrap. At 17:37 he answered "Yes".
+
+- **Finding 1.** Under SOP-005 rule 5, the Example's contract keeps v4.2.7 & its `convertCore.php` v4.3.0 for v5.1.6. [WO-0012](../../WORK_ORDERS/WO-0012_CANON_KIT_MATCHES_ITS_APPROVALS.md) changes both files, & gives both that release's number. **Why his word of 12/12 was missed:** it was written in REL-HRProprietary-v5.1.5, in NCR-0022 & in release pull request #24, & not in WO-0010, the order that changed the contract next. The Quality Manager wrote that order, & the miss is the Quality Manager's.
+- **Bubblewrap's approval holds as given.** v5.1.6's flag is added only where root builds the sandbox, & only takes something away, so it is not a change to "the flags every sandbox carries".
