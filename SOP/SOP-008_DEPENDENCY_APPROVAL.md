@@ -60,7 +60,7 @@ Every dependency a product's manifest names, in `Resources/Engine/depends.php` o
 
 **3. Name what was read.** The audit gives the exact version it read on each reference platform, Ubuntu 24.04 & the base of HRConvert2's Docker image. The [supply chain report](#the-season) of an installation there says what that is. Ubuntu Pro is not assumed, so a flaw fixed only for its subscribers is an open flaw.
 
-An approval says **"or later"** only where the distribution's own signed archive brings the later version. A build of ours, or anything fetched from elsewhere, is approved by its pin alone. The Owner settled this on 2026-12-21, & looks at it again once canon has answered [WO-0012](../WORK_ORDERS/WO-0012_CANON_KIT_MATCHES_ITS_APPROVALS.md), if there is a technical reason to. An approval given before then keeps its wording until its next audit. Four say more than this allows: NumPy 3.14, pip 3.14, Python 3.14 & RAR.
+An approval says **"or later"** only where the distribution's own signed archive brings the later version. A build of ours, or anything we fetch from elsewhere, is approved by its pin alone. **What an administrator installs by hand, such as RAR, is approved from a floor:** nothing of ours installs or fetches it, so there is nothing to pin. The Owner settled this on 2026-12-21, & looks at it again once canon has answered [WO-0012](../WORK_ORDERS/WO-0012_CANON_KIT_MATCHES_ITS_APPROVALS.md), if there is a technical reason to. An approval given before then keeps its wording until its next audit. Three say more than this allows: NumPy 3.14, pip 3.14 & Python 3.14.
 
 **4. Judge each use.** For every product & pipeline that will run it, answer these five from that product's own code, not from another's:
 

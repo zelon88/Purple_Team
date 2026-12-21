@@ -23,3 +23,5 @@ The ABOUT document for the Model pipeline tells administrators, in a sentence, t
 ## Done means
 
 No pipeline runs MeshLab or PyMeshLab, their records are retired, & the new pipeline's dependencies are approved.
+
+2026-12-21, recorded by the Quality Manager. HRConvert2's half shipped in v4.4.6. Canon's half is item 2 of [WO-0012](WO-0012_CANON_KIT_MATCHES_ITS_APPROVALS.md), canon's next version. HRCloud3 carries canon's library & accepts none of it, so its copy goes at its next sync.

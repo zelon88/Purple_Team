@@ -746,3 +746,26 @@ HRProprietary v5.1.6 pushed: register, NCR-0033 & NCR-0035 closed, WO-0010 & WO-
 -New WO-0013: HRProtect never builds a scanner's sandbox as root. It is the Owner's decision of 12/19, the rest of NCR-0035's fix, in an order of its own.
 -REL-HRProprietary-v5.1.6 & NCR-0022: the Owner's word. Two of the Example's stamps stay for v5.1.6 & move with WO-0012, which now carries the ruling. His word of 12/12 was in no work order, which was the Quality Manager's miss.
 -REL-HRProprietary-v5.1.6 & DR-Bubblewrap: the Owner's word that v5.1.6's flag asks for no fresh audit of Bubblewrap.
+
+--------------------
+COMMIT 12/21/2026
+WO-0014: HRDyno, an application of canon's own that runs the whole Engine.
+
+-New WO-0014, in four parts: the application, the bench in a terminal, the buttons, & the old example taken out. The Owner asked for it, & named it. ASP-0013 is READY.
+-REL-HRProprietary-v5.1.6: the Owner's acceptance & tag decision. He accepted it untried by hand, because canon holds nothing to try, & said so.
+-NCR-0016: item 7 takes in the Owner's hand test of a canon release. WO-0014 answers it.
+-TR-HRProprietary: v5.1.6 was merged as fc58f42.
+
+--------------------
+COMMIT 12/21/2026
+Canon's next two versions, the fallback & HRDyno, as work orders. MN-0009.
+
+-WO-0012 takes in the reconciliation of HRConvert2 v4.4.8. Both change the same files. Canon's first bite.
+-New WO-0015: HRConvert2 builds the fallback from one pipeline to the next. Up to 38 more conversions get a second converter behind them, once Blender is judged for it.
+-New WO-0016: canon takes the fallback, with WO-0008, NCR-0012 & an event the kernel can lose. Canon's second bite.
+-WO-0014: a chat of its own builds HRDyno, in canon's repository.
+-WORK_ORDERS/README.md says what each order waits for.
+-NCR-0012, NCR-0014 & NCR-0026: canon's part of each is in an order now. NCR-0033: its closure left a CHANGELOG line in no order, the Quality Manager's miss. It is in WO-0015.
+-New MN-0009.
+-WO-0006 is closed, by the Owner: our setup never installs RAR. Whoever runs the server does, & the licence is theirs.
+-SOP-008: what an administrator installs by hand is approved from a floor, because nothing of ours fetches it. RAR leaves the list of approvals that say more than the rule allows.
