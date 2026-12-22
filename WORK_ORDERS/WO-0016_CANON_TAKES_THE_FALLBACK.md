@@ -20,6 +20,7 @@ The fallback comes to canon already proven on real files in HRConvert2. The rest
 4. **Blender & Preview, where [WO-0012](WO-0012_CANON_KIT_MATCHES_ITS_APPROVALS.md) has not brought them.** Without them the fallback has nothing to fall back to in canon.
 5. **One copy of what both releases corrected.** HRConvert2 v4.4.9 & HRProprietary v5.1.7 each correct [NCR-0037](../RECORDS/NCR/NCR-0037.md) & [NCR-0040](../RECORDS/NCR/NCR-0040.md) in lines of their own, by the Owner's word in [MN-0010](../MEETINGS/MN-0010.md). Canon keeps the better of each & says which & why, & HRConvert2 takes the result at its next sync.
    - One difference a user can see: where a page of a scan cannot be read, v4.4.9 hands over nothing for that file, & v5.1.7 hands over the other pages. NCR-0040 is about a short text that looks whole.
+   - **OCR leaves this item on 2026-12-22.** Both versions were held & change their OCR again, so canon takes HRConvert2's pipeline whole in v5.1.7, by [WO-0018](WO-0018_AFTER_THE_THREE_HOLDS.md). NCR-0037's part stays here.
 
 ## Tests, including the ones that must fail
 

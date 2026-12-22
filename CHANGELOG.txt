@@ -848,6 +848,9 @@ REL-HRProprietary-v5.1.7: HOLD, HOLD-0009. NCR-0051, NCR-0052 & NCR-0053.
 -New NCR-0052: canon's restamped marks give old corrections a new date. New NCR-0053: procedure gaps, the first that a correction was never run with the dependency the product builds.
 -TR-HRProprietary: the 21 copies v5.1.7's delivery changes or adds are calibrated, expiring 2028-01-01, & seven entries' limits gain what the inspection saw. Carries #102's commits unchanged.
 -Dated notes on NCR-0009, NCR-0010, NCR-0014, NCR-0015, NCR-0016, NCR-0022, NCR-0026, NCR-0031, NCR-0032, NCR-0034, NCR-0036, NCR-0037, NCR-0038, NCR-0040 & CAPA-0002. CLR-0004 is re-confirmed for v5.1.7.
+
+--------------------
+COMMIT 12/22/2026
 REL-HRConvert2-v4.4.9: HOLD, HOLD-0008. NCR-0046, NCR-0047 & NCR-0048.
 
 -New REL-HRConvert2-v4.4.9. HOLD, with four Major findings & four minor. Every step & every suite, on Town_Archive's e0945d6, git tree 97a2d4a. Every gate & suite passes, & the fallback, NCR-0037, NCR-0038 item 5, HOLD-0005 item 1 & REL-HRConvert2-v4.4.8 finding 7 are as claimed.
@@ -855,6 +858,9 @@ REL-HRConvert2-v4.4.9: HOLD, HOLD-0008. NCR-0046, NCR-0047 & NCR-0048.
 -New NCR-0046: a PDF's first page alone, in HRConvert2 & HRProprietary, public releases of both among them. New NCR-0047: Ghostscript reads every PDF ImageMagick is handed, & nothing names it. New NCR-0048: a correction promised for a version was in no work order.
 -TR-HRConvert2: T-HRCONVERT2-010, 013 & 014's v4.4.9 copies & 017 to 022 calibrated in the inspection, expiring 2028-01-01. 005's, 010's, 013's & 022's limits gain what the inspection saw. Carries #100's commit unchanged.
 -Dated notes on NCR-0010, NCR-0011, NCR-0020, NCR-0022, NCR-0029, NCR-0031, NCR-0032, NCR-0037, NCR-0038, NCR-0040, HOLD-0005, CAPA-0001 & CAPA-0002. CLR-0001 & CLR-0002 are re-confirmed for v4.4.9.
+
+--------------------
+COMMIT 12/22/2026
 TR-HRCloud3: v1.1.6's tools, with the delivery.
 
 -TR-HRCloud3: T-HRCLOUD3-001, 005, 008, 015 & 016 name their v1.1.6 copies in its final in Town_Archive, by its commit, its tree & each tool's blob, & are PENDING for them. Each keeps every line the Inspectors wrote.
@@ -871,3 +877,12 @@ REL-HRCloud3-v1.1.6: HOLD, HOLD-0007. NCR-0041 to NCR-0045.
 -New NCR-0043: an update puts an array setting written on several lines back to its default & does not say so, in HRProprietary & HRConvert2. New NCR-0044: one stamp names two builds, so an exact pin cannot tell them apart.
 -TR-HRCloud3: T-HRCLOUD3-001, 005, 008, 015 & 016's v1.1.6 copies & 020 calibrated in the inspection, expiring 2028-01-01. 001's & 008's limits gain what the inspection saw. Carries #99's commit unchanged.
 -Dated notes on NCR-0010, NCR-0014, NCR-0020, NCR-0031, NCR-0038, NCR-0039, CAPA-0002, CLR-0003 & CLR-0007.
+
+--------------------
+COMMIT 12/22/2026
+WO-0018, what the three holds ask for & who writes it. NCR-0061.
+
+-Carries the pull requests of all three inspections, #103, #104 & #105, with #99, #100 & #102 in them. Every line each Inspector wrote is kept. Where two or three of them added a note to one record, the notes stand one after the other, in the order they were made.
+-New WO-0018: each item of HOLD-0007, HOLD-0008 & HOLD-0009 goes to one chat. HRConvert2's writes the pipelines, the build scripts & the manifest, & canon's the Engine, & each takes the other's. It also holds what the inspections leave for later versions & for the Quality Manager.
+-New NCR-0061: five small faults of the picture tools, seen in the audit of ImageMagick 7.1.2-38.
+-WO-0016 item 5: OCR leaves it, because canon takes HRConvert2's OCR pipeline in v5.1.7.
