@@ -16,6 +16,15 @@ Write down how the next piece of work is chosen, so the chair can be filled by t
 
 Products move asynchronously. None waits for another.
 
+## Who plans
+
+**The Owner, the Quality Manager & Town_Hall plan direction, & nobody else does.** The Owner decides. That covers what each product does, what goes into a release, what comes next, & how two products' work is brought together. [MN-0010](../MEETINGS/MN-0010.md).
+
+- **A product chat** plans how to build what it was given. It reads its own product's work, & another product's only where its plan or work order names it.
+- **What it notices elsewhere,** it tells the Quality Manager in a line or two of its status notes: what it saw, & where. It offers no options for another product's work, & carries on.
+- **The dependency approval chat & an Inspector** say what is wrong in the release in front of them, & what would satisfy them.
+- **Each item goes to one chat.** Where two products need the same change, the plan names who writes it, & the other takes that commit or waits for canon. A chat that finds it was given another chat's item tells the Owner before it builds.
+
 ## Quota decides the size of the job
 
 Work is paid for in model quota, & quota comes in uneven amounts. Match the job to what is available.
@@ -54,6 +63,7 @@ What the freeze is **not**:
 - **Not a sign-off after testing.** A freeze asked for after the full suite has run is a late freeze. The quota it was meant to save is already spent.
 - **Not a hold or an approval.** It approves nothing & releases nothing. Inspection & the Owner's acceptance still follow.
 - **Not reopened by a defect.** A defect found in testing is fixed within the frozen design, with no new freeze. A change to what the version does needs a new freeze, & testing starts again.
+- **Not reopened by a better idea.** A tested version goes to its inspection as it was tested. Another product's copy being different is no reason to change it. Only a defect in it, or the Owner's word, opens it again.
 
 **Finalizing without a freeze** is how a version gets accepted because of what it cost, rather than because it is what was wanted.
 
