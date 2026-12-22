@@ -46,20 +46,19 @@ Every dependency a HonestRepair product runs, & whether it is approved, for what
 | [MeshLab](DR-MeshLab.md) | 1 | 01/01/2027 | – | – | NOT RUN 1 | – |
 | [NumPy 3.14](DR-NumPy-3.14.md) | 1 | 01/01/2028 | – | – | NOT RUN 1 | – |
 | [NumPy 3.14](DR-NumPy-3.14.md) | 2 | 01/01/2028 | – | AUDITED 1 | – | – |
-| [NumPy 3.14](DR-NumPy-3.14.md) | 3 | 01/01/2028 | AUDITED 1 | – | – | – |
-| [NumPy](DR-NumPy.md) | 1 | 01/01/2028 | JUDGED 2 | – | – | – |
-| [NumPy](DR-NumPy.md) | 2 | 01/01/2028 | – | AUDITED 2 | – | – |
+| [NumPy 3.14](DR-NumPy-3.14.md) | 4 | 01/01/2028 | AUDITED 1 | – | – | – |
+| [NumPy](DR-NumPy.md) | 2 | 01/01/2028 | JUDGED 2 | AUDITED 2 | – | – |
 | [OpenSCAD](DR-OpenSCAD.md) | 1 | 01/01/2028 | JUDGED 1 | AUDITED 1 | NOT RUN 1 | – |
 | [PHP Zip](DR-PHP-Zip.md) | 1 | 01/01/2028 | JUDGED 2 | AUDITED 2 | NOT RUN 2 | – |
 | [pip 3.14](DR-pip-3.14.md) | 1 | 01/01/2028 | – | – | NOT RUN 1 | – |
 | [pip 3.14](DR-pip-3.14.md) | 2 | 01/01/2028 | – | AUDITED 1 | – | – |
-| [pip 3.14](DR-pip-3.14.md) | 3 | 01/01/2028 | AUDITED 1 | – | – | – |
+| [pip 3.14](DR-pip-3.14.md) | 4 | 01/01/2028 | AUDITED 1 | – | – | – |
 | [Poppler Utils](DR-Poppler-Utils.md) | 1 | 01/01/2028 | JUDGED 2 | AUDITED 2 | NOT RUN 2 | – |
 | [PyMeshLab](DR-PyMeshLab.md) | 1 | 01/01/2027 | – | – | NOT RUN 1 | – |
 | [Python 3.12](DR-Python-3.12.md) | 1 | 01/01/2028 | JUDGED 2 | AUDITED 2 | – | – |
 | [Python 3.14](DR-Python-3.14.md) | 1 | 01/01/2028 | – | – | NOT RUN 1 | – |
 | [Python 3.14](DR-Python-3.14.md) | 2 | 01/01/2028 | – | AUDITED 1 | – | – |
-| [Python 3.14](DR-Python-3.14.md) | 3 | 01/01/2028 | AUDITED 1 | – | – | – |
+| [Python 3.14](DR-Python-3.14.md) | 4 | 01/01/2028 | AUDITED 1 | – | – | – |
 | [RAR](DR-RAR.md) | 1 | 01/01/2028 | JUDGED 3 | AUDITED 3 | NOT RUN 3 | – |
 | [ScanCore](DR-ScanCore.md) | 1 | 01/01/2028 | JUDGED 2 | AUDITED 2 | NOT RUN 2 | JUDGED 1 |
 | [Syslinux Utils](DR-Syslinux-Utils.md) | 1 | 01/01/2028 | JUDGED 1 | AUDITED 1 | NOT RUN 1 | – |

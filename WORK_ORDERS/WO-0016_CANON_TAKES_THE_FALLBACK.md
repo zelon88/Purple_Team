@@ -4,7 +4,7 @@
 **Status:** READY
 **For:** Canon
 **Size:** Medium: one core & one suite taken, one tool & one function of the kernel mended
-**Waits for:** [WO-0015](WO-0015_PIPELINE_FALLBACK.md), for item 1 alone. The rest waits for nothing.
+**Waits for:** [WO-0015](WO-0015_PIPELINE_FALLBACK.md), for item 1, & HRConvert2 v4.4.9 & HRProprietary v5.1.7, both public, for item 5. The rest waits for nothing.
 **Answers:** [MN-0009](../MEETINGS/MN-0009.md), [WO-0008](WO-0008_APPROVAL_EXPIRY_AND_TIME.md), [NCR-0012](../RECORDS/NCR/NCR-0012.md), & finding 10 of [REL-HRConvert2-v4.4.6](../RECORDS/RELEASES/REL-HRConvert2-v4.4.6.md)
 **Opened:** 2026-12-21
 
@@ -18,12 +18,15 @@ The fallback comes to canon already proven on real files in HRConvert2. The rest
 2. **WO-0008, as it stands.** In the same tool, NCR-0012: an argument `hrconvert2-approvals.py` does not know prints the usage & exits `2`. Today it runs the tool's write mode.
 3. **The lost event.** Where several writers begin a new day's record at once, `openFileWithoutFollowing()` in the kernel can find no file, lose the race to make it, & drop the event. A writer that finds the name taken should open the file as an existing one, with the same checks of its device & inode. HRConvert2's v4.4.6 record describes it. The kernel's number moves, so each application's pin of it does too.
 4. **Blender & Preview, where [WO-0012](WO-0012_CANON_KIT_MATCHES_ITS_APPROVALS.md) has not brought them.** Without them the fallback has nothing to fall back to in canon.
+5. **One copy of what both releases corrected.** HRConvert2 v4.4.9 & HRProprietary v5.1.7 each correct [NCR-0037](../RECORDS/NCR/NCR-0037.md) & [NCR-0040](../RECORDS/NCR/NCR-0040.md) in lines of their own, by the Owner's word in [MN-0010](../MEETINGS/MN-0010.md). Canon keeps the better of each & says which & why, & HRConvert2 takes the result at its next sync.
+   - One difference a user can see: where a page of a scan cannot be read, v4.4.9 hands over nothing for that file, & v5.1.7 hands over the other pages. NCR-0040 is about a short text that looks whole.
 
 ## Tests, including the ones that must fail
 
 - HRConvert2's fallback suite passes in canon, & fails on each fault its order plants.
 - WO-0008's own tests, & an unknown argument to the tool refused with nothing written.
 - A suite makes the file between the kernel's two looks at it, & the event is kept. With the old open put back it is lost, every time & not one run in fifty.
+- For item 5, each release's own suite passes on the one copy.
 - Every suite canon runs passes as before.
 
 ## Done means

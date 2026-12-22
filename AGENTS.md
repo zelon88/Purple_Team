@@ -18,11 +18,11 @@ You are one of these, & never two at once:
 
 | Role | You may | You may not |
 | :--- | :--- | :--- |
-| **Builder**: a product chat, or Canon | Change the code you own. | Verify your own work as final, or touch another product's code. |
+| **Builder**: a product chat, or Canon | Change the code you own, & plan how to build what you were given. | Verify your own work as final, touch another product's code, or plan what any product does next. |
 | **Purple Team**: the Quality Manager chat, or a release Inspector under [WI-003](WI/WI-003_RELEASE_INSPECTION.md) | Audit, record, specify, inspect, hold a release. | Ship product code, or fix what it inspects. |
 | **Orchestrator** | Choose the next job under [SOP-004](SOP/SOP-004_ORCHESTRATION.md) & hand it out. | Do the job it handed out. |
 
-The team that builds is never the team that verifies.
+The team that builds is never the team that verifies. Only the Owner, the Quality Manager & Town_Hall plan direction, under [SOP-004](SOP/SOP-004_ORCHESTRATION.md) *Who plans*.
 
 ## 4. Read the state
 
