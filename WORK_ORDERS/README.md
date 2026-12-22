@@ -72,3 +72,4 @@ A work order for a vulnerability still under disclosure is not written here. It 
 | [WO-0016](WO-0016_CANON_TAKES_THE_FALLBACK.md) | Canon takes the fallback, & approvals get one rule & one clock | Canon | Medium | WO-0015, for item 1. Both public releases, for item 5 | READY |
 | [WO-0017](WO-0017_LOOKING_GLASS.md) | The looking glass, a live view of a running Engine | Canon, then HRProtect for its rows | Medium to Large | – | READY |
 | [WO-0018](WO-0018_AFTER_THE_THREE_HOLDS.md) | What the three holds of December 22nd ask for, & who writes it | HRConvert2, Canon & HRCloud3 | Medium | – | READY |
+| [WO-0019](WO-0019_UEFI_IMAGES_THAT_BOOT.md) | A bootable image boots by UEFI | HRConvert2, then Canon | Medium | HRConvert2 v4.4.9 | READY |

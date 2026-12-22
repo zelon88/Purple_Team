@@ -913,3 +913,13 @@ Six dependencies judged for HRConvert2 v4.4.9 & HRProprietary v5.1.7. WO-0018 it
 -DR-Tesseract: approval 2 replaces approval 1. It corrects answer 1b, because a crafted picture reaches faults as well as a crafted model.
 -DR-Bubblewrap: approval 3, & approval 4 for Blender, which replaces approval 2, for the sandbox v4.4.9 & v5.1.7 build. Debian 12 ships 0.12.0 since 12/21/2026. Approval 1 stays for HRCloud3 & HRProtect.
 -New DR-Prlimit, approval 1, for the two. HRCloud3 & HRProtect are still to be audited.
+
+--------------------
+COMMIT 12/22/2026
+NCR-0062 & WO-0019, bootable images that do not boot. Three records are brought up to what the builds found.
+
+-NCR-0062: HRConvert2's six kinds of bootable image do not boot in v4.4.8, & are called a success. v4.4.9 corrects the two for BIOS, & refuses the four for UEFI where the archive brings no loader.
+-WO-0019: a real loader for UEFI, with four decisions for the Owner.
+-NCR-0041: HRCloud3 v1.1.5 loses a file on an SMB share too, where something else has it open, & so are the Storage Core's small records.
+-NCR-0046: a gif & a webp cut a larger page, corrected with it.
+-WO-0018: five more for later versions.
