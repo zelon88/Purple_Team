@@ -15,7 +15,7 @@ Under [SOP-008](../../SOP/SOP-008_DEPENDENCY_APPROVAL.md). [The register](README
 
 | Product | Records | Standing | Facts of its own | How it was judged |
 | :--- | :--- | :--- | :--- | :--- |
-| HRProprietary | SVG | CARRIED | – | – |
+| HRProprietary | SVG | JUDGED | – | 12/21/2026, on v5.1.7's candidate, tree `41313d3416e3`. The pipeline is HRConvert2's, & so is the profile, which never runs it without a sandbox. |
 | HRConvert2 | SVG | AUDITED | – | – |
 | HRCloud3 | SVG | NOT RUN | – | – |
 

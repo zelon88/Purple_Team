@@ -786,3 +786,12 @@ WO-0017: the looking glass, a live view of a running Engine in the terminal. NCR
 -New WO-0017, the Owner's idea, for canon. It shows what an instance is doing as it does it, & nothing that names a file, a folder or a person. Of a job it shows the pipeline alone, by his choice.
 -New NCR-0037, found while measuring what that view would cost a listener: a listener too slow to answer refuses a job, where the document says it never does. Its fix is WO-0017 item 5, & was tried.
 -WO-0012 & WO-0015 are in progress.
+
+--------------------
+COMMIT 12/21/2026
+HRProprietary v5.1.7's dependencies, judged on its candidate, & LibreOffice audited again. WO-0012 item 5.
+
+-DR-LibreOffice: approval 2 replaces approval 1, for HRProprietary & HRConvert2. The audit ran it. It also corrects approval 1, whose answer 1i said a host can run LibreOffice with no sandbox. None can.
+-DR-Python-3.14, DR-pip-3.14 & DR-NumPy-3.14: approval 3 is for the one release of each that canon now pins. NumPy's covers x86_64 & arm64, & not 32 bit arm, where nothing is pinned.
+-Every other approval canon runs is judged on canon's own tree. Its 30 CARRIED & 16 OUTSIDE sections are gone, & the 12 it runs for the first time have lines.
+-DR-MeshLab & DR-PyMeshLab: canon's lines leave with its old Model pipeline.

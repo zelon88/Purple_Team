@@ -15,7 +15,7 @@ Under [SOP-008](../../SOP/SOP-008_DEPENDENCY_APPROVAL.md). [The register](README
 
 | Product | Records | Standing | Facts of its own | How it was judged |
 | :--- | :--- | :--- | :--- | :--- |
-| HRProprietary | Audio, Metadata, Stream, Subtitle, Video | OUTSIDE | – | Its kit's `ffmpeg-build2.sh` fetches the head of release/6.1, & pins no commit. [NCR-0036](../../RECORDS/NCR/NCR-0036.md) |
+| HRProprietary | Audio, Metadata, Stream, Subtitle, Video | JUDGED | – | 12/21/2026, on v5.1.7's candidate, tree `41313d3416e3`. It builds the approved build, by HRConvert2's `ffmpeg-build2.sh` at the commit that script pins, & the five pipelines & the profile are HRConvert2's. The unpinned head of release/6.1, which [NCR-0036](../../RECORDS/NCR/NCR-0036.md) named, is gone. |
 | HRConvert2 | Audio, Metadata, Stream, Subtitle, Video | AUDITED | – | – |
 | HRCloud3 | Audio, Metadata, Stream, Subtitle, Video | NOT RUN | – | – |
 

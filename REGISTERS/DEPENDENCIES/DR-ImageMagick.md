@@ -15,7 +15,7 @@ Under [SOP-008](../../SOP/SOP-008_DEPENDENCY_APPROVAL.md). [The register](README
 
 | Product | Records | Standing | Facts of its own | How it was judged |
 | :--- | :--- | :--- | :--- | :--- |
-| HRProprietary | Identify, Image, OCR, Trace | OUTSIDE | – | Its kit's `imagemagick` profile does not set RequireSandbox. [NCR-0036](../../RECORDS/NCR/NCR-0036.md) |
+| HRProprietary | Identify, Image, OCR, Trace | JUDGED | – | 12/21/2026, on v5.1.7's candidate, tree `41313d3416e3`. The `imagemagick` profile sets RequireSandbox now, which [NCR-0036](../../RECORDS/NCR/NCR-0036.md) said it did not, & the build, its policy & the four pipelines are HRConvert2's. |
 | HRConvert2 | Identify, Image, OCR, Trace | AUDITED | – | – |
 | HRCloud3 | Identify, Image, OCR, Trace | NOT RUN | – | – |
 

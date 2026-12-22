@@ -15,7 +15,7 @@ Under [SOP-008](../../SOP/SOP-008_DEPENDENCY_APPROVAL.md). [The register](README
 
 | Product | Records | Standing | Facts of its own | How it was judged |
 | :--- | :--- | :--- | :--- | :--- |
-| HRProprietary | Scan, ScanCore | CARRIED | – | – |
+| HRProprietary | Scan, ScanCore | JUDGED | – | 12/21/2026, on v5.1.7's candidate, tree `41313d3416e3`. The bundled copy is HRConvert2's byte for byte, v2.0.0's, & the web server's account runs it on uploads under the same profile. |
 | HRConvert2 | Scan, ScanCore | AUDITED | – | – |
 | HRCloud3 | Scan, ScanCore | NOT RUN | – | – |
 | HRProtect | ScanCore | JUDGED | – | 12/19/2026, for its scans as root: [NCR-0035](../../RECORDS/NCR/NCR-0035.md), & its ABOUT_DEPENDENCIES.txt |

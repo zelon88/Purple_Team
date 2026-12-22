@@ -15,6 +15,7 @@ Under [SOP-008](../../SOP/SOP-008_DEPENDENCY_APPROVAL.md). [The register](README
 
 | Product | Records | Standing | Facts of its own | How it was judged |
 | :--- | :--- | :--- | :--- | :--- |
+| HRProprietary | Ebook | JUDGED | – | 12/21/2026, on v5.1.7's candidate, tree `41313d3416e3`. Canon's copy of Calibre is HRConvert2's now, & loads it under the same profile. Nothing else of canon's asks for it. |
 | HRConvert2 | Ebook | AUDITED | – | – |
 
 ```text

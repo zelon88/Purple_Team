@@ -15,6 +15,7 @@ Under [SOP-008](../../SOP/SOP-008_DEPENDENCY_APPROVAL.md). [The register](README
 
 | Product | Records | Standing | Facts of its own | How it was judged |
 | :--- | :--- | :--- | :--- | :--- |
+| HRProprietary | ModelBlender, Preview | JUDGED | – | 12/21/2026, on v5.1.7's candidate, tree `41313d3416e3`. Canon runs it for the first time, with the pipelines, their programs, the profile & the judgements of the gate programs that HRConvert2 v4.4.8 has, & `--Enable Per Conversion Limits--` TRUE by default. Ubuntu 24.04 still carries the version audited. CVE-2026-144472, published on 12/03/2026 & fixed in 5.2.1, is one 1b does not name. It is a read past the end of a buffer, in a process the sandbox holds, so the approval stands, & Blender's next audit is to name it. |
 | HRConvert2 | ModelBlender, Preview | AUDITED | – | – |
 
 ```text

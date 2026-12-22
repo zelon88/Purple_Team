@@ -15,7 +15,7 @@ Under [SOP-008](../../SOP/SOP-008_DEPENDENCY_APPROVAL.md). [The register](README
 
 | Product | Records | Standing | Facts of its own | How it was judged |
 | :--- | :--- | :--- | :--- | :--- |
-| HRProprietary | Model | OUTSIDE | – | Its kit declares the distribution's package, 5.0 or later, which the approval's own condition refuses. [NCR-0036](../../RECORDS/NCR/NCR-0036.md) |
+| HRProprietary | Model | JUDGED | – | 12/21/2026, on v5.1.7's candidate, tree `41313d3416e3`. It builds the approved build, by HRConvert2's own script & patches, & runs it from HRConvert2's Model pipeline, under a profile that never runs it without a sandbox. The distribution's package, which [NCR-0036](../../RECORDS/NCR/NCR-0036.md) named, is gone. |
 | HRConvert2 | Model | AUDITED | – | – |
 | HRCloud3 | Model | NOT RUN | – | – |
 

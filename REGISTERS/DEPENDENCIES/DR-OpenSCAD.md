@@ -15,7 +15,7 @@ Under [SOP-008](../../SOP/SOP-008_DEPENDENCY_APPROVAL.md). [The register](README
 
 | Product | Records | Standing | Facts of its own | How it was judged |
 | :--- | :--- | :--- | :--- | :--- |
-| HRProprietary | Scad | CARRIED | – | – |
+| HRProprietary | Scad | JUDGED | – | 12/21/2026, on v5.1.7's candidate, tree `41313d3416e3`. The pipeline & the openscad profile are HRConvert2's. Debian's tracker lists no open flaw in it, & none was published since the audit, so no fresh one is due. |
 | HRConvert2 | Scad | AUDITED | – | – |
 | HRCloud3 | Scad | NOT RUN | – | – |
 

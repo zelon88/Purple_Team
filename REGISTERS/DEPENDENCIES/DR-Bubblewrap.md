@@ -15,7 +15,7 @@ Under [SOP-008](../../SOP/SOP-008_DEPENDENCY_APPROVAL.md). [The register](README
 
 | Product | Records | Standing | Facts of its own | How it was judged |
 | :--- | :--- | :--- | :--- | :--- |
-| HRProprietary | Application, Archive, Archiver, Audio, ClamAV, Data, Document, Drawing, Ebook, Email, Extractor, Graph, Identify, Image, LaTeX, Markup, Metadata, Model, OCR, PDF, SVG, Scad, ScanCore, Stream, Subtitle, Trace, Video | AUDITED | – | The Owner, 2026-12-21: v5.1.6 binds `/proc/sys` read only where root builds the sandbox, which is not a change to the flags every sandbox carries, so no fresh audit is due. [REL-HRProprietary-v5.1.6](../../RECORDS/RELEASES/REL-HRProprietary-v5.1.6.md) |
+| HRProprietary | Application, Archive, Archiver, Audio, ClamAV, Data, Document, Drawing, Ebook, Email, Extractor, Graph, Identify, Image, LaTeX, Markup, Metadata, Model, OCR, PDF, SVG, Scad, ScanCore, Stream, Subtitle, Trace, Video | AUDITED | – | The Owner, 2026-12-21: v5.1.6 binds `/proc/sys` read only where root builds the sandbox, which is not a change to the flags every sandbox carries, so no fresh audit is due. [REL-HRProprietary-v5.1.6](../../RECORDS/RELEASES/REL-HRProprietary-v5.1.6.md). Read again on 12/21/2026, on v5.1.7's candidate, tree `41313d3416e3`: the folder an upload is in is still bound last, with nothing mounted beneath it |
 | HRConvert2 | Application, Archive, Archiver, Audio, ClamAV, Data, Document, Drawing, Ebook, Email, Extractor, Graph, Identify, Image, LaTeX, Markup, Metadata, Model, OCR, PDF, SVG, Scad, ScanCore, Stream, Subtitle, Trace, Video | AUDITED | – | – |
 | HRCloud3 | Application | CARRIED | – | – |
 | HRCloud3 | Archive, Archiver, Audio, ClamAV, Data, Document, Drawing, Ebook, Email, Extractor, Graph, Identify, Image, LaTeX, Markup, Metadata, Model, OCR, PDF, SVG, Scad, ScanCore, Stream, Subtitle, Trace, Video | NOT RUN | – | – |
@@ -117,6 +117,7 @@ Under [SOP-008](../../SOP/SOP-008_DEPENDENCY_APPROVAL.md). [The register](README
 
 | Product | Records | Standing | Facts of its own | How it was judged |
 | :--- | :--- | :--- | :--- | :--- |
+| HRProprietary | ModelBlender, Preview | JUDGED | – | 12/21/2026, on v5.1.7's candidate, tree `41313d3416e3`. Canon runs it for the first time, in the sandbox the audit read: the folder an upload is in is bound last, with nothing mounted beneath it, & the blender profile adds two variables alone. Ubuntu 24.04 & Debian 12 still lack the fix for CVE-2026-87766, so no fresh audit is due. |
 | HRConvert2 | ModelBlender, Preview | AUDITED | – | – |
 
 ```text

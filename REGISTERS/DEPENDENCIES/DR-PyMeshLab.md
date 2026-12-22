@@ -15,7 +15,6 @@ Under [SOP-008](../../SOP/SOP-008_DEPENDENCY_APPROVAL.md). [The register](README
 
 | Product | Records | Standing | Facts of its own | How it was judged |
 | :--- | :--- | :--- | :--- | :--- |
-| HRProprietary | Model | OUTSIDE | – | Its kit installs PyPI's by name, which the approval's own condition refuses. [NCR-0036](../../RECORDS/NCR/NCR-0036.md) |
 | HRCloud3 | Model | NOT RUN | – | – |
 
 ```text

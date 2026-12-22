@@ -15,7 +15,7 @@ Under [SOP-008](../../SOP/SOP-008_DEPENDENCY_APPROVAL.md). [The register](README
 
 | Product | Records | Standing | Facts of its own | How it was judged |
 | :--- | :--- | :--- | :--- | :--- |
-| HRProprietary | Document, OCR | CARRIED | – | – |
+| HRProprietary | Document, OCR | JUDGED | – | 12/21/2026, on v5.1.7's candidate, tree `41313d3416e3`. The code that opens a document is HRConvert2's & opens no other kind of archive. It runs in the web server's account, in a request or a workflow's worker, with no sandbox, as the audit says. |
 | HRConvert2 | Document, OCR | AUDITED | – | – |
 | HRCloud3 | Document, OCR | NOT RUN | – | – |
 

@@ -15,6 +15,7 @@ Under [SOP-008](../../SOP/SOP-008_DEPENDENCY_APPROVAL.md). [The register](README
 
 | Product | Records | Standing | Facts of its own | How it was judged |
 | :--- | :--- | :--- | :--- | :--- |
+| HRProprietary | ModelBlender, Preview | JUDGED | – | 12/21/2026, on v5.1.7's candidate, tree `41313d3416e3`. Canon runs it for the first time, inside Blender alone, by HRConvert2's programs & profile. Ubuntu 24.04 still carries the version audited. |
 | HRConvert2 | ModelBlender, Preview | AUDITED | – | – |
 
 ```text

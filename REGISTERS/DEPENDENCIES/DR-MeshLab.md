@@ -15,7 +15,6 @@ Under [SOP-008](../../SOP/SOP-008_DEPENDENCY_APPROVAL.md). [The register](README
 
 | Product | Records | Standing | Facts of its own | How it was judged |
 | :--- | :--- | :--- | :--- | :--- |
-| HRProprietary | Model | CARRIED | – | – |
 | HRCloud3 | Model | NOT RUN | – | – |
 
 ```text
