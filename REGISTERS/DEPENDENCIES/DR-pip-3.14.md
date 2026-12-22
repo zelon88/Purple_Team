@@ -139,12 +139,12 @@ Under [SOP-008](../../SOP/SOP-008_DEPENDENCY_APPROVAL.md). [The register](README
     3f Build script provided                      No.
 ```
 
-## Approval 3
+## Approval 4
 
-**Use:** Installs itself, NumPy & trimesh into Python 3.14, each from a pinned wheel.
-**Approved:** 12/21/2026, by the Owner: [#94](https://github.com/zelon88/Purple_Team/pull/94), for [WO-0012](../../WORK_ORDERS/WO-0012_CANON_KIT_MATCHES_ITS_APPROVALS.md) item 5
+**Use:** Installs itself, NumPy & trimesh into Python 3.14, each from a pinned file.
+**Approved:** 12/22/2026, by the Owner: [#98](https://github.com/zelon88/Purple_Team/pull/98), for [WO-0012](../../WORK_ORDERS/WO-0012_CANON_KIT_MATCHES_ITS_APPROVALS.md) item 5
 **Expires:** 01/01/2028
-**Facts from:** HRProprietary v5.1.7's candidate of 12/21/2026, tree `41313d3416e3`
+**Facts from:** HRProprietary v5.1.7's candidate 7, tree `761f859780bb`
 
 | Product | Records | Standing | Facts of its own | How it was judged |
 | :--- | :--- | :--- | :--- | :--- |
@@ -168,36 +168,39 @@ Under [SOP-008](../../SOP/SOP-008_DEPENDENCY_APPROVAL.md). [The register](README
 ```text
   Approval record
     Status                                        ADOPTED
-    Approved on                                   12/21/2026
+    Approved on                                   12/22/2026
     Expires on                                    01/01/2028
     Audited by                                    Claude Opus 5.6 for Justin Grimes (@zelon88)
     Audit outcome                                 PASSED WITH CONDITIONS
     Notes or Conditions                           Approved as pip 26.3.1 alone, the one wheel PyPI serves for every machine, installed by its address & pinned
                                                   SHA-256, 5a08f47025d7d2502ca1434017098ba9ad26ab253cbfde8065aa4accc0d22afb. Used only during setup, to
-                                                  install itself, NumPy & trimesh into Python 3.14, each on x86_64 & arm64 from a wheel by its address &
-                                                  pinned SHA-256, with --isolated, --require-hashes, --no-deps & --force-reinstall. On 32 bit arm it builds
-                                                  NumPy from a source nothing pins, which is outside this approval. A fresh audit is due when a pin moves, or
-                                                  when it installs anything else.
+                                                  install itself, NumPy & trimesh into Python 3.14, each by its address & pinned SHA-256, with --isolated,
+                                                  --require-hashes & --no-deps. On 32 bit arm, where NumPy has no wheel, it first installs the four NumPy is
+                                                  built with, packaging, pyproject-metadata, meson-python & Cython, the same way, then builds NumPy from its
+                                                  pinned source with --no-build-isolation. A fresh audit is due when a pin moves, or when it installs anything
+                                                  else.
 
   Audit answers. Every one is a judgement a person records here.
-    1a Security design is amenable to ours        Yes. It installs three packages during setup & runs at no other time, & nothing it handles was chosen by an
-                                                  upload.
-    1b Recent CVEs, issues or exploits            None open. PyPI's own record lists no advisory against 26.3.1 on 12/21/2026. The newest before it is
+    1a Security design is amenable to ours        Yes. It installs three packages during setup, & on 32 bit arm the four NumPy is built with, & runs at no
+                                                  other time. Nothing it handles was chosen by an upload.
+    1b Recent CVEs, issues or exploits            None open. PyPI's own record lists no advisory against 26.3.1 on 12/22/2026. The newest before it is
                                                   CVE-2026-133949: every pip before 26.2.2 trusts a root with compromised keys beneath it, & pip reads its own
                                                   bundle whatever the host trusts. 26.3.1's bundle, read here, has only the eMudhra root that was not
                                                   affected. The pip that installs it is the one ensurepip brings, 26.3 in Python 3.14.11, & the pinned hash
                                                   holds whichever pip that is.
     1c Development activity & breakage risk       Active: 26.2 on 07/29/2026, 26.3 on 11/02/2026 & 26.3.1 on 12/10/2026, the newest.
-    1d What it needs to function                  Python 3.14 & a route to files.pythonhosted.org, during setup alone.
+    1d What it needs to function                  Python 3.14 & a route to files.pythonhosted.org, during setup alone. It also asks pypi.org whether a newer
+                                                  pip is out, & only prints the answer.
     1e Can it be sandboxed or isolated            No. It runs during setup, as root & outside any sandbox, from a folder private to root with HOME pointed at
-                                                  it, which is why what it installs is pinned.
-    1f Security options & hardened configuration  Every install on x86_64 & arm64 is --isolated, --require-hashes, --no-deps & --force-reinstall, so pip
-                                                  refuses any other file, reads no setting of the host's & fetches nothing else.
+                                                  it, which is why what it installs is pinned. On 32 bit arm NumPy's build runs the same way.
+    1f Security options & hardened configuration  Every install is --isolated, --require-hashes & --no-deps, so pip refuses any other file, reads no setting
+                                                  of the host's & installs nothing else. A wheel is --force-reinstall as well, but for the four that 32 bit
+                                                  arm builds NumPy with, so one of those already there at its pinned version is kept.
     1g Could another dependency do this better    No.
     1h Origin & supply chain risk                 PyPI's file host, by address & pinned hash. PyPI holds a publish attestation for this wheel from pypa/pip's
                                                   release workflow.
     1i Dependency traps for existing installs     It writes pip & pip3 into /usr/local/bin, which come before any of the system's in root's usual path. On 32
-                                                  bit arm it runs NumPy's build code as root during setup.
+                                                  bit arm NumPy's build code, & the four NumPy is built with, run as root during setup.
     2a System package versus a source build       PyPI's wheel, over the copy ensurepip brings.
     2b Build flags, libraries & features          None.
     2c Minimum version & version edge cases       26.3.1, the pin. The manifest refuses anything older, & 26.4.
@@ -218,4 +221,5 @@ Under [SOP-008](../../SOP/SOP-008_DEPENDENCY_APPROVAL.md). [The register](README
 | :--- | :--- | :--- | :--- | :--- |
 | 1 | 12/10/2026 | 01/01/2028 | `139537dad7e47fcc` | CURRENT |
 | 2 | 12/11/2026 | 01/01/2028 | `4bf4201c68d79956` | CURRENT |
-| 3 | 12/21/2026 | 01/01/2028 | `c929784dfd13f3a1` | CURRENT |
+| 3 | 12/21/2026 | 01/01/2028 | `c929784dfd13f3a1` | RETIRED 12/22/2026, replaced by approval 4 |
+| 4 | 12/22/2026 | 01/01/2028 | `3228faf4377681b5` | CURRENT |
