@@ -798,6 +798,14 @@ HRProprietary v5.1.7's dependencies, judged on its candidate, & LibreOffice audi
 
 --------------------
 COMMIT 12/21/2026
+Blender judged as a second reader, & NumPy's answers for its new version command. WO-0015 condition 2 & HOLD-0005 item 1.
+
+-DR-Blender: approval 2 replaces approval 1, for HRConvert2 & HRProprietary. Blender may read an stl, an fbx, a gltf or a glb second, where the Model pipeline failed on it, on 22 pairs: never an obj or a ply, & neither way between gltf & glb. Its 1b names CVE-2026-144472.
+-DR-NumPy: approval 2, for HRConvert2, says what its version command does from v4.4.9. Canon keeps approval 1 until it takes that command.
+-DR-Python-3.12: judged to hold for Blender as a second reader, on HRConvert2's line.
+
+--------------------
+COMMIT 12/21/2026
 CLR-0003 to CLR-0007. NCR-0038 & NCR-0039.
 
 -New CLR-0003 to CLR-0006: HRCloud3, HRProprietary, HRProtect & ScanCore may say "No third party connections unless you ask for one". Each was watched while it ran, & contacted nobody on its own.

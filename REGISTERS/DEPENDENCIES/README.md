@@ -29,7 +29,7 @@ Every dependency a HonestRepair product runs, & whether it is approved, for what
 | :--- | :---: | :--- | :--- | :--- | :--- | :--- |
 | [7-Zip](DR-7-Zip.md) | 1 | 01/01/2028 | JUDGED 4 | AUDITED 4 | NOT RUN 4 | – |
 | [Assimp](DR-Assimp.md) | 1 | 01/01/2028 | JUDGED 1 | AUDITED 1 | NOT RUN 1 | – |
-| [Blender](DR-Blender.md) | 1 | 01/01/2028 | JUDGED 2 | AUDITED 2 | – | – |
+| [Blender](DR-Blender.md) | 2 | 01/01/2028 | JUDGED 2 | AUDITED 2 | – | – |
 | [Bubblewrap](DR-Bubblewrap.md) | 1 | 01/01/2028 | AUDITED 27 | AUDITED 27 | CARRIED 1, NOT RUN 26 | CARRIED 3 |
 | [Bubblewrap](DR-Bubblewrap.md) | 2 | 01/01/2028 | JUDGED 2 | AUDITED 2 | – | – |
 | [Calibre](DR-Calibre.md) | 1 | 01/01/2028 | JUDGED 1 | AUDITED 1 | NOT RUN 1 | – |
@@ -47,7 +47,8 @@ Every dependency a HonestRepair product runs, & whether it is approved, for what
 | [NumPy 3.14](DR-NumPy-3.14.md) | 1 | 01/01/2028 | – | – | NOT RUN 1 | – |
 | [NumPy 3.14](DR-NumPy-3.14.md) | 2 | 01/01/2028 | – | AUDITED 1 | – | – |
 | [NumPy 3.14](DR-NumPy-3.14.md) | 3 | 01/01/2028 | AUDITED 1 | – | – | – |
-| [NumPy](DR-NumPy.md) | 1 | 01/01/2028 | JUDGED 2 | AUDITED 2 | – | – |
+| [NumPy](DR-NumPy.md) | 1 | 01/01/2028 | JUDGED 2 | – | – | – |
+| [NumPy](DR-NumPy.md) | 2 | 01/01/2028 | – | AUDITED 2 | – | – |
 | [OpenSCAD](DR-OpenSCAD.md) | 1 | 01/01/2028 | JUDGED 1 | AUDITED 1 | NOT RUN 1 | – |
 | [PHP Zip](DR-PHP-Zip.md) | 1 | 01/01/2028 | JUDGED 2 | AUDITED 2 | NOT RUN 2 | – |
 | [pip 3.14](DR-pip-3.14.md) | 1 | 01/01/2028 | – | – | NOT RUN 1 | – |
