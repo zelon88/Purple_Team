@@ -25,7 +25,7 @@ A defect caught before it left a working tree is ordinary development & needs no
 
 1. **Open.** Copy [`RECORDS/NCR/TEMPLATE.md`](../RECORDS/NCR/TEMPLATE.md) to the next free number. If the finding is a vulnerability under embargo, write the stub only, per [WI-001](../WI/WI-001_EMBARGOED_RECORD_STUB.md).
 2. **Contain.** Stop it spreading: say which products & versions are affected, & what users should do meanwhile. If an unreleased version carries it, place a hold under the Quality Manual, section 7.
-3. **Correct.** Fix the instance. The chat that owns the code makes the fix.
+3. **Correct.** Fix the instance. The chat that owns the code makes the fix. **A note that says which version will carry it puts it in a work order the same day,** because whoever builds that version reads its orders, & not the notes of every record ([NCR-0048](../RECORDS/NCR/NCR-0048.md)).
 4. **Find the escape.** Ask why the defect happened, & then why no control caught it. The second answer is usually the more useful one.
 5. **Act.** Open a CAPA in [`RECORDS/CAPA/`](../RECORDS/CAPA) when the escape needs a new or changed control. *Corrective* stops this defect coming back in this product. *Preventive* stops the same kind of defect in the other products.
 6. **Verify.** The new control must be seen to fail against the old, defective state: a planted fault, a negative test, or an upgrade test that shows the old behaviour. A control that has never failed is not trusted.

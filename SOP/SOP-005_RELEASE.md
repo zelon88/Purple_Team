@@ -69,6 +69,7 @@ The status notes carry an **Evidence** section, which serves as the version's fi
 - browser & HTML validation runs, where the product serves pages, naming the browser, its build & its mode;
 - the upgrade test from the previous version, & any old behaviour it shows;
 - every checker's result, & any finding carried forward with its reason;
+- **each correction or feature that rests on a dependency, shown once with the version the product builds or approves,** on a host that has only what the product's own documents install. The notes name the version that ran. A stand-in shows that the product's own lines are right, & no more than that ([NCR-0053](../RECORDS/NCR/NCR-0053.md));
 - the model & effort that did the work. See [WI-002](../WI/WI-002_QUALIFIED_MODELS.md).
 
 ## Inspection

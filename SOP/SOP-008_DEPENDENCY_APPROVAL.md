@@ -39,9 +39,9 @@ Every dependency a product's manifest names, in `Resources/Engine/depends.php` o
 | | Question | Find out |
 | :--- | :--- | :--- |
 | 1a | Security design is amenable to ours | Does its idea of security suit ours? |
-| 1b | Recent CVEs, issues or exploits | What is open against the version we want, on each platform we install on? |
+| 1b | Recent CVEs, issues or exploits | What is open against the version we want, on each platform we install on? What has its maker fixed since that version, & what has been reported broken in it? |
 | 1c | Development activity & breakage risk | Is it maintained? How often will the features we need break? |
-| 1d | What it needs to function | Network? Files? System calls? |
+| 1d | What it needs to function | Network? Files? System calls? Which other programs does it run, & is each of them declared & approved? |
 | 1e | Can it be sandboxed or isolated | Which profile holds it, & does the profile set RequireSandbox? |
 | 1f | Security options & hardened configuration | What does a hardened setup look like, & is it ours? |
 | 1g | Could another dependency do this better | More safely? More simply? |
@@ -61,6 +61,8 @@ Every dependency a product's manifest names, in `Resources/Engine/depends.php` o
 **3. Name what was read.** The audit gives the exact version it read on each reference platform, Ubuntu 24.04 & the base of HRConvert2's Docker image. The [supply chain report](#the-season) of an installation there says what that is. Ubuntu Pro is not assumed, so a flaw fixed only for its subscribers is an open flaw.
 
 An approval says **"or later"** only where the distribution's own signed archive brings the later version. A build of ours, or anything we fetch from elsewhere, is approved by its pin alone. **What an administrator installs by hand, such as RAR, is approved from a floor:** nothing of ours installs or fetches it, so there is nothing to pin. The Owner settled this on 2026-12-21, & looks at it again once canon has answered [WO-0012](../WORK_ORDERS/WO-0012_CANON_KIT_MATCHES_ITS_APPROVALS.md), if there is a technical reason to. An approval given before then keeps its wording until its next audit. Three say more than this allows: NumPy 3.14, pip 3.14 & Python 3.14.
+
+**Then run it, for what we run it for.** The audit takes the version a product builds or installs, by the product's own command, hands it each kind of file a pipeline does, & looks at what comes out. A file that holds several of something, such as a PDF of several pages, is one of them. Reading finds what others have reported, & running finds what it does for us. ImageMagick 7.1.2-36 was approved on its advisories & its licence, & read one page of any PDF ([NCR-0046](../RECORDS/NCR/NCR-0046.md)).
 
 **4. Judge each use.** For every product & pipeline that will run it, answer these five from that product's own code, not from another's:
 
