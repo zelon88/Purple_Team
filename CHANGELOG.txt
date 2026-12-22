@@ -820,3 +820,11 @@ COMMIT 12/21/2026
 NCR-0040, OCR loses the pages of a scanned PDF.
 
 -New NCR-0040: the default method gives a blank text for a scan, & the advanced one hands over one page of it. In HRConvert2 since v2.9.2 & in canon's pipeline. It says what to correct & how to test it.
+
+--------------------
+COMMIT 12/22/2026
+TR-HRCloud3: v1.1.6's tools, with the delivery.
+
+-TR-HRCloud3: T-HRCLOUD3-001, 005, 008, 015 & 016 name their v1.1.6 copies in its final in Town_Archive, by its commit, its tree & each tool's blob, & are PENDING for them. Each keeps every line the Inspectors wrote.
+-New T-HRCLOUD3-020, v1.1.6.json, the faults v1.1.6 is calibrated with. PENDING.
+-T-HRCLOUD3-001 records the check a sealed name's random letters failed about one run in two hundred, & its fix in v1.1.6, & holds NCR-0039 from v1.1.6.
