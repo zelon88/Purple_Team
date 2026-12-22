@@ -15,8 +15,8 @@ Under [SOP-008](../../SOP/SOP-008_DEPENDENCY_APPROVAL.md). [The register](README
 
 | Product | Records | Standing | Facts of its own | How it was judged |
 | :--- | :--- | :--- | :--- | :--- |
-| HRProprietary | ModelBlender, Preview | JUDGED | – | 12/21/2026, on v5.1.7's candidate, tree `41313d3416e3`. Canon runs it for the first time, inside Blender alone, by HRConvert2's programs & profile. Ubuntu 24.04 still carries 3.12.3-1ubuntu0.19, the build audited. |
-| HRConvert2 | ModelBlender, Preview | AUDITED | – | – |
+| HRProprietary | ModelBlender, Preview | JUDGED | – | 12/21/2026, on v5.1.7's candidate, tree `41313d3416e3`. Canon runs it for the first time, inside Blender alone, by HRConvert2's programs & profile. Ubuntu 24.04 still carries 3.12.3-1ubuntu0.19, the build audited. Read again on 12/22/2026, on candidate 7, tree `761f859780bb`: its version command is given --python-exit-code 1, as HRConvert2 v4.4.9's is, & still reads nothing an upload holds. |
+| HRConvert2 | ModelBlender, Preview | AUDITED | – | 12/21/2026, on v4.4.9's candidate 1, tree `e988130c6ea3`, for Blender as a second reader, by [#95](https://github.com/zelon88/Purple_Team/pull/95). On an stl, an fbx, a gltf or a glb the Model pipeline failed on, Blender runs the add-ons 1a names, with the modules it names & no other, & its version command, given --python-exit-code 1, still reads nothing an upload holds. Ubuntu 24.04 still carries 3.12.3-1ubuntu0.19, the build audited, so it still holds. |
 
 ```text
   Facts this approval was given for
