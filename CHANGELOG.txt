@@ -814,3 +814,9 @@ CLR-0003 to CLR-0007. NCR-0038 & NCR-0039.
 -New NCR-0039: HRAI drops digits from the ends of what it is asked to find.
 -CLR-0002: one more sentence may be said of HRConvert2, & three things its evidence missed.
 -NCR-0037: HRCloud3 ships with its listener off.
+
+--------------------
+COMMIT 12/21/2026
+NCR-0040, OCR loses the pages of a scanned PDF.
+
+-New NCR-0040: the default method gives a blank text for a scan, & the advanced one hands over one page of it. In HRConvert2 since v2.9.2 & in canon's pipeline. It says what to correct & how to test it.
