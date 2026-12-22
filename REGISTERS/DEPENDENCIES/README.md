@@ -30,14 +30,16 @@ Every dependency a HonestRepair product runs, & whether it is approved, for what
 | [7-Zip](DR-7-Zip.md) | 1 | 01/01/2028 | JUDGED 4 | AUDITED 4 | NOT RUN 4 | – |
 | [Assimp](DR-Assimp.md) | 1 | 01/01/2028 | JUDGED 1 | AUDITED 1 | NOT RUN 1 | – |
 | [Blender](DR-Blender.md) | 2 | 01/01/2028 | JUDGED 2 | AUDITED 2 | – | – |
-| [Bubblewrap](DR-Bubblewrap.md) | 1 | 01/01/2028 | AUDITED 27 | AUDITED 27 | CARRIED 1, NOT RUN 26 | CARRIED 3 |
-| [Bubblewrap](DR-Bubblewrap.md) | 2 | 01/01/2028 | JUDGED 2 | AUDITED 2 | – | – |
+| [Bubblewrap](DR-Bubblewrap.md) | 1 | 01/01/2028 | – | – | CARRIED 1, NOT RUN 26 | CARRIED 3 |
+| [Bubblewrap](DR-Bubblewrap.md) | 3 | 01/01/2028 | AUDITED 27 | AUDITED 27 | – | – |
+| [Bubblewrap](DR-Bubblewrap.md) | 4 | 01/01/2028 | JUDGED 2 | AUDITED 2 | – | – |
 | [Calibre](DR-Calibre.md) | 1 | 01/01/2028 | JUDGED 1 | AUDITED 1 | NOT RUN 1 | – |
 | [ClamAV](DR-ClamAV.md) | 1 | 01/01/2028 | JUDGED 2 | AUDITED 2 | NOT RUN 2 | JUDGED 1 |
 | [Dia](DR-Dia.md) | 1 | 01/01/2028 | JUDGED 1 | AUDITED 1 | NOT RUN 1 | – |
 | [FFMPEG](DR-FFMPEG.md) | 1 | 01/01/2028 | JUDGED 5 | AUDITED 5 | NOT RUN 5 | – |
 | [Genisoimage](DR-Genisoimage.md) | 1 | 01/01/2028 | JUDGED 2 | AUDITED 2 | NOT RUN 2 | – |
-| [ImageMagick](DR-ImageMagick.md) | 1 | 01/01/2028 | JUDGED 4 | AUDITED 4 | NOT RUN 4 | – |
+| [Ghostscript](DR-Ghostscript.md) | 1 | 01/01/2028 | AUDITED 2 | AUDITED 2 | – | – |
+| [ImageMagick](DR-ImageMagick.md) | 2 | 01/01/2028 | AUDITED 4 | AUDITED 4 | NOT RUN 4 | – |
 | [Inkscape](DR-Inkscape.md) | 1 | 01/01/2028 | JUDGED 1 | AUDITED 1 | NOT RUN 1 | – |
 | [libOpenGL](DR-libOpenGL.md) | 1 | 01/01/2028 | JUDGED 1 | AUDITED 1 | – | – |
 | [LibreOffice](DR-LibreOffice.md) | 2 | 01/01/2028 | AUDITED 2 | AUDITED 2 | NOT RUN 2 | – |
@@ -49,11 +51,13 @@ Every dependency a HonestRepair product runs, & whether it is approved, for what
 | [NumPy 3.14](DR-NumPy-3.14.md) | 4 | 01/01/2028 | AUDITED 1 | – | – | – |
 | [NumPy](DR-NumPy.md) | 2 | 01/01/2028 | JUDGED 2 | AUDITED 2 | – | – |
 | [OpenSCAD](DR-OpenSCAD.md) | 1 | 01/01/2028 | JUDGED 1 | AUDITED 1 | NOT RUN 1 | – |
+| [PDFInfo](DR-PDFInfo.md) | 1 | 01/01/2028 | AUDITED 2 | AUDITED 2 | – | – |
 | [PHP Zip](DR-PHP-Zip.md) | 1 | 01/01/2028 | JUDGED 2 | AUDITED 2 | NOT RUN 2 | – |
 | [pip 3.14](DR-pip-3.14.md) | 1 | 01/01/2028 | – | – | NOT RUN 1 | – |
 | [pip 3.14](DR-pip-3.14.md) | 2 | 01/01/2028 | – | AUDITED 1 | – | – |
 | [pip 3.14](DR-pip-3.14.md) | 4 | 01/01/2028 | AUDITED 1 | – | – | – |
 | [Poppler Utils](DR-Poppler-Utils.md) | 1 | 01/01/2028 | JUDGED 2 | AUDITED 2 | NOT RUN 2 | – |
+| [Prlimit](DR-Prlimit.md) | 1 | 01/01/2028 | AUDITED 1 | AUDITED 1 | – | – |
 | [PyMeshLab](DR-PyMeshLab.md) | 1 | 01/01/2027 | – | – | NOT RUN 1 | – |
 | [Python 3.12](DR-Python-3.12.md) | 1 | 01/01/2028 | JUDGED 2 | AUDITED 2 | – | – |
 | [Python 3.14](DR-Python-3.14.md) | 1 | 01/01/2028 | – | – | NOT RUN 1 | – |
@@ -63,7 +67,7 @@ Every dependency a HonestRepair product runs, & whether it is approved, for what
 | [ScanCore](DR-ScanCore.md) | 1 | 01/01/2028 | JUDGED 2 | AUDITED 2 | NOT RUN 2 | JUDGED 1 |
 | [Syslinux Utils](DR-Syslinux-Utils.md) | 1 | 01/01/2028 | JUDGED 1 | AUDITED 1 | NOT RUN 1 | – |
 | [Tar](DR-Tar.md) | 1 | 01/01/2028 | JUDGED 3 | AUDITED 3 | CARRIED 1, NOT RUN 2 | CARRIED 1 |
-| [Tesseract](DR-Tesseract.md) | 1 | 01/01/2028 | JUDGED 1 | AUDITED 1 | NOT RUN 1 | – |
+| [Tesseract](DR-Tesseract.md) | 2 | 01/01/2028 | AUDITED 1 | AUDITED 1 | NOT RUN 1 | – |
 | [trimesh](DR-trimesh.md) | 1 | 01/01/2028 | JUDGED 1 | AUDITED 1 | – | – |
 | [Zip](DR-Zip.md) | 1 | 01/01/2028 | JUDGED 3 | AUDITED 3 | NOT RUN 3 | – |
 <!-- to here -->
@@ -97,7 +101,6 @@ Named in the products' records & approved in none. The number is how many of the
 | msgconvert | 1 | 1 | 1 | – |
 | Pacman | 1 | 1 | 1 | 1 |
 | Pandoc | 1 | 1 | 1 | – |
-| PDFInfo | 2 | 2 | 2 | – |
 | PDFSeparate | 1 | 1 | 1 | – |
 | PDFUnite | 1 | 1 | 1 | – |
 | Perl | 1 | 1 | 1 | – |
@@ -109,7 +112,6 @@ Named in the products' records & approved in none. The number is how many of the
 | PHP Sodium | 1 | 1 | 1 | 1 |
 | PHP Zlib | 2 | 2 | 3 | 1 |
 | Potrace | 1 | 1 | 1 | – |
-| Prlimit | 1 | 1 | 1 | 1 |
 | Procps | 4 | 4 | 4 | 1 |
 | Python 3 | 2 | 1 | 2 | – |
 | Resvg | 1 | 1 | 1 | – |

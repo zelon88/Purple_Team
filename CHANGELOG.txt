@@ -902,3 +902,14 @@ MN-0011, the builder & the Inspector move to a new model together.
 -WI-002: once a product is inspected on a newer model, its building chat moves to that model at its next clean break, which is between versions or where a hold has reopened one. The rule against a change mid-cycle says so.
 -WI-002: the first figures of releases passed & held, by the model on each side.
 -MN-0011: the building chats of HRConvert2, HRProprietary & HRCloud3 move to Opus 5.6 for the round that answers HOLD-0007 to HOLD-0009.
+
+--------------------
+COMMIT 12/22/2026
+Six dependencies judged for HRConvert2 v4.4.9 & HRProprietary v5.1.7. WO-0018 items 2 & 3.
+
+-DR-ImageMagick: approval 2, for HRConvert2's own build of 7.1.2-38, replaces approval 1. Of a PDF read whole, the 7.1.2-36 that approval 1 covers gives the first page alone. NCR-0046.
+-New DR-Ghostscript, approval 1, for Image & OCR, at 10.0 or later. NCR-0047.
+-New DR-PDFInfo, approval 1, for Image & OCR. Identify & PDF run it as well, & are still to be audited.
+-DR-Tesseract: approval 2 replaces approval 1. It corrects answer 1b, because a crafted picture reaches faults as well as a crafted model.
+-DR-Bubblewrap: approval 3, & approval 4 for Blender, which replaces approval 2, for the sandbox v4.4.9 & v5.1.7 build. Debian 12 ships 0.12.0 since 12/21/2026. Approval 1 stays for HRCloud3 & HRProtect.
+-New DR-Prlimit, approval 1, for the two. HRCloud3 & HRProtect are still to be audited.
