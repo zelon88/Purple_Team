@@ -1,7 +1,7 @@
 # WO-0015 When one pipeline fails, the next gets a fair try
 
 **ID:** WO-0015
-**Status:** READY
+**Status:** IN PROGRESS
 **For:** HRConvert2
 **Size:** Medium to Large: the Pipeline Core, two pipelines' declarations, a suite, & the end to end test
 **Waits for:** nothing to start, & the dependency approval chat's answer on Blender to finish. It can be built beside [WO-0012](WO-0012_CANON_KIT_MATCHES_ITS_APPROVALS.md).

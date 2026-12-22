@@ -778,3 +778,11 @@ A work order is a floor & not a ceiling. The Owner decides what goes into each r
 -WO-0012, WO-0014, WO-0015 & WO-0016: every line that limited what a version may hold is out, or is marked as advice. They were the Quality Manager's advice, written as rules, & the product teams pushed back on the Owner because of them.
 -WO-0001 is in progress.
 -MN-0009: ruling 3.
+
+--------------------
+COMMIT 12/21/2026
+WO-0017: the looking glass, a live view of a running Engine in the terminal. NCR-0037.
+
+-New WO-0017, the Owner's idea, for canon. It shows what an instance is doing as it does it, & nothing that names a file, a folder or a person. Of a job it shows the pipeline alone, by his choice.
+-New NCR-0037, found while measuring what that view would cost a listener: a listener too slow to answer refuses a job, where the document says it never does. Its fix is WO-0017 item 5, & was tried.
+-WO-0012 & WO-0015 are in progress.

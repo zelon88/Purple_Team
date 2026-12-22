@@ -1,7 +1,7 @@
 # WO-0012 Canon takes HRConvert2 v4.4.8, & runs what its approvals approve
 
 **ID:** WO-0012
-**Status:** READY
+**Status:** IN PROGRESS
 **For:** Canon
 **Size:** Large
 **Waits for:** nothing. HRConvert2's reconciliation kit is in Town_Archive.
