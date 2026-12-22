@@ -65,8 +65,9 @@ A work order for a vulnerability still under disclosure is not written here. It 
 | [WO-0009](WO-0009_HEADER_HARDWARE_LINE.md) | A header that makes no hardware claim of its own | Canon | Small | – | READY |
 | [WO-0010](WO-0010_MODEL_PIPELINE_GATE.md) | The pipeline library's Model pipeline asks the gate | Canon | Medium | – | DONE |
 | [WO-0011](WO-0011_ROOT_SANDBOX_PROC_SYS.md) | A sandbox root builds shows its tool /proc/sys read only | Canon | Small | – | DONE |
-| [WO-0012](WO-0012_CANON_KIT_MATCHES_ITS_APPROVALS.md) | Canon takes HRConvert2 v4.4.8, & runs what its approvals approve | Canon | Large | – | READY |
+| [WO-0012](WO-0012_CANON_KIT_MATCHES_ITS_APPROVALS.md) | Canon takes HRConvert2 v4.4.8, & runs what its approvals approve | Canon | Large | – | IN PROGRESS |
 | [WO-0013](WO-0013_NO_SCANNER_SANDBOX_AS_ROOT.md) | HRProtect never builds a scanner's sandbox as root | HRProtect | Large | – | READY |
 | [WO-0014](WO-0014_HRDYNO.md) | HRDyno, an application that runs the whole Engine | HRDyno's own chat, then Canon | Large, in 4 parts | WO-0012 | READY |
-| [WO-0015](WO-0015_PIPELINE_FALLBACK.md) | When one pipeline fails, the next gets a fair try | HRConvert2 | Medium to Large | – | READY |
+| [WO-0015](WO-0015_PIPELINE_FALLBACK.md) | When one pipeline fails, the next gets a fair try | HRConvert2 | Medium to Large | – | IN PROGRESS |
 | [WO-0016](WO-0016_CANON_TAKES_THE_FALLBACK.md) | Canon takes the fallback, & approvals get one rule & one clock | Canon | Medium | WO-0015, for item 1 | READY |
+| [WO-0017](WO-0017_LOOKING_GLASS.md) | The looking glass, a live view of a running Engine | Canon, then HRProtect for its rows | Medium to Large | – | READY |
