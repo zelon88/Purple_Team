@@ -886,3 +886,11 @@ WO-0018, what the three holds ask for & who writes it. NCR-0061.
 -New WO-0018: each item of HOLD-0007, HOLD-0008 & HOLD-0009 goes to one chat. HRConvert2's writes the pipelines, the build scripts & the manifest, & canon's the Engine, & each takes the other's. It also holds what the inspections leave for later versions & for the Quality Manager.
 -New NCR-0061: five small faults of the picture tools, seen in the audit of ImageMagick 7.1.2-38.
 -WO-0016 item 5: OCR leaves it, because canon takes HRConvert2's OCR pipeline in v5.1.7.
+
+--------------------
+COMMIT 12/22/2026
+Three rules from the holds.
+
+-SOP-008: an audit asks what a dependency's maker has fixed since the version we want & what is reported broken in it, & which other programs it runs. It then runs the version a product builds or installs for what we run it for. NCR-0047 & NCR-0053.
+-SOP-005: the Evidence shows each correction that rests on a dependency once with the version the product builds or approves. NCR-0053.
+-SOP-003 & SOP-004: a correction promised for a version goes into a work order the same day, & whoever plans a version reads every open record that names its product first. NCR-0048.

@@ -59,9 +59,9 @@ So a page asked for by its number comes on either version, & an exit status neve
 
 ## For the Quality Manager
 
-1. SOP-005 & SOP-008 ask for a correction, & for an audit, to be shown with the dependency the product builds. SOP-008 asks what programs a dependency runs itself. NCR-0053 item 1, & NCR-0047 correction 3.
-2. A note that names the version a correction will come in goes into a work order the same day. NCR-0048.
-3. `TOOLS/drift_manifest.txt` follows the tools' new names. NCR-0053 item 4.
+1. SOP-005 & SOP-008 ask for a correction, & for an audit, to be shown with the dependency the product builds. SOP-008 asks what programs a dependency runs itself. NCR-0053 item 1, & NCR-0047 correction 3. **Done** by the Owner's merge of *Three rules from the holds*.
+2. A note that names the version a correction will come in goes into a work order the same day. NCR-0048. **Done** by the same merge.
+3. `TOOLS/drift_manifest.txt` follows the tools' new names, once v5.1.7 is public. NCR-0053 item 4.
 4. A changed copy of an Engine file that is changed again before the next canon sync needs a stamp of its own. That is SOP-005 rule 6, the Owner's. [NCR-0044](../RECORDS/NCR/NCR-0044.md).
 5. `TOOLS/approval_check.py` fails a release that still builds what an older approval covers, though that approval is in date.
 

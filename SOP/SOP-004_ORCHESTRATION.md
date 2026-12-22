@@ -24,6 +24,7 @@ Products move asynchronously. None waits for another.
 - **What it notices elsewhere,** it tells the Quality Manager in a line or two of its status notes: what it saw, & where. It offers no options for another product's work, & carries on.
 - **The dependency approval chat & an Inspector** say what is wrong in the release in front of them, & what would satisfy them.
 - **Each item goes to one chat.** Where two products need the same change, the plan names who writes it, & the other takes that commit or waits for canon. A chat that finds it was given another chat's item tells the Owner before it builds.
+- **Whoever plans a version reads every open record that names its product first,** & the plan says of each whether it goes in. A correction promised in a note was missed twice ([NCR-0048](../RECORDS/NCR/NCR-0048.md)).
 
 ## Quota decides the size of the job
 
