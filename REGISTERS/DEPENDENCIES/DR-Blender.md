@@ -6,16 +6,16 @@
 
 Under [SOP-008](../../SOP/SOP-008_DEPENDENCY_APPROVAL.md). [The register](README.md) says what each word below means.
 
-## Approval 1
+## Approval 2
 
 **Use:** Converts 3D scenes & models, & draws a picture of one.
-**Approved:** 12/19/2026, by the Owner: E1 of HRConvert2 v4.4.8, [REL-HRConvert2-v4.4.8](../../RECORDS/RELEASES/REL-HRConvert2-v4.4.8.md)
+**Approved:** 12/21/2026, by the Owner: [#95](https://github.com/zelon88/Purple_Team/pull/95), for [WO-0015](../../WORK_ORDERS/WO-0015_PIPELINE_FALLBACK.md) condition 2
 **Expires:** 01/01/2028
-**Facts from:** HRConvert2 v4.4.8, `12e6fa1`
+**Facts from:** HRConvert2 v4.4.9's candidate 1, tree `e988130c6ea3`
 
 | Product | Records | Standing | Facts of its own | How it was judged |
 | :--- | :--- | :--- | :--- | :--- |
-| HRProprietary | ModelBlender, Preview | JUDGED | – | 12/21/2026, on v5.1.7's candidate, tree `41313d3416e3`. Canon runs it for the first time, with the pipelines, their programs, the profile & the judgements of the gate programs that HRConvert2 v4.4.8 has, & `--Enable Per Conversion Limits--` TRUE by default. Ubuntu 24.04 still carries the version audited. CVE-2026-144472, published on 12/03/2026 & fixed in 5.2.1, is one 1b does not name. It is a read past the end of a buffer, in a process the sandbox holds, so the approval stands, & Blender's next audit is to name it. |
+| HRProprietary | ModelBlender, Preview | JUDGED | – | 12/21/2026, on v5.1.7's candidate 4, tree `41313d3416e3`. Canon runs HRConvert2 v4.4.8's ModelBlender & Preview programs byte for byte, with the same facts & profile, & its gate programs judge as v4.4.8's do. It runs Blender first on the 4 pairs the two model pipelines share & second on none, until it takes the fallback in [WO-0016](../../WORK_ORDERS/WO-0016_CANON_TAKES_THE_FALLBACK.md), so what approval 2 adds for a second reader does not reach it yet. CVE-2026-144472 reaches it as it reaches HRConvert2. |
 | HRConvert2 | ModelBlender, Preview | AUDITED | – | – |
 
 ```text
@@ -37,7 +37,7 @@ Under [SOP-008](../../SOP/SOP-008_DEPENDENCY_APPROVAL.md). [The register](README
 ```text
   Approval record
     Status                                        ADOPTED
-    Approved on                                   12/19/2026
+    Approved on                                   12/21/2026
     Expires on                                    01/01/2028
     Audited by                                    Claude Opus 5.5 for Justin Grimes (@zelon88)
     Audit outcome                                 PASSED WITH CONDITIONS
@@ -48,14 +48,18 @@ Under [SOP-008](../../SOP/SOP-008_DEPENDENCY_APPROVAL.md). [The register](README
                                                   format blenderFormats() lists, & to draw with Workbench or Cycles. It is not approved to read blend.
                                                   Blender's reader of a blend carries published flaws that 4.0.2 is given no fix for, CVE-2026-119722 among
                                                   them, & Blender's developers ask that a blend be trusted as a script is, so a blend upload is outside this
-                                                  approval, though a blend Blender writes is not. A gltf or glb is read only behind the gltf gate program from
-                                                  v4.4.8 on, & an obj, ply, stl or 3ds only behind the gate program its pipeline names for it. An x3d or wrl
-                                                  is read only by a program that keeps the X3D add-on from handing a texture to ImageMagick through a shell.
-                                                  Holds while --Enable Per Conversion Limits-- is TRUE, the default, so a scope or a data limit holds Blender
-                                                  to the Model memory: with it FALSE nothing does. Blender's Python is the distribution's Python 3.12, which
-                                                  has a section of its own in this record. A fresh audit is due when the package's version, either pipeline's
-                                                  program, the blender profile or the formats Blender is handed change, or when a flaw is published against a
-                                                  reader it approves.
+                                                  approval, though a blend Blender writes is not. From HRConvert2 v4.4.9 it is also the second reader of pairs
+                                                  the Model pipeline converts first, & reads a file there only where the Model pipeline failed on it, gated &
+                                                  sandboxed as a first reader is. It is approved as the second reader of an stl, an fbx, a gltf & a glb, but
+                                                  not to write a glb from a gltf or a gltf from a glb, where its image readers would decode the pictures a
+                                                  glTF carries, & never of an obj or a ply, which it reads with its own readers, in C++. A gltf or glb is read
+                                                  only behind the gltf gate program from v4.4.8 on, & an obj, ply, stl or 3ds only behind the gate program its
+                                                  pipeline names for it. An x3d or wrl is read only by a program that keeps the X3D add-on from handing a
+                                                  texture to ImageMagick through a shell. Holds while --Enable Per Conversion Limits-- is TRUE, the default,
+                                                  so a scope or a data limit holds Blender to the Model memory: with it FALSE nothing does. Blender's Python
+                                                  is the distribution's Python 3.12, which has a section of its own in this record. A fresh audit is due when
+                                                  the package's version, either pipeline's program, the blender profile, the formats Blender is handed or the
+                                                  pairs it reads second change, or when a flaw is published against a reader it approves.
 
   Audit answers. Every one is a judgement a person records here.
     1a Security design is amenable to ours        In part. A 3D suite in C & C++ that runs once per conversion or picture, from its factory settings, in the
@@ -65,16 +69,25 @@ Under [SOP-008](../../SOP/SOP-008_DEPENDENCY_APPROVAL.md). [The register](README
                                                   for fbx & glTF. Several follow a path a model names, to a texture, an Inline, a material library or a
                                                   buffer, so what they reach is what the sandbox shows, which is the system's own files & nothing of the
                                                   application's. An image a model carries is decoded by Blender's image readers, chosen by its first bytes
-                                                  whatever the model calls it, where the fbx reader asks for one, where a glb is written, & wherever Cycles
+                                                  whatever the model calls it, where the fbx reader asks for one, where a glTF is written, & wherever Cycles
                                                   draws one. A blend is Blender's own memory written out, & reading one reaches every structure Blender has.
+                                                  As the second reader it is handed whatever file the Model pipeline failed on, & whoever made the file can
+                                                  arrange that, so it reads such a file as it reads any other.
     1b Recent CVEs, issues or exploits            Several, & none is fixed in 4.0.2. CVE-2026-119722, a heap out-of-bounds access in the blend reader's
                                                   read_struct() that can run code, & CVE-2026-119720 & 119721, out-of-bounds reads in the same reader, are
-                                                  fixed in 4.5.15 & 5.2.3, & CVE-2026-60103, in its SDNA parsing, on 5.3's branch. CVE-2026-119719 is in the
+                                                  fixed in 4.5.15 & 5.2.3, & CVE-2026-60103, in its SDNA parsing, on 5.3's branch. CVE-2026-119718, an
+                                                  overflow in reading the point cache a blend names, is fixed in 4.5.15 & 5.2.3 too. CVE-2026-119719 is in the
                                                   thumbnailer, which nothing here runs. On 12/18/2026 Ubuntu's tracker shows 24.04's 4.0.2 affected by
                                                   CVE-2026-60103 & 119722 with no fix, & Debian shows bookworm's & trixie's vulnerable. Each is in the reader
-                                                  of a blend, which this approval leaves out. None is published against its readers of obj, ply, stl, fbx,
-                                                  gltf, x3d, 3ds or dxf. Its images are read through OpenImageIO 2.4.17 & OpenEXR 3.1.5, from 24.04's
-                                                  universe, where OpenEXR's 2026 fixes reach 24.04 only through Ubuntu Pro.
+                                                  of a blend, which this approval leaves out. CVE-2026-144472, published on 12/03/2026 & fixed in 5.2.1, is a
+                                                  heap out-of-bounds read in Blender's own JPEG 2000 reader, imb_load_jp2_stream(), which reads each of a
+                                                  picture's components at the size of its first. A picture a model carries reaches it wherever Blender decodes
+                                                  one, as 1a says, so an upload can. It reads past a buffer & writes nothing, inside the sandbox. Debian shows
+                                                  bookworm's & trixie's vulnerable to it as well, & on 12/21/2026 24.04 still carries 4.0.2+dfsg-1ubuntu8,
+                                                  with no update. None is published against its readers of obj, ply, stl, fbx, gltf, x3d, 3ds or dxf. Its
+                                                  images are read through OpenImageIO 2.4.17 & OpenEXR 3.1.5, from 24.04's universe, where OpenEXR's 2026
+                                                  fixes reach 24.04 only through Ubuntu Pro, & a JPEG 2000 picture through 24.04's OpenJPEG, 2.5.0-2ubuntu0.6,
+                                                  in main.
     1c Development activity & breakage risk       Upstream is very active: 5.3 is current, since 11/10/2026, & 4.5 & 5.2 are its long term releases, supported
                                                   to 07/2027 & 07/2028. 4.0 was never one, & has had no release since 4.0.2 in December 2023. Ubuntu last
                                                   rebuilt 24.04's package on 04/08/2024, with no change, & it sits in universe's release pocket with no update
@@ -97,7 +110,9 @@ Under [SOP-008](../../SOP/SOP-008_DEPENDENCY_APPROVAL.md). [The register](README
                                                   seconds by default. A 101 KB blend whose nodes build a grid took 1270 MiB & wrote an 899 MB stl in 51
                                                   seconds here, so what Blender writes is bounded by the time limit alone. A gzipped x3d or wrl & an fbx's
                                                   compressed arrays are inflated whole, with no ceiling of their own. Workbench died under a data limit of 512
-                                                  MiB here, where Cycles drew.
+                                                  MiB here, where Cycles drew. Where it reads second, every attempt at the conversion shares one window of
+                                                  time, --Maximum Fallback Runtime-- times the Model type's limit, 2 by default, & each command still stops at
+                                                  its own.
     1f Security options & hardened configuration  --background, --factory-startup, --disable-autoexec & -noaudio, a blend refused before anything opens it,
                                                   Freestyle turned off before a picture is drawn, & each program handed as --python-expr, with its paths after
                                                   --, each escaped. Only a driver Blender's check calls safe runs, & a registered script never does. Its
@@ -110,8 +125,9 @@ Under [SOP-008](../../SOP/SOP-008_DEPENDENCY_APPROVAL.md). [The register](README
                                                   it so.
     1g Could another dependency do this better    For x3d, wrl, 3ds & dxf, & for carrying a model's animation across fbx & glTF, nothing here does it at all:
                                                   Assimp's build leaves those readers out & trimesh has none. For obj, ply, stl, fbx & glTF, Assimp & trimesh
-                                                  already do, & the pipeline leaves those pairs to them. A Blender of Blender's own build, at 4.5 or 5.2,
-                                                  would carry the blend reader's fixes, at the cost of owning every update after it.
+                                                  already do, & the pipeline leaves those pairs to them first, & to Blender second only for stl, fbx & glTF,
+                                                  where they failed. A Blender of Blender's own build, at 4.5 or 5.2, would carry the blend reader's fixes, &
+                                                  5.2 the JPEG 2000 reader's, at the cost of owning every update after it.
     1h Origin & supply chain risk                 Ubuntu's universe, from Debian's package, kept by the Debian Multimedia team, & installed from the
                                                   distribution's signed archive. Universe has no security support from Canonical but Ubuntu Pro's, & Ubuntu
                                                   has shipped no update to 4.0.2 since 24.04 was released, nor a fix for any of its 2026 flaws. The
@@ -123,7 +139,8 @@ Under [SOP-008](../../SOP/SOP-008_DEPENDENCY_APPROVAL.md). [The register](README
                                                   installation upgraded to v4.4.8 offers no format only Blender reads until its config.php's model lists name
                                                   it, by hand. Installing it brings dozens of libraries, FFmpeg's & OpenVDB's among them. Its Python is the
                                                   system's, so an upgrade of python3.12, or a package installed into the system's Python, changes what its
-                                                  add-ons run with.
+                                                  add-ons run with. Where 3D Scenes is installed, Blender is the second reader of the pairs this approval
+                                                  names with no setting changed, because the default model lists name stl, fbx, gltf & glb.
     2a System package versus a source build       The system package, because Blender is a large build of many libraries, & Ubuntu 24.04 carries 4.0.2. A
                                                   build of 4.5 or 5.2 from Blender's own releases would carry the blend reader's fixes, at the cost of owning
                                                   its updates.
@@ -151,4 +168,5 @@ Under [SOP-008](../../SOP/SOP-008_DEPENDENCY_APPROVAL.md). [The register](README
 
 | Approval | Approved on | Expires on | Text | State |
 | :--- | :--- | :--- | :--- | :--- |
-| 1 | 12/19/2026 | 01/01/2028 | `6d68c75c153a4549` | CURRENT |
+| 1 | 12/19/2026 | 01/01/2028 | `6d68c75c153a4549` | RETIRED 12/21/2026, replaced by approval 2 |
+| 2 | 12/21/2026 | 01/01/2028 | `9e83fee93d712245` | CURRENT |
