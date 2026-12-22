@@ -829,3 +829,11 @@ NumPy's 32 bit arm build audited for canon, & NumPy's approval 2 judged for it. 
 -Approval 4 of NumPy 3.14 has a condition for v5.1.7. Candidate 7's installer runs x86_64's command on every architecture, so NumPy installs on no arm machine, 64 bit or 32. Its line says so.
 -DR-NumPy: canon takes approval 2, with the version command HRConvert2 v4.4.9 has. Approval 1 has no product left, so the Monday check no longer fails HRConvert2 v4.4.8 for it.
 -DR-Python-3.12: read again for canon's new version command.
+
+--------------------
+COMMIT 12/22/2026
+MN-0010, who plans direction, & a tested release stays as it is.
+
+-New MN-0010: only the Owner, the Quality Manager & Town_Hall plan direction, by the Owner's word. A product chat reads its own product's work, & reports what it notices elsewhere.
+-SOP-004 gains *Who plans*, & says a tested version is not reopened by a better idea. AGENTS.md's roles say the same.
+-WO-0016 gains item 5: canon makes one copy of the corrections HRConvert2 v4.4.9 & HRProprietary v5.1.7 each made in their own lines.
