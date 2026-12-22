@@ -69,5 +69,5 @@ A work order for a vulnerability still under disclosure is not written here. It 
 | [WO-0013](WO-0013_NO_SCANNER_SANDBOX_AS_ROOT.md) | HRProtect never builds a scanner's sandbox as root | HRProtect | Large | – | READY |
 | [WO-0014](WO-0014_HRDYNO.md) | HRDyno, an application that runs the whole Engine | HRDyno's own chat, then Canon | Large, in 4 parts | WO-0012 | READY |
 | [WO-0015](WO-0015_PIPELINE_FALLBACK.md) | When one pipeline fails, the next gets a fair try | HRConvert2 | Medium to Large | – | IN PROGRESS |
-| [WO-0016](WO-0016_CANON_TAKES_THE_FALLBACK.md) | Canon takes the fallback, & approvals get one rule & one clock | Canon | Medium | WO-0015, for item 1 | READY |
+| [WO-0016](WO-0016_CANON_TAKES_THE_FALLBACK.md) | Canon takes the fallback, & approvals get one rule & one clock | Canon | Medium | WO-0015, for item 1. Both public releases, for item 5 | READY |
 | [WO-0017](WO-0017_LOOKING_GLASS.md) | The looking glass, a live view of a running Engine | Canon, then HRProtect for its rows | Medium to Large | – | READY |
