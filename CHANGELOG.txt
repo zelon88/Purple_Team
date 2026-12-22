@@ -924,3 +924,9 @@ NCR-0062 & WO-0019, bootable images that do not boot. NCR-0063, OpenSCAD's sandb
 -NCR-0041: HRCloud3 v1.1.5 loses a file on an SMB share too, where something else has it open, & so are the Storage Core's small records.
 -NCR-0046: a gif & a webp cut a larger page, corrected with it.
 -WO-0018: five more for later versions.
+
+--------------------
+COMMIT 12/22/2026
+WI-002, a calibration release after a change of model. The Owner's plan, Town_Hall D19.
+
+-WI-002: the first release a product builds on a new model has nothing else in it. The product chat starts afresh, inspects the last release by hand, plans & stops for the Owner's freeze. The list is closed there.
