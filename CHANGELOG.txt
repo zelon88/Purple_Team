@@ -795,3 +795,11 @@ HRProprietary v5.1.7's dependencies, judged on its candidate, & LibreOffice audi
 -DR-Python-3.14, DR-pip-3.14 & DR-NumPy-3.14: approval 3 is for the one release of each that canon now pins. NumPy's covers x86_64 & arm64, & not 32 bit arm, where nothing is pinned.
 -Every other approval canon runs is judged on canon's own tree. Its 30 CARRIED & 16 OUTSIDE sections are gone, & the 12 it runs for the first time have lines.
 -DR-MeshLab & DR-PyMeshLab: canon's lines leave with its old Model pipeline.
+
+--------------------
+COMMIT 12/21/2026
+Blender judged as a second reader, & NumPy's answers for its new version command. WO-0015 condition 2 & HOLD-0005 item 1.
+
+-DR-Blender: approval 2 replaces approval 1, for HRConvert2 & HRProprietary. Blender may read an stl, an fbx, a gltf or a glb second, where the Model pipeline failed on it, on 22 pairs: never an obj or a ply, & neither way between gltf & glb. Its 1b names CVE-2026-144472.
+-DR-NumPy: approval 2, for HRConvert2, says what its version command does from v4.4.9. Canon keeps approval 1 until it takes that command.
+-DR-Python-3.12: judged to hold for Blender as a second reader, on HRConvert2's line.
