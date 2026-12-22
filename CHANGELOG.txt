@@ -803,3 +803,14 @@ Blender judged as a second reader, & NumPy's answers for its new version command
 -DR-Blender: approval 2 replaces approval 1, for HRConvert2 & HRProprietary. Blender may read an stl, an fbx, a gltf or a glb second, where the Model pipeline failed on it, on 22 pairs: never an obj or a ply, & neither way between gltf & glb. Its 1b names CVE-2026-144472.
 -DR-NumPy: approval 2, for HRConvert2, says what its version command does from v4.4.9. Canon keeps approval 1 until it takes that command.
 -DR-Python-3.12: judged to hold for Blender as a second reader, on HRConvert2's line.
+
+--------------------
+COMMIT 12/21/2026
+CLR-0003 to CLR-0007. NCR-0038 & NCR-0039.
+
+-New CLR-0003 to CLR-0006: HRCloud3, HRProprietary, HRProtect & ScanCore may say "No third party connections unless you ask for one". Each was watched while it ran, & contacted nobody on its own.
+-New CLR-0007, for CLM-0037: HRCloud3 can keep a user's files & their names encrypted with the user's own key.
+-New NCR-0038: four READMEs say "No exceptions", & there are some. It gives each line its new words.
+-New NCR-0039: HRAI drops digits from the ends of what it is asked to find.
+-CLR-0002: one more sentence may be said of HRConvert2, & three things its evidence missed.
+-NCR-0037: HRCloud3 ships with its listener off.
