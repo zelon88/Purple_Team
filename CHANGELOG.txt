@@ -845,3 +845,14 @@ TR-HRCloud3: v1.1.6's tools, with the delivery.
 -TR-HRCloud3: T-HRCLOUD3-001, 005, 008, 015 & 016 name their v1.1.6 copies in its final in Town_Archive, by its commit, its tree & each tool's blob, & are PENDING for them. Each keeps every line the Inspectors wrote.
 -New T-HRCLOUD3-020, v1.1.6.json, the faults v1.1.6 is calibrated with. PENDING.
 -T-HRCLOUD3-001 records the check a sealed name's random letters failed about one run in two hundred, & its fix in v1.1.6, & holds NCR-0039 from v1.1.6.
+
+--------------------
+COMMIT 12/22/2026
+REL-HRCloud3-v1.1.6: HOLD, HOLD-0007. NCR-0041 to NCR-0045.
+
+-New REL-HRCloud3-v1.1.6. HOLD, with four Major findings & five minor. Every step & every suite, on Town_Archive's 498ab0b, git tree 66aa4f2. Every gate, suite & browser mode gives the Evidence's counts, & every declared fault is caught. NCR-0039 & HRCloud3's part of NCR-0038 are corrected in it, & REL-HRCloud3-v1.1.5's findings are answered.
+-New HOLD-0007, which says what releases each: a write over a file loses it on an SMB share & never happens on NFS; -u installs no HRCloud3 release, & the security policy says it does; Notes writes over or drops what it says it never does, in three cases; & a reload can sign a user out & say the sign in was used somewhere else.
+-New NCR-0041, NCR-0042 & NCR-0045 on the first, the second & the fourth. The last two are in v1.1.5 as well.
+-New NCR-0043: an update puts an array setting written on several lines back to its default & does not say so, in HRProprietary & HRConvert2. New NCR-0044: one stamp names two builds, so an exact pin cannot tell them apart.
+-TR-HRCloud3: T-HRCLOUD3-001, 005, 008, 015 & 016's v1.1.6 copies & 020 calibrated in the inspection, expiring 2028-01-01. 001's & 008's limits gain what the inspection saw. Carries #99's commit unchanged.
+-Dated notes on NCR-0010, NCR-0014, NCR-0020, NCR-0031, NCR-0038, NCR-0039, CAPA-0002, CLR-0003 & CLR-0007.
