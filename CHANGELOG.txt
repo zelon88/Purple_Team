@@ -795,3 +795,14 @@ HRProprietary v5.1.7's dependencies, judged on its candidate, & LibreOffice audi
 -DR-Python-3.14, DR-pip-3.14 & DR-NumPy-3.14: approval 3 is for the one release of each that canon now pins. NumPy's covers x86_64 & arm64, & not 32 bit arm, where nothing is pinned.
 -Every other approval canon runs is judged on canon's own tree. Its 30 CARRIED & 16 OUTSIDE sections are gone, & the 12 it runs for the first time have lines.
 -DR-MeshLab & DR-PyMeshLab: canon's lines leave with its old Model pipeline.
+
+--------------------
+COMMIT 12/21/2026
+CLR-0003 to CLR-0007. NCR-0038 & NCR-0039.
+
+-New CLR-0003 to CLR-0006: HRCloud3, HRProprietary, HRProtect & ScanCore may say "No third party connections unless you ask for one". Each was watched while it ran, & contacted nobody on its own.
+-New CLR-0007, for CLM-0037: HRCloud3 can keep a user's files & their names encrypted with the user's own key.
+-New NCR-0038: four READMEs say "No exceptions", & there are some. It gives each line its new words.
+-New NCR-0039: HRAI drops digits from the ends of what it is asked to find.
+-CLR-0002: one more sentence may be said of HRConvert2, & three things its evidence missed.
+-NCR-0037: HRCloud3 ships with its listener off.
