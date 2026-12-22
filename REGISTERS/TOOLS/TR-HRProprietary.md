@@ -3,7 +3,7 @@
 **Product:** HRProprietary, the canon Engine kit
 **Repository:** https://github.com/zelon88/HRProprietary
 **Owning chat:** Canon, the HRProprietary chat
-**Last updated:** 2026-12-21, by the Quality Manager, at v5.1.6's push. Before that the same day, by the Inspector for [REL-HRProprietary-v5.1.6](../../RECORDS/RELEASES/REL-HRProprietary-v5.1.6.md), with the calibrations of T-HRPROPRIETARY-019's v5.1.6 copy, 030 & 031, & by the Canon chat, with v5.1.6's delivery, & 2026-12-18, by the Quality Manager, at v5.1.5's push, & its expiries by MN-0006 the same day
+**Last updated:** 2026-12-21, by the Canon chat, with v5.1.7's delivery. Before that the same day, by the Quality Manager, at v5.1.6's push. Before that the same day, by the Inspector for [REL-HRProprietary-v5.1.6](../../RECORDS/RELEASES/REL-HRProprietary-v5.1.6.md), with the calibrations of T-HRPROPRIETARY-019's v5.1.6 copy, 030 & 031, & by the Canon chat, with v5.1.6's delivery, & 2026-12-18, by the Quality Manager, at v5.1.5's push, & its expiries by MN-0006 the same day
 
 Registered under [SOP-007](../../SOP/SOP-007_TEST_AND_TOOL_REGISTRATION.md). Every entry was first held at commit `5c3eb017bbd68326851e852eef17d58e34956db6`, the merge of canon v5.1.4, & each push since has moved them, as below. Each tool's file at the commit its entry names is byte for byte the copy calibrated. Canon's v5.1.2, v5.1.3 & v5.1.4 were pushed on 2026-12-10, as `eaf8d29`, `85e2236` & `5c3eb01`.
 
@@ -11,7 +11,9 @@ Registered under [SOP-007](../../SOP/SOP-007_TEST_AND_TOOL_REGISTRATION.md). Eve
 
 **v5.1.6, pushed,** changed one tool, T-HRPROPRIETARY-019, & added two, T-HRPROPRIETARY-030 & T-HRPROPRIETARY-031, by [WO-0010](../../WORK_ORDERS/WO-0010_MODEL_PIPELINE_GATE.md) & [WO-0011](../../WORK_ORDERS/WO-0011_ROOT_SANDBOX_PROC_SYS.md). **Every entry is at commit `85ba8d5d424cee804874f5924de875a8434c38df`,** HRProprietary v5.1.6, merged by #26 as `fc58f42`, whose tree is `1fb43ca`, the tree [REL-HRProprietary-v5.1.6](../../RECORDS/RELEASES/REL-HRProprietary-v5.1.6.md) inspected. The other 28 tools are the same blob at `b8c53ea` & at this commit. Where an entry says "the delivery", it means Town_Archive's `canon/v5.1.6-final`, commit `d2bfa7d32a23897d9f0249e63d0ae77b9efe3cb4`, which has the same tree. The three entries' counts & *Can fail* lines are from runs on a `git -c tar.umask=022 archive` of it on 2026-12-21.
 
-Canon owns the shared Engine tools, so this register holds every test & tool a product carries as a canon copy: five checkers, a sandbox probe, the suites' library, two contained runners, the example assembler & 21 suites. That is 31 tools. A product registers none of them for its own copy.
+**v5.1.7, delivered & not pushed,** renames five tools, changes eleven more & adds two, T-HRPROPRIETARY-032 & 033, which HRCloud3 brought to its copy of the Engine. The delivery is Town_Archive's `canon/v5.1.7-final`, commit `358200fd81aa9b69952f04a0994bce9b9cc55d56`, tree `fdbf980f381d96e99f6109720c5c12965cf4aac8`. Each entry it changes or adds names its blob & SHA-256 there, & is PENDING for that copy, as SOP-007 asks before the push. Its counts & *Can fail* lines are from runs on 2026-12-21 on a `git -c tar.umask=022 archive` of `canon/v5.1.7-c6`, `f9f484a`, whose tools are the delivery's byte for byte: the delivery differs from it in the tests' `README.txt` alone. The other 15 tools are the same blob in the delivery as at `85ba8d5`. Purple_Team ASP-0005 gave the five checkers the Engine's names, `engine-*`. Each old name is kept one release as a wrapper that runs the new tool with the same arguments, & is no tool of its own.
+
+Canon owns the shared Engine tools, so this register holds every test & tool a product carries as a canon copy: five checkers, a sandbox probe, the suites' library, two contained runners, the example assembler & 23 suites. That is 33 tools, from v5.1.7. A product registers none of them for its own copy.
 
 **Moved on 2026-12-11**, by the Quality Manager, under [NCR-0021](../../RECORDS/NCR/NCR-0021.md) item 1. Every entry named `6235cad`, v5.1.1, until then. Between `6235cad` & `5c3eb01` three tools changed, & each is now the copy its Inspector calibrated:
 - test_install, blob `3415eec`, v5.1.2's, with Part 17 & 72 checks;
@@ -38,43 +40,46 @@ No "Can fail" line below is a calibration. Each names a fault the Canon chat pla
 
 | ID | Tool | Kind | Status | Expires |
 | :--- | :--- | :--- | :--- | :--- |
-| T-HRPROPRIETARY-001 | `Documentation/Build/hrconvert2-check.py` | Checker | CALIBRATED | 2028-01-01 |
-| T-HRPROPRIETARY-002 | `Documentation/Build/hrconvert2-check.sh` | Checker | CALIBRATED | 2028-01-01 |
-| T-HRPROPRIETARY-003 | `Documentation/Build/hrconvert2-doccheck.py` | Checker | CALIBRATED | 2028-01-01 |
-| T-HRPROPRIETARY-004 | `Documentation/Build/hrconvert2-messages-cli.php` | Checker | CALIBRATED | 2028-01-01 |
-| T-HRPROPRIETARY-005 | `Documentation/Build/hrconvert2-approvals.py` | Checker | CALIBRATED | 2028-01-01 |
+| T-HRPROPRIETARY-001 | `Documentation/Build/engine-check.py`, was `hrconvert2-check.py` | Checker | CALIBRATED, v5.1.6's copy. PENDING, v5.1.7's | 2028-01-01 |
+| T-HRPROPRIETARY-002 | `Documentation/Build/engine-check.sh`, was `hrconvert2-check.sh` | Checker | CALIBRATED, v5.1.6's copy. PENDING, v5.1.7's | 2028-01-01 |
+| T-HRPROPRIETARY-003 | `Documentation/Build/engine-doccheck.py`, was `hrconvert2-doccheck.py` | Checker | CALIBRATED, v5.1.6's copy. PENDING, v5.1.7's | 2028-01-01 |
+| T-HRPROPRIETARY-004 | `Documentation/Build/engine-messages-cli.php`, was `hrconvert2-messages-cli.php` | Checker | CALIBRATED, v5.1.6's copy. PENDING, v5.1.7's | 2028-01-01 |
+| T-HRPROPRIETARY-005 | `Documentation/Build/engine-approvals.py`, was `hrconvert2-approvals.py` | Checker | CALIBRATED, v5.1.6's copy. PENDING, v5.1.7's | 2028-01-01 |
 | T-HRPROPRIETARY-006 | `Documentation/Build/bisect.sh` | Probe | CALIBRATED | 2028-01-01 |
 | T-HRPROPRIETARY-007 | `Documentation/Build/Tests/testlib-cli.php` | Harness | CALIBRATED | 2028-01-01 |
 | T-HRPROPRIETARY-008 | `Documentation/Build/Tests/contained.sh` | Harness | CALIBRATED | 2028-01-01 |
 | T-HRPROPRIETARY-009 | `Documentation/Build/Tests/contained-install.sh` | Harness | CALIBRATED | 2028-01-01 |
 | T-HRPROPRIETARY-010 | `Documentation/Build/Tests/assemble-example.sh` | Harness | CALIBRATED | 2028-01-01 |
-| T-HRPROPRIETARY-011 | `Documentation/Build/Tests/test_events-cli.php` | Suite | CALIBRATED | 2028-01-01 |
+| T-HRPROPRIETARY-011 | `Documentation/Build/Tests/test_events-cli.php` | Suite | CALIBRATED, v5.1.6's copy. PENDING, v5.1.7's | 2028-01-01 |
 | T-HRPROPRIETARY-012 | `Documentation/Build/Tests/test_events_load-cli.php` | Suite | CALIBRATED | 2028-01-01 |
 | T-HRPROPRIETARY-013 | `Documentation/Build/Tests/test_events_engine-cli.php` | Suite | CALIBRATED | 2028-01-01 |
-| T-HRPROPRIETARY-014 | `Documentation/Build/Tests/test_kernel-cli.php` | Suite | CALIBRATED | 2028-01-01 |
+| T-HRPROPRIETARY-014 | `Documentation/Build/Tests/test_kernel-cli.php` | Suite | CALIBRATED, v5.1.6's copy. PENDING, v5.1.7's | 2028-01-01 |
 | T-HRPROPRIETARY-015 | `Documentation/Build/Tests/test_kernel_without_engine-cli.php` | Suite | CALIBRATED | 2028-01-01 |
 | T-HRPROPRIETARY-016 | `Documentation/Build/Tests/test_install-cli.php` | Suite | CALIBRATED | 2028-01-01 |
 | T-HRPROPRIETARY-017 | `Documentation/Build/Tests/test_schedule-cli.php` | Suite | CALIBRATED | 2028-01-01 |
 | T-HRPROPRIETARY-018 | `Documentation/Build/Tests/test_quarantine-cli.php` | Suite | CALIBRATED | 2028-01-01 |
-| T-HRPROPRIETARY-019 | `Documentation/Build/Tests/test_starter-cli.php` | Suite | CALIBRATED, v5.1.6's copy, this commit's | 2028-01-01 |
+| T-HRPROPRIETARY-019 | `Documentation/Build/Tests/test_starter-cli.php` | Suite | CALIBRATED, v5.1.6's copy, this commit's. PENDING, v5.1.7's | 2028-01-01 |
 | T-HRPROPRIETARY-020 | `Documentation/Build/Tests/test_identity-cli.php` | Suite | CALIBRATED | 2028-01-01 |
 | T-HRPROPRIETARY-021 | `Documentation/Build/Tests/test_depends-cli.php` | Suite | CALIBRATED | 2028-01-01 |
-| T-HRPROPRIETARY-022 | `Documentation/Build/Tests/test_approvals-cli.php` | Suite | CALIBRATED | 2028-01-01 |
+| T-HRPROPRIETARY-022 | `Documentation/Build/Tests/test_approvals-cli.php` | Suite | CALIBRATED, v5.1.6's copy. PENDING, v5.1.7's | 2028-01-01 |
 | T-HRPROPRIETARY-023 | `Documentation/Build/Tests/test_gate-cli.php` | Suite | CALIBRATED | 2028-01-01 |
-| T-HRPROPRIETARY-024 | `Documentation/Build/Tests/test_contract-cli.php` | Suite | CALIBRATED | 2028-01-01 |
-| T-HRPROPRIETARY-025 | `Documentation/Build/Tests/test_pages-cli.php` | Suite | CALIBRATED | 2028-01-01 |
-| T-HRPROPRIETARY-026 | `Documentation/Build/Tests/test_storage-cli.php` | Suite | CALIBRATED | 2028-01-01 |
-| T-HRPROPRIETARY-027 | `Documentation/Build/Tests/test_encryption-cli.php` | Suite | CALIBRATED | 2028-01-01 |
-| T-HRPROPRIETARY-028 | `Documentation/Build/Tests/test_userkeys-cli.php` | Suite | CALIBRATED, v5.1.5's copy, this commit's | 2028-01-01 |
-| T-HRPROPRIETARY-029 | `Documentation/Build/Tests/test_limits-cli.php` | Suite | CALIBRATED | 2028-01-01 |
-| T-HRPROPRIETARY-030 | `Documentation/Build/Tests/test_gate_programs-cli.php` | Suite | CALIBRATED | 2028-01-01 |
+| T-HRPROPRIETARY-024 | `Documentation/Build/Tests/test_contract-cli.php` | Suite | CALIBRATED, v5.1.6's copy. PENDING, v5.1.7's | 2028-01-01 |
+| T-HRPROPRIETARY-025 | `Documentation/Build/Tests/test_pages-cli.php` | Suite | CALIBRATED, v5.1.6's copy. PENDING, v5.1.7's | 2028-01-01 |
+| T-HRPROPRIETARY-026 | `Documentation/Build/Tests/test_storage-cli.php` | Suite | CALIBRATED, v5.1.6's copy. PENDING, v5.1.7's | 2028-01-01 |
+| T-HRPROPRIETARY-027 | `Documentation/Build/Tests/test_encryption-cli.php` | Suite | CALIBRATED, v5.1.6's copy. PENDING, v5.1.7's | 2028-01-01 |
+| T-HRPROPRIETARY-028 | `Documentation/Build/Tests/test_userkeys-cli.php` | Suite | CALIBRATED, v5.1.5's copy, this commit's. PENDING, v5.1.7's | 2028-01-01 |
+| T-HRPROPRIETARY-029 | `Documentation/Build/Tests/test_limits-cli.php` | Suite | CALIBRATED, v5.1.6's copy. PENDING, v5.1.7's | 2028-01-01 |
+| T-HRPROPRIETARY-030 | `Documentation/Build/Tests/test_gate_programs-cli.php` | Suite | CALIBRATED, v5.1.6's copy. PENDING, v5.1.7's | 2028-01-01 |
 | T-HRPROPRIETARY-031 | `Documentation/Build/Tests/test_sandbox_root-cli.php` | Suite | CALIBRATED | 2028-01-01 |
+| T-HRPROPRIETARY-032 | `Documentation/Build/Tests/test_administration-cli.php` | Suite | PENDING, v5.1.7's | |
+| T-HRPROPRIETARY-033 | `Documentation/Build/Tests/test_apps-cli.php` | Suite | PENDING, v5.1.7's | |
 
 The checkers run from the root of an application assembled from the kit by `assemble-example.sh`, or of an installation. A release runs them inside `contained.sh`, as written below. Counts are this commit's, from a full run on 2026-12-09.
 
-## T-HRPROPRIETARY-001 `hrconvert2-check.py`
+## T-HRPROPRIETARY-001 `engine-check.py`, was `hrconvert2-check.py`
 
 - **Path:** [`Documentation/Build/hrconvert2-check.py`](https://github.com/zelon88/HRProprietary/blob/85ba8d5d424cee804874f5924de875a8434c38df/Documentation/Build/hrconvert2-check.py), at commit `85ba8d5`. Canon's, stamped v5.0.1.
+- **v5.1.7, in the delivery:** blob `e333f0068defeb7d34c59614cb6ceba8ce43e91e`, SHA-256 `3505777fd1bd129dae91ff3172b94a2214af028651f8428c3fe9364a45500b5f`, PENDING for this copy. Renamed `engine-check.py` by ASP-0005, its header naming the Engine, with a new check, `sandbox`, for convention 22, by WO-0001, & `Resources/Pipelines/UNAPPROVED` passed over by name, by WO-0012. 30 checks. *Can fail:* Seen on 2026-12-21, on the delivery's copy, in scratch copies of candidate 6's archive assembled as the Example, each plant in a copy of its own: WO-0001's five, a plain string handed to `exec()`, a command in backticks, `proc_open()` handed a command another function had from `sandboxCommand()`, a comment saying *is not sandboxed*, & the fixed phrase eleven lines above its call, each reported `SANDBOX` with its file & line, & it exited `1`. Its two that must pass, the OpenSCAD pipeline as it stands & a call that is only text in a string, each passed. `hrconvert2-check.py` is now a wrapper that runs it.
 - **Owner:** Canon, the HRProprietary chat
 - **Measures:** the source, by 29 named checks, for faults a person reading it will not reliably see. It reads the entry point & configuration model from the contract, so any application's tree is checked unchanged. ScanCore is checked with everything else.
 - **Run:** `sudo bash Documentation/Build/Tests/contained.sh python3 -I Documentation/Build/hrconvert2-check.py`. Outside the runner, as any user: `python3 -I Documentation/Build/hrconvert2-check.py`. `--list` names the checks, & `--only <name>` runs one.
@@ -88,9 +93,10 @@ The checkers run from the root of an application assembled from the kit by `asse
 - **Calibrated:** 2026-12-10, by the Inspector for REL-HRProprietary-v5.1.2, in a scratch copy of drop-in 44 over `6235cad` & assembled as the Example, where this tool is this commit's byte for byte. It passed the tested tree. With engine.php's Environment Core pin left at v4.3.3, it reported `PIN       environmentCore.php is pinned at 4.3.3 & declares 5.1.2`, 1 finding, & exited `1`. With the pin put back, every check passed.
 - **Status:** CALIBRATED on 2026-12-10. Expires 2028-01-01.
 
-## T-HRPROPRIETARY-002 `hrconvert2-check.sh`
+## T-HRPROPRIETARY-002 `engine-check.sh`, was `hrconvert2-check.sh`
 
 - **Path:** [`Documentation/Build/hrconvert2-check.sh`](https://github.com/zelon88/HRProprietary/blob/85ba8d5d424cee804874f5924de875a8434c38df/Documentation/Build/hrconvert2-check.sh), at commit `85ba8d5`. Canon's, stamped v5.0.1.
+- **v5.1.7, in the delivery:** blob `6217b3f5e0165e79dc9f03f30d44d89a8aa35ca2`, SHA-256 `9366ba0b44a04fa465c26b4dca2f663fc0050f5068ddcbd6a86c4039012c028d`, PENDING for this copy. Renamed `engine-check.sh` by ASP-0005, with a coarser `sandbox` check of its own, by WO-0001, `UNAPPROVED` passed over, & each of the contract's lists read to its own `);`, which HRCloud3 v1.1.4 brought. 18 checks. *Can fail:* the same seven plants as T-HRPROPRIETARY-001's: each of the five reported `SANDBOX` with its file & line, & it exited `1`, & the two that must pass passed. `hrconvert2-check.sh` is now a wrapper that runs it.
 - **Owner:** Canon, the HRProprietary chat
 - **Measures:** the same source, by 17 named checks of its own, as a second opinion. A disagreement with `hrconvert2-check.py` means one of the two is wrong. Its header names the Python authoritative.
 - **Run:** `sudo bash Documentation/Build/Tests/contained.sh bash Documentation/Build/hrconvert2-check.sh`. `--list`, `--only <name>`, `--quiet` & `--no-scancore` work as its header says.
@@ -104,9 +110,10 @@ The checkers run from the root of an application assembled from the kit by `asse
 - **Calibrated:** 2026-12-10, by the Inspector for REL-HRProprietary-v5.1.2, in a scratch copy of drop-in 44 over `6235cad` & assembled as the Example, where this tool is this commit's byte for byte. It passed the tested tree. With the fault planted for T-HRPROPRIETARY-001, it reported the same PIN finding & exited `1`, so the twins agreed. Put back, every check passed.
 - **Status:** CALIBRATED on 2026-12-10. Expires 2028-01-01.
 
-## T-HRPROPRIETARY-003 `hrconvert2-doccheck.py`
+## T-HRPROPRIETARY-003 `engine-doccheck.py`, was `hrconvert2-doccheck.py`
 
 - **Path:** [`Documentation/Build/hrconvert2-doccheck.py`](https://github.com/zelon88/HRProprietary/blob/85ba8d5d424cee804874f5924de875a8434c38df/Documentation/Build/hrconvert2-doccheck.py), at commit `85ba8d5`. Canon's, stamped v5.0.0.
+- **v5.1.7, in the delivery:** blob `39805b5b2f6861c2f6c1ea70f31e9c6b8b3e88c9`, SHA-256 `43ebd1ecee92f111eed78ab6a05acdf221c3d85dd4cfdb55bd3689765e1a1edc`, PENDING for this copy. Renamed `engine-doccheck.py` by ASP-0005, with `UNAPPROVED` passed over by name. 6 checks. On the Starter's assembly 33 NAMES findings, all HRConvert2's, where v5.1.6's gave 38, & none on the Example's. *Can fail:* not shown in v5.1.7. `hrconvert2-doccheck.py` is now a wrapper that runs it.
 - **Owner:** Canon, the HRProprietary chat
 - **Measures:** the documentation, by six checks: each file opens with the standard header; each section is a rule, a title, a body & a rule; no trailing whitespace & no three blank lines together; `ERROR_DESCRIPTIONS.txt` holds one true entry per number, in order; every message the code raises is documented under its number; & every function & setting a document names still exists.
 - **Run:** `sudo bash Documentation/Build/Tests/contained.sh python3 -I Documentation/Build/hrconvert2-doccheck.py`. `--list`, `--only <name>` & `--quiet` work as its header says. `--fix` writes repairs that cannot change what a document says, & is no part of a release run.
@@ -120,9 +127,10 @@ The checkers run from the root of an application assembled from the kit by `asse
 - **Calibrated:** 2026-12-10, by the Inspector for REL-HRProprietary-v5.1.2, in a scratch copy of drop-in 44 over `6235cad` & assembled as the Example, where this tool is this commit's byte for byte. It passed the tested tree, & gave the Starter's 38 findings. With the Environment Core's `verifyPhpConfiguration()` renamed, it reported `NAMES    Documentation/ABOUT_PIPELINE_COMPONENTS.txt:679 verifyPhpConfiguration() is not defined anywhere`, 1 finding, & exited `1`. Put back, every check passed.
 - **Status:** CALIBRATED on 2026-12-10. Expires 2028-01-01.
 
-## T-HRPROPRIETARY-004 `hrconvert2-messages-cli.php`
+## T-HRPROPRIETARY-004 `engine-messages-cli.php`, was `hrconvert2-messages-cli.php`
 
 - **Path:** [`Documentation/Build/hrconvert2-messages-cli.php`](https://github.com/zelon88/HRProprietary/blob/85ba8d5d424cee804874f5924de875a8434c38df/Documentation/Build/hrconvert2-messages-cli.php), at commit `85ba8d5`. Canon's, stamped v5.0.0. It was HRProtect's `tests/check_messages.php`, from HRProtect's v0.0.3.
+- **v5.1.7, in the delivery:** blob `31cd0f1f56bcc77a46bd8ede4a77d27461acb2b4`, SHA-256 `97052e24b09aa57fe1e3623a990d45020e23b3df4d895fa117f4cd87b8e02893`, PENDING for this copy. Renamed `engine-messages-cli.php` by ASP-0005, with `UNAPPROVED` passed over by name. On the Example's assembly `793 warnings & 439 errors each have a line of their own, & each of the 801 warnings the catalogue documents has a call that agrees with it`, & on the Starter's 765, 381 & 770. *Can fail:* not shown in v5.1.7. `hrconvert2-messages-cli.php` is now a wrapper that runs it.
 - **Owner:** Canon, the HRProprietary chat
 - **Measures:** every `warningEntry()`, `errorEntry()` & `quickDie()` in the entry point & in `Resources`, & the third value handed to `refuseCommandForUser()`, held to `Documentation/ERROR_DESCRIPTIONS.txt` message by message, read with PHP's own tokenizer.
 - **Run:** `sudo bash Documentation/Build/Tests/contained.sh php Documentation/Build/hrconvert2-messages-cli.php`
@@ -136,9 +144,10 @@ The checkers run from the root of an application assembled from the kit by `asse
 - **Calibrated:** 2026-12-10, by the Inspector for REL-HRProprietary-v5.1.2, in a scratch copy of drop-in 44 over `6235cad` & assembled as the Example, where this tool is this commit's byte for byte. It passed the tested tree. With the text of error 29001 changed in `resolveUpdateTarget()`, it reported `UNDOCUMENTED  Resources/Engine/Cores/environmentCore.php:510 raises error 29001 the catalogue has no line for` the new text, & exited `1`. Put back, every check passed.
 - **Status:** CALIBRATED on 2026-12-10. Expires 2028-01-01.
 
-## T-HRPROPRIETARY-005 `hrconvert2-approvals.py`
+## T-HRPROPRIETARY-005 `engine-approvals.py`, was `hrconvert2-approvals.py`
 
 - **Path:** [`Documentation/Build/hrconvert2-approvals.py`](https://github.com/zelon88/HRProprietary/blob/85ba8d5d424cee804874f5924de875a8434c38df/Documentation/Build/hrconvert2-approvals.py), at commit `85ba8d5`. Canon's, stamped v5.1.0.
+- **v5.1.7, in the delivery:** blob `bed90858c46b029b4b5b0b6305e089868a21ee67`, SHA-256 `b141d8013280708ee839f2ccdf6b772066d09084cc40be2f7d03c09c9114e4bd`, PENDING for this copy. Renamed `engine-approvals.py` by ASP-0005, its header & every record's naming the Engine, with `UNAPPROVED` passed over by name. With `--check`, 139 findings on the Example's assembly & 64 on the Starter's, OFFPOLICY & UNAUDITED alone, where v5.1.6's assemblies give 134 & 67 of the same two kinds. *Can fail:* not shown in v5.1.7. `hrconvert2-approvals.py` is now a wrapper that runs it.
 - **Owner:** Canon, the HRProprietary chat
 - **Measures:** with `--check`, every dependency approval record & README, beside each pipeline & in `Documentation`, against both halves of the manifest, & each approval's state: current, lapsed, unaudited or invalid.
 - **Run:** `sudo bash Documentation/Build/Tests/contained.sh python3 -I Documentation/Build/hrconvert2-approvals.py --check`
@@ -250,13 +259,13 @@ sudo bash Documentation/Build/Tests/contained.sh php Documentation/Build/Tests/<
 
 test_starter runs from the Starter's assembly inside `contained-install.sh` instead.
 
-- **Needs, for all 21:**
+- **Needs, for all 23:**
   - root, bubblewrap (0.9.0 used) & PHP 8.1 or later on the command line (8.3.6 used);
   - a tree with checkout modes, no group or other write, kept out of `/mnt`, `/tmp`, `/sys` & `/run`;
   - no network, because the runner takes it away.
 - **Checks:** each suite prints `FAIL  <label>  [<detail>]` for a check that fails, & ends `<suite>: N checks, P passed, F failed.` It exits `0` when every check passed, `1` when any failed, & `4` after `STOPPED.` & a reason when it could not run. `HRP_STOP_AT_FIRST_FAILURE=1` ends it at its first failed check.
 - **Counts:** "Example" is the HRConvert2 assembly, & "Starter" is the Starter's. A suite run from both is one tool.
-- **Limits, for all 21:**
+- **Limits, for all 23:**
   - A suite tests the tree it runs from. On the kit that is an assembled example, so code an application adds is tested only where that application runs the suite.
   - No web server & no network run inside the runner, so nothing is seen over HTTP.
   - Most suites lift functions out of their files & run them alone, with stand-ins where a check needs a fault at a chosen moment. The code that calls a lifted function is seen only where a check runs it.
@@ -264,6 +273,7 @@ test_starter runs from the Starter's assembly inside `contained-install.sh` inst
 ## T-HRPROPRIETARY-011 `test_events-cli.php`
 
 - **Path:** [`Documentation/Build/Tests/test_events-cli.php`](https://github.com/zelon88/HRProprietary/blob/85ba8d5d424cee804874f5924de875a8434c38df/Documentation/Build/Tests/test_events-cli.php), at commit `85ba8d5`. HRProtect's from its v0.0.7, & the Engine's from v4.3.1.
+- **v5.1.7, in the delivery:** blob `9831a248804c95d2e4ac4cb43023c7a5aaef6851`, SHA-256 `b67a9caccb372a25279688968e8079fb66cbd1f5cf9577bb4d6d67d254e96bf6`, PENDING for this copy. Part 15 passes over a line that holds nothing, as the Event Core's reader does. 440 checks. *Can fail:* seen on 2026-12-21, not planted, on candidate 5's copy, which counted such a line: one run in four failed `the record holds 1000 lines & every one is a whole event`, with 1001, where the writer that made the day's file wrote a line break before its event, as `recordEvent()` says it may.
 - **Owner:** Canon, the HRProprietary chat
 - **Measures:** the Event Core, held to every rule it has, loaded from the tree's own core.
 - **Run:** from the Example's assembly, as in *How the suites run*.
@@ -306,6 +316,7 @@ test_starter runs from the Starter's assembly inside `contained-install.sh` inst
 ## T-HRPROPRIETARY-014 `test_kernel-cli.php`
 
 - **Path:** [`Documentation/Build/Tests/test_kernel-cli.php`](https://github.com/zelon88/HRProprietary/blob/85ba8d5d424cee804874f5924de875a8434c38df/Documentation/Build/Tests/test_kernel-cli.php), at commit `85ba8d5`. HRProtect's from its v0.0.7, & the Engine's from v4.3.1.
+- **v5.1.7, in the delivery:** blob `a18d6a7b029883ea8eda7dd40f46fb64bed3836e`, SHA-256 `390c4856498294277c902a0e5a920e79e71bb9590a14bb2657022b84581fc3e7`, PENDING for this copy. A new part holds a function the kernel gains in v5.1.7, & the Example's use of it where the tree is the Example. 185 checks from the Example's assembly & 179 from the Starter's. *Can fail:* Seen on 2026-12-21, on the delivery's copy, in scratch copies of candidate 6's archive assembled as the Example: two planted faults, one in the kernel's new function & one in the Example's use of it, failed 10 & 6 checks.
 - **Owner:** Canon, the HRProprietary chat
 - **Measures:** an application's argument, `sanitizePath()`, `printableText()`, a worker of the application's own & a file the kernel opens. Handed an earlier Engine's tree as well, it holds `sanitize()`, `sanitizeString()` & the Workflow Core's `printableWorkflowText()` to that Engine's.
 - **Run:** from the Example's assembly, as in *How the suites run*. For the comparison: `sudo bash Documentation/Build/Tests/contained.sh php Documentation/Build/Tests/test_kernel-cli.php "$PWD" /path/to/an/earlier/engine/tree`
@@ -378,6 +389,7 @@ test_starter runs from the Starter's assembly inside `contained-install.sh` inst
 ## T-HRPROPRIETARY-019 `test_starter-cli.php`
 
 - **Path:** [`Documentation/Build/Tests/test_starter-cli.php`](https://github.com/zelon88/HRProprietary/blob/85ba8d5d424cee804874f5924de875a8434c38df/Documentation/Build/Tests/test_starter-cli.php), at commit `85ba8d5`. The Engine's acceptance test, from v4.3.2. v5.1.5 changed it, blob `5a1dc8a`. v5.1.6 changes its eight Engine rows to v5.1.6, & nothing else: blob `94d31816bc0eef9e7f53efce7a31eea0d8624780`, this commit's, which ran 36 checks, every one passed, from the Starter's assembly on 2026-12-21.
+- **v5.1.7, in the delivery:** blob `4ada924823f948eab48fcef1d83e9d1973f6aa78`, SHA-256 `c3b95889051c608d57b463557b1924998960b237da4da97dffeb18afa0516b4f`, PENDING for this copy. It holds `-h`'s sections in order, `--help-all` to every row of `-h`, & an option `--pipeline` does not know exiting `2`, by WO-0012, & the Authentication Core's row at 5.1.7. 41 checks. *Can fail:* Seen on 2026-12-21, on the delivery's copy, in scratch copies of candidate 6's archive assembled as the Starter: with `--pipeline` asking whether a pipeline loaded before it reads the option, as candidate 5 did, 1 of 41 failed, `--pipeline with an option it does not know lists the ones it does & exits 2`.
 - **Owner:** Canon, the HRProprietary chat
 - **Measures:** the Starter, the smallest application the Engine runs, installed & run: `--config --repair`, `-v`, `-h`, `-fp` & its own command, with its Environment Core gone as well, & in strict contract mode with two values left out.
 - **Run:** from the Starter's assembly: `sudo bash Documentation/Build/Tests/contained-install.sh php Documentation/Build/Tests/test_starter-cli.php`
@@ -427,6 +439,7 @@ test_starter runs from the Starter's assembly inside `contained-install.sh` inst
 ## T-HRPROPRIETARY-022 `test_approvals-cli.php`
 
 - **Path:** [`Documentation/Build/Tests/test_approvals-cli.php`](https://github.com/zelon88/HRProprietary/blob/85ba8d5d424cee804874f5924de875a8434c38df/Documentation/Build/Tests/test_approvals-cli.php), at commit `85ba8d5`. The Engine's, from v5.1.0.
+- **v5.1.7, in the delivery:** blob `c3e3e71e09a8f4bc221d3dc89394d87c1397d0bf`, SHA-256 `3480a3f0cb0f1b296210e76cd02cb1350609875e3bbc6d3c00249726d33db21e`, PENDING for this copy. It names the approvals tool by its new name. 102 checks. *Can fail:* not shown in v5.1.7.
 - **Owner:** Canon, the HRProprietary chat
 - **Measures:** the dependency approval records as the Dependency Core reads & judges each, held to `hrconvert2-approvals.py --states` on records written to be hard to read & on every record in the tree; what a record lets the Pipeline Core offer & run, with `--Require Current Dependency Approvals--` TRUE & FALSE; the warnings, `--setup --check-depends`' table & `-v`'s section.
 - **Run:** from the Example's assembly & from the Starter's, as in *How the suites run*.
@@ -457,6 +470,7 @@ test_starter runs from the Starter's assembly inside `contained-install.sh` inst
 ## T-HRPROPRIETARY-024 `test_contract-cli.php`
 
 - **Path:** [`Documentation/Build/Tests/test_contract-cli.php`](https://github.com/zelon88/HRProprietary/blob/85ba8d5d424cee804874f5924de875a8434c38df/Documentation/Build/Tests/test_contract-cli.php), at commit `85ba8d5`. The Engine's, from v4.3.4.
+- **v5.1.7, in the delivery:** blob `a70cf6d6e17ed7aa76582e8fa558ab0e321bfbc0`, SHA-256 `ed9ec76db982d7b9fc0733b12b7c87a46296a526628e133aecbbf51ec7b40d45`, PENDING for this copy. It names the checkers by their new names. 34 checks. *Can fail:* not shown in v5.1.7.
 - **Owner:** Canon, the HRProprietary chat
 - **Measures:** strict contract mode: the six values, what sets one in a contract's text, & an Engine that does not start without one. Each code checker's check named `strict`, run as a program from folders the suite writes, must name exactly what the Engine names.
 - **Run:** from the Example's assembly & from the Starter's, as in *How the suites run*.
@@ -471,6 +485,7 @@ test_starter runs from the Starter's assembly inside `contained-install.sh` inst
 ## T-HRPROPRIETARY-025 `test_pages-cli.php`
 
 - **Path:** [`Documentation/Build/Tests/test_pages-cli.php`](https://github.com/zelon88/HRProprietary/blob/85ba8d5d424cee804874f5924de875a8434c38df/Documentation/Build/Tests/test_pages-cli.php), at commit `85ba8d5`. HRCloud3's suite for the Page Core, the Engine's from v5.0.0.
+- **v5.1.7, in the delivery:** blob `56235cab09516ab5d0fece56fea5dc90d22fcc48`, SHA-256 `297b7dc1ecc5387a04471caa6c76fe725eeb5bb4fd50891e6ad601742ddb421b`, PENDING for this copy. It takes HRCloud3 v1.1.3's Part 9: the appearance an account keeps, on the request's rung of each ladder. 67 checks. *Can fail:* not shown in canon. HRCloud3's planted faults on its own copy are in its register.
 - **Owner:** Canon, the HRProprietary chat
 - **Measures:** the Page Core against interfaces it writes: names, the contract's pages & assets, the interface, language & color ladders, inheritance from the base, exact versions, building a page, the interfaces a page offers, the provenance log, component markers & `-v`.
 - **Run:** from the Example's assembly & from the Starter's, as in *How the suites run*.
@@ -485,6 +500,7 @@ test_starter runs from the Starter's assembly inside `contained-install.sh` inst
 ## T-HRPROPRIETARY-026 `test_storage-cli.php`
 
 - **Path:** [`Documentation/Build/Tests/test_storage-cli.php`](https://github.com/zelon88/HRProprietary/blob/85ba8d5d424cee804874f5924de875a8434c38df/Documentation/Build/Tests/test_storage-cli.php), at commit `85ba8d5`. HRCloud3's suite for the Storage Core, the Engine's from v5.0.0.
+- **v5.1.7, in the delivery:** blob `199ff055f6a35d71c94270770bc43ecc7980ac44`, SHA-256 `02a28a9ab94ac6043f6d5a20ade614d3a35755f229f9d17ca4a770d5a42d3ec1`, PENDING for this copy. It takes HRCloud3 v1.1.1's & v1.1.4's parts: compression, & the write action. 255 checks. *Can fail:* not shown in canon. HRCloud3's planted faults on its own copy are in its register.
 - **Owner:** Canon, the HRProprietary chat
 - **Measures:** the Storage Core against libraries it makes: spaces & who may write them, quotas, the trash, sweeps & `-v`; libraries at the install level & personal ones at the user level, encrypted & converted, with a page or a run interrupted at each moment that matters; sealed names; & the rules that organize files.
 - **Run:** from the Example's assembly & from the Starter's, as in *How the suites run*.
@@ -499,6 +515,7 @@ test_starter runs from the Starter's assembly inside `contained-install.sh` inst
 ## T-HRPROPRIETARY-027 `test_encryption-cli.php`
 
 - **Path:** [`Documentation/Build/Tests/test_encryption-cli.php`](https://github.com/zelon88/HRProprietary/blob/85ba8d5d424cee804874f5924de875a8434c38df/Documentation/Build/Tests/test_encryption-cli.php), at commit `85ba8d5`. HRCloud3's suite for the Encryption Core, the Engine's from v5.1.0.
+- **v5.1.7, in the delivery:** blob `ac3210765427297de44bc70cfd678e4c4c0175a4`, SHA-256 `f8adfa5c24b48b508086a8cb403e72f3420ff7d09d5eaa43b1e9f0d4dbf04d58`, PENDING for this copy. It takes HRCloud3 v1.1.1's Part 14: the compressed format, read back by an opener of the suite's own. 115 checks. *Can fail:* not shown in canon. HRCloud3's planted faults on its own copy are in its register.
 - **Owner:** Canon, the HRProprietary chat
 - **Measures:** the Encryption Core: its format, read back by an opener of the suite's own; files of every length that matters, damaged, cut, spliced or swapped; short reads & shredding; the data key made, kept, repaired & refused; a user's key wrapped & refused; recovery keys; sealed boxes; & sealed names, opened with sodium alone.
 - **Run:** from the Example's assembly & from the Starter's, as in *How the suites run*.
@@ -513,6 +530,7 @@ test_starter runs from the Starter's assembly inside `contained-install.sh` inst
 ## T-HRPROPRIETARY-028 `test_userkeys-cli.php`
 
 - **Path:** [`Documentation/Build/Tests/test_userkeys-cli.php`](https://github.com/zelon88/HRProprietary/blob/85ba8d5d424cee804874f5924de875a8434c38df/Documentation/Build/Tests/test_userkeys-cli.php), at commit `85ba8d5`. HRCloud3's suite for each user's own key, the Engine's from v5.1.0. v5.1.5 changed it, blob `85e3b09`, which is this commit's.
+- **v5.1.7, in the delivery:** blob `c93d33531b3a48b8f0b283791c768c479c756f9a`, SHA-256 `ae9c440a1d22c6b9a8076d5aa7d91ec828ace450801f264051332c01b8418263`, PENDING for this copy. It takes HRConvert2 v4.4.8's two checks of a pass, NCR-0014's check of an administrator's new password, & HRCloud3 v1.1.5's Parts 15 & 16, a pass that keeps keys & the limit on a password a page gives again. 95 checks. *Can fail:* Seen on 2026-12-21, on the delivery's copy, in scratch copies of candidate 6's archive assembled as the Example: with the Generation left alone in the password branch of `changeAccountByAdministrator()`, 1 of 95 failed, `an administrator's new password ends every sign in made with the old one, & moves the Generation on once`.
 - **Owner:** Canon, the HRProprietary chat
 - **Measures:** each user's own key, through the Authentication Core's own functions, against accounts it makes: given at sign in, kept, wrapped again, locked, recovered & never written over; `--Recovery Keys--`; the terms of service & the privacy policy; & from v5.1.1, an account disabled & enabled again.
 - **Run:** from the Example's assembly & from the Starter's, as in *How the suites run*.
@@ -532,6 +550,7 @@ test_starter runs from the Starter's assembly inside `contained-install.sh` inst
 ## T-HRPROPRIETARY-029 `test_limits-cli.php`
 
 - **Path:** [`Documentation/Build/Tests/test_limits-cli.php`](https://github.com/zelon88/HRProprietary/blob/85ba8d5d424cee804874f5924de875a8434c38df/Documentation/Build/Tests/test_limits-cli.php), at commit `85ba8d5`. The Engine's, from v5.0.0.
+- **v5.1.7, in the delivery:** blob `8e3e0dfe40356499ae9cfc79c958539f546bd473`, SHA-256 `c49babfa967e4f09c553a98e3284fb85f851530ba63f511b3742767a9779edca`, PENDING for this copy. Part 4 holds LibreOffice refused where no sandbox was built, & two new parts hold WO-0012's last tests: a converter that left nothing is asked once, & the Example's imagemagick, tesseract & mat2 are refused where no sandbox can be built. 37 checks from the Example's assembly & 34 from the Starter's, which holds none of the Example's profiles. *Can fail:* Seen on 2026-12-21, on the delivery's copy, in scratch copies of candidate 6's archive assembled as the Example, each fault in a copy of its own, one check each: the shared LibreOffice module's refusal taken out; v5.1.6's attempt loop put back in the Audio pipeline, which asked its converter 3 times; & RequireSandbox taken out of the Example's imagemagick profile.
 - **Owner:** Canon, the HRProprietary chat
 - **Measures:** the limits a command runs under: a command in a user scope, run for real through a stand-in `systemd-run`, & its time limit; whether `sandboxCommand()` built a sandbox & what `sandboxWasBuilt()` keeps; the LibreOffice module's command with & without one; the OCR page split refused; Identify's watchdog leaving nothing running; & the three sweeps `--File Deletion Age Threshold--` decides.
 - **Run:** from the Example's assembly & from the Starter's, as in *How the suites run*.
@@ -546,6 +565,7 @@ test_starter runs from the Starter's assembly inside `contained-install.sh` inst
 ## T-HRPROPRIETARY-030 `test_gate_programs-cli.php`
 
 - **Path:** [`Documentation/Build/Tests/test_gate_programs-cli.php`](https://github.com/zelon88/HRProprietary/blob/85ba8d5d424cee804874f5924de875a8434c38df/Documentation/Build/Tests/test_gate_programs-cli.php), at commit `85ba8d5`, blob `50ee321129d1ace99bf9c65745ce0d875d980866`, new in v5.1.6. SHA-256 `7fed6024f2075c2deda92a98eff4a3c315b6132f05716eabd00d54a4987a1f17`. The Engine's own, for the gate programs canon took from HRConvert2 v4.4.8.
+- **v5.1.7, in the delivery:** blob `724e1b3371e4f8ac20924ea3afff57d16ba8c712`, SHA-256 `e22a9b3095142103f75287d46319d230d3eefde694b03d73779c3b9ebfa5dd85`, PENDING for this copy. Part 3 holds the Model pipeline's six inputs, ModelBlender's & Preview's 3ds, & every program in the folder opened directly, because the Model pipeline reads no 3ds or dae from v5.1.7. 44 & 44 checks. *Can fail:* Seen on 2026-12-21, on the delivery's copy, in scratch copies of candidate 6's archive assembled as the Example: HRConvert2's F34 failed 11 of 44 & its F35 4 of 44, as on v5.1.6's copy.
 - **Owner:** Canon, the HRProprietary chat
 - **Measures:** the library's gate programs, run by the Gate Core. The OBJ program's declarations & its load. OBJ files handed to `gateUpload()` as the Pipeline Core hands the Model pipeline its input, each check holding the outcome, the copy byte for byte, the warning & its count, & the staged file unchanged: the OBJ's own name in another case, quoted, percent encoded & on a line a carriage return ends, white space up to 0x20 before `mtllib` & after it, plain names kept, & paths, drives, schemes & the folder above left out. The Model pipeline's `$PipelineGates`, each program it names loaded at its version & judging its input, & each program opened directly, refusing & naming the application.
 - **Run:** from the Example's assembly & from the Starter's, as in *How the suites run*.
@@ -575,3 +595,33 @@ test_starter runs from the Starter's assembly inside `contained-install.sh` inst
   - It does not hold the other files of `/proc` that NCR-0035's correction 2 names.
 - **Calibrated:** 2026-12-21, by the Inspector for REL-HRProprietary-v5.1.6, on the delivery's copy, blob `0c1a34f`, in scratch copies of the delivery's archive assembled as the Example, each fault in a copy of its own, each run by this command & again under the arrangement the record gives, on Ubuntu 24.04.5 with its default restriction. Under the arrangement 8 passed on the tested tree, & on the Starter's. HRProtect's F100-17 failed 2 of 8, 1.1 & 1.2, the open let through, & 3.1 found the setting unchanged. Of the Inspector's own: the flag placed before `--proc /proc` failed 1.1 & 1.2, the open let through; & the flag set where `$RunningAsRoot` is not TRUE failed 3, 1.1, 1.2 & 2.1. Each exited `1`. By this command each failed those & 2.2 to 2.4 as well. Put back, 8 under the arrangement. Added to v5.1.5's assembly, 1.1 & 1.2 failed under the arrangement, the open let through. The host's `kernel.panic` was what it was before every run & after. The exact edits went to the Owner privately.
 - **Status:** CALIBRATED on 2026-12-21, for blob `0c1a34f`, which is this commit's. Expires 2028-01-01.
+
+## T-HRPROPRIETARY-032 `test_administration-cli.php`
+
+- **Path:** `Documentation/Build/Tests/test_administration-cli.php`, in Town_Archive's `canon/v5.1.7-final`, commit `358200f`, tree `fdbf980`, blob `83af6556973a72b9d8a4c274edd38cdf8bfcef9b`, new in v5.1.7. SHA-256 `cdbe85473010b25a3e86c9ac3445bb38c6f29c9b9cb3d4e637d32dbbafaee6bd`. HRCloud3's, from its v1.1.2, which canon takes with HRCloud3's changes to the Engine to its v1.1.5. HRCloud3 registers its own copy as T-HRCLOUD3-002.
+- **Owner:** Canon, the HRProprietary chat
+- **Measures:** what the Authentication Core gives an administrator's page, through the core's own functions against accounts it makes: the four account actions & `SignInAccount`, the password a page gives again for keys & for administration, refused for a user before it is checked or counted, & counted & limited for an administrator, each change & each refusal, a record made an administrator's between two looks, every account described, `--account`'s disable & enable ending sign ins, the newest warnings & errors read back out of logfiles it writes, & the appearance a user's own page keeps in their account.
+- **Run:** from the Example's assembly & from the Starter's, as in *How the suites run*.
+- **Needs:** as in *How the suites run*.
+- **Checks:** 60 & 60.
+- **Can fail:** Not yet shown in canon. HRCloud3's planted faults on its own copy are in T-HRCLOUD3-002.
+- **Twin:** none.
+- **Limits:**
+  - No page is drawn. What an interface shows of what it is handed is the application's.
+  - The framing policy is read through stand-ins for `header()` & `headers_sent()`, so no browser enforces it here.
+- **Status:** PENDING, for blob `83af655`.
+
+## T-HRPROPRIETARY-033 `test_apps-cli.php`
+
+- **Path:** `Documentation/Build/Tests/test_apps-cli.php`, in Town_Archive's `canon/v5.1.7-final`, commit `358200f`, tree `fdbf980`, blob `6e1ee9c3127a69e7b37f3667981bf44e5c988a8b`, new in v5.1.7. SHA-256 `1e609842f0935b7b15c9161850e25325a7723a11bc3b90588bca60f940eedb00`. HRCloud3's, from its v1.1.4, which brought the App Core, with canon's two changes: it names the Engine's default entry point, `app.php`, & it writes a Notes of its own where the tree carries none, as neither of canon's examples does. HRCloud3 registers its own copy as T-HRCLOUD3-016.
+- **Owner:** Canon, the HRProprietary chat
+- **Measures:** the App Core, held to `ABOUT_APPS.txt`, against apps it writes: what may name an app's file, the allowlist, what a folder may hold & every way it may not, the manifest & every way it is refused, an app refused once a request with a warning, what a page is told of each app, the app a request names, every status, header & body a browser is sent for an app's file, & the policy the page that frames an app is sent.
+- **Run:** from the Example's assembly & from the Starter's, as in *How the suites run*.
+- **Needs:** as in *How the suites run*.
+- **Checks:** 80 & 80. It ends `apps: N checks`, as HRCloud3's copy does.
+- **Can fail:** Not yet shown in canon. HRCloud3's planted faults on its own copy are in T-HRCLOUD3-016.
+- **Twin:** none.
+- **Limits:**
+  - Headers & bodies are read through stand-ins, so no browser enforces a policy here.
+  - The page's half of apps, which answers what an app asks, is an interface's, & is not here.
+- **Status:** PENDING, for blob `6e1ee9c`.
