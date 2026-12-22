@@ -837,3 +837,14 @@ MN-0010, who plans direction, & a tested release stays as it is.
 -New MN-0010: only the Owner, the Quality Manager & Town_Hall plan direction, by the Owner's word. A product chat reads its own product's work, & reports what it notices elsewhere.
 -SOP-004 gains *Who plans*, & says a tested version is not reopened by a better idea. AGENTS.md's roles say the same.
 -WO-0016 gains item 5: canon makes one copy of the corrections HRConvert2 v4.4.9 & HRProprietary v5.1.7 each made in their own lines.
+
+--------------------
+COMMIT 12/22/2026
+REL-HRProprietary-v5.1.7: HOLD, HOLD-0009. NCR-0051, NCR-0052 & NCR-0053.
+
+-New REL-HRProprietary-v5.1.7. HOLD, with four Major findings & seven minor. Every step, & every suite on both assemblies, on the base & from an installation that v5.1.6's own -u upgraded from the v5.1.6 tag, on Town_Archive's c003eb5, git tree ba0105e. Every suite passes, & NCR-0014, NCR-0036, NCR-0037 & NCR-0038 are met in it, for canon.
+-New HOLD-0009, which says what releases each: a PDF gives its first page alone with the ImageMagick the Example builds; OCR hands on pages of an earlier PDF of the same name; sign in's time tells an account whose password the command line set; & two documents date two v5.1.1 corrections to v5.1.7.
+-New NCR-0051: OCR's pages from an earlier PDF, in HRProprietary & HRConvert2. The ImageMagick both build hides it, & correcting that brings it out.
+-New NCR-0052: canon's restamped marks give old corrections a new date. New NCR-0053: procedure gaps, the first that a correction was never run with the dependency the product builds.
+-TR-HRProprietary: the 21 copies v5.1.7's delivery changes or adds are calibrated, expiring 2028-01-01, & seven entries' limits gain what the inspection saw. Carries #102's commits unchanged.
+-Dated notes on NCR-0009, NCR-0010, NCR-0014, NCR-0015, NCR-0016, NCR-0022, NCR-0026, NCR-0031, NCR-0032, NCR-0034, NCR-0036, NCR-0037, NCR-0038, NCR-0040 & CAPA-0002. CLR-0004 is re-confirmed for v5.1.7.
