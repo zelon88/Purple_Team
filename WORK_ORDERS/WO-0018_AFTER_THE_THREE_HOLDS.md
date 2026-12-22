@@ -59,6 +59,7 @@ So a page asked for by its number comes on either version, & an exit status neve
 - **HRConvert2:** the pictures that come out wrong or are refused, [NCR-0061](../RECORDS/NCR/NCR-0061.md).
 - **HRConvert2:** bootable images for UEFI, [WO-0019](WO-0019_UEFI_IMAGES_THAT_BOOT.md). Those for BIOS are in v4.4.9.
 - **HRConvert2:** a user whose picture takes more memory than an image is allowed is told *Conversion Failed!* & no more. The log has the reason. Tell the user as well.
+- **HRConvert2:** the Scad pipeline's sandbox is built by the Engine, & not by the pipeline, [NCR-0063](../RECORDS/NCR/NCR-0063.md).
 - **HRConvert2, & then an approval:** `build-imagemagick-v7.sh` builds ImageMagick with HDRI, so each picture takes four times the memory it would without. Try whether any conversion needs it.
 
 ## For the Quality Manager
