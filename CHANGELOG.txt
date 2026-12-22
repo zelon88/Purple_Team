@@ -823,6 +823,23 @@ NCR-0040, OCR loses the pages of a scanned PDF.
 
 --------------------
 COMMIT 12/22/2026
+NumPy's 32 bit arm build audited for canon, & NumPy's approval 2 judged for it. WO-0012 item 5.
+
+-DR-NumPy-3.14, DR-pip-3.14 & DR-Python-3.14: approval 4 replaces approval 3, which left 32 bit arm out. Canon pins all it takes from PyPI for that build now. The audit ran it on an emulated 32 bit arm, & a wrong digit in any of its five pins was refused.
+-Approval 4 of NumPy 3.14 has a condition for v5.1.7. Candidate 7's installer runs x86_64's command on every architecture, so NumPy installs on no arm machine, 64 bit or 32. Its line says so.
+-DR-NumPy: canon takes approval 2, with the version command HRConvert2 v4.4.9 has. Approval 1 has no product left, so the Monday check no longer fails HRConvert2 v4.4.8 for it.
+-DR-Python-3.12: read again for canon's new version command.
+
+--------------------
+COMMIT 12/22/2026
+MN-0010, who plans direction, & a tested release stays as it is.
+
+-New MN-0010: only the Owner, the Quality Manager & Town_Hall plan direction, by the Owner's word. A product chat reads its own product's work, & reports what it notices elsewhere.
+-SOP-004 gains *Who plans*, & says a tested version is not reopened by a better idea. AGENTS.md's roles say the same.
+-WO-0016 gains item 5: canon makes one copy of the corrections HRConvert2 v4.4.9 & HRProprietary v5.1.7 each made in their own lines.
+
+--------------------
+COMMIT 12/22/2026
 TR-HRCloud3: v1.1.6's tools, with the delivery.
 
 -TR-HRCloud3: T-HRCLOUD3-001, 005, 008, 015 & 016 name their v1.1.6 copies in its final in Town_Archive, by its commit, its tree & each tool's blob, & are PENDING for them. Each keeps every line the Inspectors wrote.
