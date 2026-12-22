@@ -15,6 +15,7 @@ Under [SOP-008](../../SOP/SOP-008_DEPENDENCY_APPROVAL.md). [The register](README
 
 | Product | Records | Standing | Facts of its own | How it was judged |
 | :--- | :--- | :--- | :--- | :--- |
+| HRProprietary | Model | JUDGED | – | 12/21/2026, on v5.1.7's candidate, tree `41313d3416e3`. Canon runs it for the first time, from the pinned wheel, by HRConvert2's Model pipeline & profile. The Python & the NumPy beneath it are pinned here, where 1i says of NumPy that it is not. |
 | HRConvert2 | Model | AUDITED | – | – |
 
 ```text

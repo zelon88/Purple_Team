@@ -15,7 +15,7 @@ Under [SOP-008](../../SOP/SOP-008_DEPENDENCY_APPROVAL.md). [The register](README
 
 | Product | Records | Standing | Facts of its own | How it was judged |
 | :--- | :--- | :--- | :--- | :--- |
-| HRProprietary | Application, Archive, Archiver | CARRIED | – | – |
+| HRProprietary | Application, Archive, Archiver | JUDGED | – | 12/21/2026, on v5.1.7's candidate, tree `41313d3416e3`. The two pipelines are HRConvert2's & only write with it. Root unpacks the Engine's update & the sources a build fetches, by the code HRConvert2's Engine carries too. |
 | HRConvert2 | Application, Archive, Archiver | AUDITED | – | – |
 | HRCloud3 | Application | CARRIED | – | – |
 | HRCloud3 | Archive, Archiver | NOT RUN | – | – |

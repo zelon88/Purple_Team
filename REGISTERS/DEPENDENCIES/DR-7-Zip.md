@@ -15,7 +15,7 @@ Under [SOP-008](../../SOP/SOP-008_DEPENDENCY_APPROVAL.md). [The register](README
 
 | Product | Records | Standing | Facts of its own | How it was judged |
 | :--- | :--- | :--- | :--- | :--- |
-| HRProprietary | Archive, Archiver, Extractor, Identify | CARRIED | – | – |
+| HRProprietary | Archive, Archiver, Extractor, Identify | JUDGED | – | 12/21/2026, on v5.1.7's candidate, tree `41313d3416e3`. The four pipelines, the archive profile & `build-7zip.sh` are HRConvert2's, which the audit read, & the web server's account runs it on a user's archives, as there. A host requires the sandbox by default & a container does not, & without one it runs outside this approval. |
 | HRConvert2 | Archive, Archiver, Extractor, Identify | AUDITED | – | – |
 | HRCloud3 | Archive, Archiver, Extractor, Identify | NOT RUN | – | – |
 

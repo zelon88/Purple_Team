@@ -15,7 +15,7 @@ Under [SOP-008](../../SOP/SOP-008_DEPENDENCY_APPROVAL.md). [The register](README
 
 | Product | Records | Standing | Facts of its own | How it was judged |
 | :--- | :--- | :--- | :--- | :--- |
-| HRProprietary | Ebook | OUTSIDE | – | Its kit declares the distribution's package, which the approval's own condition refuses. [NCR-0036](../../RECORDS/NCR/NCR-0036.md) |
+| HRProprietary | Ebook | JUDGED | Build: 79c96f2c9248959d; Build files: engine-release-fetch.sh 1e5a975853d68c55 | 12/21/2026, on v5.1.7's candidate, tree `41313d3416e3`. HRConvert2's own copy of 9.13.0, by the same address & SHA-256, for the same pipeline under the same profile. The script that fetches it is HRConvert2's under canon's new name, & differs from it in names & a stamp alone. The distribution's package, which [NCR-0036](../../RECORDS/NCR/NCR-0036.md) named, is gone. |
 | HRConvert2 | Ebook | AUDITED | – | – |
 | HRCloud3 | Ebook | NOT RUN | – | – |
 

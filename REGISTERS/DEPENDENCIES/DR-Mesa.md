@@ -15,6 +15,7 @@ Under [SOP-008](../../SOP/SOP-008_DEPENDENCY_APPROVAL.md). [The register](README
 
 | Product | Records | Standing | Facts of its own | How it was judged |
 | :--- | :--- | :--- | :--- | :--- |
+| HRProprietary | ModelBlender | JUDGED | – | 12/21/2026, on v5.1.7's candidate, tree `41313d3416e3`. Canon runs it for the first time, by HRConvert2's pipeline, which draws nothing. |
 | HRConvert2 | ModelBlender | AUDITED | – | – |
 
 ```text
@@ -83,6 +84,7 @@ Under [SOP-008](../../SOP/SOP-008_DEPENDENCY_APPROVAL.md). [The register](README
 
 | Product | Records | Standing | Facts of its own | How it was judged |
 | :--- | :--- | :--- | :--- | :--- |
+| HRProprietary | Preview | JUDGED | – | 12/21/2026, on v5.1.7's candidate, tree `41313d3416e3`. Canon runs it for the first time, by HRConvert2's pipeline & profile, whose program draws a scene's material colours with no GPU. Ubuntu 24.04 still carries the version audited. |
 | HRConvert2 | Preview | AUDITED | – | – |
 
 ```text

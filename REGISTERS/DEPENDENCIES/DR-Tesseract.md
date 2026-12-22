@@ -15,7 +15,7 @@ Under [SOP-008](../../SOP/SOP-008_DEPENDENCY_APPROVAL.md). [The register](README
 
 | Product | Records | Standing | Facts of its own | How it was judged |
 | :--- | :--- | :--- | :--- | :--- |
-| HRProprietary | OCR | OUTSIDE | – | Its kit's `tesseract` profile does not set RequireSandbox. [NCR-0036](../../RECORDS/NCR/NCR-0036.md) |
+| HRProprietary | OCR | JUDGED | – | 12/21/2026, on v5.1.7's candidate, tree `41313d3416e3`. The `tesseract` profile sets RequireSandbox now, which [NCR-0036](../../RECORDS/NCR/NCR-0036.md) said it did not. The pipeline is HRConvert2's, & loads the distribution's models alone. |
 | HRConvert2 | OCR | AUDITED | – | – |
 | HRCloud3 | OCR | NOT RUN | – | – |
 

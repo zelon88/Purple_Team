@@ -15,7 +15,7 @@ Under [SOP-008](../../SOP/SOP-008_DEPENDENCY_APPROVAL.md). [The register](README
 
 | Product | Records | Standing | Facts of its own | How it was judged |
 | :--- | :--- | :--- | :--- | :--- |
-| HRProprietary | OCR, PDF | CARRIED | – | – |
+| HRProprietary | OCR, PDF | JUDGED | – | 12/21/2026, on v5.1.7's candidate, tree `41313d3416e3`. The two pipelines & the poppler profile are HRConvert2's, & the profile does not set RequireSandbox yet. A host requires the sandbox by default & a container does not, & without one it runs outside this approval. |
 | HRConvert2 | OCR, PDF | AUDITED | – | – |
 | HRCloud3 | OCR, PDF | NOT RUN | – | – |
 
