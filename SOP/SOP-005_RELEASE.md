@@ -31,18 +31,22 @@ The methodology itself has a lineage. The Engine's major version counts its gene
 ### The version rule
 
 1. **The default is the next PATCH.**
-2. **Every component whose file changed takes the release's number.** Nothing untouched moves. A kit example whose file changed only to move a pin keeps its own stamp.
+2. **Every component whose file changed takes the release's number.** Nothing untouched moves. Four kinds of file have a rule of their own:
+   - **A kit example's file** that changed only to move a pin keeps its own stamp. One that changed for more takes canon's number.
+   - **A file canon takes from a product byte for byte** keeps the stamp it came with, for as long as it is the same. It takes the release's number when canon changes it.
+   - **Files held together by one exact pin,** such as a product's language packs, move together or not at all.
+   - **A template** keeps the stamp of the file that is written from it.
 3. **Every pin of a changed component moves in the same release:** the Engine's exact pins, both examples, test rows that print versions & README rows. config.php's minimum moves only when a required setting is added or removed.
 4. **A MINOR, a MAJOR or a skipped number is the Owner's,** & the work order names it. Without one, rule 1 applies.
 5. **The status notes name each stamp & the rule that gave it.** The Owner can change any stamp with a word before the push. A stamp changed after inspection is re-inspected for its version rows & pins only.
-6. **Only Canon advances the Engine's number.** A product chat's copy of the Engine keeps the canon number it started from, with `ur` appended. Canon numbers the merged Engine by this same rule when it reconciles. Each file follows its own number, the one canon's copy of that file carries, not the kit's: an Authentication Core taken at v5.1.1 & changed reads v5.1.1ur, whatever engine.php reads.
+6. **Only Canon advances the Engine's number.** A product chat's copy of the Engine keeps the canon number it started from, with `ur` appended. Canon numbers the merged Engine by this same rule when it reconciles. Each file follows its own number, the one canon's copy of that file carries, not the kit's: an Authentication Core taken at v5.1.1 & changed reads v5.1.1ur, whatever engine.php reads. An Engine document a product changes takes `ur` as code does.
 
 Still the Owner's alone: a MINOR or MAJOR, a skipped number, re-stamping anything published, release timing & disclosure timing.
 - An application's copy of the Engine carries the canon stamp, plus `ur` while it holds unreconciled kits, or `r` once reconciled.
 
 ## What every numbered version must have
 
-A version is stamped, tested in full & documented only after the Owner's design freeze, which comes **before** testing, under [SOP-004](SOP-004_ORCHESTRATION.md).
+A version is tested in full, & its documents are finished, only after the Owner's design freeze, which comes **before** testing, under [SOP-004](SOP-004_ORCHESTRATION.md). A team may build on the stamp its order gives.
 
 ### 1. The full test suite
 
@@ -60,13 +64,22 @@ Running less is allowed only in an emergency, & the status notes must say what w
 
 When a version changes a security control, its status notes come with a short audit & security brief. A brief about an embargoed finding stays private.
 
+**The status notes also name**
+
+- every work order & record the version carries;
+- every host the documented install & the tests reach, so that the Inspector's workspace is allowed them first;
+- each defect seen & set aside, with each document of this release that speaks to it, & whether that line is still true. A line that is not is this release's to correct.
+
+A document promises no more than the release does. A correction's words are as wide as what was corrected, & no wider ([NCR-0072](../RECORDS/NCR/NCR-0072.md)).
+
 ### 3. Evidence
 
 The status notes carry an **Evidence** section, which serves as the version's first article inspection. It records:
 
 - each suite & its check count, by its register ID in [`REGISTERS/TOOLS/`](../REGISTERS/TOOLS) & with that tool's own command;
 - planted faults: how many, how many were caught, & any that needed a new check;
-- browser & HTML validation runs, where the product serves pages, naming the browser, its build & its mode;
+- browser & HTML validation runs, where the product serves pages, by a tool that is registered, naming the browser, its build & its mode. HTML is validated on each page as a signed in user & as a visitor see it, & once the session holds a file;
+- **the documented install of each subsystem or dependency the version adds, on a host without it,** & what it installed ([NCR-0032](../RECORDS/NCR/NCR-0032.md) item 1);
 - the upgrade test from the previous version, & any old behaviour it shows;
 - every checker's result, & any finding carried forward with its reason;
 - **each correction or feature that rests on a dependency, shown once with the version the product builds or approves,** on a host that has only what the product's own documents install. The notes name the version that ran. A stand-in shows that the product's own lines are right, & no more than that ([NCR-0053](../RECORDS/NCR/NCR-0053.md));
@@ -77,7 +90,7 @@ The status notes carry an **Evidence** section, which serves as the version's fi
 A numbered version goes through three hands, in this order:
 
 1. **The product team** works & tests until it declares the version production-worthy, with its three documents & its Evidence.
-2. **The Purple Team Inspector**, in a fresh chat under [WI-003](../WI/WI-003_RELEASE_INSPECTION.md), re-runs the gates & suites on that exact delivery & records PASS or HOLD in [`RECORDS/RELEASES/`](../RECORDS/RELEASES).
+2. **The Purple Team Inspector**, in a fresh chat under [WI-003](../WI/WI-003_RELEASE_INSPECTION.md), re-runs the gates & suites on that exact delivery, looks at what the version changes, & records PASS or HOLD in [`RECORDS/RELEASES/`](../RECORDS/RELEASES). What is found goes to the Quality Manager for its disposition before the product team builds for it.
 3. **The Owner** tests by hand, then pushes or tags. Something the Owner finds goes back to step 1, & only the change is re-inspected.
 
 The Owner's hand test is acceptance, not inspection, & does not count as testing. A version with an open hold is not pushed, except by concession under the Quality Manual, section 7.
@@ -87,6 +100,13 @@ The Owner's hand test is acceptance, not inspection, & does not count as testing
 A release is delivered in Town_Archive as a commit whose tree is the whole application, marked by the branch `<product>/v<version>-final`. Its base is the commit there with the public base's tree: the last tag for a product, or the previous version's `main` commit for Canon, which pushes each version untagged. Git names a tree by its content, so the tree the record names is the tree the public release gets. Town_Archive's README says how candidates & notes are kept.
 
 A chat that cannot use Town_Archive delivers a cumulative drop-in archive of the files touched since the base, as before. So does a release inspected before 2026-12-18, when Town_Archive began, & it goes out as it was inspected. The drop-in names its base. Once touched, a file stays in every later archive, so the newest archive supersedes the rest.
+
+## The release page
+
+**What a user has to do comes first.** The page on GitHub is where most users meet a release, & some read nothing else.
+
+- The Quality Manager writes it for every release, in Town_Archive's `NOTES/<Product>/v<version>/RELEASE_NOTES.md`, before the release pull request is merged: a warning where one is needed, what to do before & after upgrading, what is new, what is known to be wrong, & then the CHANGELOG entry.
+- **The Owner publishes it whole,** with the tag. A concession that promises its warning on that page is not met until the page has it ([NCR-0069](../RECORDS/NCR/NCR-0069.md)).
 
 ## Publishing status notes
 
@@ -109,7 +129,8 @@ Before status notes are published with a product, read them against every open e
 1. The version **passed inspection**, or the Owner released its hold by a written concession, & no hold is open on it.
 2. The Owner **accepted** it.
 3. It has been on the default branch for **a week with no new Major or Critical NCR**. A security fix skips the week.
-4. **The upgrade from the previous tag was tested**, not only the upgrade from the previous version. An installation on `'latest'` jumps tag to tag, from v5.1.1 straight to v5.1.4, through code paths no single release's upgrade test walks. This is the test users need most.
+4. **For HRConvert2, the image was read.** Each architecture's build prints what `-v` says inside the image. The Quality Manager reads both before the tag, because the check can be green while a converter is missing ([NCR-0071](../RECORDS/NCR/NCR-0071.md)). This falls away once the check judges it itself.
+5. **The upgrade from the previous tag was tested**, not only the upgrade from the previous version. An installation on `'latest'` jumps tag to tag, from v5.1.1 straight to v5.1.4, through code paths no single release's upgrade test walks. This is the test users need most.
 
 ### Field testing
 

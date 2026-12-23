@@ -18,6 +18,14 @@ Holds the `DEPENDENCY_APPROVALS.txt` files a product ships to the [dependency re
 
 It cannot read an approval's conditions, & cannot see which account runs a dependency or whose files reach it. Those are judged by a person, & written on the register's scope line.
 
+## document_check.py
+
+```
+python3 TOOLS/document_check.py
+```
+
+Fails when a controlled document is in the wrong folder, is named for another ID, lacks a field its header needs or has a status its kind does not use, & when the [document register](../REGISTERS/DOCUMENT_REGISTER.md), the work orders' README or the aspirations' README leaves one out or gives it another status. It reads headers & tables, & not what a document says.
+
 ## embargo_check.py
 
 ```
@@ -96,7 +104,7 @@ Checks that a release may be merged: its release record says PASS, or its hold i
 
 ## Automation
 
-`.github/workflows/checks.yml` runs the embargo check, the negative tests, the link check, the record check & the dependency register's own check on every push & pull request. It runs the drift check every Monday, & holds each product's approvals to the register with it, & on demand from the Actions tab. It uses no third party action, not even `actions/checkout`: every step is git & Python against public repositories.
+`.github/workflows/checks.yml` runs the embargo check, the negative tests, the link check, the record check, the document check & the dependency register's own check on every push & pull request. It runs the drift check every Monday, & holds each product's approvals to the register with it, & on demand from the Actions tab. It uses no third party action, not even `actions/checkout`: every step is git & Python against public repositories.
 
 ## Negative tests
 

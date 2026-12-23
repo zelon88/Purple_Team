@@ -2,6 +2,7 @@
 
 **ID:** ASP-0001
 **Status:** SHAPED
+**Product:** HRProprietary, & every application that serves pages
 **Answers:** CAPA-0001
 
 Write down, once, the response headers every HonestRepair page must carry while accounts are on, & check every application against that list automatically.

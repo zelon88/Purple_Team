@@ -90,3 +90,5 @@ All four batches are approved by the Owner & pushed in canon before January 1st,
 2026-12-12, recorded by the Quality Manager. **IN PROGRESS.** Canon v5.1.4 carries batches A to D. HRConvert2 (v4.4.5) & HRCloud3 have taken them. HRProtect takes them next week, & the order is DONE then. The Owner's ruling, MN-0005.
 
 2026-12-21, recorded by the Quality Manager. **DONE**, as the Owner ruled in MN-0005. HRProtect v1.0.0, release pull request #9, carries batches A to D, & its `--states` agrees with canon's for all 28 of its dependencies, as [REL-HRProtect-v1.0.0](../RECORDS/RELEASES/REL-HRProtect-v1.0.0.md) saw. Every product has taken them. R-001 stays in the risk register until [WO-0008](WO-0008_APPROVAL_EXPIRY_AND_TIME.md) gives `--check` one expiry rule: until then it calls the six renewed sections off policy.
+
+2026-12-23, recorded by the Quality Manager. An approval is held through the day it expires on, so the 2026 ones that were not renewed lapse on 2027-01-02, & not on January 1st. [NCR-0013](../RECORDS/NCR/NCR-0013.md) item 5.

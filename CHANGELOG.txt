@@ -1056,3 +1056,21 @@ An inspection looks at what the release changes, on a machine that is already th
 -The forms for a hold & a release record follow WI-003.
 -WO-0021 is in progress, with HRDyno's part 1 frozen & finished.
 -.gitignore: what Python leaves behind.
+
+--------------------
+COMMIT 12/23/2026
+Every procedure is in force, says what we do, & is held to its place. Merging this approves them.
+
+-SOP-001, SOP-004, SOP-006 & SOP-007 become EFFECTIVE, & with them the control matrix & the document, risk, hand inspection & tool registers. They were DRAFT, & in use.
+-SOP-001: four ways out of an upstream defect, of which a fork is the last. No product points at a fork today.
+-SOP-004: a team may build on the version number its order gives. The freeze still comes before the full suite. NCR-0031, closed. This relaxes a control, so it takes both keys. Each product has one order for its next version.
+-SOP-005: the release page, which begins with what a user has to do. The image is read before HRConvert2 is tagged. Whose stamp a file takes, in four kinds. What the status notes name. A document promises no more than the release does.
+-SOP-006: older faults are hunted between releases. Whoever makes a hand inspection writes its record. The records are swept at the end of each round.
+-SOP-007: one rule for a PENDING tool's evidence. An entry names everything the tool needs. A tool that judged nothing has not passed. Every product's upgrade is measured by the test cell.
+-The document register lists this repository's own documents, & the products' as they stand today.
+-New TOOLS/document_check.py holds every controlled document to its folder, its header & its index, on every push. 12 negative tests, 123 in all.
+-The control matrix has what runs each control today, & C-014 to C-018. The risk register: R-001, R-002, R-005, R-006 & R-009, & new R-013 & R-014.
+-Closed: NCR-0013, NCR-0015, NCR-0020, NCR-0031 & NCR-0032. NCR-0016, NCR-0022 & NCR-0034 say what is left.
+-New ASP-0014, dissimilar twins, which stood in SOP-007 as a proposal. The older aspirations name their product.
+-NCR-0069, NCR-0071 & REL-HRConvert2-v4.4.9: the three release pages open with the warning the concession promised, & v4.4.9 is tagged & on Docker Hub, with FFMPEG in both images.
+-New TOOLS/templates/inspection_handoff.md, the Inspector's prompt, for a first inspection & for a re-inspection.

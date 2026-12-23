@@ -2,6 +2,7 @@
 
 **ID:** ASP-0003
 **Status:** SHAPED
+**Product:** Every product with a dependency manifest
 **Answers:** SOP-001
 
 A check that fails when a dependency manifest points at a zelon88 fork without naming the upstream issue & the condition for pointing back. It keeps temporary forks temporary. It belongs in the approvals tool, which already reads the manifests.

@@ -2,6 +2,7 @@
 
 **ID:** ASP-0004
 **Status:** DONE
+**Product:** Purple_Team
 **Answers:** Policy: a control that depends on someone remembering it is not a control.
 
 Today the checks in `TOOLS/` run when someone runs them. Options:

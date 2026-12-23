@@ -40,7 +40,7 @@ Under [SOP-004](SOP/SOP-004_ORCHESTRATION.md): urgent first, then canon lag, the
 
 ## 6. Build, stop for the freeze, then prove it
 
-Build the change & show that it works. Then **stop before the full suite** & ask the Owner to freeze the design, under [SOP-004](SOP/SOP-004_ORCHESTRATION.md) *Design freeze*. Do not stamp, run the full suite or write the release documents until he has.
+Build the change & show that it works. Then **stop before the full suite** & ask the Owner to freeze the design, under [SOP-004](SOP/SOP-004_ORCHESTRATION.md) *Design freeze*. Do not run the full suite, plant faults or finish the release documents until he has. You may build on the version number your order gives.
 
 A job is done when its work order's *Done means* is true, the design is frozen, the full suite has run, every gate is clean, & the three release documents of [SOP-005](SOP/SOP-005_RELEASE.md) are written. Not before.
 
