@@ -1000,3 +1000,13 @@ NCR-0069 goes out by the Owner's concession. HOLD-0008 & HOLD-0009 are released.
 -NCR-0069: a note. The function was run as seven releases have it, & each has the fault, HRConvert2 from v3.8.0's tag on. Two settings on one line do the same. One rule avoids it: each setting on a line of its own, with nothing after its semicolon.
 -release_gate.py lets a held version out by a written concession, as the Quality Manual's section 7 does. The hold says so with the reason, it names the commit the record last held, & the release's description names the hold. Anything less is refused. Seven new negative tests, 88 in all.
 -SOP-005, in what a tag needs & in what the gate asks, the release pull request template & TOOLS/README.md say the same. This changes a control, so it needs both keys: the Quality Manager proposes it, & the Owner agrees by merging it.
+
+--------------------
+COMMIT 12/23/2026
+REL-HRCloud3-v1.1.6: PASS, on re-inspection of its third final.
+
+-REL-HRCloud3-v1.1.6: a second note of the day, PASS. Town_Archive's d34d9de, git tree 3f625cd, corrects NCR-0064 in both halves & changes nothing it need not. The power was cut 245 times on XFS, & 168 saves went to an NFS share with too little room left. No note was lost.
+-HOLD-0007: a note that what it was placed for & kept for is corrected in one tree. Its Status is the Quality Manager's to change, & one thing is the Owner's to say first.
+-NCR-0069: a note of what it does in HRCloud3, which its record did not say. The repair can put the libraries back to their default, & an encrypted one then keeps new files in the clear. v1.1.5 does the same.
+-Dated notes on NCR-0064 & NCR-0042, met in that final & closing with a release, & on NCR-0065, which a check of the size alone would not correct.
+-TR-HRCloud3: T-HRCLOUD3-003 & 020's copies in the third final are calibrated, expiring 2028-01-01.
