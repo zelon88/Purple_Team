@@ -84,3 +84,5 @@ HRProtect's changes come in once its next version is public.
 Each item has shipped in a canon release, or has an order of its own, & its inspection saw the tests above. WO-0016 & WO-0020 are DONE with it, & so is part 1 of WO-0014.
 
 2026-12-23, recorded by the Quality Manager. **Canon's chat has it,** by the Owner's word, all four bites, & with his freeze given in advance. By 5:38 AM EST bites 1, 2 & 3 were built, HRDyno's part 1 merged among them. HRDyno is tested in canon's one full run, & inspected with canon. *The Owner's to add, or leave* is left out of v5.1.8.
+
+2026-12-23, recorded by the Quality Manager. **v5.1.8's final holds all four bites,** but for the few items its notes leave out with a reason, **& everything under *The Owner's to add, or leave*.** The last sentence of the note above is not so: the Owner's instructions to canon's chat ended with "The Owner section is approved in full including all 3 items especially WO-0017 Looking Glass." What it leaves out is in [WO-0024](WO-0024_CANON_AFTER_V518.md), part 2. The records it answers are brought up to date once it is public.

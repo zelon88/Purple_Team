@@ -1,37 +1,88 @@
-# WO-0022 HRConvert2's next version: what v4.4.9 left
+# WO-0022 HRConvert2 v4.4.10: what reading it by hand found, & what v4.4.9 left
 
 **ID:** WO-0022
 **Status:** READY
 **For:** HRConvert2
-**Size:** Medium
-**Waits for:** nothing. A canon sync, where the Owner wants one with it, waits for [WO-0021](WO-0021_CANON_NEXT.md).
-**Answers:** the records below, & what [WO-0018](WO-0018_AFTER_THE_THREE_HOLDS.md) left for later
+**Size:** Large, in small corrections
+**Waits for:** nothing, to begin. The sync waits for canon v5.1.8 to pass its inspection, & canon's five for [WO-0024](WO-0024_CANON_AFTER_V518.md), part 1.
+**Answers:** [NCR-0074](../RECORDS/NCR/NCR-0074.md), [NCR-0075](../RECORDS/NCR/NCR-0075.md), [NCR-0077](../RECORDS/NCR/NCR-0077.md), [NCR-0078](../RECORDS/NCR/NCR-0078.md), the records in part B, & what [WO-0018](WO-0018_AFTER_THE_THREE_HOLDS.md) left for later
 **Opened:** 2026-12-23
 
 ## Why
 
-A correction kept only in a note is missed ([NCR-0048](../RECORDS/NCR/NCR-0048.md)). This holds each one that names HRConvert2 & has no order of its own, so that whoever plans the version finds them in one place. What goes in is the Owner's.
+HRConvert2's chat read v4.4.9 by hand. None of the faults it found is new, & two of them can hurt a user today: an upload can write over a file, & a scan can call a file clean that it never saw. Beside them is what v4.4.9 left, so that whoever plans the version finds all of it here.
+
+**This version holds corrections & no feature.** It is HRConvert2's first built whole on Claude Opus 5.6, & [WI-002](../WI/WI-002_QUALIFIED_MODELS.md) gives a new model a release of its own.
 
 ## What to build
 
+### A. From the hand inspection
+
+| | What must be so | Record |
+| :---: | :--- | :--- |
+| A1 | **An upload takes the next free name,** as everything else that puts a file in a session does, & its answer names each file as it was kept. `placeSessionFile()` does the first already | NCR-0074 |
+| A2 | **A file with no verdict is never called clean.** The report says that it was not scanned, & why. The line is in the Scan pipeline, which canon takes afterwards | NCR-0075 |
+| A3 | **The release ships the `config.php` the Engine writes** from the templates. The comments of the eleven settings say what is so | NCR-0077 |
+| A4 | A fetch is answered in one line & no page. Its box is drawn where a file is uploaded | NCR-0078 item 1 |
+| A5 | A scan that is turned off is refused in words | NCR-0075 |
+| A6 | The logo above the file list comes back to the same session. The tokens are never in an address | NCR-0078 item 2 |
+| A7 | An upload of several files is answered for each of them | NCR-0074 |
+| A8 | **A request that acts on files is refused where the tokens it sent did not verify.** The core can tell, because the pair it gets back is not the pair it sent. The kernel stays as it is. A signed in user's files do not hang on the tokens, so such a request goes on as today | NCR-0078 item 4 |
+| A9 | A rename pattern is counted in characters | NCR-0078 item 5 |
+| A10 | An infected file found as it is converted leaves the session, by the rule its copy goes by, & the user is told which file it was | NCR-0078 item 6 |
+| A11 | A language that is not text is refused, as every other input is | NCR-0078 item 8 |
+| A12 | The administrator's default interface is tried before `Default` | NCR-0078 item 9 |
+
+**Five more are canon's,** WO-0024 part 1: the time zones, the turn of the day, a file that is gone, a workflow's names & a result's default name. They are in the kernel, in the Workflow Core & in `verifyFile()`, which canon v5.1.8 takes out of the core. Take canon's lines, & write none of them here.
+
+**The lines that are not so:**
+
+- **`README.md`:** PHP 8.1. Under *Updates*, in place of *Your configuration is kept*: "Your settings are kept. A list you changed goes back to the new release's, and the update names it." **The Owner approves these words as he freezes.**
+- **`ABOUT_REST_API.txt`:** a `download` request answers with each file's address, one to a line, as the document has said all along. Without it a caller cannot find what was made, so here the code follows the document. The four lines beside it say what is so.
+- **`SECURITY.md` & `SECURITY.txt`:** [CLR-0001](../RECORDS/CLEARANCES/CLR-0001.md)'s cleared words, with their conditions, & nothing of the network.
+- **`INSTALLATION_INSTRUCTIONS.txt` & the core's two comments** say what is so.
+- **The six globals nothing reads, the Stream tab of the workflow builder, the two formats OCR's declaration leaves out & the spelling,** as the hand inspection lists them.
+
+### B. What v4.4.9 left
+
 | | What | Record |
 | :---: | :--- | :--- |
-| 1 | **The Docker check judges what `-v` says,** & libtool comes from GNU's own server. First, because until then somebody reads each image by hand before a tag | [NCR-0071](../RECORDS/NCR/NCR-0071.md) |
+| 1 | **The Docker check judges what `-v` says,** & libtool comes from GNU's own server. First of all, because until then somebody reads each image by hand before a tag | [NCR-0071](../RECORDS/NCR/NCR-0071.md) |
 | 2 | `config.php`'s comment on `--Require Sandbox On Docker--` asks for what the README & the instructions ask for, `--cap-add SYS_ADMIN`. Tried on a fresh container | [NCR-0018](../RECORDS/NCR/NCR-0018.md) |
 | 3 | A model Blender cannot write does not go to Blender's pipeline first | [NCR-0068](../RECORDS/NCR/NCR-0068.md) |
 | 4 | The pictures that come out wrong, or are refused without a reason | [NCR-0061](../RECORDS/NCR/NCR-0061.md) |
 | 5 | A page reloaded again before it is back stays signed in, or the document says that it does not. Take HRCloud3's correction for the first reload, if `HRC2-SignIn.js` needs it | [NCR-0066](../RECORDS/NCR/NCR-0066.md), [NCR-0045](../RECORDS/NCR/NCR-0045.md) |
 | 6 | A user whose picture takes more memory than an image is allowed is told why | WO-0018 |
-| 7 | The Engine builds the Scad pipeline's sandbox, & not the pipeline | WO-0018 |
+| 7 | *Canon's, WO-0024 part 2.* The Engine builds the Scad pipeline's sandbox, & not the pipeline | [NCR-0063](../RECORDS/NCR/NCR-0063.md) |
 | 8 | Whether any conversion needs ImageMagick's HDRI, which makes each picture take four times the memory. Then an approval | WO-0018 |
 
-[WO-0019](WO-0019_UEFI_IMAGES_THAT_BOOT.md), bootable images for UEFI, stays an order of its own.
+### C. Canon v5.1.8
+
+Whole, once it has passed its inspection. The twelve functions leave the core, the contract maps the two lists canon's `README.txt` names, the tools go by canon's new names, & each page HRConvert2 draws itself is held to `engine-headers.txt` with `headersLacking()`, which [CAPA-0001](../RECORDS/CAPA/CAPA-0001.md) waits for. The configuration utility comes with it, [NCR-0069](../RECORDS/NCR/NCR-0069.md).
+
+## In which order
+
+1. **A & B, now, on v4.4.9.** Build nothing in the twelve functions, because the sync takes them away: `verifyFile()`, `placeSessionFile()`, `findFreeOutputName()`, `getFiles()`, `extensionIsDangerous()`, `loadFilesPipeline()`, `pipelineIsOffered()`, `operationFamilyFormats()`, `metadataOperationFormats()`, `previewOperationFormats()`, `coverResolvedImageMagickPolicy()` & `resolveImageMagickConfigDir()`.
+2. **The Owner freezes.** The list is closed from then on.
+3. **C, & canon's five.**
+4. **The stamps, one full test & the documents.** Then the chat's own look at the whole difference, as it proposed, & the final.
+
+The record of the hand inspection is AUD-0004, written by the chat, & comes with this version's register entries, as [SOP-006](../SOP/SOP-006_PLANNING_AND_QUALITY_CYCLE.md) has it.
+
+## Left out
+
+[WO-0019](WO-0019_UEFI_IMAGES_THAT_BOOT.md), bootable images for UEFI, stays an order of its own. [ASP-0015](../ASPIRATIONS/ASP-0015_RESIZE_AND_KEEP_THE_FORMAT.md) is a feature, & waits for the version after.
 
 ## Tests, including the ones that must fail
 
-- **Item 1:** the smoke test fails on an image without FFMPEG, & on one whose every command refuses.
-- **Items 3 to 6:** a check of each, seen to fail on v4.4.9.
+- **Each item of A:** a check that fails on v4.4.9. For A1, A2, A7, A8 & A10 it is in the end to end test, which does what a person does, [CAPA-0005](../RECORDS/CAPA/CAPA-0005.md).
+- **A3:** a check that fails where the shipped `config.php` & the one the Engine writes differ.
+- **A4:** a check that every input the core acts on is in the list of requests that are answered without a page.
+- **B, item 1:** the smoke test fails on an image without FFMPEG, & on one whose every command refuses.
+- **B, items 3 to 6:** a check of each, seen to fail on v4.4.9.
 
 ## Done means
 
 Each item has shipped, or has an order of its own, & its record is closed.
+
+2026-12-23, recorded by the Quality Manager. **Written again,** with the hand inspection's findings sorted. Part B is the order as it stood this morning, with its numbers, & its item 7 went to canon.
