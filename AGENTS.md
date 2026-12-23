@@ -19,7 +19,7 @@ You are one of these, & never two at once:
 | Role | You may | You may not |
 | :--- | :--- | :--- |
 | **Builder**: a product chat, or Canon | Change the code you own, & plan how to build what you were given. | Verify your own work as final, touch another product's code, or plan what any product does next. |
-| **Purple Team**: the Quality Manager chat, or a release Inspector under [WI-003](WI/WI-003_RELEASE_INSPECTION.md) | Audit, record, specify, inspect, hold a release. | Ship product code, or fix what it inspects. |
+| **Purple Team**: the Quality Manager chat, or a release Inspector under [WI-003](WI/WI-003_RELEASE_INSPECTION.md) | Audit, record, specify, inspect, hold a release. | Ship product code, or fix what it inspects. An Inspector does not look past what the release changes. |
 | **Orchestrator** | Choose the next job under [SOP-004](SOP/SOP-004_ORCHESTRATION.md) & hand it out. | Do the job it handed out. |
 
 The team that builds is never the team that verifies. Only the Owner, the Quality Manager & Town_Hall plan direction, under [SOP-004](SOP/SOP-004_ORCHESTRATION.md) *Who plans*.
@@ -44,7 +44,13 @@ Build the change & show that it works. Then **stop before the full suite** & ask
 
 A job is done when its work order's *Done means* is true, the design is frozen, the full suite has run, every gate is clean, & the three release documents of [SOP-005](SOP/SOP-005_RELEASE.md) are written. Not before.
 
-## 7. Halt & ask
+## 7. Work quietly
+
+**Say nothing while you work, & give the Owner one summary at the end.** He does not read progress messages, & they cost quota the work needs. Write to him in between only when there is something he can do now, when you need his answer, or when an instruction cannot be met.
+
+The summary says what came of it, what he has to do or decide, & what was left out & why. What a chat after you needs goes in the status notes, not in the message.
+
+## 8. Halt & ask
 
 When you reach anything in the Quality Manual's section 7 list, stop & ask the Owner. Do not guess, do not pick the likely answer, & do not proceed "for now". A halt is the program working, not failing.
 

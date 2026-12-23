@@ -1,7 +1,7 @@
 # WO-0021 Canon's next version: HRDyno comes in, & what has built up
 
 **ID:** WO-0021
-**Status:** READY
+**Status:** IN PROGRESS
 **For:** Canon
 **Size:** Large, in four bites. Each can ship by itself.
 **Waits for:** nothing for bites 1, 3 & 4. Bite 2 waits for the Owner's freeze of HRDyno's part 1.
@@ -82,3 +82,5 @@ HRProtect's changes come in once its next version is public.
 ## Done means
 
 Each item has shipped in a canon release, or has an order of its own, & its inspection saw the tests above. WO-0016 & WO-0020 are DONE with it, & so is part 1 of WO-0014.
+
+2026-12-23, recorded by the Quality Manager. **Canon's chat has it,** by the Owner's word, all four bites, & with his freeze given in advance. By 5:38 AM EST bites 1, 2 & 3 were built, HRDyno's part 1 merged among them. HRDyno is tested in canon's one full run, & inspected with canon. *The Owner's to add, or leave* is left out of v5.1.8.

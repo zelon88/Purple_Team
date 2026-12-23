@@ -52,7 +52,7 @@ No product code lives here. What lives here is everything that keeps the product
 | [`CONTROLS/`](CONTROLS) | Each risk, the control against it, & whether that control is automated. |
 | [`REGISTERS/`](REGISTERS) | Every [approved dependency](REGISTERS/DEPENDENCIES/README.md), controlled documents across every repository, & the risk register. |
 | [`RECORDS/`](RECORDS) | Nonconformance reports, corrective & preventive actions, holds, release records, claim clearances, audits & management reviews. |
-| [`TOOLS/`](TOOLS) | Cross-repository checks. Product QC tools stay canon in the Engine. |
+| [`TOOLS/`](TOOLS) | Cross-repository checks, & the [test cell](TOOLS/cell/README.md) every inspection runs in. Product QC tools stay canon in the Engine. |
 | [`MEETINGS/`](MEETINGS) | Meeting notes: what the Owner & the Purple Team discussed, decided & assigned. |
 | [`WORK_ORDERS/`](WORK_ORDERS) | Jobs ready to hand to the chat that owns the code. |
 | [`ASPIRATIONS/`](ASPIRATIONS) | Ideas & directions, from first sketch to shipped or closed. |
@@ -71,6 +71,8 @@ python3 TOOLS/link_check.py
 python3 TOOLS/drift_check.py <folder holding clones of the product repositories>
 python3 TOOLS/release_gate.py <Product> <version> --pr-body <file>
 python3 TOOLS/approval_check.py [<Product> <clone>]
+python3 TOOLS/inspection_scope.py <clone> <newest tag> <final>
+sudo python3 TOOLS/cell/inspect.py <Product> <clone> <newest tag> <final>
 bash TOOLS/tests/run_negative_tests.sh
 ```
 

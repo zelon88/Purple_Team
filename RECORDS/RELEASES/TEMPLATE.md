@@ -1,38 +1,39 @@
 # REL-Product-vX.Y.Z
 
 **ID:** REL-Product-vX.Y.Z
-**Product:** Product & version
+**Product:** Product & version, its commit & its tree
 **Engine:** canon stamp carried, with r or ur
 **Result:** PASS / HOLD
-**Inspected:** YYYY-MM-DD
+**Inspected:** YYYY-MM-DD, & how long it took
 **Inspector:** model & effort
 **Built by:** model & effort, & number of sessions, from the status notes
-**Scope:** Patch / Minor / Major, & what that meant
+**Against:** the version people run today
 **Linked:** holds, NCRs
 
+At most 150 lines. What passed takes a row, & words are for what did not. Logs go in Town_Archive's `NOTES/<Product>/v<version>/`.
+
 ## Received
-The archive, & the documents that came with it. Anything missing.
+Anything missing, or that the hand-off & the notes tell differently. Otherwise: *All of it.*
 
-## Gates, as re-run by the Inspector
-| Gate | Inspector's result | Product team's result | Match |
-| :--- | :--- | :--- | :---: |
+## The cell's part
+The table `inspect.py` prints, & each line that differs from the Evidence.
 
-## Suites, as re-run by the Inspector
-| Suite | Checks | Result | Matches Evidence |
-| :--- | ---: | :--- | :---: |
+## Read, & tried
+| What this version changes | What was read or tried | Found |
+| :--- | :--- | :--- |
 
-## Traceability
+## What it says
+Its lines, its clearances & the embargo read.
 
-## Drift
-
-## Embargo read
-
-## Diff read
-What was read, & what was found.
+## Trace
+Stamps, pins, the CHANGELOG & the reconciliation file.
 
 ## Findings
-| # | Finding | Severity | Blocks release |
-| :---: | :--- | :--- | :---: |
+| # | Finding | Severity | Which of the four, or *next version* |
+| :---: | :--- | :--- | :--- |
+
+## Seen, & not pursued
+One line each.
 
 ## Decision
 PASS, or HOLD with the hold's ID. One paragraph.

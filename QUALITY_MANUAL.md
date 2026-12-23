@@ -27,7 +27,14 @@ Every product released under the HonestRepair name, & the processes that build, 
 | HRProtect | zelon88/HRProtect | Engine application. |
 | ScanCore | zelon88/ScanCore | Standalone component, bundled by the applications. |
 | ScanCore Definitions | zelon88/ScanCore_Definitions | Data for ScanCore. |
-| Patched upstream forks | zelon88/PyMeshLab, zelon88/vcglib & others | Temporary, under [SOP-001](SOP/SOP-001_UPSTREAM_DEFECTS.md). |
+| Patched upstream forks | Under zelon88, each named for what it forks | Temporary, under [SOP-001](SOP/SOP-001_UPSTREAM_DEFECTS.md). |
+
+### What we support
+
+- **The Engine & its applications** run on 64 bit Debian or Ubuntu Linux, with Apache & PHP, on x86_64 or arm64. They are developed & tested on x86_64, on Ubuntu 24.04. HRConvert2's Docker image is Debian 12, for both.
+- **ScanCore** runs wherever PHP 8 does, Windows among them, as its README says.
+- **A line in a product that promises more is wrong in its words.** The words are corrected, & no code is written to keep a promise nobody meant to make.
+- A report from anywhere else is welcome. It is an idea for a later version, & not a nonconformance.
 
 ## 3. Roles
 
@@ -35,8 +42,8 @@ Every product released under the HonestRepair name, & the processes that build, 
 | :--- | :--- | :--- |
 | Owner | Justin Grimes | Accountable for every decision. Approves SOPs. Owns the version rule & its exceptions, release timing & disclosure timing. |
 | Orchestrator | The Owner, today | Chooses the next job & hands it to a chat, under [SOP-004](SOP/SOP-004_ORCHESTRATION.md). Written as a role, not a person, so the chair can change hands. |
-| Purple Team: Quality Manager | The "Purple Team / QC" chat | Writes & maintains this repository: SOPs, records, the control matrix & the cross-repository checks. Ships no product code. |
-| Purple Team: Inspector | A fresh chat for each release | Inspects one release under [WI-003](WI/WI-003_RELEASE_INSPECTION.md) & records PASS or HOLD. Has not seen the build. Fixes nothing. |
+| Purple Team: Quality Manager | The "Purple Team / QC" chat | Writes & maintains this repository: SOPs, records, the control matrix, the cross-repository checks & the test cell. Sets each inspection's scope & gives each finding its disposition. Ships no product code. |
+| Purple Team: Inspector | A fresh chat for each release | Inspects what one release changes, under [WI-003](WI/WI-003_RELEASE_INSPECTION.md), & records PASS or HOLD. Has not seen the build. Fixes nothing. |
 | Canon | The HRProprietary chat | Engine development & reconciliation of Engine changes made in the application chats. |
 | Process owners | Each application chat & the ScanCore chat | Carry out corrective actions in the code they own. |
 | Dependency approval | The dependency approval chat | Audits every dependency & writes each approval it proposes into the [dependency register](REGISTERS/DEPENDENCIES/README.md), under [SOP-008](SOP/SOP-008_DEPENDENCY_APPROVAL.md). Approves none: the Owner does. Is never the Quality Manager or an Inspector, who hold the products to what it wrote. |
@@ -78,8 +85,8 @@ This is a map, not a certification claim. It shows where each clause's intent li
 | 7.2 | Competence | [WI-002](WI/WI-002_QUALIFIED_MODELS.md): qualified models & effort |
 | 8.5.1.3 (AS9100) | Production process verification (first article) | [SOP-005](SOP/SOP-005_RELEASE.md): every version's Evidence section |
 | 8.5.2 | Identification & traceability | Version stamps, CHANGELOG, record IDs |
-| 8.6 | Release of products | Static analysis gate & suites, per product |
-| 8.7 | Nonconforming outputs, concessions | [SOP-003](SOP/SOP-003_NONCONFORMANCE_AND_CAPA.md), [RECORDS/NCR/](RECORDS/NCR), §7 & [RECORDS/HOLDS/](RECORDS/HOLDS) |
+| 8.6 | Release of products | Static analysis gate & suites, per product, run by the [test cell](TOOLS/cell/README.md) at each inspection |
+| 8.7 | Nonconforming outputs, their disposition & concessions | [SOP-003](SOP/SOP-003_NONCONFORMANCE_AND_CAPA.md), [RECORDS/NCR/](RECORDS/NCR), §7 & [RECORDS/HOLDS/](RECORDS/HOLDS) |
 | 9.2 | Internal audit | [RECORDS/AUDITS/](RECORDS/AUDITS) |
 | 9.3 | Management review | [SOP-006](SOP/SOP-006_PLANNING_AND_QUALITY_CYCLE.md), [RECORDS/REVIEWS/](RECORDS/REVIEWS) |
 | 10.2 | Corrective action | [SOP-003](SOP/SOP-003_NONCONFORMANCE_AND_CAPA.md), [RECORDS/CAPA/](RECORDS/CAPA) |
@@ -111,7 +118,7 @@ A hold is lifted in one of two ways only:
 
 The Owner keeps the final say, because the Owner is accountable. What the Owner may not do is release quietly: an override that leaves no record is the failure this section exists to prevent. Releasing by concession is allowed. Releasing without a record is not.
 
-The Purple Team may not hold a release for anything but evidence of nonconformance. Not for opinion, for a preference, or to force a priority.
+The Purple Team may not hold a release for anything but evidence of nonconformance. Not for opinion, for a preference, or to force a priority. **[WI-003](WI/WI-003_RELEASE_INSPECTION.md), *What can hold a release*, names the four things that count.** A fault older than the release, which the release makes no worse, is not one: holding the release would keep everybody on the version that has it too.
 
 ### Changing the quality policy
 

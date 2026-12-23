@@ -2,15 +2,23 @@
 
 **ID:** HOLD-0000
 **Status:** OPEN
-**Product:** the product & the version held
+**Product:** the product & the version held, its commit & its tree
 **Placed:** YYYY-MM-DD by the Purple Team
-**Linked:** the NCR or audit that holds the evidence
+**Linked:** the release record, & each NCR
 
 ## Why it is held
-The nonconformance, & the evidence. Nothing else is grounds for a hold.
+*The Inspector's.* One row for each ground, & nothing that is not one of [WI-003](../../WI/WI-003_RELEASE_INSPECTION.md)'s four: new or worse, not so, not shown, or not ours to say yet.
+
+| | Which of the four | What is wrong | What shows it |
+| :---: | :--- | :--- | :--- |
+| 1 | | | |
 
 ## What releases it
-What must be true to lift the hold by correction.
+*The Quality Manager's, before any chat builds.* Each ground's disposition by [SOP-003](../../SOP/SOP-003_NONCONFORMANCE_AND_CAPA.md), the smallest correction that takes the ground away, & who looks at it.
+
+| | Disposition | The correction | Who looks, & at what |
+| :---: | :--- | :--- | :--- |
+| 1 | | | |
 
 ## Release
 Filled in once, when the hold is lifted.

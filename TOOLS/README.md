@@ -49,6 +49,19 @@ Reads [`drift_manifest.txt`](drift_manifest.txt) & reports. Its `policy` rule ho
 | `FAIL` | Undeclared drift, a missing file, or a link to nothing. |
 | `NOTE` | Information only. |
 
+## inspection_scope.py
+
+```
+python3 TOOLS/inspection_scope.py <repository> <newest tag> <final>                 A first inspection.
+python3 TOOLS/inspection_scope.py <repository> <held final> <corrected> --held      A re-inspection.
+```
+
+Says what an inspection looks at, from what changed between two commits: which kinds of file, which pipelines, each file's stamp before & after, & which files the CHANGELOG does not name. For a correction it says who looks, the Quality Manager or the Inspector who held it. It decides scope under [WI-003](../WI/WI-003_RELEASE_INSPECTION.md), & judges nothing. With `--quiet` it prints the decision alone.
+
+## cell/
+
+The test cell: one clean machine, built once, for every inspection. [Its own page](cell/README.md) says how it is used & what it cannot see.
+
 ## link_check.py
 
 ```
@@ -87,4 +100,4 @@ Checks that a release may be merged: its release record says PASS, or its hold i
 
 ## Negative tests
 
-Every tool was seen to fail before it was trusted. See `tests/run_negative_tests.sh`.
+Every tool was seen to fail before it was trusted. See `tests/run_negative_tests.sh`, & for the cell, which needs root, `cell/tests/cell_tests.sh`. Each is registered in [TR-Purple_Team](../REGISTERS/TOOLS/TR-Purple_Team.md).

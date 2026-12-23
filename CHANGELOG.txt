@@ -1040,3 +1040,19 @@ HRProprietary v5.1.7 & HRCloud3 v1.1.6 pushed, & a sweep of every open record. W
 -WO-0001, WO-0012 & WO-0018 are done. WO-0013 & WO-0014 are in progress. WO-0016 is folded into WO-0021.
 -ASP-0005 is done, as built in canon v5.1.7. Notes on ASP-0001, 0003, 0004, 0008, 0009, 0010 & 0013.
 -drift_check.py tells a product that holds an older copy of canon's, unchanged, from one that has drifted, & says BEHIND. It reads a file canon renamed under its old name until the product takes the new one. It printed 18 failures that were none. Six new negative tests, 94 in all. NCR-0053 item 4.
+
+--------------------
+COMMIT 12/23/2026
+An inspection looks at what the release changes, on a machine that is already there. NCR-0072, CAPA-0004 & MN-0012.
+
+-WI-003 is rewritten. Four things can hold a release: a fault it brings or makes worse, a line of its own that is not so, something not shown, or something under embargo. A fault older than the release goes into the next version. This relaxes a control, so it takes both keys.
+-WI-003 says who looks at a correction & at how much. Documents alone go to the Quality Manager, with nothing installed. It has a limit of time & of length.
+-SOP-003: the Quality Manager gives each finding a disposition before any chat builds for it.
+-The Quality Manual says what we support, & that WI-003 names what can hold a release.
+-AGENTS.md section 7: every chat works quietly & gives the Owner one summary at the end. Halt & ask is section 8.
+-New TOOLS/cell, the test cell. cell.sh makes a clean machine in a hundredth of a second, inspect.py does the machine's part of an inspection in it, & fetch.sh fetches images built already. 31 tests of its own.
+-New TOOLS/inspection_scope.py reads what an inspection looks at from the difference between two commits. 16 negative tests, 110 in all.
+-New TR-Purple_Team.md registers this repository's own tools. NCR-0015 item 2.
+-The forms for a hold & a release record follow WI-003.
+-WO-0021 is in progress, with HRDyno's part 1 frozen & finished.
+-.gitignore: what Python leaves behind.
