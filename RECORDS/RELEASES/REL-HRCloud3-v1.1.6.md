@@ -480,3 +480,107 @@ Finding 10 is why it stays held. It is in what this final changed, `replaceStore
 v1.1.5 loses a note the same two ways, & v1.1.6 makes neither worse. It mends other faults that v1.1.5 has, one of which loses a file as well. So there is a case for releasing it as it is & correcting this next. That case is the Owner's to weigh, & not the Inspector's: a release that can lose a user's file, & says it cannot, does not conform.
 
 If it is corrected, what is to be inspected again is the correction, the checks that hold it, & the documents it touches. The rest of this record stands for every file that is the same byte for byte.
+
+## Re-inspection, 2026-12-23: the third final
+
+**Result:** PASS, on re-inspection of the third final
+
+[NCR-0064](../NCR/NCR-0064.md) is corrected, & nothing in what changed holds v1.1.6. What a page sends to be saved over a note is on the disk, & the disk has said so, before anything touches the note. Where the disk does not hold all of it, the save is refused & the note is as it was. The power was cut 245 times, during a save & after one, & 168 saves were sent to a share with too little room left. Each left the old text or the new one, whole.
+
+**v1.1.6 goes out with [NCR-0069](../NCR/NCR-0069.md) open,** by the Owner's concession in [HOLD-0008](../HOLDS/HOLD-0008.md), which names this version. In HRCloud3 that fault can leave a user's new files unencrypted, which the record he conceded it on does not say. He was told at 2:45 AM EST, & had not answered when this was written. Finding 14 has it.
+
+- **Inspector:** the one who wrote the note above, Claude Opus 5.6 at maximum effort, in the same chat. It built none of what answers the hold.
+- **Built by,** as the notes say: Claude Opus 5.6 at maximum effort, in the HRCloud3 chat.
+- **Scope:** what changed from `c24beaf`, & nothing else, by the Quality Manager's prompt & the Owner's word. The two notes above stand for every file that is the same byte for byte.
+- **Received:**
+  - The final, `hrcloud3/v1.1.6-final`, commit `d34d9dec35677a576b7b7752a3046ae22fbf5013`, git tree `3f625cddaa8fcaf66876c137f4d7ef58358fa6a2`, one commit after `c24beaf`. `git -c tar.umask=022 archive` of it is SHA-256 `a8ed23ac7077b8b7016523218303f82c28a36a0e1ea4a2c08acdf79f23fee84d`, the notes' own: 383 files, each 644, & no link.
+  - From `c24beaf`: eight files, 185 lines in & 28 out. They are `storageCore.php`, `test_storage-cli.php`, `v1.1.6.json` & five documents. None is new, & no page, script or mode is changed. From the base, 51 files, 15 new & 36 changed, as before.
+  - The status notes & the security brief, as written at 2:05 AM EST, `FIXES.md`'s part 8 & the Quality Manager's prompt, in Town_Archive, & Purple_Team #116.
+  - The Owner's word that the list of open embargoes, given privately, is whole, & that he still means to tag v1.1.6.
+- **Where things stand,** at 2:41 AM EST: HRCloud3's public `master` & its one tag, `v1.1.5`, are the base, `32d0d3d`. Every blob TR-HRCloud3 names for v1.1.6 is that file's blob in this final.
+- **The date line** reads `COMMIT 12/23/2026`. With `12/24/2026` there & nothing else changed, the git tree is `3c16165d1909da41307287790e63cbfa981708ff`, & would be the tree inspected here.
+
+### The changed lines, read
+
+- **`storageFileIsOnDisk()`** opens what was sent where it waits, hands it to the disk with `fsync()`, & reads its size only where that said yes. The size is held to what the page sent. A sealed file is held to its own header, which is whole only at the length it names.
+- **`writeStorageFileOver()`** asks it once: after what was sent is whole, & before the note is held, before the disk is asked whether it replaces an open file, & before anything is renamed. So it covers both ways a file is replaced. A no is answered `upload-failed`, with a warning of its own, & what was sent is taken away.
+- **The rest** is what those two ask for. `replaceStoredFile()` is changed in its preface alone, & `replaceStoredFileAside()` not at all. The reconciliation record's eleven functions & three warnings are the code's, & the tests' README gives the counts seen here.
+
+**Two questions the Quality Manager asked:**
+- **What holds `replaceStoredFileAside()`'s own `fsync()` now? Nothing, & nothing needs to.** With it taken out, I116-16, T-HRCLOUD3-003 passes whole. The older check that held it now sees the save refused one step sooner. What that function hands to the disk is there already, because its one caller is reached only once the disk has said so. A second caller would have to ask first, as `replaceStoredFile()`'s preface says. The record that the next sweep needs goes by `writeStorageRecord()`, whose own `fsync()` has checks.
+- **Does Ubuntu's `php.ini` refuse `fsync()`? No.** `disable_functions` is empty in each `php.ini` Ubuntu 24.04 installs, for Apache, the CGI & the command line. No document of HRCloud3's has an administrator put it there.
+
+### NCR-0064's two halves
+
+**The power.** HRCloud3 was installed as README.md says, on an XFS disk of its own, with alice's note in a library at none, one at the install level, one at the install level that compresses, & one at the user level. One note was saved over, & the disk cut off with nothing flushed. Then the server was started on what the disk held, & alice signed in & read her note.
+
+| The power goes | The third final | `c24beaf`, the same way |
+| :--- | :--- | :--- |
+| 4 seconds after the save, where another program had handed a file of its own to the disk | The new text, 12 of 12 | 0 bytes, 4 of 4 |
+| 27 seconds after the save, on a disk in use for ten seconds before it | The new text, 12 of 12 | 0 bytes, 4 of 4 |
+| At 27 moments up to 120 ms after the save is sent, while another program hands file after file to the disk | The old text or the new, 108 of 108 | 0 bytes, 14 of 28 |
+| At 24 moments up to 90 ms after it is sent, as it is answered, & 27 seconds after it on a disk just mounted | The old text, 110 of 110 | Not tried |
+| A whole machine's, 26 seconds after the save, at none | The new text, 3 of 3 | 0 bytes, 4 of 4, in the note above |
+
+Each cut but the last three had a server started on what it left. There her next save was written every time, & the log had nothing to say. So a save answered `written` can still be undone by a power cut in the next half minute, & the old text is back then, whole.
+
+**The share.** On an NFS server that holds HRCloud3's account to a quota, on 4.2 & on 3, at the same four levels, six saves each of 186,000 to 3,149,728 bytes, with less room left than each needed. All 48 were answered `upload-failed`. The old text was whole, nothing was left in the incoming folder, & one warning said why. Each was written once there was room. Seven of the same saves to `c24beaf` lost seven notes.
+
+**The size alone would not have shown it.** One of those seven left `c24beaf`'s note at all 3,149,728 bytes, with neither text in it: the server had no room for a part & kept what came after. So 120 more saves of random sizes went to a scratch copy that writes down what the disk answers. Each was refused, with the old text whole. In 22 of them the size was right, & only the disk's own answer said that a part was lost.
+
+**It refuses nothing that it should keep.** 315 saves of 0 to 3,000,000 bytes, on either side of each size the sealed format turns on, in five libraries on ext4, one for each level & for compression, were written & read back at the version they were answered with. The middle one took 31 ms, & 28 with `c24beaf`.
+
+### Evidence re-run
+
+| Check | This inspection | The Evidence |
+| :--- | :--- | :--- |
+| T-HRPROPRIETARY-001 `hrconvert2-check.py`, & T-HRCLOUD3-018 `hrconvert2-check.sh` | Every check passed, 107 PHP files | The same |
+| T-HRPROPRIETARY-003 `hrconvert2-doccheck.py` | 38 findings, `c24beaf`'s but for line numbers | The same |
+| The message checker, `hrconvert2-messages-cli.php` | 771 warnings & 359 errors have a line each, & 776 documented warnings a call. One warning more, this correction's | The same |
+| `hrconvert2-approvals.py --check` | 69 findings, `c24beaf`'s line for line | The same |
+| `TOOLS/approval_check.py` & `TOOLS/drift_check.py` | 66 OK, 7 BEHIND, 0 OUTSIDE, 64 OPEN, 0 FAIL, as before. 0 failures | |
+| Every suite, by T-HRCLOUD3-007 | 21 suites, 2,624 checks, each passed, exit `0` | The same |
+| T-HRCLOUD3-021, the share test | 14 of 14 on SMB 3.1.1 & on NFS 4.2 | 14 of 14 on each, & with `noserverino`, on NFS 3 & on ext4 |
+| T-HRCLOUD3-003 of this final, on the older finals' code | 3 of 282 fail on `c24beaf`, the three new ones, & 25 on `498ab0b` | 3 & 25 |
+
+Not run again, by the prompt, because nothing they read has changed: the browser check, the page validation, the upgrade test, the declared faults planted for other tools, & the clearances.
+
+### Calibration
+
+| Tool | On the final | What it was seen to catch | Passed again |
+| :--- | :--- | :--- | :--- |
+| T-HRCLOUD3-003 `test_storage-cli.php`, `e604786` | 282 of 282 | F116-46 to F116-50, & the 14 older faults it must catch, each by the check `v1.1.6.json` names. The Inspector's own, I116-15, which reads the size before the disk is asked & not after, by the last of the three new checks | 282 |
+| T-HRCLOUD3-020 `v1.1.6.json`, `cf79f5d` | Each of its 53 texts is in the final once, & 48 of its entries are as they were | F116-46 to F116-50, each `KILLED`. The Inspector's own is in the list: a copy whose F116-47 names another fault's check & whose F116-49 is one character out came out `KILLED ELSEWHERE` & `NOT PLANTED`, exit `1` | – |
+
+A third fault of the Inspector's, I116-14, took a cut file for a whole one where its header names the right length. It survived because it changes nothing: a cut file's header is handed on with no length. Every copy matched the tree file for file afterwards.
+
+### README.md's two lines
+
+- ***Installing* says Debian or Ubuntu Linux.** The Owner's word is that Red Hat & Rocky are not supported. Everything in these three notes ran on Ubuntu 24.04. Debian was not tried here, because its packages cannot be reached from this workspace.
+- ***What the Engine Already Gives It* no longer counts self updating.** That was the last line of [NCR-0042](../NCR/NCR-0042.md). README.md, SECURITY.md & SECURITY.txt now say one thing of `-u`.
+
+### Traceability & embargo
+
+- **Traceability.** Every changed line belongs to NCR-0064, to NCR-0042 or to the line on Debian & Ubuntu. Nothing else went in. No stamp moved, by the version rule: each of the files had its stamp from the second final.
+- **Embargo read.** Against the Owner's list, given privately: every changed line, the commit's message, #116 & this note, by their meaning. In the Inspector's reading none bears on an open embargo. What was checked is in Town_Archive, `NOTES/HRCloud3/v1.1.6/INSPECTION_PRIVATE.md`. This record names no open embargo, & does not say how many there are.
+
+### Findings
+
+Numbered on from the note above.
+
+| # | Finding | Severity | Blocks release |
+| :---: | :--- | :--- | :---: |
+| 10 | [NCR-0064](../NCR/NCR-0064.md), from the note above. Corrected | Major | No longer |
+| 12 | [NCR-0042](../NCR/NCR-0042.md)'s last line, from the note above. Corrected | Minor | No |
+| 14 | **By NCR-0069's fault, the repair can turn a library's encryption off.** In HRCloud3's `config.php` the setting after `$MarkPageComponents` is `$Libraries`. With a comment behind the value of the first, `--config --repair` put the second back to its default. Drive had been kept with each user's own key. The next file saved there was in the clear on the disk, `-v` said OK & nothing was logged. A library the administrator had added was gone from the pages, with its files still on the disk. Files sealed before stayed sealed, & opened. v1.1.5 does the same. [NCR-0069](../NCR/NCR-0069.md)'s note of this date has it whole | Major | No, by the Owner's concession for NCR-0069 |
+
+**Observations,** which ask for nothing of this release:
+1. Finding 14 is outside what changed. It is here because the prompt has what exposes a user's file told to the Owner at once. What v1.1.6 tells its users opens with NCR-0069's step, & would serve them better by naming the libraries.
+2. What the note above has as *read, & not tried* is as it was: where something has the old file open on NFS, Linux's own client takes two steps, & a power cut between them would leave the old text under a name that begins `.nfs`. The text is not lost by it.
+3. [NCR-0065](../NCR/NCR-0065.md) & [NCR-0066](../NCR/NCR-0066.md) are as they were, for a later version. NCR-0065's note says what the share showed of a file's size.
+
+### Decision
+
+**PASS.** The final is the commit, the tree & the eight files its notes name. NCR-0064 is corrected in both halves, each seen on a real disk & a real share, & each with checks that fail on the code it holds. README.md's two lines are right. Every check named above gives the Evidence's result.
+
+So all that [HOLD-0007](../HOLDS/HOLD-0007.md) was placed or kept for is corrected in this tree. Closing it is the Quality Manager's. Whether his concession stands with finding 14 known is the Owner's to say, before he tags.
