@@ -1106,4 +1106,5 @@ The Docker option our documents name does not work.
 -CLR-0001 is suspended for its third sentence.
 -WO-0024: canon's sixth, a sandbox that needs less of the host, & part 2's item 10. Its first five are built.
 -WO-0022: B2 is worded again, & both interfaces name a file that was left out.
--NCR-0076 & NCR-0078: what canon has written, & two faults it met on the way.
+-NCR-0076 & NCR-0078: what canon has written, & what it & HRConvert2's chat met on the way.
+-NCR-0061: ImageMagick's own correction of its issue 9215 cannot be shown.
