@@ -54,8 +54,13 @@ So a page asked for by its number comes on either version, & an exit status neve
 ## Later versions
 
 - **Canon:** `-u` updates an application that ships no `config.php`, & keeps every setting & library it has. That is NCR-0042's other way, & HRCloud3's documents can promise `-u` again once it ships.
+- **Canon:** HRCloud3 v1.1.6's Storage Core, which corrects both losses on an SMB share that [NCR-0041](../RECORDS/NCR/NCR-0041.md) has.
 - **HRConvert2:** `HRC2-SignIn.js` trades a key by the steps NCR-0045 describes. Try them there, & take HRCloud3's correction if a reload signs a user out.
 - **HRConvert2:** the pictures that come out wrong or are refused, [NCR-0061](../RECORDS/NCR/NCR-0061.md).
+- **HRConvert2:** bootable images for UEFI, [WO-0019](WO-0019_UEFI_IMAGES_THAT_BOOT.md). Those for BIOS are in v4.4.9.
+- **HRConvert2:** a user whose picture takes more memory than an image is allowed is told *Conversion Failed!* & no more. The log has the reason. Tell the user as well.
+- **HRConvert2:** the Scad pipeline's sandbox is built by the Engine, & not by the pipeline, [NCR-0063](../RECORDS/NCR/NCR-0063.md).
+- **HRConvert2, & then an approval:** `build-imagemagick-v7.sh` builds ImageMagick with HDRI, so each picture takes four times the memory it would without. Try whether any conversion needs it.
 
 ## For the Quality Manager
 

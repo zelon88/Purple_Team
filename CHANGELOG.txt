@@ -913,3 +913,28 @@ Six dependencies judged for HRConvert2 v4.4.9 & HRProprietary v5.1.7. WO-0018 it
 -DR-Tesseract: approval 2 replaces approval 1. It corrects answer 1b, because a crafted picture reaches faults as well as a crafted model.
 -DR-Bubblewrap: approval 3, & approval 4 for Blender, which replaces approval 2, for the sandbox v4.4.9 & v5.1.7 build. Debian 12 ships 0.12.0 since 12/21/2026. Approval 1 stays for HRCloud3 & HRProtect.
 -New DR-Prlimit, approval 1, for the two. HRCloud3 & HRProtect are still to be audited.
+
+--------------------
+COMMIT 12/22/2026
+NCR-0062 & WO-0019, bootable images that do not boot. NCR-0063, OpenSCAD's sandbox. Three records are brought up to what the builds found.
+
+-NCR-0062: HRConvert2's six kinds of bootable image do not boot in v4.4.8, & are called a success. v4.4.9 corrects the two for BIOS, & refuses the four for UEFI where the archive brings no loader.
+-WO-0019: a real loader for UEFI, with four decisions for the Owner.
+-NCR-0063: OpenSCAD's sandbox shows the host's accounts, where the CHANGELOG & two approvals say that every sandbox shows the Engine's own.
+-NCR-0041: HRCloud3 v1.1.5 loses a file on an SMB share too, where something else has it open, & so are the Storage Core's small records.
+-NCR-0046: a gif & a webp cut a larger page, corrected with it.
+-WO-0018: five more for later versions.
+
+--------------------
+COMMIT 12/22/2026
+WI-002, a calibration release after a change of model. The Owner's plan, Town_Hall D19.
+
+-WI-002: the first release a product builds on a new model has nothing else in it. The product chat starts afresh, inspects the last release by hand, plans & stops for the Owner's freeze. The list is closed there.
+
+--------------------
+COMMIT 12/22/2026
+TR-HRCloud3: v1.1.6's second final, for HOLD-0007.
+
+-TR-HRCloud3: the rows v1.1.6 changes name its second final in Town_Archive, by its commit, its tree & each tool's blob. T-HRCLOUD3-001, 003, 008 & 020 changed since the first, & are PENDING for it. T-HRCLOUD3-005, 015 & 016 are the same byte for byte. Each keeps every line the Inspectors wrote.
+-New T-HRCLOUD3-021, share-cli.php, HRCloud3 itself with every library on a network share. PENDING.
+-T-HRCLOUD3-008's two races are gone, & a third, in its trash step, with them.
