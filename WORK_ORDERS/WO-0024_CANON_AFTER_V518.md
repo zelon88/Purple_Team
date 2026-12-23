@@ -5,7 +5,7 @@
 **For:** Canon
 **Size:** Part 1 Small. Part 2 Medium.
 **Waits for:** nothing. A correction to v5.1.8, if its inspection asks for one, comes first.
-**Answers:** [NCR-0076](../RECORDS/NCR/NCR-0076.md), items 3, 5 & 7 of [NCR-0078](../RECORDS/NCR/NCR-0078.md), & what [WO-0021](WO-0021_CANON_NEXT.md) left
+**Answers:** [NCR-0076](../RECORDS/NCR/NCR-0076.md), items 3, 5 & 7 of [NCR-0078](../RECORDS/NCR/NCR-0078.md), [NCR-0018](../RECORDS/NCR/NCR-0018.md), & what [WO-0021](WO-0021_CANON_NEXT.md) left
 **Opened:** 2026-12-23
 
 ## Why
@@ -23,6 +23,7 @@ Built on `canon/v5.1.8-final` & marked as the first candidate of canon's next ve
 | 3 | `verifyFile()` refuses a file that is gone & halts nothing, as its header says. A request for several goes on, & says which it left out | NCR-0078 item 3 |
 | 4 | The Workflow Core counts an option's name in characters | NCR-0078 item 5 |
 | 5 | The name a result is given by default loses its last extension & nothing else | NCR-0078 item 7 |
+| 6 | **In a container the sandbox is built with the least the host has to give up.** Where it may not mount a `/proc` of its own, it is shown the one it stands in, read only, & `-v` says so. What the Engine says of Docker names options that work: its report, `config.php`'s comment & the error descriptions | NCR-0018 |
 
 **On 2.** How is canon's to choose. Two ways can be seen.
 
@@ -36,6 +37,13 @@ Either way:
 - the log's daily name still turns with the day;
 - HRCloud3's & HRProtect's sign ins are as they were.
 
+**On 6.** Added on 2026-12-23, after the five were built, so it is a candidate of its own.
+
+- **Its own `/proc` is tried first,** & nothing changes wherever that is given. The other is asked only where the first is refused, by the probe that finds the sandbox today.
+- **What it costs:** a converter that was taken over could read the names & command lines of the container's other processes. It could not read their memory, their open files or their environment. The Quality Manager tried each.
+- **Bubblewrap's `--disable-userns` cannot be had with it,** & the Engine goes on without that already where it is refused.
+- **A filter of our own is better than none.** Docker's default with ten calls more let the sandbox be built, so a host need not turn the filter off: `pivot_root`, `mount`, `umount`, `umount2`, `clone`, `clone3`, `unshare`, `setns`, `sethostname` & `setdomainname`. Whether the kit ships such a file is canon's to say, with its reasons.
+
 ## Part 2. The Owner's to add, or leave
 
 1. **An update keeps a list an administrator changed.** Today each goes back to the new release's & is named, so a type that was turned off is on again. A list nobody changed would still take the release's. One that was changed is kept as it is written, & the update names what the release's has & it lacks. The Quality Manager recommends it, first of these. The products' documents can then promise what HRConvert2's README does.
@@ -47,6 +55,7 @@ Either way:
 7. **The six wrappers under the tools' old names go,** once HRConvert2 & HRCloud3 run the new ones.
 8. **NumPy's 32 bit `arm` build,** once its command is approved.
 9. **Where the scanners' scratch folder is, in a DATA folder that is served.** HRCloud3's proposal, which wants thinking through first.
+10. **A name with two dots together keeps its extension.** `photo..jpg` cannot be uploaded today, & the answer does not say why.
 
 ## Tests, including the ones that must fail
 
@@ -57,7 +66,10 @@ Each of part 1's fails on v5.1.8.
 - **3:** three files, the second gone: two results, & a line that names the third.
 - **4:** 64 characters of three bytes each pass, & 65 do not.
 - **5:** `v1.pngs.png` to gif is `v1.pngs.gif`.
+- **6:** in a fresh container whose filter allows the sandbox & whose `/proc` Docker covers, the sandbox is built, & a picture & a document convert in it. On v5.1.8 they are refused.
 
 ## Done means
 
 Part 1 is in a release of canon's & in HRConvert2's. Each item of part 2 has shipped, or has an order of its own.
+
+2026-12-23, recorded by the Quality Manager. **Part 1's first five are built,** `canon/v5.1.9-c2`, & HRConvert2 can take them. Item 6 & part 2's item 10 are new today.
