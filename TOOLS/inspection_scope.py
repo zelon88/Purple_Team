@@ -33,6 +33,8 @@ SETUP = re.compile(r'(^|/)(setupCore\.php|config\.php|config-template\.php|[a-z]
 TOOL = re.compile(r'^Documentation/Build/|^Example/[^/]+/Documentation/Build/')
 PAGE = re.compile(r'(^|/)UI/|(^|/)pageCore\.php$|\.(css|js|html?)$')
 WORDS = re.compile(r'\.(md|txt|xlsx|png|jpe?g|gif|svg|ico|pdf)$|(^|/)LICENSE$|(^|/)\.gitignore$')
+# What a browser would show to be wrong, though it is no page: who is signed in, & how a request is read.
+BROWSER = re.compile(r'(^|/)(authentication|page|request|session|identity)[A-Za-z]*\.php$')
 APPROVAL = re.compile(r'(^|/)DEPENDENCY_APPROVALS\.txt$')
 # A list of planted faults is read by a tool, whatever it is called.
 FAULTS = re.compile(r'faults[^/]*\.txt$')
@@ -189,6 +191,8 @@ def main(arguments):
         work = ['the cell\'s part (inspect.py)', 'read the diff', 'try what is new', 'read what this version says', 'trace it']
         if kinds['a page']:
             work.append('the registered browser & HTML checks, because a page changed')
+        elif any(BROWSER.search(entry['path']) for entry in kinds['code']):
+            work.append('the registered browser checks, because what signs a user in or reads a request changed')
         decision = 'Look at: ' + ', '.join(work) + '.'
         if kinds['set up']:
             decision += '\nWhat installs or updates changed, so read the install & upgrade lines of the cell\'s part first.'

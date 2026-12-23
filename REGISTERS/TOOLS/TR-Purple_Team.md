@@ -39,7 +39,7 @@ A tool here is the copy in this repository at the commit that is read. Git keeps
 - **Measures:** what changed between two commits of a product, sorted into words, approvals, tools, set up, pages & code. By that it says who looks at a correction, & at what.
 - **Run:** `python3 TOOLS/inspection_scope.py <repository> <from> <to> [--held]`
 - **Needs:** Python 3, git & PHP. Without PHP it calls a changed comment code, which asks for more & never for less.
-- **Can fail:** 16 negative tests. One line of code beside a document, an approval, a list of faults, a setting, a page & a file of a kind it does not know each send the correction to the Inspector or the right check, & never to words alone.
+- **Can fail:** 17 negative tests. One line of code beside a document, an approval, a list of faults, a setting, a page & a file of a kind it does not know each send the correction to the Inspector or the right check, & never to words alone.
 - **Seen on what went out:** from HRConvert2's second final to its last, `6c10287` to `f4fc48d`, it says words alone. From HRCloud3's, `c24beaf` to `d34d9de`, it says code.
 - **Twin:** none.
 - **Limits:** it reads paths & comments, & not meaning. It cannot tell that a document's new line promises too much. A person reads each line it lists.

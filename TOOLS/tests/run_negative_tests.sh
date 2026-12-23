@@ -486,6 +486,9 @@ expectSaying 0 "scope: a new setting sends the install & the upgrade first" "Wha
 makeProduct; printf '<p>Again</p>\n' >> "$WORK/product/UI/Default/page.php"; commitProduct page
 expectSaying 0 "scope: a page asks for the browser" "browser & HTML checks" $S
 
+makeProduct; mkdir -p "$WORK/product/Resources/Engine/Cores"; printf '<?php\n$Key = 1;\n' > "$WORK/product/Resources/Engine/Cores/authenticationCore.php"; commitProduct signin
+expectSaying 0 "scope: what signs a user in asks for the browser too" "the registered browser checks, because" $S
+
 makeProduct; printf 'more\n' >> "$WORK/product/Resources/thing.bin"; commitProduct unknown
 expectSaying 0 "scope: a file it cannot sort is code" "CODE. The Inspector" $S --held
 
