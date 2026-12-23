@@ -913,3 +913,11 @@ Six dependencies judged for HRConvert2 v4.4.9 & HRProprietary v5.1.7. WO-0018 it
 -DR-Tesseract: approval 2 replaces approval 1. It corrects answer 1b, because a crafted picture reaches faults as well as a crafted model.
 -DR-Bubblewrap: approval 3, & approval 4 for Blender, which replaces approval 2, for the sandbox v4.4.9 & v5.1.7 build. Debian 12 ships 0.12.0 since 12/21/2026. Approval 1 stays for HRCloud3 & HRProtect.
 -New DR-Prlimit, approval 1, for the two. HRCloud3 & HRProtect are still to be audited.
+
+--------------------
+COMMIT 12/22/2026
+TR-HRCloud3: v1.1.6's second final, for HOLD-0007.
+
+-TR-HRCloud3: the rows v1.1.6 changes name its second final in Town_Archive, by its commit, its tree & each tool's blob. T-HRCLOUD3-001, 003, 008 & 020 changed since the first, & are PENDING for it. T-HRCLOUD3-005, 015 & 016 are the same byte for byte. Each keeps every line the Inspectors wrote.
+-New T-HRCLOUD3-021, share-cli.php, HRCloud3 itself with every library on a network share. PENDING.
+-T-HRCLOUD3-008's two races are gone, & a third, in its trash step, with them.
