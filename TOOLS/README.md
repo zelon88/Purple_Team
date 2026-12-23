@@ -78,7 +78,7 @@ Fails when two records share an ID, when a record's file is named for another ID
 python3 TOOLS/release_gate.py <Product> <version> [--pr-body <file>] [--purple-team <root>]
 ```
 
-Checks that a release may be merged: its release record says PASS, no hold is open, & the release pull request's checklist is ticked with the Owner's acceptance written in their own words. [`templates/`](templates) holds the pull request template & the workflow a product repository copies to run it.
+Checks that a release may be merged: its release record says PASS, or its hold is released by a written concession that names the commit held; no hold is open; & the release pull request's checklist is ticked with the Owner's acceptance written in their own words. [`templates/`](templates) holds the pull request template & the workflow a product repository copies to run it.
 
 ## Automation
 

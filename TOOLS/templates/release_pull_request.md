@@ -16,7 +16,7 @@ Describe, in your own words, what you tested by hand, on which machine, & what y
 
 ## Checklist
 
-- [ ] The Inspector's release record says PASS, & no hold is open.
+- [ ] The Inspector's release record says PASS, or I released its hold by concession & name that hold above. No hold is open.
 - [ ] I froze this design before the full suite ran, under SOP-004.
 - [ ] Every version stamp follows SOP-005's rule, or the status notes name my call.
 - [ ] I read the status notes & CHANGELOG entry against every open embargo.

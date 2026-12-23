@@ -106,7 +106,7 @@ Before status notes are published with a product, read them against every open e
 
 ### What must be true
 
-1. The version **passed inspection**, & no hold is open on it.
+1. The version **passed inspection**, or the Owner released its hold by a written concession, & no hold is open on it.
 2. The Owner **accepted** it.
 3. It has been on the default branch for **a week with no new Major or Critical NCR**. A security fix skips the week.
 4. **The upgrade from the previous tag was tested**, not only the upgrade from the previous version. An installation on `'latest'` jumps tag to tag, from v5.1.1 straight to v5.1.4, through code paths no single release's upgrade test walks. This is the test users need most.
@@ -119,7 +119,7 @@ The tag-to-tag upgrade is best run on a real installation that has been on the p
 
 A release reaches the default branch through a pull request titled `Release <Product> vX.Y.Z`, using [`TOOLS/templates/release_pull_request.md`](../TOOLS/templates/release_pull_request.md). [`TOOLS/release_gate.py`](../TOOLS/release_gate.py) runs on it & fails unless:
 
-- the release record says PASS & no hold is open;
+- the release record says PASS, or the Owner released its hold by a concession written into the hold, with the reason & the commit, which the description names. Either way no hold is open;
 - every checklist box is ticked;
 - **Owner acceptance says, in the Owner's own words, what was tested by hand.**
 
