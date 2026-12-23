@@ -938,3 +938,14 @@ TR-HRCloud3: v1.1.6's second final, for HOLD-0007.
 -TR-HRCloud3: the rows v1.1.6 changes name its second final in Town_Archive, by its commit, its tree & each tool's blob. T-HRCLOUD3-001, 003, 008 & 020 changed since the first, & are PENDING for it. T-HRCLOUD3-005, 015 & 016 are the same byte for byte. Each keeps every line the Inspectors wrote.
 -New T-HRCLOUD3-021, share-cli.php, HRCloud3 itself with every library on a network share. PENDING.
 -T-HRCLOUD3-008's two races are gone, & a third, in its trash step, with them.
+
+--------------------
+COMMIT 12/22/2026
+REL-HRProprietary-v5.1.7: PASS, on re-inspection of the corrected delivery. NCR-0070.
+
+-REL-HRProprietary-v5.1.7: a dated note, PASS. Town_Archive's c86ccaa, git tree 2b193d7, answers HOLD-0009's four grounds, each with a check that fails on the delivery it holds. Every gate & suite again on both assemblies, 2,840 & 2,633 checks, & from an installation v5.1.6's own -u updated. Four Minor findings, none of which blocks.
+-HOLD-0009: a note of which grounds are corrected & what shows it, all four. Its Status is the Quality Manager's to change.
+-TR-HRProprietary: canon's entries for the corrected delivery, 17 tools changed & five added, & the calibration of all 22, expiring 2028-01-01. Nine entries' limits are brought up to what the inspection saw.
+-New NCR-0070, for a later version: canon's Example makes no bootable image, two marks name HRConvert2's releases as canon's, & two things the code does are held by no suite.
+-NCR-0043: an update to the release that corrects it is run by the release before, so it is silent once more, in canon & in HRConvert2. The note has a line of advice for what the releases tell their users.
+-Dated notes on NCR-0026, NCR-0040, NCR-0043, NCR-0046, NCR-0047, NCR-0051, NCR-0052, NCR-0053, NCR-0062, NCR-0063 & CAPA-0002. CLR-0004 is re-confirmed for v5.1.7.
