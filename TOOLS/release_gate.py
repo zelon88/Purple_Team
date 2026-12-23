@@ -38,17 +38,52 @@ def lastField(text, name):
   return matches[-1].strip() if matches else None
 
 
-# Check the release record. Return a list of problems.
+# Find the hold whose written concession lets a held version out. Return its ID, or None, & what is wrong with it.
+# The Quality Manual, section 7, lets the Owner release a held version by a concession written into the hold, in public,
+# with a reason. So the hold names this product & version, its status is RELEASED: CONCESSION, the reason is there, & it
+# names a commit the record's last decision is about. A concession for an earlier delivery lets no later one out.
+def concededHold(root, product, version, lastDecision):
+  folder = os.path.join(root, 'RECORDS', 'HOLDS')
+  if not os.path.isdir(folder):
+    return None, ''
+  trouble = ''
+  for name in sorted(os.listdir(folder)):
+    if not re.match(r'HOLD-\d{4}', name):
+      continue
+    with open(os.path.join(folder, name), 'r', encoding='utf-8', errors='replace') as handle:
+      text = handle.read()
+    held = field(text, 'Product') or ''
+    if (field(text, 'Status') or '').upper() != 'RELEASED: CONCESSION' or product.lower() not in held.lower() or not re.search(r'v?' + re.escape(version) + r'\b', held):
+      continue
+    reasons = [reason.strip() for reason in re.findall(r'^- \*\*By concession[^*\n]*\*\*[ \t]*(.*)$', text, re.MULTILINE)]
+    reasons = [reason for reason in reasons if len(reason) >= MIN_ACCEPTANCE]
+    if not reasons:
+      trouble = name[:9] + ' says it is released by concession, & gives no reason.'
+      continue
+    commits = [commit for reason in reasons for commit in re.findall(r'`([0-9a-f]{7,40})`', reason)]
+    if not any(commit[:7] in lastDecision for commit in commits):
+      trouble = name[:9] + "'s concession names no commit the record's last decision is about."
+      continue
+    return name[:9], ''
+  return None, trouble
+
+
+# Check the release record. Return a list of problems, & the hold whose concession lets it out, or None.
 def checkRecord(root, product, version):
   path = os.path.join(root, 'RECORDS', 'RELEASES', 'REL-' + product + '-v' + version + '.md')
   if not os.path.isfile(path):
-    return ['No release record at RECORDS/RELEASES/REL-' + product + '-v' + version + '.md. Have the release inspected under WI-003 first.']
+    return ['No release record at RECORDS/RELEASES/REL-' + product + '-v' + version + '.md. Have the release inspected under WI-003 first.'], None
   with open(path, 'r', encoding='utf-8', errors='replace') as handle:
     text = handle.read()
   result = lastField(text, 'Result') or ''
-  if not result.upper().startswith('PASS'):
-    return ['REL-' + product + '-v' + version + ' says "' + result + '", not PASS. Lift its hold by correction or by a written concession first.']
-  return []
+  if result.upper().startswith('PASS'):
+    return [], None
+  conceded, trouble = None, ''
+  if result.upper().startswith('HOLD'):
+    conceded, trouble = concededHold(root, product, version, text[text.rindex('**Result:**'):])
+  if conceded:
+    return [], conceded
+  return ['REL-' + product + '-v' + version + ' says "' + result + '", not PASS. Lift its hold by correction or by a written concession first.' + (' ' + trouble if trouble else '')], None
 
 
 # Check for an open hold on this product & version. Return a list of problems.
@@ -70,8 +105,11 @@ def checkHolds(root, product, version):
 
 
 # Check the pull request description. Return a list of problems.
-def checkBody(text):
+# A release that goes out by concession names the hold there, so nobody merges it as a plain PASS.
+def checkBody(text, conceded):
   problems = []
+  if conceded and conceded not in text:
+    problems.append('This release goes out by the concession in ' + conceded + '. The description does not name it.')
   unticked = re.findall(r'^\s*[-*] \[ \] (.+)$', text, re.MULTILINE)
   for item in unticked:
     problems.append('Not ticked: ' + item.strip() + ' Tick it, or say in the description why it does not apply.')
@@ -109,18 +147,19 @@ def main():
   if not re.fullmatch(r'\d+\.\d+\.\d+', version) or not os.path.isdir(os.path.join(root, 'RECORDS')):
     print('Cannot run: give a version like 5.1.4, & a Purple_Team checkout that has RECORDS/.', file=sys.stderr)
     return 2
-  problems = checkRecord(root, product, version) + checkHolds(root, product, version)
+  problems, conceded = checkRecord(root, product, version)
+  problems += checkHolds(root, product, version)
   if body is not None:
     try:
       with open(body, 'r', encoding='utf-8', errors='replace') as handle:
-        problems += checkBody(handle.read())
+        problems += checkBody(handle.read(), conceded)
     except OSError as error:
       print('Cannot read the pull request description: ' + str(error), file=sys.stderr)
       return 2
   for problem in problems:
     print('FAIL  ' + problem)
   if not problems:
-    print('PASS  ' + product + ' v' + version + ' may be merged.')
+    print('PASS  ' + product + ' v' + version + ' may be merged' + (", by the Owner's concession in " + conceded if conceded else '') + '.')
   return 1 if problems else 0
 
 

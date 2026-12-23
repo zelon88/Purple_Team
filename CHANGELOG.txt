@@ -989,3 +989,14 @@ REL-HRConvert2-v4.4.9: HOLD, on re-inspection of NCR-0067's correction. NCR-0069
 -The note says what the one before it missed: the repair had added four settings on that inspection's server, where one was new.
 -HOLD-0008: a note of what is corrected, what holds it now & what releases it, any one of three. Its Status is the Quality Manager's to change.
 -Dated notes on NCR-0067, met in that final & closing with the release, & on NCR-0043.
+
+--------------------
+COMMIT 12/23/2026
+NCR-0069 goes out by the Owner's concession. HOLD-0008 & HOLD-0009 are released. WO-0020.
+
+-HOLD-0008, HRConvert2 v4.4.9: released. Its four grounds & NCR-0067 by correction, NCR-0069 by the Owner's concession, in his words. The same concession names HRProprietary v5.1.7 & HRCloud3 v1.1.6.
+-HOLD-0009, HRProprietary v5.1.7: released by correction. HOLD-0007, HRCloud3 v1.1.6, stays open for NCR-0064.
+-New WO-0020, for canon, first in its next version: the configuration utility reads config.php as PHP does, & a repair proves that it changed no value.
+-NCR-0069: a note. The function was run as seven releases have it, & each has the fault, HRConvert2 from v3.8.0's tag on. Two settings on one line do the same. One rule avoids it: each setting on a line of its own, with nothing after its semicolon.
+-release_gate.py lets a held version out by a written concession, as the Quality Manual's section 7 does. The hold says so with the reason, it names the commit the record last held, & the release's description names the hold. Anything less is refused. Seven new negative tests, 88 in all.
+-SOP-005, in what a tag needs & in what the gate asks, the release pull request template & TOOLS/README.md say the same. This changes a control, so it needs both keys: the Quality Manager proposes it, & the Owner agrees by merging it.

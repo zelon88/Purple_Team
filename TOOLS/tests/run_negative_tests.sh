@@ -168,6 +168,35 @@ expect 1 "gate: a record passed, then held on re-inspection, fails" $G Prod 1.2.
 makeGate; printf '# HOLD-0001\n\n**Status:** OPEN\n**Product:** Prod v1.2.3\n' > "$WORK/pt/RECORDS/HOLDS/HOLD-0001.md"
 expect 1 "gate: an open hold fails" $G Prod 1.2.3 --purple-team "$WORK/pt"
 
+# A record that says HOLD, with a hold the Owner released by a concession that names the commit it holds.
+makeConceded() {
+  makeGate
+  printf '# REL\n\n**Result:** PASS\n\n## Re-inspection\n\n**Result:** HOLD, on commit `abcdef1`\n' > "$WORK/pt/RECORDS/RELEASES/REL-Prod-v1.2.3.md"
+  printf '# HOLD-0001\n\n**Status:** RELEASED: CONCESSION\n**Product:** Prod v1.2.3\n\n- **By correction:** not used.\n- **By concession:** `abcdef1` goes out as it is, because it is no worse than the release before it. A Owner, 2026-01-01.\n' > "$WORK/pt/RECORDS/HOLDS/HOLD-0001.md"
+  printf '\nHOLD-0001 is released by concession.\n' >> "$WORK/body.md"
+}
+
+makeConceded
+expect 0 "gate: a held record goes out by the Owner's written concession" $G Prod 1.2.3 --pr-body "$WORK/body.md" --purple-team "$WORK/pt"
+
+makeConceded; sed -i 's/RELEASED: CONCESSION/RELEASED: CORRECTED/' "$WORK/pt/RECORDS/HOLDS/HOLD-0001.md"
+expect 1 "gate: a held record whose hold says corrected still needs a PASS" $G Prod 1.2.3 --pr-body "$WORK/body.md" --purple-team "$WORK/pt"
+
+makeConceded; sed -i 's/^- \*\*By concession:\*\*.*/- **By concession:**/' "$WORK/pt/RECORDS/HOLDS/HOLD-0001.md"
+expect 1 "gate: a concession without a reason fails" $G Prod 1.2.3 --pr-body "$WORK/body.md" --purple-team "$WORK/pt"
+
+makeConceded; sed -i 's/`abcdef1`/`1234567`/' "$WORK/pt/RECORDS/HOLDS/HOLD-0001.md"
+expect 1 "gate: a concession for an earlier commit fails" $G Prod 1.2.3 --pr-body "$WORK/body.md" --purple-team "$WORK/pt"
+
+makeConceded; sed -i 's/Prod v1.2.3/Prod v1.2.2/' "$WORK/pt/RECORDS/HOLDS/HOLD-0001.md"
+expect 1 "gate: a concession for another version fails" $G Prod 1.2.3 --pr-body "$WORK/body.md" --purple-team "$WORK/pt"
+
+makeConceded; sed -i '/HOLD-0001/d' "$WORK/body.md"
+expect 1 "gate: a description that does not name the concession fails" $G Prod 1.2.3 --pr-body "$WORK/body.md" --purple-team "$WORK/pt"
+
+makeConceded; printf '# HOLD-0002\n\n**Status:** OPEN\n**Product:** Prod v1.2.3\n' > "$WORK/pt/RECORDS/HOLDS/HOLD-0002.md"
+expect 1 "gate: a concession does not lift another open hold" $G Prod 1.2.3 --pr-body "$WORK/body.md" --purple-team "$WORK/pt"
+
 makeGate; sed -i '0,/^- \[x\]/s//- [ ]/' "$WORK/body.md"
 expect 1 "gate: an unticked box fails" $G Prod 1.2.3 --pr-body "$WORK/body.md" --purple-team "$WORK/pt"
 
