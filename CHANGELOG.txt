@@ -930,3 +930,11 @@ COMMIT 12/22/2026
 WI-002, a calibration release after a change of model. The Owner's plan, Town_Hall D19.
 
 -WI-002: the first release a product builds on a new model has nothing else in it. The product chat starts afresh, inspects the last release by hand, plans & stops for the Owner's freeze. The list is closed there.
+
+--------------------
+COMMIT 12/22/2026
+TR-HRCloud3: v1.1.6's second final, for HOLD-0007.
+
+-TR-HRCloud3: the rows v1.1.6 changes name its second final in Town_Archive, by its commit, its tree & each tool's blob. T-HRCLOUD3-001, 003, 008 & 020 changed since the first, & are PENDING for it. T-HRCLOUD3-005, 015 & 016 are the same byte for byte. Each keeps every line the Inspectors wrote.
+-New T-HRCLOUD3-021, share-cli.php, HRCloud3 itself with every library on a network share. PENDING.
+-T-HRCLOUD3-008's two races are gone, & a third, in its trash step, with them.
