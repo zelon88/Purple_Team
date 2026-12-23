@@ -42,7 +42,7 @@ Either way:
 2. **A pipeline is not offered while its tool is too old to run.** WO-0021 bite 4 item 8. Canon's notes on v5.1.8 have a way to do it.
 3. **The Engine builds the Scad pipeline's sandbox,** & not the pipeline. [WO-0018](WO-0018_AFTER_THE_THREE_HOLDS.md) left it for later, after [NCR-0063](../RECORDS/NCR/NCR-0063.md).
 4. **The code checkers find a global that is set & never read.** [CAPA-0005](../RECORDS/CAPA/CAPA-0005.md) action 5.
-5. **HRConvert2 v4.4.10's Scan pipeline & its core's corrections,** in the library & the Example, once it is public. [NCR-0075](../RECORDS/NCR/NCR-0075.md).
+5. **HRConvert2 v4.5.0's Scan pipeline & its core's corrections,** in the library & the Example, once it is public. [NCR-0075](../RECORDS/NCR/NCR-0075.md).
 6. **HRProtect's changes to the Engine,** once its next version is public.
 7. **The six wrappers under the tools' old names go,** once HRConvert2 & HRCloud3 run the new ones.
 8. **NumPy's 32 bit `arm` build,** once its command is approved.

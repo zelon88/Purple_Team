@@ -1,4 +1,4 @@
-# WO-0022 HRConvert2 v4.4.10: what reading it by hand found, & what v4.4.9 left
+# WO-0022 HRConvert2 v4.5.0: what reading it by hand found, & what v4.4.9 left
 
 **ID:** WO-0022
 **Status:** READY
@@ -86,3 +86,5 @@ The record of the hand inspection is AUD-0004, written by the chat, & comes with
 Each item has shipped, or has an order of its own, & its record is closed.
 
 2026-12-23, recorded by the Quality Manager. **Written again,** with the hand inspection's findings sorted. Part B is the order as it stood this morning, with its numbers, & its item 7 went to canon.
+
+2026-12-23, recorded by the Quality Manager. **The version is v4.5.0,** & not v4.4.10, by the Owner: "we've never done a pin like that 4.4.10 I think we should bump to 4.5.0." [SOP-005](../SOP/SOP-005_RELEASE.md) rule 1 has it for every product. What the version holds does not change.
