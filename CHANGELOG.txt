@@ -1010,3 +1010,10 @@ REL-HRCloud3-v1.1.6: PASS, on re-inspection of its third final.
 -NCR-0069: a note of what it does in HRCloud3, which its record did not say. The repair can put the libraries back to their default, & an encrypted one then keeps new files in the clear. v1.1.5 does the same.
 -Dated notes on NCR-0064 & NCR-0042, met in that final & closing with a release, & on NCR-0065, which a check of the size alone would not correct.
 -TR-HRCloud3: T-HRCLOUD3-003 & 020's copies in the third final are calibrated, expiring 2028-01-01.
+
+--------------------
+COMMIT 12/23/2026
+HOLD-0007 is released. HRCloud3 v1.1.6 may go out.
+
+-HOLD-0007, HRCloud3 v1.1.6: released. Every ground by correction, & NCR-0069 by the Owner's concession, given again with what it does in HRCloud3 written beside it.
+-WO-0020: a test for HRCloud3's case, where the setting that is missed is the libraries.
