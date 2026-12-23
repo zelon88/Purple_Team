@@ -30,3 +30,5 @@ HRCloud3 still carries canon v5.1.5. Its own Storage & App Cores go to canon by 
 ## Done means
 
 Each item has shipped, & its record has HRCloud3's part closed.
+
+2026-12-23, recorded by the Quality Manager. **[NCR-0076](../RECORDS/NCR/NCR-0076.md), item 1, is HRCloud3's too:** a server set to one of 128 time zones does not run it. Canon writes the correction, [WO-0024](WO-0024_CANON_AFTER_V518.md) part 1. The sync takes the newest canon that has passed its inspection as it begins. Where that one does not have it yet, it comes with the sync after.
