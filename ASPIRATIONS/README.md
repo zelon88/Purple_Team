@@ -52,3 +52,4 @@ Added when DONE.
 | [ASP-0012](ASP-0012_STAKEHOLDER_VETO.md) | Stakeholders with a veto, chosen by election | IDEA |
 | [ASP-0013](ASP-0013_QC_APPLICATION.md) | A QC application that runs the whole Engine | READY |
 | [ASP-0014](ASP-0014_DISSIMILAR_TWINS.md) | A tool that gates a release has a twin | IDEA |
+| [ASP-0015](ASP-0015_RESIZE_AND_KEEP_THE_FORMAT.md) | Resize or turn a picture & keep its format | IDEA |

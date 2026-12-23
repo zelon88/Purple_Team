@@ -1074,3 +1074,18 @@ Every procedure is in force, says what we do, & is held to its place. Merging th
 -New ASP-0014, dissimilar twins, which stood in SOP-007 as a proposal. The older aspirations name their product.
 -NCR-0069, NCR-0071 & REL-HRConvert2-v4.4.9: the three release pages open with the warning the concession promised, & v4.4.9 is tagged & on Docker Hub, with FFMPEG in both images.
 -New TOOLS/templates/inspection_handoff.md, the Inspector's prompt, for a first inspection & for a re-inspection.
+
+--------------------
+COMMIT 12/23/2026
+HRConvert2 v4.4.9, read by hand: what it found is sorted.
+
+-New NCR-0074: an upload to HRConvert2 writes over a file of the same name. Major.
+-New NCR-0075: a scan of a file that is gone says that no infection was detected. Major.
+-New NCR-0076: a server set to one of 128 time zones runs none of our products, & the turn of the day loses a visitor's files. Major. Each has a way round it until then.
+-New NCR-0077: HRConvert2 ships a config.php that was left behind at v4.4.5. Major.
+-New NCR-0078: what the reading found besides, & the lines that are not so.
+-New NCR-0079, a stub.
+-New CAPA-0005: the oldest code is read whole, & tried the way people use it.
+-WO-0022 is written again for HRConvert2 v4.4.10: the hand inspection's corrections, what v4.4.9 left & canon v5.1.8, in an order that builds nothing twice.
+-New WO-0024 for canon: five faults of the Engine's, which every product takes, & what v5.1.8 left, for the Owner to add or leave.
+-WO-0021 & WO-0023: a note each. New ASP-0015: resize or turn a picture & keep its format.
