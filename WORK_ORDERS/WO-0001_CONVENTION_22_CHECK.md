@@ -1,7 +1,7 @@
 # WO-0001 A check for convention 22
 
 **ID:** WO-0001
-**Status:** IN PROGRESS
+**Status:** DONE
 **For:** Canon (the HRProprietary chat)
 **Size:** Medium. One new check in each checker, its negative tests, & one pass over the call sites it reports.
 **Answers:** AUD-0003, ASP-0008
@@ -88,3 +88,5 @@ Plant each in a test copy & see the check fail:
 ## Afterwards
 
 The applications take the check at their next canon sync. Purple Team then marks convention 22 **E** in AUD-0003's successor & closes ASP-0008's first item.
+
+2026-12-23, recorded by the Quality Manager. **Done.** HRProprietary v5.1.7 is public with it, #27. Both checkers hold it, `ABOUT_QUALITY_CONTROL.txt` lists it with what it cannot see, & convention 22 names the phrase. The products take it at their next sync.

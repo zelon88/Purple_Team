@@ -30,3 +30,5 @@
 ## Done means
 
 A canon release carries it, & its Inspector saw each test fail without it. NCR-0069 closes when each product has taken it. HRCloud3's README.md says that the repair "keeps every value you set", which is so from then on.
+
+2026-12-23, recorded by the Quality Manager. It is the first item of [WO-0021](WO-0021_CANON_NEXT.md).

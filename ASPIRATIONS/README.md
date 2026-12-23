@@ -42,7 +42,7 @@ Added when DONE.
 | [ASP-0002](ASP-0002_SCRIPT_CSP.md) | A script Content-Security-Policy with nonces | SHAPED |
 | [ASP-0003](ASP-0003_FORK_EXIT_CHECK.md) | Every manifest entry pointing at a fork names its exit | SHAPED |
 | [ASP-0004](ASP-0004_AUTOMATE_THIS_REPOSITORY.md) | Run this repository's checks without anyone remembering to | DONE |
-| [ASP-0005](ASP-0005_ENGINE_NAMED_QC_TOOLS.md) | Give the shared QC tools Engine names | SHAPED |
+| [ASP-0005](ASP-0005_ENGINE_NAMED_QC_TOOLS.md) | Give the shared QC tools Engine names | DONE |
 | [ASP-0006](ASP-0006_UNTRUSTED_READER_TEST_KIT.md) | A standard test kit for every reader of untrusted files | SHAPED |
 | [ASP-0007](ASP-0007_REPOSITORY_SECURITY_CHECKLIST.md) | A security checklist every repository passes, checked by a tool | SHAPED |
 | [ASP-0008](ASP-0008_BOUNDARY_RULE_CHECKS.md) | Checks for the boundary rules | SHAPED |

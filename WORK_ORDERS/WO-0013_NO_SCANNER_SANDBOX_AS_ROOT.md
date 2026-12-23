@@ -1,7 +1,7 @@
 # WO-0013 HRProtect never builds a scanner's sandbox as root
 
 **ID:** WO-0013
-**Status:** READY
+**Status:** IN PROGRESS
 **For:** HRProtect
 **Size:** Large: a design for the Owner to freeze, then the scan's staging, its sandbox & how a scan is stopped
 **Answers:** NCR-0035, correction 2
@@ -31,3 +31,5 @@ The Owner decided on 12/19 that the whole fix is HRProtect's next version: never
 ## Done means
 
 An HRProtect release carries it, & its inspection under WI-003 saw the tests pass & fail as above. The approvals of ClamAV & ScanCore for HRProtect are then judged again under [SOP-008](../SOP/SOP-008_DEPENDENCY_APPROVAL.md), which ends an approval for a use when another account runs it.
+
+2026-12-23, recorded by the Quality Manager. HRProtect's chat has it.

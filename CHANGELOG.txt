@@ -1027,3 +1027,16 @@ HRConvert2 v4.4.9 pushed: register, NCR-0011, NCR-0029 & NCR-0067 closed. NCR-00
 -NCR-0037, NCR-0040, NCR-0043, NCR-0046, NCR-0047, NCR-0051, NCR-0062 & NCR-0063: HRConvert2's part is public, & canon's is left. HOLD-0005's promise for v4.4.9 is kept.
 -New NCR-0071, Major: the Docker image's check passes an image that cannot do its work. #189's image for amd64 had no FFMPEG & passed, & one on December 4th refused every command & passed. No release had either. Until the check is corrected, the Quality Manager reads what master's image says of itself before a version is tagged.
 -WO-0015 is done. WO-0019 waits for the Owner's four decisions alone.
+
+--------------------
+COMMIT 12/23/2026
+HRProprietary v5.1.7 & HRCloud3 v1.1.6 pushed, & a sweep of every open record. WO-0021, WO-0022 & WO-0023.
+
+-TR-HRProprietary & TR-HRCloud3: each entry takes its release pull request's commit, bf5b46d & 51acf12. Each blob was compared.
+-Fifteen NCRs are closed: NCR-0014, 0026, 0036, 0039, 0040, 0041, 0042, 0045, 0046, 0047, 0051, 0052, 0053, 0063 & 0064. NCR-0041 says what the lost records cost, which waited for the release.
+-NCR-0009, 0010, 0027, 0037, 0038, 0043 & 0062: what is met, & what is left.
+-New WO-0021, canon's next version, in four bites: the configuration utility first, HRDyno's part 1, what the products hold & canon does not, & the small things. It says how HRDyno comes into canon.
+-New WO-0022 & WO-0023, HRConvert2's & HRCloud3's next versions, so that no open correction is kept in a note alone.
+-WO-0001, WO-0012 & WO-0018 are done. WO-0013 & WO-0014 are in progress. WO-0016 is folded into WO-0021.
+-ASP-0005 is done, as built in canon v5.1.7. Notes on ASP-0001, 0003, 0004, 0008, 0009, 0010 & 0013.
+-drift_check.py tells a product that holds an older copy of canon's, unchanged, from one that has drifted, & says BEHIND. It reads a file canon renamed under its old name until the product takes the new one. It printed 18 failures that were none. Six new negative tests, 94 in all. NCR-0053 item 4.

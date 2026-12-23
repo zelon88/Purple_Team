@@ -61,6 +61,29 @@ expect 1 "drift: ur stamp in the text declares nothing" $D "$WORK/clones" "$WORK
 makeClones; printf '<?php\n$ToolVersion = '"'"'v1.0.0ur'"'"';\n' > "$WORK/clones/AppA/Tools/check.py"
 expect 0 "drift: ur version variable is declared" $D "$WORK/clones" "$WORK/manifest.txt"
 
+# Canon with a history: the tool as it was, then changed, & then renamed.
+canonCommit() { git -C "$WORK/clones/Canon" add -A && git -C "$WORK/clones/Canon" -c user.name=t -c user.email=t@t commit -q -m next; }
+makeHistory() {
+  makeClones
+  git -C "$WORK/clones/Canon" init -q; canonCommit
+  printf 'shared tool v1.1.0\n' > "$WORK/clones/Canon/Tools/check.py"; canonCommit
+}
+
+makeHistory
+expect 0 "drift: an older copy of canon's is behind, & passes" $D "$WORK/clones" "$WORK/manifest.txt"
+[ "$(grep -c '^BEHIND' "$WORK/out.txt")" = 2 ] && { echo "PASS  drift: older copies reported BEHIND"; PASS=$((PASS + 1)); } || { echo "FAIL  drift: older copies not reported BEHIND"; FAIL=$((FAIL + 1)); }
+
+makeHistory; printf 'local edit\n' >> "$WORK/clones/AppA/Tools/check.py"
+expect 1 "drift: an older copy that was changed fails" $D "$WORK/clones" "$WORK/manifest.txt"
+
+makeHistory; rm -rf "$WORK/clones/Canon/.git"
+expect 1 "drift: without canon's history an older copy fails" $D "$WORK/clones" "$WORK/manifest.txt"
+
+makeHistory; git -C "$WORK/clones/Canon" mv Tools/check.py Tools/engine.py; canonCommit; sed -i 's|^shared .*|shared  Tools/engine.py was Tools/check.py|' "$WORK/manifest.txt"
+expect 0 "drift: canon's old name is behind until the new one is taken" $D "$WORK/clones" "$WORK/manifest.txt"
+printf 'local edit\n' >> "$WORK/clones/AppB/Tools/check.py"
+expect 1 "drift: a changed copy under the old name fails" $D "$WORK/clones" "$WORK/manifest.txt"
+
 makeClones; rm "$WORK/clones/AppB/Tools/check.py"
 expect 1 "drift: missing copy fails" $D "$WORK/clones" "$WORK/manifest.txt"
 

@@ -14,3 +14,5 @@ Write down, once, the response headers every HonestRepair page must carry while 
 Cost: one baseline file & one shared test in canon. HRCloud3 v1.1.2 already has most of the test.
 
 2026-12-09, MN-0002. Approved for Canon: bring HRCloud3 v1.1.2's header tests up to a canon baseline.
+
+2026-12-23, recorded by the Quality Manager. Not in canon yet. It is offered to the Owner in [WO-0021](../WORK_ORDERS/WO-0021_CANON_NEXT.md).

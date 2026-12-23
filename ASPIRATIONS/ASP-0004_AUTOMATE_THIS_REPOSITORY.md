@@ -13,3 +13,5 @@ Today the checks in `TOOLS/` run when someone runs them. Options:
 The Owner decides.
 
 2026-12-09, MN-0002. Built: `.github/workflows/checks.yml`, with no third party action.
+
+2026-12-23, recorded by the Quality Manager. Since then the same workflow also holds records to their identity, the dependency register to its rules & each release to Docker Hub.

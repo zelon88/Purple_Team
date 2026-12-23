@@ -19,3 +19,5 @@ Every file's header block copies canon's template, `Documentation/CODING_CONVENT
 ## Done means
 
 Canon's `CODING_CONVENTIONS.txt` carries both. Each product takes it with its next copy of canon's conventions, which for HRConvert2 is NCR-0024's correction 2.
+
+2026-12-23, recorded by the Quality Manager. It is in [WO-0021](WO-0021_CANON_NEXT.md), bite 4.

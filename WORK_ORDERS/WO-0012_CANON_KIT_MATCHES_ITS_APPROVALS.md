@@ -1,7 +1,7 @@
 # WO-0012 Canon takes HRConvert2 v4.4.8, & runs what its approvals approve
 
 **ID:** WO-0012
-**Status:** IN PROGRESS
+**Status:** DONE
 **For:** Canon
 **Size:** Large
 **Waits for:** nothing. HRConvert2's reconciliation kit is in Town_Archive.
@@ -58,3 +58,5 @@ Each fault is planted in a scratch copy.
 ## Done means
 
 A canon release carries it, & its Inspector saw the tests above. NCR-0036 & NCR-0026 close, canon's part of NCR-0014 is met, & so is its half of WO-0007. [WO-0014](WO-0014_HRDYNO.md) then has what it starts from.
+
+2026-12-23, recorded by the Quality Manager. **Done.** HRProprietary v5.1.7 is public with it, #27, & its inspection saw the tests. NCR-0026 & NCR-0036 are closed, & canon's parts of NCR-0014 & WO-0007 are met.
