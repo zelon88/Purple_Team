@@ -307,3 +307,176 @@ The rest is what the notes say it is:
 - Each of #99's six tools is calibrated, so a re-inspection is of what the correction touches.
 
 HOLD-0007 says what releases it. v1.1.5, as published & tagged, is not affected by findings 1 or 3. It has 2 & 4.
+
+## Re-inspection, 2026-12-23: the second final
+
+**Result:** HOLD, on re-inspection of the second final
+
+The hold's four grounds are corrected as it found them, & the checks that hold them were seen to fail on the first final. What v1.1.6 promises of a write over was then held to a disk whose power was cut, & to a share with no room left. On both, a save over a note can still leave neither the old text nor the new: [NCR-0064](../NCR/NCR-0064.md), finding 10. v1.1.5 does the same. The Owner had closed this round's list, but for a way to lose a user's file, which was his to decide. He was told at 9:25 PM EST on 12/22, & of the second half of it at 9:50. He had not answered when this was written, so the result is what the evidence gives. He may still release v1.1.6 as it is, by a concession written into the hold.
+
+- **Inspector:** Claude Opus 5.6 at maximum effort, as the Owner stated in the hand-off, in a fresh chat that built nothing & did not make the first inspection. Its context was carried on by a summary twice.
+- **Built by,** as the notes say: Claude Opus 5.6 at maximum effort, in the HRCloud3 chat, over the first final, which Claude Opus 5.5 built.
+- **Scope:** what changed from `498ab0b`, by the steps of WI-003 it touches. The first inspection's numbers stand for every file that is the same byte for byte.
+- **Received:**
+  - The final, `hrcloud3/v1.1.6-final`, commit `c24beafbe812c4bf942f13d90832f7f58172ea1f`, git tree `3c8f462084f94aec3aa9fb7cf4544edced9a879e`. `git -c tar.umask=022 archive` of it, by git 2.43.0, is SHA-256 `46ae989950af7ec4169053c7ea8c37d81d7acd151923e93a811342d385af4bec`, the notes' own: 383 files, each 644, & no link.
+  - From `498ab0b`: 21 files, 2 of them new, 2,019 lines in & 295 out, no mode changed & nothing under `.github/`. From the base, 51 files, 15 new & 36 changed, 4,588 in & 326 out. The notes' own counts.
+  - The status notes & the security brief, as written at 7:27 PM EST, `FIXES.md`, & the Quality Manager's prompt, in Town_Archive. [Purple_Team #112](https://github.com/zelon88/Purple_Team/pull/112), which merged as this inspection began, so its record is built on `main`.
+  - The Owner's word that the list of open embargoes, given privately, is whole, & that he means to tag v1.1.6.
+- **Where things stand.** At 8:33 PM EST every marker, commit & tag was where the notes & the prompt say, but for Purple_Team, whose #110 to #112 had merged. Every blob TR-HRCloud3 names is that file's blob in the final.
+- **The date line.** The CHANGELOG reads `COMMIT 12/22/2026`. Of this tree with that one line changed & nothing else, the git tree is `3d6a41693cd97c130ad9d0052b3e81b9bca8820d` for `12/23/2026` & `4424f45dafb1aa99a5346eb718d6f51a516a171e` for `12/24/2026`. Either would be the tree inspected here. A release that corrects finding 10 has another.
+
+### The four grounds
+
+**1. A write over on a share, NCR-0041: corrected as the hold found it.** T-HRCLOUD3-021 passed 14 of 14 on Samba 4.19.5's share at SMB 3.1.1, mounted with the server's inode numbers & with `noserverino`, on the kernel's NFS server's at 4.2 & at 3, & on ext4. On `498ab0b` it fails 12 of 14 on SMB & 9 on NFS 4.2. The rest is by tests of the Inspector's own, not registered, with HRCloud3 behind Apache 2.4.58 & PHP's own module:
+
+| A write over | The new final, on SMB, NFS 4.2, NFS 3 & ext4 | `498ab0b`, on SMB | `498ab0b`, on NFS 4.2 |
+| :--- | :--- | :--- | :--- |
+| Eight times, each naming the last version, & once naming none | Written each time | The note is gone from the first on | `busy` each time |
+| Naming an older version | `changed`, & the note as it was | The note is gone | `busy` |
+| While 6 MB of the file are downloaded, three times | Written, read so at once & after, & the download whole | `upload-failed`, & the file gone once the download ended | `busy` |
+| From six pages at once, naming one version, ten times | One written each time, & kept. The other five `changed` | The note is gone | `busy` |
+| Of a record a library keeps, ten times, as another program reads it | Kept 10 of 10 | Kept 5 of 10 | Kept 10 of 10 |
+
+- **Stopped.** A write over was killed just before each change it makes to a disk, one after another, with a sweep after each: 30 changes on SMB, 15 on NFS 4.2, both again with a download of the file under way, & 31 on SMB with the library at the user level. Every time the note held the old text or the new. Killed between the old file being set aside & the new one taking its name, nothing had the name until the sweep, which put the old one back & said so. No file on the share held the note's name in the clear.
+- **The two machines.** T-HRCLOUD3-021 passed first on Ubuntu 24.04's own kernel, 6.8.0-163-generic, in a virtual machine, on SMB & on NFS 4.2. Everything above was then tried on a kernel built from that one's source, which runs as a program, & so at full speed.
+- **What it does not hold yet** is an NFS share with too little room left for the account, where a write over is answered `written` & leaves neither text. That is the second half of finding 10.
+
+**2. `-u`, NCR-0042: corrected.** `-u`, `-u=edge`, `-u=<tag>` & `--update` were run from an installation of v1.1.5 & from one of the new final, with updates turned on & a stand-in for curl that answers as GitHub does. Each downloaded the release, stopped at error 29006, exited `1` & changed nothing, file for file, but the command line's own log. As shipped, with updates off, `-u` stops before it asks for anything, with error 29009. README.md's *Upgrading*, which the two security files name now, was walked over v1.1.5 by hand: step 8, below. One older line of README.md still counts self updating among what the Engine already gives HRCloud3: finding 12.
+
+**3. Notes: corrected.** In Chrome for Testing 158.0.8127.107, with somebody typing through each case & a second device writing: the hold's three cases, & the notes' two more. Each of the seven ways they can end, *Keep mine* & *Show theirs* among them, was run six times. Nothing typed was lost, nothing written on the other device was written over unseen, & *New note* made one note however often it was pressed. On `498ab0b` the same test lost words, wrote over the other device's, or made notes nobody asked for, in all seven.
+
+**4. A reload, NCR-0045: corrected.** With the page's own timer, as the first inspection had it:
+
+| How the page is left | The next page comes after | The new final, signed out | `498ab0b`, signed out |
+| :--- | ---: | :--- | :--- |
+| A reload | 8 seconds | 0 of 5 | 5 of 5 |
+| An address | 8 seconds | 0 of 5 | 5 of 5 |
+| A link, & one of the page's own buttons | 8 seconds | 0 of 5 each | |
+| A reload | 2 seconds | 0 of 18 | 6 of 18 |
+| An address | 2 seconds | 0 of 18 | |
+
+No trade was begun while a next page was awaited, & the log held no warning. A page that says it is being left & stays, as for a download, traded its key again after 22 & 23 seconds, then every six, & was signed in still. A copy of a spent key still ends the sign in, whether it is sent with another number or with none, & so does the old key sent again with its own number once the new one has been traded. A page reloaded again before it is back is another matter, & older: finding 13.
+
+### What else changed
+
+- **Findings 6 to 9 are answered.** `holdStorageFile()` returns its sanity check, & its caller acts on it. The wait of about two seconds & the folder the bar goes back to each have a check, seen to fail as F116-31 & F116-40, which are I116-06 & I116-05. The browser check's two races are gone, & a third in its trash step: no run of it here met one. README.md's line on the user level is in CLR-0007's words.
+- **A library's own records on SMB** are written again until they have their name, for about two seconds. In the table above, & held by F116-42.
+- **T-HRCLOUD3-021, the share test,** does what TR-HRCloud3 says of it. It is calibrated below.
+- **Two pages at once:** a write over that looks for a file while another has it set aside waits, & is not answered `missing`. T-HRCLOUD3-021 did it 15 times on each share, & the Inspector's own test 15 times with six pages. F116-43 to F116-45 hold it.
+- **The stamps & documents** are under *Traceability*.
+
+### Gates, suites & pages
+
+Each by its registered command, on the final's tree. Ubuntu 24.04, PHP 8.3.6, Python 3.13, bubblewrap 0.9.0. PHP was moved by Ubuntu's own update to `8.3.6-0ubuntu0.24.04.15` as `php-cgi` was installed, before anything ran.
+
+| Check | Result | The first final |
+| :--- | :--- | :--- |
+| T-HRPROPRIETARY-001 `hrconvert2-check.py` | Every check passed, 107 PHP files | The same |
+| T-HRCLOUD3-018 `hrconvert2-check.sh` | Every check passed, 109 PHP files | The same |
+| T-HRPROPRIETARY-003, the doc checker | 38 findings, exit 1, the base's | The same but for their line numbers |
+| T-HRPROPRIETARY-004, the message checker | Every check passed: 770 warnings, 359 errors, 775 documented | 769, 359 & 774. The new warning is the lock's, & is documented |
+| T-HRPROPRIETARY-005 `--check` | 69 findings, 39 UNAUDITED & 30 OFFPOLICY, the base's line for line | The same |
+| `TOOLS/approval_check.py HRCloud3 <tree>`, at `350fd05` & again at `a29414c` | `30 record(s), 66 OK, 7 BEHIND, 0 OUTSIDE, 64 OPEN, 0 FAIL` | 71 OK & 2 BEHIND at `e5eb317`. The register moved, & not HRCloud3: the seven are LibreOffice twice, ImageMagick four times & Tesseract, & HRCloud3 runs none of them |
+| T-HRCLOUD3-007, every suite | All 21 pass, 2,621 checks, each count the Evidence's | 2,595 |
+| T-HRCLOUD3-001 & 003 of this final, on `498ab0b`'s code | 4 of 308 & 22 of 279 fail, as the Evidence says, a write over on NFS & on SMB among them | |
+| T-HRCLOUD3-008 of this final, on `498ab0b`'s code, in mode none | 10 checks fail: the hold's three cases of ground 3, what is typed as a new note is made, ground 4's reload & address, & a page that stays after all | |
+| T-HRCLOUD3-008 to 010, in Chrome for Testing 158.0.8127.107, one mode at a time & beside nothing else | none 317, install 296, user 330, choice 354, compress 308 & mark 317, with no problem in any. The Evidence's counts | 284, 272, 306, 330, 284 & 284 |
+| T-HRCLOUD3-011, vnu | 541 pages, no error | 433 |
+| T-HRCLOUD3-015, the upgrade test, from the base | 16 of 16 | 16 of 16 |
+
+Not run again, as the prompt allows, because no number here differs from the Evidence's: its ten rounds, the second browser, `v1.1.5.json` & `v1.1.4.json`.
+
+### Planted faults
+
+By T-HRCLOUD3-012, in scratch copies of the final, the browser's in Chrome for Testing 158.0.8127.107, in two copies side by side. **`v1.1.6.json`:** all 48. 44 of its 45 faults were killed by the check each names, & its 3 controls survived. The other is F116-38, NCR-0045. Planted alone, twice, it was killed by the check it names. Beside another run it was killed by the check next to that one: observation 3. Each copy matched the final file for file afterwards. The Inspector's own faults, in a list kept outside the tree & not registered:
+
+| Fault | Planted | Tool | Seen |
+| :--- | :--- | :--- | :--- |
+| I116-09 | A write over tries the lock for 0.4 seconds, & not two | T-HRCLOUD3-001 | `KILLED`: `FAIL  a write over a file another write holds waits for it about two seconds, & is answered busy, whether it names a version or not, & changes nothing` |
+| I116-10 | The old file is let go before what was written has its name | T-HRCLOUD3-003 | Caught, by another check than the one the Inspector named: `FAIL  where something takes the name in the moment nothing has it, the write is answered upload-failed, & the file as it was is put back beside what took its name` |
+| I116-11 | A file of more than 4 KiB is known by its inode & its time, & not by what it holds | T-HRCLOUD3-003 | `KILLED`: `FAIL  the version of a file of up to 1 MiB is what it holds, to its last byte, wherever it is & whenever it was written, & reading it leaves the handle where it was` |
+| I116-12 | A page that stays after all holds its trades until its key is dead | T-HRCLOUD3-008 in mode none | `KILLED`: `FAILED  trade-left-stayed  a page the browser said was being left, & which was not, holds its trades & then trades its key before its life is over` |
+| I116-13 | What was written is copied to the note's name, & not given it whole. By hand | T-HRCLOUD3-021 on SMB | 1 of 14 failed: `FAIL  a note is written over twelve times while another program reads it over & over, which finds one whole text or none, & never part of one`, with 33 reads of part of one |
+| – | `v1.1.6.json` itself, with F116-24 naming another fault's check & F116-27's text one character out | T-HRCLOUD3-012 | `KILLED ELSEWHERE` & `NOT PLANTED`, C116-01 `SURVIVED`, & exit `1` |
+
+### Calibration under SOP-007
+
+Each tool #112 left PENDING: it passed the tested tree, failed on faults it exists to catch, one of them the Inspector's, & passed again with the file put back. Each is recorded in its TR-HRCloud3 entry, with its blob, in this pull request.
+
+| Tool | Blob | Passed | Failed on | Passed again |
+| :--- | :--- | :--- | :--- | :--- |
+| T-HRCLOUD3-001 test_hrcloud3 | `67ea5e1` | 308 | F116-07 to 11, 13, 14, 21, 22, 31 & 33, each its named check, & I116-09. C116-02 passed 308 | 308 |
+| T-HRCLOUD3-003 test_storage | `b0c9f60` | 279 | F116-12, 23 to 30, 32 & 42 to 45, each its named check, & I116-10 & I116-11 | 279 |
+| T-HRCLOUD3-008 the browser check | `4b30b77`, with `6ab6504` & `0953513` | The six modes above | F116-16 to 20, 34 to 37 & 39 to 41, each its named check, F116-38 as above, & I116-12. C116-03 passed 317 | none 317 & user 330 |
+| T-HRCLOUD3-020 `v1.1.6.json` | `d020e2d` | 45 faults caught & 3 controls survived | A copy with one entry that names another fault's check, & one whose text is not in its file, each reported as such | – |
+| T-HRCLOUD3-021 the share test | `2f90d9b` | 14 on SMB, twice over, NFS 4.2, NFS 3 & ext4 | On SMB: F116-25, by hand, 6 of 14, the loss of a file while it is downloaded among them, & I116-13. On `498ab0b`, 12 & 9 | 14 on SMB & on NFS 4.2 |
+
+**All five are CALIBRATED, & expire 2028-01-01:** 008 on 2026-12-23, & the other four on 2026-12-22. T-HRCLOUD3-005, 015 & 016 are the same byte for byte as the blobs the first inspection calibrated. A correction that changes one of the five moves its entry again.
+
+### Traceability, drift & embargo
+
+- **Every file is accounted for.** Each of the 21 is in the CHANGELOG's entry, the reconciliation record or both, but `Build/Shares/index.html`, the guard page every folder has, whose blob is the other folders'. Every line the entry gained matches a change, & nothing changed that neither says. The two lines it reworded, on the version & the lock, say what the code does now.
+- **Stamps.** The four new since `498ab0b` are what SOP-005's rule gives: `HRC3-SignIn.js` & `share-cli.php` v1.1.6, ABOUT_AUTHENTICATION.txt v4.2.0ur & `test_storage-cli.php` v5.0.0ur, each canon v5.1.5's own number. Every pin matches the version its file declares, as `-v` & the pin check show.
+- **The reconciliation record** names the ten functions new in the Storage Core & each it changed, & gives each its reason, & so does the code.
+- **The freeze** came at 3:46 PM EST, & the stamps, the documents & the full pass after it, as [NCR-0031](../NCR/NCR-0031.md) asks.
+- **Drift.** `TOOLS/drift_check.py` with the same four clones: 0 failures, exit 0, & the same three declared UNRECON lines as the first time. Of `Resources/Engine`, `storageCore.php` alone changed since `498ab0b`. The Authentication Core, `engine.php` & the kernel are v1.1.5's byte for byte, & the pipelines canon v5.1.5's.
+- **Embargo read.** Against the Owner's list, given privately: every line added since `498ab0b`, `STATUS.md` & #112, by their meaning, & not by a search for names. In the Inspector's reading none bears on an open embargo. What was checked is in Town_Archive, `NOTES/HRCloud3/v1.1.6/INSPECTION_PRIVATE.md`. This record names no open embargo, & does not say how many there are.
+
+### Diff read
+
+Canon's `CODING_CONVENTIONS.txt`, v3.7.8 at `fc58f42`, was read in full first. HRCloud3's copy is canon's byte for byte. All 21 files' diffs were read, every line, & with them, whole: every function of the Storage Core that a write over goes through, from `storeUploadedFileAt()` to `replaceStoredFileAside()`, with `placeStorageItem()`, `returnStoredFile()` & what recovers a stopped write; `writeStorageRecord()`; `notes.js`; & `HRC3-SignIn.js` to the end of `hook()`.
+
+- **What replaces a file on a share does what its prefaces say.** The lock is on this server's own disk. The disk is asked with an empty file of the write's own. The old file is set aside only once the new one & a record of where the old one goes back to are on the disk. A rename whose answer was lost is judged by the version of what has the name. No path was found by which that way loses a file.
+- **What replaces a file in one step does not hand it to the disk first.** `replaceStoredFile()` says nothing of it, & no caller does it. That is finding 10, & how it was looked for.
+- **A page being left.** `leave()` holds its trades until its key has one interval to live, 24 seconds after the page came by default, & ABOUT_AUTHENTICATION.txt says what a page slower than that may meet.
+
+### Open items
+
+- **[NCR-0041](../NCR/NCR-0041.md)** is corrected in this final, seen on real shares. It closes with a release.
+- **[NCR-0042](../NCR/NCR-0042.md)** is corrected in this final, but for the line in finding 12.
+- **[NCR-0045](../NCR/NCR-0045.md)** is corrected in this final, seen with & without its check. HRConvert2's page trades by the same steps, & that part of it is open.
+- **[NCR-0044](../NCR/NCR-0044.md)** is the Owner's to settle. `storageCore.php` is v5.1.0ur still, with other bytes than any build before it, as the rule has it.
+- [NCR-0014](../NCR/NCR-0014.md) & [NCR-0037](../NCR/NCR-0037.md) are open & not claimed.
+
+### Tag-to-tag upgrade, step 8
+
+`v1.1.5` is the one tag. T-HRCLOUD3-015 walks the route from it, 16 of 16. By hand, as README.md's *Upgrading* says: v1.1.5 was unpacked from a zip as GitHub makes one, with Drive at the user level, a second library at none, a storage reserve of the operator's own, a note, a larger file & something in the trash of each, two accounts & three sign ins open. v1.1.6 was unpacked over `Application`, then `--config --repair` & `-fp`. Both exited 0, & so did `-v`. config.php was the same to the byte, & so was every file of the libraries, the keys & the accounts. All three sign ins went on. Every file read back, the sealed ones with no password asked, & a note from v1.1.5 was written over by its version, & refused at the one before.
+
+`-u` installs no release of HRCloud3, as its documents say now. Ground 2 has the walk.
+
+### Claim clearances, step 9
+
+- **[CLR-0003](../CLEARANCES/CLR-0003.md)** holds for this final. T-HRCLOUD3-001 passed its 308 checks under `strace`, & none of the 10,787 `connect()` & `sendto()` calls that 2,163 of its processes made was toward an internet address. Of what the two security files' new lines name, `-u` alone goes out, & only when it is asked to.
+- **[CLR-0007](../CLEARANCES/CLR-0007.md)** holds for this final. README.md's line on the user level gives the condition now. With the library on an SMB share at the user level, no file the share held had the note's name in the clear, the record of a write stopped halfway among them.
+
+Both stay confirmed for v1.1.5 until a release carries this work.
+
+### Findings
+
+Numbered on from the first inspection's.
+
+| # | Finding | Severity | Blocks release |
+| :---: | :--- | :--- | :---: |
+| 10 | **A save over a note can leave neither the old text nor the new.** What a page sent is renamed over the file before it is handed to the disk, & nothing asks whether the disk kept it. On a disk formatted as XFS, a power cut within about half a minute of a save left the note at 0 bytes. On an NFS share whose server had too little room left for the account, the save was answered `written`, & the note held the first part of the new text. v1.1.5 does both. README.md & ABOUT_APPS.txt promise the old file or the new one, "the power going included". [NCR-0064](../NCR/NCR-0064.md) | Major | Yes, HOLD-0007, unless the Owner lets it go by concession |
+| 11 | **An upload to the same NFS share is answered as uploaded, with only part of it kept.** Older than v1.1.6, & canon's Storage Core has the same lines. [NCR-0065](../NCR/NCR-0065.md) | Major | No |
+| 12 | **README.md still counts self updating among what the Engine already gives HRCloud3,** under *What the Engine Already Gives It*, while *Upgrading*, further down, says `-u` installs no release yet. [NCR-0042](../NCR/NCR-0042.md) | Minor | No |
+| 13 | **A page reloaded again before it is back signs its user out,** & says nothing of why. Nothing is lost or exposed. v1.1.5 does the same, & it is not NCR-0045's cause. [NCR-0066](../NCR/NCR-0066.md) | Minor | No |
+
+**Observations,** which ask for nothing:
+1. As shipped, with updates off, `-u` stops with error 29009 & tells its operator to turn them on & run it again. The three documents name 29006, which is what comes once they have.
+2. On an SMB share mounted with `noserverino`, a file of more than 1 MiB is answered `changed` each time a write names the version the last write was answered with. ABOUT_APPS.txt says it may be, & nothing is lost by it.
+3. T-HRCLOUD3-008's check that a page left by a reload comes back signed in takes it for signed in as soon as it is drawn so, before its first trade is answered. Beside other work it can pass with F116-38 planted. The check next to it, that the old page began no trade, does not, so the run fails either way. Its *Limits* say so now.
+4. On NFS a file written over while it is downloaded shows its user a second one beside it, named `.nfs` & a number, until the download ends. That is the old file, which the kernel's own NFS client sets aside. Nothing is lost by it.
+5. **Not tried here:** an SMB server other than Samba, a real NAS, two servers on one share, a file server that loses its own power, & any browser but Chrome.
+
+### Decision
+
+**HOLD,** by [HOLD-0007](../HOLDS/HOLD-0007.md), for finding 10.
+
+The hold's four grounds are corrected as it found them, & so are the first record's findings 6 to 9. The final is the commit, the tree & the 21 files its notes name, & every gate, suite & mode gives the Evidence's result.
+
+Finding 10 is why it stays held. It is in what this final changed, `replaceStoredFile()`, & against what this final promises. A save is answered `written`, or the power goes a moment after one, & the note is gone, old text & new. What releases it is in [NCR-0064](../NCR/NCR-0064.md) & in the hold's notes, & one step corrected both halves of it in a scratch copy.
+
+v1.1.5 loses a note the same two ways, & v1.1.6 makes neither worse. It mends other faults that v1.1.5 has, one of which loses a file as well. So there is a case for releasing it as it is & correcting this next. That case is the Owner's to weigh, & not the Inspector's: a release that can lose a user's file, & says it cannot, does not conform.
+
+If it is corrected, what is to be inspected again is the correction, the checks that hold it, & the documents it touches. The rest of this record stands for every file that is the same byte for byte.
