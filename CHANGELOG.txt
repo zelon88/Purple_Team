@@ -1017,3 +1017,13 @@ HOLD-0007 is released. HRCloud3 v1.1.6 may go out.
 
 -HOLD-0007, HRCloud3 v1.1.6: released. Every ground by correction, & NCR-0069 by the Owner's concession, given again with what it does in HRCloud3 written beside it.
 -WO-0020: a test for HRCloud3's case, where the setting that is missed is the libraries.
+
+--------------------
+COMMIT 12/23/2026
+HRConvert2 v4.4.9 pushed: register, NCR-0011, NCR-0029 & NCR-0067 closed. NCR-0071.
+
+-TR-HRConvert2: v4.4.9's thirteen entries take the release pull request's commit, 948c1e9, whose tree is the tree inspected last. Each blob was compared.
+-NCR-0011, NCR-0029 & NCR-0067 are closed: v4.4.9 is public with their corrections.
+-NCR-0037, NCR-0040, NCR-0043, NCR-0046, NCR-0047, NCR-0051, NCR-0062 & NCR-0063: HRConvert2's part is public, & canon's is left. HOLD-0005's promise for v4.4.9 is kept.
+-New NCR-0071, Major: the Docker image's check passes an image that cannot do its work. #189's image for amd64 had no FFMPEG & passed, & one on December 4th refused every command & passed. No release had either. Until the check is corrected, the Quality Manager reads what master's image says of itself before a version is tagged.
+-WO-0015 is done. WO-0019 waits for the Owner's four decisions alone.

@@ -4,7 +4,7 @@
 **Status:** READY
 **For:** HRConvert2. Canon takes the pipeline.
 **Size:** Medium: a loader to choose, build & have approved, & a test that starts a machine with it
-**Waits for:** HRConvert2 v4.4.9, public, & the Owner's four decisions below
+**Waits for:** the Owner's four decisions below. HRConvert2 v4.4.9 is public
 **Answers:** [NCR-0062](../RECORDS/NCR/NCR-0062.md), correction 3
 **Opened:** 2026-12-22
 
