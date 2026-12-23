@@ -512,3 +512,9 @@ They were looked at this time, & tried where they matter: NCR-0069 has the serve
 WI-003 asks that an upgrade keep an installation's data & settings, & by this step it may not. It takes a comment behind a value & a changed setting after it, so few servers will meet it, & the repair shows the names of what it adds. But a file can be gone before anybody compares the two, & the step is one the release's own note asks for.
 
 **One sentence in that note would answer it for v4.4.9,** & was seen to work: move such a comment to a line of its own before the repair. If that is the correction, what is inspected again is the changed lines alone. The rest of this record stands.
+
+## Pushed, 2026-12-23
+
+Recorded by the Quality Manager. Release pull request: HRConvert2 [#189](https://github.com/zelon88/HRConvert2/pull/189), commit `948c1e993699786729b24bf60958fc9314bf94a5`, tree `f188aea737495d33cd985dc0b0ac05d4aae949c5`, the tree inspected last. The Owner merged it at 3:32 AM EST as `61c7304`, whose tree is the same. It goes out by his concession in [HOLD-0008](../HOLDS/HOLD-0008.md), with [NCR-0069](../NCR/NCR-0069.md) open.
+
+**T-HRCONVERT2-006, which no inspection could run, ran on #189 & passed on both architectures.** Its output was read, & the image for amd64 had no FFMPEG. That is no fault of v4.4.9's, which does not change what builds it, & v4.4.8's pull request had the same: [NCR-0071](../NCR/NCR-0071.md). But for that, each image reports what v4.4.8's published one does, & Ghostscript & PDFInfo beside it.

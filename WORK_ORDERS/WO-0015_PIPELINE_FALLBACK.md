@@ -1,7 +1,7 @@
 # WO-0015 When one pipeline fails, the next gets a fair try
 
 **ID:** WO-0015
-**Status:** IN PROGRESS
+**Status:** DONE
 **For:** HRConvert2
 **Size:** Medium to Large: the Pipeline Core, two pipelines' declarations, a suite, & the end to end test
 **Waits for:** nothing to start, & the dependency approval chat's answer on Blender to finish. It can be built beside [WO-0012](WO-0012_CANON_KIT_MATCHES_ITS_APPROVALS.md).
@@ -56,3 +56,5 @@ The design is the Owner's, with HRConvert2's chat. These four are about safety, 
 ## Done means
 
 An HRConvert2 release carries it, & its inspection under WI-003 saw the tests pass & fail as above. Canon then takes it, in [WO-0016](WO-0016_CANON_TAKES_THE_FALLBACK.md).
+
+2026-12-23, recorded by the Quality Manager. **Done.** HRConvert2 v4.4.9 is public with it, #189, & its inspection saw the tests pass & fail as above. Canon takes it in [WO-0016](WO-0016_CANON_TAKES_THE_FALLBACK.md).

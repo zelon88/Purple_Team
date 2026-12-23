@@ -68,9 +68,9 @@ A work order for a vulnerability still under disclosure is not written here. It 
 | [WO-0012](WO-0012_CANON_KIT_MATCHES_ITS_APPROVALS.md) | Canon takes HRConvert2 v4.4.8, & runs what its approvals approve | Canon | Large | – | IN PROGRESS |
 | [WO-0013](WO-0013_NO_SCANNER_SANDBOX_AS_ROOT.md) | HRProtect never builds a scanner's sandbox as root | HRProtect | Large | – | READY |
 | [WO-0014](WO-0014_HRDYNO.md) | HRDyno, an application that runs the whole Engine | HRDyno's own chat, then Canon | Large, in 4 parts | WO-0012 | READY |
-| [WO-0015](WO-0015_PIPELINE_FALLBACK.md) | When one pipeline fails, the next gets a fair try | HRConvert2 | Medium to Large | – | IN PROGRESS |
+| [WO-0015](WO-0015_PIPELINE_FALLBACK.md) | When one pipeline fails, the next gets a fair try | HRConvert2 | Medium to Large | – | DONE |
 | [WO-0016](WO-0016_CANON_TAKES_THE_FALLBACK.md) | Canon takes the fallback, & approvals get one rule & one clock | Canon | Medium | WO-0015, for item 1. Both public releases, for item 5 | READY |
 | [WO-0017](WO-0017_LOOKING_GLASS.md) | The looking glass, a live view of a running Engine | Canon, then HRProtect for its rows | Medium to Large | – | READY |
 | [WO-0018](WO-0018_AFTER_THE_THREE_HOLDS.md) | What the three holds of December 22nd ask for, & who writes it | HRConvert2, Canon & HRCloud3 | Medium | – | READY |
-| [WO-0019](WO-0019_UEFI_IMAGES_THAT_BOOT.md) | A bootable image boots by UEFI | HRConvert2, then Canon | Medium | HRConvert2 v4.4.9 | READY |
+| [WO-0019](WO-0019_UEFI_IMAGES_THAT_BOOT.md) | A bootable image boots by UEFI | HRConvert2, then Canon | Medium | The Owner's four decisions | READY |
 | [WO-0020](WO-0020_CONFIG_UTILITY_READS_AS_PHP_DOES.md) | The configuration utility reads config.php as PHP does | Canon, first in its next version | Small | – | READY |

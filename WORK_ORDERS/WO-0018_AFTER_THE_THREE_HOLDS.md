@@ -77,3 +77,5 @@ Each hold & each record names its own, & which version it must fail on. Beside t
 ## Done means
 
 The three versions are public, each with its hold released, & every later item is done or has an order of its own.
+
+2026-12-23, recorded by the Quality Manager. HRConvert2 v4.4.9 is public, #189. Canon v5.1.7 & HRCloud3 v1.1.6 have their release pull requests open.
