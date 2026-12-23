@@ -463,3 +463,52 @@ The new final is the commit, the tree & the files its notes name. It answers the
 Finding 9 is in what this final adds, & it is the kind of fault HOLD-0006 held v4.4.8 on: a document that misleads, Major by SOP-003. It is the one instruction that moves the servers there are today to the ImageMagick this release approves, & followed as printed it does not. v4.4.9 loses no conversion by it, & leaves a server no worse than v4.4.8 did. So there is a case for releasing it as it is & giving the right command in what the release tells its users. That case is the Owner's to weigh.
 
 If it is corrected, what is to be inspected again is that one document: the tree's diff, the documents' checker, the embargo read of the lines, & the command run once, as printed, on a server that was upgraded. The rest of this record stands for every file that is the same byte for byte.
+
+## Re-inspection, 2026-12-23: NCR-0067's correction
+
+**Result:** HOLD, on re-inspection of NCR-0067's correction
+
+NCR-0067 is corrected, & nothing else changed. The note's command, run as the installed document prints it on a server upgraded from v4.4.8, built ImageMagick 7.1.2-38. **Another step of the same note holds it.** `--config --repair`, which the note has whoever upgrades by hand run once, can put a setting of the administrator's back to its default. By it, a server set to keep files for good lost one: [NCR-0069](../NCR/NCR-0069.md), finding 12.
+
+Finding 12 is outside what changed & older than this round. The Quality Manager's prompt for this look sends such a finding to a later version, unless it can lose a user's file. This one can. The Owner was told of it at once, & what is done about it is his to decide.
+
+- **Inspector:** the one who wrote the note above, Claude Opus 5.6 at maximum effort, in the same chat. It built none of what answers it. It did the work itself, with no subagent.
+- **Scope:** what changed from `6c10287`, as HOLD-0008's note says & the Owner asked for at 1:59 AM EST on 12/23. He said again that the list of open embargoes is whole, & that he means to tag v4.4.9.
+- **Received:** the final, `hrconvert2/v4.4.9-final` & `hrconvert2/v4.4.9-c16`, commit `f4fc48d97b90f2e7179353b0b5307bb7755d091b`, git tree `f188aea737495d33cd985dc0b0ac05d4aae949c5`, one commit after `6c10287`. `git -c tar.umask=022 archive` of it is SHA-256 `a3bd8b95541d8d2c38d1d55064315e6248217193b1064858de87bd0e72e7878b`: 931 files, 643 mode 644 & 288 mode 755, as before.
+- **Where things stand,** at 2:17 AM: HRConvert2's `master` is `12e6fa1`, with v4.4.8 its newest tag. HRProprietary, HRCloud3, HRProtect & ScanCore are where the note above has them. Purple_Team's `main` is `c98c702`, with HRCloud3's register entries added since #115.
+- **The date line** reads `COMMIT 12/23/2026`. With `12/24/2026` there & nothing else changed, the git tree is `11fc9e14a7b71d066308616b84f3cabb94c33fec`, & would be the tree inspected here.
+
+### The five steps
+
+| Step | Result |
+| :--- | :--- |
+| **1. The difference** from `6c10287` | 2 files, 9 lines in & 8 out: the CHANGELOG's date line, & in `INSTALLATION_INSTRUCTIONS.txt` three commands & the words before them. Lines 318, 337 & 426 name the script in `/DATA/HRConvert2/Application/Documentation/Build`. Every other file is the same byte for byte, with its name & mode |
+| **2. The documents' checker,** T-HRPROPRIETARY-003 | Every check passed, 74 text & 11 markdown documents |
+| **3. Embargo read** of the changed lines & the commit's message | Against the Owner's list, given privately, by their meaning. None speaks of anything on it |
+| **4. Line 426, run once as printed** | On a server installed from the v4.4.8 clone & upgraded by hand, by an administrator's account with `sudo`, with the line taken out of the document the upgrade had installed. Exit `0` in 145 seconds. `magick -version` said 7.1.2-36 before & 7.1.2-38 after, at the commit its approval names. The installation's folder was the same afterwards, name for name & byte for byte |
+| **5. The two older commands** | Both scripts are there, & are the release's byte for byte. `ffmpeg-build.sh` finds the script it needs beside itself, & builds in `/var/tmp`, by reading. They were not run |
+
+`/opt/HRConvert2` is still named where the guide speaks of a new installation, lines 36 to 182, & in the README's two commands for one. No document has an upgraded server run a script from it.
+
+No suite, gate, browser or planted fault was run again, & no tool was calibrated, because no file they read has changed.
+
+### Finding 12, & a correction to the note above
+
+**The note above says that by hand "every setting, account & file was kept".** That was so of that server. It is not so of the repair. Three of its settings had a comment behind the value, & the repair added four settings there, where one was new: the three others were the settings after those three. The Inspector compared the values PHP loads. The three were at their defaults, so nothing differed, & the four additions were not looked at.
+
+They were looked at this time, & tried where they matter: NCR-0069 has the servers, what each was set to & what became of it. The code is the same in v4.4.8, whose administrators meet it too when they run the repair. v4.4.9 has every administrator who upgrades by hand run it.
+
+### Findings
+
+| # | Finding | Severity | Blocks release |
+| :---: | :--- | :--- | :---: |
+| 9 | [NCR-0067](../NCR/NCR-0067.md), from the note above. Corrected | Major | No longer |
+| 12 | **The configuration repair puts the setting after a commented one back to its default,** & says that no existing value is changed. A file set to be kept was lost by it, & a server closed to strangers let one in. Older than this round. [NCR-0069](../NCR/NCR-0069.md) | Major | Yes, HOLD-0008, unless the Owner lets it go by concession |
+
+### Decision
+
+**HOLD,** by [HOLD-0008](../HOLDS/HOLD-0008.md), for finding 12 alone.
+
+WI-003 asks that an upgrade keep an installation's data & settings, & by this step it may not. It takes a comment behind a value & a changed setting after it, so few servers will meet it, & the repair shows the names of what it adds. But a file can be gone before anybody compares the two, & the step is one the release's own note asks for.
+
+**One sentence in that note would answer it for v4.4.9,** & was seen to work: move such a comment to a line of its own before the repair. If that is the correction, what is inspected again is the changed lines alone. The rest of this record stands.
