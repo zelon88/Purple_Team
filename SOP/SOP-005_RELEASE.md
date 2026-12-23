@@ -30,7 +30,7 @@ The methodology itself has a lineage. The Engine's major version counts its gene
 
 ### The version rule
 
-1. **The default is the next PATCH.**
+1. **The default is the next PATCH, & each part stops at 9.** v4.4.9 is followed by v4.5.0, whatever it holds. No release of ours has had a part of two digits.
 2. **Every component whose file changed takes the release's number.** Nothing untouched moves. Four kinds of file have a rule of their own:
    - **A kit example's file** that changed only to move a pin keeps its own stamp. One that changed for more takes canon's number.
    - **A file canon takes from a product byte for byte** keeps the stamp it came with, for as long as it is the same. It takes the release's number when canon changes it.

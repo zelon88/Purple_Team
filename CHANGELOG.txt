@@ -1089,3 +1089,11 @@ HRConvert2 v4.4.9, read by hand: what it found is sorted.
 -WO-0022 is written again for HRConvert2 v4.4.10: the hand inspection's corrections, what v4.4.9 left & canon v5.1.8, in an order that builds nothing twice.
 -New WO-0024 for canon: five faults of the Engine's, which every product takes, & what v5.1.8 left, for the Owner to add or leave.
 -WO-0021 & WO-0023: a note each. New ASP-0015: resize or turn a picture & keep its format.
+
+--------------------
+COMMIT 12/23/2026
+HRConvert2's next version is v4.5.0. Merging this approves the rule.
+
+-SOP-005, rule 1: each part of a version stops at 9, so v4.5.0 follows v4.4.9. No release of ours has had a part of two digits.
+-WO-0022 & WO-0024 name HRConvert2 v4.5.0. What it holds does not change.
+-WO-0009: the Owner approved the header's words.
