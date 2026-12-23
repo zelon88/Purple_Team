@@ -315,3 +315,151 @@ It is held for findings 1 to 4, each Major by SOP-003: the product does the wron
 Findings 5 to 8 are minor, & none blocks: none is a defect in what v4.4.9 does to a user's file. 5 & 7 are the product team's to correct, & 6 & 8 have their records.
 
 The tag waits for HOLD-0008's release & the Owner's acceptance in the release pull request. A correction gives a new tree, which its re-inspection names, & TR-HRConvert2's entries take the commit that is pushed.
+
+## Re-inspection, 2026-12-23: the new final
+
+**Result:** HOLD, on re-inspection of the new final
+
+HOLD-0008's four grounds are corrected, & the check that holds each was seen to fail on the held final. Every gate & suite gives the Evidence's result. **One command in the upgrade note holds it.** The note tells an administrator to build ImageMagick again to close 13 published advisories, & on a server that was upgraded its command builds the old version again: [NCR-0067](../NCR/NCR-0067.md), finding 9. One line corrects it, or the Owner may let it go by a concession written into the hold.
+
+- **Inspector:** Claude Opus 5.6 at maximum effort, as the Owner stated in the hand-off, in a fresh chat that built nothing & did not make the first inspection. Its context was carried on by a summary when it filled. It did the work itself, with no subagent.
+- **Built by,** as the notes say: Claude Opus 5.5 to candidate 6 & the start of 7, & Claude Opus 5.6 from there, in one HRConvert2 chat. The approvals are the dependency approval chat's, Claude Opus 5.6. Each at maximum effort.
+- **Scope:** what changed from `e0945d6`, by the steps of WI-003 it touches. The first inspection's numbers stand for every file that is the same byte for byte. A tag is planned, & the updater & the installer changed, so step 8 was walked again.
+- **Received:**
+  - The final, `hrconvert2/v4.4.9-final` & `hrconvert2/v4.4.9-c15`, commit `6c102875add828cf13b0bb68a00d10051abf0d84`, git tree `0f0f915666ff1dd513d8c8f80a24d73ba33ef9d0`. `git -c tar.umask=022 archive` of it is SHA-256 `1cf7087377d4e8c030e2bab09f0e36676335ea653f69c5353ec3a32627326409`: 931 files, 643 mode 644 & 288 mode 755, none group or other writable & none a link.
+  - From `e0945d6`: 129 files, 5 of them new & none removed, 7,952 lines in & 2,243 out. One changes its mode alone, `hrconvert2-egress.sh`, & nothing under `.github/` changes. From the base, 208 files, 7 new. The notes' own counts, stage by stage as well.
+  - `STATUS.md`, the brief & the plan beside it, & the Quality Manager's prompt, in Town_Archive. The register's entries came as `hrconvert2-v4.4.9-tools-2`, `5e9f88b`, which this pull request carries with `main` merged into it.
+  - The Owner's word that the list of open embargoes, given privately, is whole, & that he means to tag v4.4.9.
+- **The host:** an Anthropic cloud workspace, Ubuntu 24.04.5, two processors & 8 GiB. Installations ran in systemd containers made from Ubuntu's archive, each with Apache 2.4.58, PHP 8.3.6 & bubblewrap 0.9.0. It could not reach python.org or SourceForge, so CPython 3.14.11 was built from its repository by the release's own steps, & Ubuntu's FFmpeg 6.1.1 stood in for the release's build.
+- **The date line.** The CHANGELOG reads `COMMIT 12/22/2026`. Of this tree with that one line changed & nothing else, the git tree is `e6e4c691bf6ad2618f3f736b5b3925e014682f68` for `12/23/2026` & `8bad738c28286a699e5dfe4d631662f688a270cb` for `12/24/2026`. No code, tool or test reads the line, so either would be the tree inspected here. A release that corrects finding 9 has another.
+
+### Where things stand
+
+Read with `git ls-remote` & the REST API at 9:37 & 10:05 PM EST on 12/22, & at 1:37 AM on 12/23, just before the push. HRConvert2's `master` is `12e6fa1`, with v4.4.8 its newest tag. HRProprietary is `fc58f42`, HRCloud3 `32d0d3d`, HRProtect `a1b36f7` & ScanCore `d096c62`. None moved, & neither did a marker of this release's. Purple_Team's `main` did, from `350fd05` to `0ac195e`: canon v5.1.7's re-inspection, a PASS, & HRCloud3 v1.1.6's, a HOLD. Neither asks anything of this release.
+
+### HOLD-0008's four grounds
+
+Each was asked over HTTP, with scans of the Inspector's own, a word & a number on every page. *Clean* is an Ubuntu 24.04.5 with what the release's own setup installs for Images & OCR & nothing more, & the ImageMagick its script builds. The held final ran on a host of the same kind.
+
+| Asked for | The new final, clean, 7.1.2-38 | The new final, 7.1.2-36 | Held, 7.1.2-36 | Held, 7.1.2-38 |
+| :--- | :--- | :--- | :--- | :--- |
+| **1.** Scans of 3 & of 11 pages, automatic & advanced | Every page, in order | The same | Page 1 | Every page |
+| **1.** PDFs of 3 pages to tif, tiff, gif, webp & ico | 3 pictures each | The same | 1 each | 3 each |
+| **2.** Two scans in one request, as long as each other, the shorter first & the longer first, by both methods | Each its own pages, once | The same | Page 1 of each | Fails all six |
+| **3.** A second PDF of the name, with fewer pages & with more, by both methods | Its own pages alone | The same | Page 1 | Fails all four |
+| T-HRCONVERT2-010's Part 4 | 37 of 37 | 37 of 37 | 34 of 37 fail | Not run to its end, its checks of grounds 2 & 3 among those that fail |
+
+- **The check of ground 1** is that Part 4, which hands the installed ImageMagick real PDFs through both pipelines. **A suite holds grounds 2 & 3,** T-HRCONVERT2-022, & fails 59 of its 126 checks on the held final's lines.
+- **What is built is what is approved.** The script, the manifest, the approvals, INSTALLATION_INSTRUCTIONS, ERROR_DESCRIPTIONS & DEVELOPMENT_NOTES name 7.1.2-38 at `66f4398`, & 7.1.2-36 for what came before, alike. The script's SHA-256 is the one ImageMagick's approval 2 holds.
+- **Ghostscript.** The documented install brings it. Taken away, `-v` says FAILED, a scan & a picture of a PDF are refused with 15017 & 8006, & `--setup --install-depends --subsystem=Images` puts it back.
+- **4. The README's bullet** is headed *A supply chain you can check*, & says that each dependency has a record "which says whether it has been audited and approved yet". 88 of the 143 sections are approved & 55 are not audited, as the records say.
+
+### Gates & suites
+
+Each by its registered command, on the final's tree.
+
+| Gate | Result | Match |
+| :--- | :--- | :---: |
+| T-HRPROPRIETARY-001 & 002, both code checkers | Every check passed, 172 & 174 PHP files | ✓ |
+| T-HRPROPRIETARY-003, the doc checker | Every check passed, 74 text & 11 markdown documents | ✓ |
+| T-HRPROPRIETARY-004, the message checker | Every check passed. 792 warnings & 454 errors, 800 documented | ✓ |
+| T-HRPROPRIETARY-005 `--check` | 143 findings, 88 `OFFPOLICY` & 55 `UNAUDITED` | ✓ |
+| `TOOLS/approval_check.py HRConvert2 <tree>` | 88 OK, 0 BEHIND, 0 OUTSIDE, 55 OPEN & 0 FAIL. `--fill` changes no file | ✓ |
+
+**Every suite passes, 26 of 26, each count the Evidence's:** test_approvals 102, test_contract 34, test_depends 97, test_encryption 94, test_events 440, test_events_engine 17, test_events_load 27, test_fallback 56, test_folders 69 & 77 where Ubuntu's Apache is in its place, test_gate 149, test_identity 50, test_install 72, test_kernel 197, test_kernel_without_engine 11, test_limits 31, test_outputs 126, test_pages 54, test_schedule 201, test_session_files 198, test_storage 237, test_update 20 & test_userkeys 85, & HRConvert2's own four. test_fallback's 5.5, which measures a time, failed once while two builds ran beside it, & passed three times on an idle machine.
+
+**On the held final's tree** test_session_files fails 123, test_outputs 59, test_folders 46 of 77, test_update 13 & test_kernel 9, as the Evidence says.
+
+**T-HRCONVERT2-010, whole,** with every subsystem but E-Books installed, on 7.1.2-38: 115 of 115, with 3.22 & 3.23 skipped because NumPy is there. LibreOffice, XeLaTeX & Assimp each did one plain conversion more, read back & right: a text to pdf & docx, a list to xlsx, a tex to pdf, & an obj to dae, stl & glb.
+
+**The egress test, T-HRCONVERT2-005, passes from the tree as released,** for the first time: `EGRESS FILTER PROVED ON THIS HOST`, exit `0`. F06 was caught. [NCR-0011](../NCR/NCR-0011.md).
+
+### Planted faults, & calibration under SOP-007
+
+- **The 83 new since the held final,** F58 to F140: 74 in copies of the tree & 9 in an installation, each caught by the tool it names, & passed again. So were the 21 older ones of the tree, & F06. The other 35 are the first inspection's, & were not repeated.
+- **Sixteen of the Inspector's own.** Fourteen were caught. The two that were not are of things their suites do not measure, & are *Limits* of T-HRCONVERT2-020 & 024 now.
+
+| Tool | Blob | Passed | Failed on | Passed again |
+| :--- | :--- | :--- | :--- | :--- |
+| T-HRCONVERT2-005 | `4bf22c4` | Proved | F06. The filter without its execute bit, as the held final has it; & the pinned address refused too | Proved |
+| T-HRCONVERT2-009 | `eb242ad` | 26 of 26 | F05 & the 90 others that name it. test_folders run in the wrong runner; & a suite that failed a check & exited `0` | Yes |
+| T-HRCONVERT2-010 | `ac6302e` | 115 | F65, F78, F97, F106, F108, F119, F126, F135 & F136, each its named check. A scan's pages handed over last first, 4.1; a boot file not told where the image begins, 5.1; & a render run as another account, 6.5 | Each part |
+| T-HRCONVERT2-014 | `c6aabfd` | 105 faults caught | A copy with one text spoiled, `REFUSED`, & one fault that changes nothing, `MISSED`, exit `1` | Yes |
+| T-HRCONVERT2-017 | `168ff3b` | 197 | Its 3 declared, F49, F138 & F140, & a rule of the kernel's new function taken out: 196 of 197 | 197 |
+| T-HRCONVERT2-020 | `1ee1256` | 31 | A sandbox taken for built by any answer that reads as true, 30 of 31; & OCR not saying that it was refused one, 30 of 31 | 31 |
+| T-HRCONVERT2-022 | `f8b138d` | 126 | Its 32 declared, & a scan's pages put together last first, 110 of 126 | 126 |
+| T-HRCONVERT2-023 | `8a0887a` | 198 | Its 43 declared, & one rule it holds taken out: 195 of 198 | 198 |
+| T-HRCONVERT2-024 | `db7dce5` | 94 | An encrypted file's last chunk sealed as any other: 89 of 94 | 94 |
+| T-HRCONVERT2-025 | `7c65735` | 440 | The kernel's new function refusing every file it wrote whole: stopped, exit `4` | 440 |
+
+**All ten are CALIBRATED on 2026-12-23, & expire 2028-01-01.** 013, 018, 019 & 021 are the blobs the first inspection calibrated. 006 & 008 were not run. The Docker image has still not been seen built. The release's own pull request builds it.
+
+### Traceability, drift & embargo
+
+- **Every file is accounted for.** Each of the 129 traces to the CHANGELOG's entry, by its name, its pipeline or its words, & every line of the entry matches a change.
+- **Stamps & pins** are the notes' table, held to what each file declares: 17 pipelines, 2 shared modules & 52 language packs, the core, the contract & the interfaces at v4.4.9; & the kernel, the Engine, its cores & managers as the reconciliation file says. `build-imagemagick-v7.sh` keeps v4.3.0, because its approval holds it by its bytes. That is an exception to SOP-005's rule 2 & the Owner's call.
+- **Drift.** `TOOLS/drift_check.py`, as the first inspection ran it: 0 failures, 31 OK & 3 declared UNRECON lines, its result exactly.
+- **Embargo read.** Against the Owner's list, given privately: `STATUS.md`, the CHANGELOG's entry, every line the round adds, `hrconvert2-v4.4.9-tools-2`, & what this pull request adds, by their meaning & not by a search for names. The Inspector's reading is in Town_Archive, `NOTES/HRConvert2/v4.4.9/INSPECTION_PRIVATE.md`. This note names no open embargo, & does not say how many there are.
+
+### Diff read
+
+Canon's `CODING_CONVENTIONS.txt` was read in full first. **Every line of the 129 files' diffs was read,** stage by stage, the converters' pipelines closest, & OCR's, Image's & the shared modules whole. No defect was found by reading.
+
+- **The Engine's & the kernel's 28 changed functions** were held to canon v5.1.7's final, `c86ccaa`, token by token with comments & stamps aside. 27 are canon's. `sandboxCommand()` differs by one line, for a sandbox that root builds, as before this round.
+- **The freeze's stage** moved nothing but stamps, pins & the two documents that name them, by a check of the Inspector's own.
+- **test_folders, test_update & the tests' library** are canon's final's byte for byte.
+
+### Open items
+
+A dated note is on each record named.
+
+| Record | Here |
+| :--- | :--- |
+| [NCR-0046](../NCR/NCR-0046.md), [NCR-0047](../NCR/NCR-0047.md) & [NCR-0051](../NCR/NCR-0051.md) | Met, grounds 1 & 3 |
+| [NCR-0029](../NCR/NCR-0029.md) | Met, ground 4 |
+| [NCR-0048](../NCR/NCR-0048.md) | This version carries what its open records promised for it. Closing it is the Quality Manager's |
+| [NCR-0043](../NCR/NCR-0043.md) | Met in v4.4.9's own `-u`. An update to v4.4.9 is still v4.4.8's, finding 10 |
+| [NCR-0062](../NCR/NCR-0062.md), corrections 1 & 2 | Met. Images were started in QEMU 8.2.2: both kinds for BIOS from a CD & the hybrid from a USB disk & a hard disk; & by UEFI firmware, `iso_gpt-boot-x86-64` from a CD & `iso_gpt-boot` from a CD & a USB disk, with a GRUB the archive brought. Without one the four for UEFI are refused, 13110. v4.4.8's, made of the same archives, say `Could not read from CDROM` & `No bootable device` |
+| [NCR-0063](../NCR/NCR-0063.md) | Met. T-HRCONVERT2-010's Part 6 looks inside that sandbox, & fails with the host's lines put back |
+| [NCR-0011](../NCR/NCR-0011.md) | Met, & the test is calibrated |
+
+**The first inspection's findings:** 1 to 4 are the hold's grounds, corrected, & 5 is corrected. 7's two headers are in the notes' table now. 6 & 8 have their records.
+
+### Step 8, the upgrade
+
+v4.4.8 is the newest tag & the previous version, so one route covers both orders. It was installed from its clone, with 7.1.2-36, its listener on, three accounts, one of them disabled, a user's files & a visitor's. Nine settings were changed: two plain values, three with a comment after them, three arrays written over several lines & one on one line. One setting more was the administrator's own. The registered route is T-HRCONVERT2-011's. The other two are by hand & by a stand-in for curl that answers as GitHub does, & are readings.
+
+| Route | What came of it |
+| :--- | :--- |
+| **The drop in,** T-HRCONVERT2-011 | Part 1, 7 of 7 with a drop in of the 206 files whose bytes changed. Part 2, 8 of 8. Every setting, account & file kept |
+| **By hand,** as the v4.4.9 note says | Until `--config --repair` every command stops with 28000 & names the setting. Then every setting, account & file was kept, `-v` exits `0`, & the installation is the release's tree but for `config.php`. NumPy & Ghostscript, taken away, came back by the note's two commands. **The note's command for ImageMagick built 7.1.2-36 again,** finding 9. With the installation's own script it was 7.1.2-38, & T-HRCONVERT2-010 passed 108 of 108, with accounts on & no 3D Models there. Every suite passes from the upgraded tree |
+| **v4.4.8's own `-u`,** on `'latest'` | `Updated to v4.4.9.`, exit `0`. Accounts & files kept, & the tree is the release's. Six settings went back to the default, one more was dropped, & nothing said so, finding 10 |
+| **v4.4.9's own `-u`,** run next on the first route's installation | It kept the values with a comment after them, & named each array it put back & the setting it dropped |
+
+### Claim clearances, step 9
+
+- **[CLR-0001](../CLEARANCES/CLR-0001.md) is re-confirmed.** `config.php`'s two settings are as its evidence says, the same 13 sandbox profiles refuse to run without one, & every program a changed pipeline hands a user's file to, PDFInfo & Ghostscript among them, runs in the sandbox. README lines 40, 169 & 221, which speak of it, did not change.
+- **[CLR-0002](../CLEARANCES/CLR-0002.md) is re-confirmed.** Nothing the 129 files add uses a cookie, a browser's storage, a database or another host.
+- **The README's line on bootable images** says what was started above. **INSTALLATION_INSTRUCTIONS** says nothing either clearance bars.
+
+### Findings
+
+Numbered on from the first inspection's.
+
+| # | Finding | Severity | Blocks release |
+| :---: | :--- | :--- | :---: |
+| 9 | **The upgrade note's command builds the old ImageMagick again.** INSTALLATION_INSTRUCTIONS line 425 runs the script in `/opt/HRConvert2`, the clone the server was installed from, & no upgrade moves it. As printed, on a server upgraded from v4.4.8, it built 7.1.2-36 & said the installation was complete. The note gives it to close 13 published advisories. New in this final. [NCR-0067](../NCR/NCR-0067.md) | Major | Yes, HOLD-0008, unless the Owner lets it go by concession |
+| 10 | **An update from v4.4.8 by its own `-u` still puts back or drops what NCR-0043 names, & says nothing,** because v4.4.8 runs it. No document of v4.4.9 tells whoever updates to compare `config.php` with the one in `Last-Installed-Version`. The same as REL-HRProprietary-v5.1.7 finding 13. [NCR-0043](../NCR/NCR-0043.md)'s note | Minor | No |
+| 11 | **A model asked for in one of six formats Blender cannot write goes to its pipeline first,** is refused with 9104, & is then made by the Model pipeline. The user is given the right file, & the log an error. v4.4.8 does the same. [NCR-0068](../NCR/NCR-0068.md) | Minor | No |
+
+10 & 11 are older than this round, & are for a later version.
+
+### Decision
+
+**HOLD,** by [HOLD-0008](../HOLDS/HOLD-0008.md), for finding 9.
+
+The new final is the commit, the tree & the files its notes name. It answers the hold's four grounds as the hold words them, its numbers are the Evidence's, its ten tools are calibrated, & an installation of v4.4.8 becomes it with its settings, accounts & data.
+
+Finding 9 is in what this final adds, & it is the kind of fault HOLD-0006 held v4.4.8 on: a document that misleads, Major by SOP-003. It is the one instruction that moves the servers there are today to the ImageMagick this release approves, & followed as printed it does not. v4.4.9 loses no conversion by it, & leaves a server no worse than v4.4.8 did. So there is a case for releasing it as it is & giving the right command in what the release tells its users. That case is the Owner's to weigh.
+
+If it is corrected, what is to be inspected again is that one document: the tree's diff, the documents' checker, the embargo read of the lines, & the command run once, as printed, on a server that was upgraded. The rest of this record stands for every file that is the same byte for byte.
