@@ -25,12 +25,13 @@ A tool here is the copy in this repository at the commit that is read. Git keeps
 | T-PURPLE-008 | `TOOLS/inspection_scope.py` | Reader | CALIBRATED | 2028-01-01 |
 | T-PURPLE-009 | `TOOLS/cell/cell.sh`, with `fetch.sh` | Harness | CALIBRATED | 2028-01-01 |
 | T-PURPLE-010 | `TOOLS/cell/inspect.py`, with `TOOLS/cell/inside/` | Harness | CALIBRATED | 2028-01-01 |
+| T-PURPLE-011 | `TOOLS/document_check.py` | Checker | CALIBRATED | 2028-01-01 |
 
-## T-PURPLE-001 to 007 The checkers
+## T-PURPLE-001 to 007, & 011 The checkers
 
 - **Measures, run & limits:** as each one's part of [`TOOLS/README.md`](../../TOOLS/README.md) says, & its own header.
 - **Needs:** Python 3 & git. `publish_check.py` reads GitHub & Docker Hub. `record_check.py` needs a full clone, & `drift_check.py` canon's with its history.
-- **Can fail:** 94 negative tests: 33 of `approval_check.py`, 21 of `drift_check.py`, 16 of `release_gate.py`, 9 of `record_check.py`, 7 of `embargo_check.py`, 5 of `publish_check.py` & 3 of `link_check.py`. Each hands the checker a good case or one with a fault planted, & expects one answer.
+- **Can fail:** 106 negative tests: 33 of `approval_check.py`, 21 of `drift_check.py`, 16 of `release_gate.py`, 12 of `document_check.py`, 9 of `record_check.py`, 7 of `embargo_check.py`, 5 of `publish_check.py` & 3 of `link_check.py`. Each hands the checker a good case or one with a fault planted, & expects one answer.
 - **Twin:** none. Each reads plain text by a few rules, & its negative tests are what stands in for one.
 - **Status:** CALIBRATED on 2026-12-23, by the Quality Manager. Expires 2028-01-01.
 

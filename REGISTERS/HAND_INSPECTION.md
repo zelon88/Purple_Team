@@ -1,8 +1,9 @@
 # Hand Inspection Register
 
 **ID:** REG-003
-**Status:** DRAFT
+**Status:** EFFECTIVE
 **Owner:** Justin Grimes (zelon88)
+**Effective:** 2026-12-23, approved by the Owner
 
 Each line is one component read in full, by hand, under [SOP-006](../SOP/SOP-006_PLANNING_AND_QUALITY_CYCLE.md). Choose next whatever has never been read, then whatever was read longest ago.
 

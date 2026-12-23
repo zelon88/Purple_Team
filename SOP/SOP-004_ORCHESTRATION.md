@@ -1,8 +1,9 @@
 # SOP-004 Orchestration: choosing the next job
 
 **ID:** SOP-004
-**Status:** DRAFT
+**Status:** EFFECTIVE
 **Owner:** Justin Grimes (zelon88)
+**Effective:** 2026-12-23, approved by the Owner
 
 ## Purpose
 
@@ -51,11 +52,11 @@ This ties the pace of building to the pace of inspection. Quota still decides ho
 
 A version goes through these steps in this order:
 
-1. **Build.** Make the change. Run only what shows the build works: the checkers, & the one suite for the part you changed. Deliver it as a partial.
-2. **Stop & ask for the freeze.** Before stamping, before the full suite, before planted faults, & before the three release documents. Say what was built & what is not done, in a few lines, & ask: *"Freeze vX.Y.Z as it stands?"*
+1. **Build.** Make the change, on the version number the order gives. Run only what shows the build works: the checkers, & the one suite for the part you changed. Deliver it as a partial.
+2. **Stop & ask for the freeze.** Before the full suite, before planted faults, & before the three release documents are finished. Say what was built & what is not done, in a few lines, & ask: *"Freeze vX.Y.Z as it stands?"*
 3. **The Owner reviews.** He may change the functionality now, while a change is cheap. Each change is built & delivered as another partial, & the team stops & asks again.
 4. **The freeze is one sentence from the Owner**, such as *"freeze v5.1.5 as it stands"*. The status notes record it, word for word, with the date & time.
-5. **Then finalize:** stamp the version, run the full suite, plant the faults, & write the three release documents.
+5. **Then finalize:** see that every stamp is right, run the full suite, plant the faults, & finish the three release documents. A stamp the freeze changes is changed before anything is tested.
 
 **A freeze given in advance.** The freeze exists to save quota & to keep testing from starting before the Owner is ready to wrap the version up. When the Owner gives what he knows are the last instructions for a version, & says to test once they are done, such as *"add X, then test, no freeze"*, that instruction is the freeze. The team builds it & goes straight to finalizing, & the status notes record the instruction word for word as the freeze. Only the Owner can give a freeze in advance. A team never assumes one.
 
@@ -85,11 +86,15 @@ The Owner may override any of these at any time. An override is a decision, & is
 
 A job goes to the chat that owns the code as a **work order** in [`WORK_ORDERS/`](../WORK_ORDERS). It must stand on its own: why, what, the tests that prove it, & what done means. A chat that has never seen this repository can carry it out. Under quota pressure, that is what keeps a new chat from re-deriving everything, & what lets a future orchestrator hand work out without the Owner in the loop.
 
+**Each product has one order for its next version,** & it names every correction that waits for that product. Whoever plans the version reads it, & finds them in one place ([NCR-0048](../RECORDS/NCR/NCR-0048.md)).
+
 **An order is a floor, not a ceiling.** What goes into each release, & which release carries an order, stay the Orchestrator's to decide. The orders' [README](../WORK_ORDERS/README.md) says what that asks of a chat.
 
 ## Handoffs between chats
 
 Chats hand work to each other through [Town_Archive](https://github.com/zelon88/Town_Archive), the private development repository: code as tagged candidates, & notes in `NOTES/`. Its README says where each thing goes, & when & how. The Owner gives direction, decisions & approvals, & carries nothing between chats.
+
+**A chat works quietly.** It gives the Owner one summary at the end, as [`AGENTS.md`](../AGENTS.md) section 7 says, & puts what the next chat needs in its notes.
 
 The Project holds what rarely changes: its instructions & its plans. A write to a Project doc resets every chat's cache, so no chat keeps its notes there.
 
@@ -101,7 +106,7 @@ An idea, whether it starts as a Discussion, a meeting note or a Purple Team prop
 
 - The short-straw board (planned: [ASP-0011](../ASPIRATIONS/ASP-0011_SHORT_STRAW_BOARD.md)).
 - Open NCRs & CAPAs, by severity.
-- Work orders with status READY.
+- Work orders with status READY, & each product's one for its next version.
 - The risk register, for dates such as the January 1st approval expiry.
 - The quota in hand.
 - The Owner's planner & journal, kept by his Clerk in [zelon88/Town_Hall](https://github.com/zelon88/Town_Hall). Non-binding: it informs the choice & decides nothing.

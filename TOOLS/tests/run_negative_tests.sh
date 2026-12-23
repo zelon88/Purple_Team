@@ -497,6 +497,48 @@ expectSaying 0 "scope: nothing changed is nothing to look at" "Nothing changed. 
 expectSaying 2 "scope: a commit there is none of exits 2" "inspection_scope:" python3 "$TOOLS/inspection_scope.py" "$WORK/product" v9.9.9 HEAD
 expect 2 "scope: an argument it does not know is refused" $S --hold
 
+# A copy of this repository's documents, whole & in order.
+makeDocuments() {
+  rm -rf "$WORK/docs"; mkdir -p "$WORK/docs"
+  (cd "$REPO" && cp -r QUALITY_MANUAL.md SOP WI CONTROLS REGISTERS WORK_ORDERS ASPIRATIONS MEETINGS "$WORK/docs/")
+}
+M="python3 $TOOLS/document_check.py"
+
+makeDocuments
+expectSaying 0 "documents: this repository's own are in order" ", 0 failure(s)." $M "$WORK/docs"
+
+makeDocuments; sed -i 's/^\*\*Status:\*\* EFFECTIVE/**Status:** DRAFT/' "$WORK/docs/SOP/SOP-005_RELEASE.md"
+expectSaying 1 "documents: a status the register does not have fails" "Says SOP-005 is EFFECTIVE. Its own header says DRAFT" $M "$WORK/docs"
+
+makeDocuments; mv "$WORK/docs/SOP/SOP-006_PLANNING_AND_QUALITY_CYCLE.md" "$WORK/docs/WI/"
+expectSaying 1 "documents: a procedure in the instructions' folder fails" "A document in WI has one that begins WI-" $M "$WORK/docs"
+
+makeDocuments; mv "$WORK/docs/SOP/SOP-006_PLANNING_AND_QUALITY_CYCLE.md" "$WORK/docs/SOP/SOP-009_PLANNING.md"
+expectSaying 1 "documents: a file named for another ID fails" "Is named for another ID than its own, SOP-006" $M "$WORK/docs"
+
+makeDocuments; cp "$WORK/docs/SOP/SOP-006_PLANNING_AND_QUALITY_CYCLE.md" "$WORK/docs/SOP/SOP-006_AGAIN.md"
+expectSaying 1 "documents: one ID on two files fails" "A number is never used twice" $M "$WORK/docs"
+
+makeDocuments; sed -i '/^\*\*Effective:\*\*/d' "$WORK/docs/SOP/SOP-007_TEST_AND_TOOL_REGISTRATION.md"
+expectSaying 1 "documents: one in force that does not say since when fails" "does not say since when" $M "$WORK/docs"
+
+makeDocuments; sed -i 's/^\*\*Status:\*\* EFFECTIVE/**Status:** SUPERSEDED/' "$WORK/docs/WI/WI-001_EMBARGOED_RECORD_STUB.md"
+expectSaying 1 "documents: one superseded by nothing fails" "links to nothing that replaces it" $M "$WORK/docs"
+
+makeDocuments; sed -i 's/^\*\*Status:\*\* .*/**Status:** ALMOST/' "$WORK/docs/WORK_ORDERS/WO-0004"_*.md
+expectSaying 1 "documents: a status its kind does not use fails" 'Its Status is "ALMOST"' $M "$WORK/docs"
+
+makeDocuments; sed -i '/^| \[SOP-008\]/d' "$WORK/docs/REGISTERS/DOCUMENT_REGISTER.md"
+expectSaying 1 "documents: one the register leaves out fails" "Does not list SOP-008" $M "$WORK/docs"
+
+makeDocuments; printf '| [SOP-099](../SOP/SOP-099_NONE.md) | Not there | EFFECTIVE |\n' >> "$WORK/docs/REGISTERS/DOCUMENT_REGISTER.md"
+expectSaying 1 "documents: one the register invents fails" "no such document is there" $M "$WORK/docs"
+
+makeDocuments; sed -i 's/| READY |$/| DONE |/' "$WORK/docs/WORK_ORDERS/README.md"
+expectSaying 1 "documents: an order the README calls done, & is not, fails" "Its own header says READY" $M "$WORK/docs"
+
+expectSaying 2 "documents: a folder that is not this repository exits 2" "name the root of this repository" $M "$WORK/product"
+
 echo
 echo "$PASS passed, $FAIL failed."
 [ "$FAIL" = 0 ]

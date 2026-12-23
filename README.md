@@ -68,6 +68,7 @@ Every document says at its top whether it is in force. `EFFECTIVE` is procedure,
 ```
 python3 TOOLS/embargo_check.py
 python3 TOOLS/link_check.py
+python3 TOOLS/document_check.py
 python3 TOOLS/drift_check.py <folder holding clones of the product repositories>
 python3 TOOLS/release_gate.py <Product> <version> --pr-body <file>
 python3 TOOLS/approval_check.py [<Product> <clone>]

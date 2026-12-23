@@ -2,6 +2,7 @@
 
 **ID:** ASP-0011
 **Status:** SHAPED
+**Product:** Purple_Team
 **Answers:** SOP-004
 
 A tool that answers "which product needs attention next?" the way the Owner does by eye, & writes the answer to `REGISTERS/BOARD.md`.

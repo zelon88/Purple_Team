@@ -38,6 +38,8 @@ jobs:
         run: python3 purple_team/TOOLS/record_check.py purple_team
       - name: Dependency register
         run: python3 purple_team/TOOLS/approval_check.py
+      - name: Controlled documents, their folders & their index
+        run: python3 purple_team/TOOLS/document_check.py purple_team
 
   drift:
     name: Drift across the product repositories

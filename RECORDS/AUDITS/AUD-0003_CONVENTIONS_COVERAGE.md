@@ -86,3 +86,5 @@ NCR-0006 is extended: the Project's copy of the conventions also lacks conventio
 3. **Browser & HTML validation in the repository's suites**, so convention 16 can be repeated by anyone. ASP-0009.
 4. **Changelog-at-commit check** for convention 11. ASP-0010.
 5. **Small ones:** lowercase `global`, BOM, numeric version compare. Each one is a few lines.
+
+2026-12-23, recorded by the Quality Manager. **Convention 22 has a check** from HRProprietary v5.1.7: `engine-check.py` & `engine-check.sh` report a dependency command run outside the sandbox. [WO-0001](../../WORK_ORDERS/WO-0001_CONVENTION_22_CHECK.md). Conventions 18 & 21 still have none, [ASP-0008](../../ASPIRATIONS/ASP-0008_BOUNDARY_RULE_CHECKS.md).

@@ -1,8 +1,9 @@
 # SOP-007 Test & Tool Registration & Calibration
 
 **ID:** SOP-007
-**Status:** DRAFT
+**Status:** EFFECTIVE
 **Owner:** Justin Grimes (zelon88)
+**Effective:** 2026-12-23, approved by the Owner
 
 ## Purpose
 
@@ -17,12 +18,15 @@ Anything whose output appears in an Evidence section, a release record or an aud
 - **The product team owns each tool:** its specification & its code. Both stay in the product's repository. Nothing is copied here.
 - **Canon owns the shared Engine tools.** A product that carries a canon copy registers nothing for it. `drift_check.py` already shows when its copy differs.
 - **The Purple Team owns the register & the calibration.** It inspects each tool for fitness, quality, effectiveness & usefulness, & never takes it over.
+- **The Purple Team's own instruments,** this repository's checks & the test cell, are in [`TR-Purple_Team.md`](../REGISTERS/TOOLS/TR-Purple_Team.md) & held to the same rules. Their negative tests are their calibration, & run on every push.
 
 ## Registering
 
 A tool is registered by a pull request to this repository that adds or updates its product's register file, [`REGISTERS/TOOLS/TR-<Product>.md`](../REGISTERS/TOOLS), from the [template](../REGISTERS/TOOLS/TEMPLATE.md). One entry per tool. It records where the tool lives, at which commit, what it measures, how to run it, what it needs, & the evidence that it can fail.
 
 Registration must stay cheap. An entry can be short, & a tool can be registered as `PENDING` & used at once.
+
+- **It names everything the tool needs of its host:** each package & PHP extension, & what an account must be let do. ([NCR-0034](../RECORDS/NCR/NCR-0034.md).)
 
 - **With the delivery.** A release's new tools, & every registered tool it changes, are registered by a pull request opened with the delivery, before the inspection. Until the push, each entry names the delivery it was registered on, by its Town_Archive commit & tree or a drop-in's SHA-256, & its blob in it. ([NCR-0019](../RECORDS/NCR/NCR-0019.md) item 1.)
 - **At the push.** When the release is merged, its entries take the commit in the same step. The Quality Manager does it, at the merge of the release pull request, for every product, Canon included, unless the product's chat has already opened that pull request. ([NCR-0021](../RECORDS/NCR/NCR-0021.md) item 1.)
@@ -34,7 +38,7 @@ A test that is run but not registered is a rogue test. **Evidence from a rogue t
 
 ## Relinquishing at first article inspection
 
-Every tool a release's Evidence relies on is relinquished to the Inspector at first article inspection, at the commit the release used, & is inspected with the release code it tested. A `PENDING` tool is calibrated during that inspection. A release cannot pass on evidence from a tool that is neither registered nor calibrated by the end of its inspection.
+Every tool a release's Evidence relies on is relinquished to the Inspector at first article inspection, at the commit the release used, & is inspected with the release code it tested. **A `PENDING` tool's evidence counts once it is calibrated, & not before.** The Inspector calibrates it during that inspection. A release cannot pass on evidence from a tool that is not both registered & calibrated by the end of it.
 
 ## Calibration
 
@@ -45,6 +49,8 @@ A tool is `CALIBRATED` when an Inspector, under [WI-003](../WI/WI-003_RELEASE_IN
 3. give an output a less capable model can act on.
 
 A tool that has never been seen to fail is not calibrated, however long it has passed.
+
+**A tool that judged nothing has not passed.** Where it cannot run, or finds nothing it could read, it says which & ends with a status of its own, neither a pass nor a failure.
 
 **Browser tools.** A tool driven through a browser names, in its entry, the browser, its build & its mode it was calibrated with. A new major version of that browser needs a new calibration, as an expiry does. A probe of a refusal judges what the browser reports about it, such as a response it blocked, & never how the browser names a frame or a page. (NCR-0019 item 2.)
 
@@ -61,6 +67,6 @@ Every calibration expires on **January 1st**, the same day as dependency approva
 | `EXPIRED` | Past January 1st. Treated as `PENDING`. |
 | `RETIRED` | No longer used. The entry stays, so old evidence can still be traced to the tool that produced it. |
 
-## Proposed, awaiting the Owner
+## Upgrades
 
-**Dissimilar twins** (MN-0002 item 4): a tool that gates a release or guards a boundary has a second, independent implementation that shares none of its code, such as `hrconvert2-check.py` & `hrconvert2-check.sh`, or a written reason for having none.
+**The upgrade of every product is measured by one instrument,** the test cell's `inspect.py`, T-PURPLE-010. It walks both routes a user takes: by hand as the documents say, & by `-u`, with a registered stand-in for GitHub, because no tag exists before the push. A product's own upgrade test stands beside it & is registered by its team.
