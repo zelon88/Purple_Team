@@ -540,7 +540,7 @@ Each cut but the last three had a server started on what it left. There her next
 | `hrconvert2-approvals.py --check` | 69 findings, `c24beaf`'s line for line | The same |
 | `TOOLS/approval_check.py` & `TOOLS/drift_check.py` | 66 OK, 7 BEHIND, 0 OUTSIDE, 64 OPEN, 0 FAIL, as before. 0 failures | |
 | Every suite, by T-HRCLOUD3-007 | 21 suites, 2,624 checks, each passed, exit `0` | The same |
-| T-HRCLOUD3-021, the share test | 14 of 14 on SMB 3.1.1 & on NFS 4.2 | 14 of 14, & on two more mounts |
+| T-HRCLOUD3-021, the share test | 14 of 14 on SMB 3.1.1 & on NFS 4.2 | 14 of 14 on each, & with `noserverino`, on NFS 3 & on ext4 |
 | T-HRCLOUD3-003 of this final, on the older finals' code | 3 of 282 fail on `c24beaf`, the three new ones, & 25 on `498ab0b` | 3 & 25 |
 
 Not run again, by the prompt, because nothing they read has changed: the browser check, the page validation, the upgrade test, the declared faults planted for other tools, & the clearances.
