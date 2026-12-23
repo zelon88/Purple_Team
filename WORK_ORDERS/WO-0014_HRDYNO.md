@@ -97,3 +97,5 @@ The Owner opens HRDyno on his own machine before a canon release, runs what he w
 2026-12-23, recorded by the Quality Manager. **Part 1 is built, & waits for the Owner's freeze.** HRDyno's chat began it at 12:59 AM EST, from canon v5.1.7. It has more than part 1 asked for, at the Owner's word: one command that starts it in memory, a page that shows what `-v` prints, & buttons that run the kit's own suites. [WO-0021](WO-0021_CANON_NEXT.md) says how it comes into canon.
 
 **What v5.1.7 changed since this order was measured:** the Engine has thirteen cores, the App Core among them, which comes with part 3; the library calls seven functions that only the Example defines, `previewOperationFormats()` being the new one; & there are 30 suites.
+
+2026-12-23, recorded by the Quality Manager. **The Owner froze part 1 at 4:40 AM EST,** candidate 5, `9c92015`. Its chat stamped it v5.1.8, ran its own two suites & its planted faults, & marked `hrdyno/part1-final`, `dd9ddc0`, at 4:56. It merges into canon's master without a conflict. Canon's chat has it from there, by [WO-0021](WO-0021_CANON_NEXT.md).

@@ -436,6 +436,67 @@ expectSaying 2 "approvals: --help writes nothing" "Nothing was written" $A --hel
 expect 0 "approvals: & the record is as it was" cmp "$RECORD" "$WORK/appr/before.txt"
 expectSaying 2 "approvals: a tree with no record exits 2" "holds no dependency approval record" $A HRProtect "$WORK/appr/register"
 
+# A product's repository, whose first commit is what people run & whose working copy is still the same.
+makeProduct() {
+  rm -rf "$WORK/product"
+  mkdir -p "$WORK/product/Resources/Pipelines/Model" "$WORK/product/Documentation/Build/Tests" "$WORK/product/UI/Default"
+  printf '<?php\n// v1.0.0.\n$Answer = 42;\n' > "$WORK/product/Resources/core.php"
+  printf '<?php\n// v1.0.0.\n$Setting = 1;\n' > "$WORK/product/Resources/config.php"
+  printf 'Model : APPROVED\n' > "$WORK/product/Resources/Pipelines/Model/DEPENDENCY_APPROVALS.txt"
+  printf '# Product\nIt runs on Debian.\n' > "$WORK/product/README.md"
+  printf 'COMMIT 01/01/2026\n' > "$WORK/product/Documentation/CHANGELOG.txt"
+  printf '<?php\n// v1.0.0.\n' > "$WORK/product/Documentation/Build/Tests/test_core-cli.php"
+  printf 'F01 planted\n' > "$WORK/product/Documentation/Build/faults.txt"
+  printf '<p>Hello</p>\n' > "$WORK/product/UI/Default/page.php"
+  printf 'data\n' > "$WORK/product/Resources/thing.bin"
+  git -C "$WORK/product" init -q && commitProduct first
+}
+commitProduct() { git -C "$WORK/product" add -A && git -C "$WORK/product" -c user.name=t -c user.email=t@example.invalid commit -q --allow-empty -m "$1"; }
+S="python3 $TOOLS/inspection_scope.py $WORK/product HEAD~1 HEAD"
+
+makeProduct; printf 'It runs on Ubuntu too.\n' >> "$WORK/product/README.md"; commitProduct words
+expectSaying 0 "scope: a document alone goes to the Quality Manager" "WORDS ALONE. The Quality Manager" $S --held
+
+makeProduct; sed -i 's/^\/\/ v1.0.0./\/\/ v1.0.0. The answer./' "$WORK/product/Resources/core.php"; commitProduct comment
+expectSaying 0 "scope: a comment alone is words" "WORDS ALONE. The Quality Manager" $S --held
+
+makeProduct; sed -i 's/42/43/' "$WORK/product/Resources/core.php"; commitProduct code
+expectSaying 0 "scope: a line of code goes back to the Inspector" "CODE. The Inspector" $S --held
+expectSaying 0 "scope: a file no changelog line names is listed" "new lines: 1" $S
+expectSaying 0 "scope: & its stamp, which did not move" "v1.0.0, not moved" $S
+
+makeProduct; sed -i 's/42/43/' "$WORK/product/Resources/core.php"; printf 'It runs on Ubuntu too.\n' >> "$WORK/product/README.md"; commitProduct both
+expectSaying 0 "scope: one line of code beside a document is still code" "CODE. The Inspector" $S --held
+
+makeProduct; printf '// One more check.\necho 1;\n' >> "$WORK/product/Documentation/Build/Tests/test_core-cli.php"; commitProduct test
+expectSaying 0 "scope: a test alone is looked at alone" "A TOOL. The Inspector" $S --held
+
+makeProduct; printf 'F02 planted\n' >> "$WORK/product/Documentation/Build/faults.txt"; commitProduct faults
+expectSaying 0 "scope: a list of faults is a tool, though it is a text file" "A TOOL. The Inspector" $S --held
+
+makeProduct; sed -i 's/APPROVED/UNAPPROVED/' "$WORK/product/Resources/Pipelines/Model/DEPENDENCY_APPROVALS.txt"; commitProduct approval
+expectSaying 0 "scope: an approval is no document, though it is a text file" "APPROVALS. The Quality Manager" $S --held
+
+makeProduct; sed -i 's/APPROVED/UNAPPROVED/' "$WORK/product/Resources/Pipelines/Model/DEPENDENCY_APPROVALS.txt"; sed -i 's/42/43/' "$WORK/product/Resources/core.php"; commitProduct approval
+expectSaying 0 "scope: an approval beside a line of code is code" "CODE. The Inspector" $S --held
+
+makeProduct; printf '$Another = 2;\n' >> "$WORK/product/Resources/config.php"; commitProduct setting
+expectSaying 0 "scope: a new setting sends the install & the upgrade first" "What installs or updates changed" $S
+
+makeProduct; printf '<p>Again</p>\n' >> "$WORK/product/UI/Default/page.php"; commitProduct page
+expectSaying 0 "scope: a page asks for the browser" "browser & HTML checks" $S
+
+makeProduct; mkdir -p "$WORK/product/Resources/Engine/Cores"; printf '<?php\n$Key = 1;\n' > "$WORK/product/Resources/Engine/Cores/authenticationCore.php"; commitProduct signin
+expectSaying 0 "scope: what signs a user in asks for the browser too" "the registered browser checks, because" $S
+
+makeProduct; printf 'more\n' >> "$WORK/product/Resources/thing.bin"; commitProduct unknown
+expectSaying 0 "scope: a file it cannot sort is code" "CODE. The Inspector" $S --held
+
+makeProduct; commitProduct nothing
+expectSaying 0 "scope: nothing changed is nothing to look at" "Nothing changed. There" $S --held
+expectSaying 2 "scope: a commit there is none of exits 2" "inspection_scope:" python3 "$TOOLS/inspection_scope.py" "$WORK/product" v9.9.9 HEAD
+expect 2 "scope: an argument it does not know is refused" $S --hold
+
 echo
 echo "$PASS passed, $FAIL failed."
 [ "$FAIL" = 0 ]

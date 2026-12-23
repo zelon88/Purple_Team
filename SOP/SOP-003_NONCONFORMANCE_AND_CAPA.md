@@ -21,9 +21,24 @@ Any of these opens a nonconformance report in [`RECORDS/NCR/`](../RECORDS/NCR):
 
 A defect caught before it left a working tree is ordinary development & needs no NCR.
 
+## Disposition
+
+**The Quality Manager gives every finding of an inspection or an audit a disposition before any chat builds for it.** A machine shop does the same with a part out of tolerance: whoever made it & whoever measured it do not decide what becomes of it. An aerospace shop calls that its material review board.
+
+| Disposition | When | Who decides |
+| :--- | :--- | :--- |
+| **Correct now** | It is one of the four things that can hold a release, in [WI-003](../WI/WI-003_RELEASE_INSPECTION.md). The correction is the smallest one that takes the fault away. | The Quality Manager |
+| **Correct the words** | The product does what we mean it to, & a line promises more. The line comes down to what is so. **No code is written to keep a promise nobody meant to make.** | The Quality Manager. The Owner, where the line is a claim to the public |
+| **Next version** | It is older than the release & no worse in it. It goes into a work order the same day. | The Quality Manager writes the order. What goes into a version is the Owner's |
+| **Leave as it is** | It is not worth correcting, & the record says why. | The Owner |
+
+- **What we support is the measure.** A finding that asks for a platform, a disk or a size beyond the [Quality Manual](../QUALITY_MANUAL.md)'s *What we support* is a wish, & not a nonconformance.
+- **The Quality Manager writes what releases a hold,** from its dispositions, in the hold itself. Where the Quality Manager & the Inspector disagree on a ground, both reasons go in the hold & the Owner decides.
+- **An older fault that loses users' files, or exposes their data, accounts or machines,** goes to the Owner the day it is found, whatever its disposition.
+
 ## Procedure
 
-1. **Open.** Copy [`RECORDS/NCR/TEMPLATE.md`](../RECORDS/NCR/TEMPLATE.md) to the next free number. If the finding is a vulnerability under embargo, write the stub only, per [WI-001](../WI/WI-001_EMBARGOED_RECORD_STUB.md).
+1. **Open.** Give it its disposition, above. Copy [`RECORDS/NCR/TEMPLATE.md`](../RECORDS/NCR/TEMPLATE.md) to the next free number. If the finding is a vulnerability under embargo, write the stub only, per [WI-001](../WI/WI-001_EMBARGOED_RECORD_STUB.md).
 2. **Contain.** Stop it spreading: say which products & versions are affected, & what users should do meanwhile. If an unreleased version carries it, place a hold under the Quality Manual, section 7.
 3. **Correct.** Fix the instance. The chat that owns the code makes the fix. **A note that says which version will carry it puts it in a work order the same day,** because whoever builds that version reads its orders, & not the notes of every record ([NCR-0048](../RECORDS/NCR/NCR-0048.md)).
 4. **Find the escape.** Ask why the defect happened, & then why no control caught it. The second answer is usually the more useful one.

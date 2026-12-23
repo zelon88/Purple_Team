@@ -1,0 +1,79 @@
+# TR-Purple_Team Tool Register
+
+**Product:** none. These are this repository's own instruments.
+**Repository:** https://github.com/zelon88/Purple_Team
+**Owning chat:** the Quality Manager's
+**Last updated:** 2026-12-23
+
+Registered under [SOP-007](../../SOP/SOP-007_TEST_AND_TOOL_REGISTRATION.md), for [NCR-0015](../../RECORDS/NCR/NCR-0015.md) item 2. The Purple Team holds the products' tools to this register, so its own are held to it too.
+
+**How they are calibrated.** `TOOLS/tests/run_negative_tests.sh` plants a fault for each thing a checker is there to catch, & expects the exit status & the words the checker's own page promises. It runs on every push & every pull request, & a push that fails it is red. That is a calibration at every change, so an entry's date is the last one a person looked at. The test cell needs root, so its own is by hand, below.
+
+A tool here is the copy in this repository at the commit that is read. Git keeps each one, so no entry names a blob.
+
+## Summary
+
+| ID | Tool | Kind | Status | Expires |
+| :--- | :--- | :--- | :--- | :--- |
+| T-PURPLE-001 | `TOOLS/approval_check.py` | Checker | CALIBRATED | 2028-01-01 |
+| T-PURPLE-002 | `TOOLS/drift_check.py`, with `drift_manifest.txt` | Checker | CALIBRATED | 2028-01-01 |
+| T-PURPLE-003 | `TOOLS/embargo_check.py` | Checker | CALIBRATED | 2028-01-01 |
+| T-PURPLE-004 | `TOOLS/link_check.py` | Checker | CALIBRATED | 2028-01-01 |
+| T-PURPLE-005 | `TOOLS/record_check.py` | Checker | CALIBRATED | 2028-01-01 |
+| T-PURPLE-006 | `TOOLS/publish_check.py` | Checker | CALIBRATED | 2028-01-01 |
+| T-PURPLE-007 | `TOOLS/release_gate.py` | Gate | CALIBRATED | 2028-01-01 |
+| T-PURPLE-008 | `TOOLS/inspection_scope.py` | Reader | CALIBRATED | 2028-01-01 |
+| T-PURPLE-009 | `TOOLS/cell/cell.sh`, with `fetch.sh` | Harness | CALIBRATED | 2028-01-01 |
+| T-PURPLE-010 | `TOOLS/cell/inspect.py`, with `TOOLS/cell/inside/` | Harness | CALIBRATED | 2028-01-01 |
+
+## T-PURPLE-001 to 007 The checkers
+
+- **Measures, run & limits:** as each one's part of [`TOOLS/README.md`](../../TOOLS/README.md) says, & its own header.
+- **Needs:** Python 3 & git. `publish_check.py` reads GitHub & Docker Hub. `record_check.py` needs a full clone, & `drift_check.py` canon's with its history.
+- **Can fail:** 94 negative tests: 33 of `approval_check.py`, 21 of `drift_check.py`, 16 of `release_gate.py`, 9 of `record_check.py`, 7 of `embargo_check.py`, 5 of `publish_check.py` & 3 of `link_check.py`. Each hands the checker a good case or one with a fault planted, & expects one answer.
+- **Twin:** none. Each reads plain text by a few rules, & its negative tests are what stands in for one.
+- **Status:** CALIBRATED on 2026-12-23, by the Quality Manager. Expires 2028-01-01.
+
+## T-PURPLE-008 `inspection_scope.py`
+
+- **Measures:** what changed between two commits of a product, sorted into words, approvals, tools, set up, pages & code. By that it says who looks at a correction, & at what.
+- **Run:** `python3 TOOLS/inspection_scope.py <repository> <from> <to> [--held]`
+- **Needs:** Python 3, git & PHP. Without PHP it calls a changed comment code, which asks for more & never for less.
+- **Can fail:** 17 negative tests. One line of code beside a document, an approval, a list of faults, a setting, a page & a file of a kind it does not know each send the correction to the Inspector or the right check, & never to words alone.
+- **Seen on what went out:** from HRConvert2's second final to its last, `6c10287` to `f4fc48d`, it says words alone. From HRCloud3's, `c24beaf` to `d34d9de`, it says code.
+- **Twin:** none.
+- **Limits:** it reads paths & comments, & not meaning. It cannot tell that a document's new line promises too much. A person reads each line it lists.
+- **Status:** CALIBRATED on 2026-12-23, by the Quality Manager. Expires 2028-01-01.
+
+## T-PURPLE-009 `cell.sh`
+
+- **Measures:** nothing. It gives each test a machine nothing else has touched.
+- **Run:** as root, as [its page](../../TOOLS/cell/README.md) says. `cell.sh` alone prints every command.
+- **Needs:** root, a kernel with overlayfs, `mmdebstrap` to build & `zstd` to pack.
+- **Can fail:** a name that leaves its folder, an image that is not there or that something rests on, a file whose SHA-256 is another's, & a command that fails inside a machine each give their own exit status. What was written in a machine is gone after a reset. `TOOLS/cell/tests/cell_tests.sh` holds each, 31 tests, in two seconds. It is run by hand, because it needs root.
+- **Twin:** none.
+- **Limits:** *What it cannot see*, on its page: no systemd, no AppArmor of its own, & this computer's kernel.
+- **Status:** CALIBRATED on 2026-12-23, by the Quality Manager. Expires 2028-01-01.
+
+## T-PURPLE-010 `inspect.py`
+
+- **Measures:** whether a release still does what the version people run today does: its gates, its suites, its install, & an upgrade by hand & by `-u`.
+- **Run:** as root: `python3 TOOLS/cell/inspect.py <Product> <clone> <newest tag> <final>`, after `prepare`.
+- **Needs:** T-PURPLE-009, Python 3 & git. The install needs the network.
+- **Checks:** one row for each, with one of seven verdicts, which its header explains. `suites.txt` holds each suite's own count.
+- **Can fail:** seen on 2026-12-23 on HRCloud3 v1.1.6, with one fault planted for each step:
+
+  | Planted | What it said |
+  | :--- | :--- |
+  | A link & a `config.php` in the tree | `tree` FAIL, 1 link & a config.php the release has none of |
+  | One separator taken out of `storageCore.php` | `gates` FAIL, naming the function |
+  | `storageNameIsUsable()` calls every name usable | `suites` FAIL, `test_storage` |
+  | The same failing check in both versions' `test_pages` | `suites` OLDER |
+  | One more failing check in the final's alone | `suites` FAIL |
+  | `-fp` puts one text setting back to its default | `upgrade` FAIL, 1 setting lost |
+  | `--install-complete` stops | `install` FAIL |
+
+  It then agreed with the records of three releases that had passed, HRCloud3 v1.1.6, HRConvert2 v4.4.9 & HRProprietary v5.1.7: no `FAIL`, & every suite passed.
+- **Twin:** the product teams' own runs, in their status notes.
+- **Limits:** those of T-PURPLE-009. It changes one number, one text & one switch before an upgrade, & no array. It does not run the browser checks, the fault planters, or a product's tests that need systemd.
+- **Status:** CALIBRATED on 2026-12-23, by the Quality Manager. Expires 2028-01-01.

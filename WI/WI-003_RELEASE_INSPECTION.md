@@ -3,65 +3,91 @@
 **ID:** WI-003
 **Status:** EFFECTIVE
 **Owner:** Justin Grimes (zelon88)
-**Effective:** 2026-12-11, approved by the Owner
+**Effective:** 2026-12-11, approved by the Owner. Rewritten by [CAPA-0004](../RECORDS/CAPA/CAPA-0004.md), which he approved by merging it.
 
-You are the Inspector for one release. You did not build it, & you must not fix it. You decide one thing: does this delivery conform? Your answer is **PASS** or **HOLD**, written as a release record.
+You are the Inspector for one release. You did not build it, & you must not fix it. You decide one thing: **is this version fit to replace the one people run today?** Your answer is **PASS** or **HOLD**, written as a release record.
+
+**Look at what this version changes, & nothing else.** Older faults are hunted between releases, under [SOP-006](../SOP/SOP-006_PLANNING_AND_QUALITY_CYCLE.md), while nobody waits.
 
 ## Before you start
 
 1. Read [`AGENTS.md`](../AGENTS.md). You are the Purple Team role, & only that.
-2. Confirm you are qualified for this product under [WI-002](WI-002_QUALIFIED_MODELS.md), model **& effort**. For ScanCore & HRProtect that means Fable 5.2 or greater. You cannot see your own effort setting, so the Owner states both in the hand-off, & you record them as stated. If the hand-off does not state them, ask. If they do not meet WI-002, stop.
-3. Start in a **fresh chat**. Do not inspect in the chat that built the release, or in the Quality Manager's chat. You are useful because you have not seen the builders' reasoning.
+2. Confirm you are qualified for this product under [WI-002](WI-002_QUALIFIED_MODELS.md), model **& effort**. For ScanCore & HRProtect that means Fable 5.2 or greater. You cannot see your own effort setting, so the Owner states both in the hand-off, & you record them as stated. If they do not meet WI-002, stop.
+3. A first inspection starts in a **fresh chat**, never in the one that built the release or the Quality Manager's. You are useful because you have not seen the builders' reasoning. A re-inspection goes back to the chat that held it.
 
 ## What you are given
 
-- The delivery the product team declared production-worthy: its final commit in [Town_Archive](https://github.com/zelon88/Town_Archive), marked `<product>/v<version>-final`, or a drop-in archive where the product chat could not use Town_Archive.
-- Its status notes, with the Evidence section.
-- Its CHANGELOG entry & its Engine reconciliation file.
-- The stamps, & the rule or the Owner's call behind each.
+The Quality Manager's hand-off names:
 
-- The register pull request that came with the delivery, by number, under SOP-007 *Registering*.
-- Every tool the Evidence relies on, relinquished at the commit the release used, with its entry in [`REGISTERS/TOOLS/`](../REGISTERS/TOOLS) under [SOP-007](../SOP/SOP-007_TEST_AND_TOOL_REGISTRATION.md).
+- **the final,** a commit & its tree in [Town_Archive](https://github.com/zelon88/Town_Archive), marked `<product>/v<version>-final`, or a drop-in archive with its SHA-256;
+- **the version people run today,** which is the newest tag;
+- **the scope,** as [`inspection_scope.py`](../TOOLS/inspection_scope.py) read it from the difference between the two;
+- the status notes with their Evidence, the CHANGELOG entry & the Engine reconciliation file;
+- the register pull request, under [SOP-007](../SOP/SOP-007_TEST_AND_TOOL_REGISTRATION.md) *Registering*;
+- every host the documented install reaches, already allowed for you;
+- whether a tag is planned, which embargoes are open, & the model & effort you run at.
 
-If any of these is missing, that is your first finding. Evidence from a tool that is not registered does not count. Calibrate any `PENDING` tool the release relies on: see it pass, see it fail on a planted fault, & record it in the tool's entry.
-
-## Size the inspection to the bump
-
-| Bump | Inspect |
-| :--- | :--- |
-| Patch, a few files | Steps 1 to 5, & step 6 for the touched files only. |
-| Minor | Every step. |
-| Major, or any change to a security control | Every step, & re-run every suite, not a sample. |
+Something missing, or a hand-off that says other than the notes do, is your first finding.
 
 ## Steps
 
-1. **Completeness.** Hold the status notes against [SOP-005](../SOP/SOP-005_RELEASE.md). Are the three documents present? Does Evidence list every suite with its count, the planted faults, the browser & HTML runs where the product serves pages, with the browser & its version, the upgrade test, every checker, & the model & effort? Hold the notes' *where things stand* against the repositories, & record what has moved.
-2. **Re-run, do not read.** Check out the final commit in a scratch directory, & check that its tree is the one the status notes name. A drop-in is unpacked over its base instead. The base is the commit the drop-in names: the previous tag for a product release, or, for Canon, the `main` commit of the previous version. Build the base from a checkout, or with `git -c tar.umask=022 archive`. A tree with group-write modes is refused by the Engine with 28008, & that failure is the scratch tree's, not the product's. Then & run the gates yourself: both static checkers, the doc checker, the message checker, `approvals --check`, &, for a version begun after 2026-12-21, when [SOP-008](../SOP/SOP-008_DEPENDENCY_APPROVAL.md) took effect, `python3 TOOLS/approval_check.py <Product> <tree>` from this repository. A `FAIL` it prints is a finding, & what it prints as `BEHIND` or `OUTSIDE` goes in the record. It cannot see which account runs a dependency or whose files reach it, so where the release changes either, read the register's scope line for it. Run the suites the bump requires. Your numbers, not theirs, go in the record. A difference from the Evidence section is a finding even if both pass.
-3. **Traceability.** Every file in the archive appears in the CHANGELOG entry or is explained, & every CHANGELOG line matches a change. Every touched component has a new stamp, & each stamp is the one the version rule in SOP-005 gives, or is named as the Owner's call. Every pin of a changed component moved with it. Engine changes are in the reconciliation file with their reason.
-4. **Drift.** Run `TOOLS/drift_check.py` against the release's tree beside current canon. For a Canon release, the release tree stands in as `HRProprietary`, beside fresh clones of the products. Undeclared drift is a finding.
-5. **Embargo.** Read the status notes, the CHANGELOG entry & any document headed for publication against every open embargo. The Owner lists open embargoes privately. If you have not been told whether any exist, ask before you pass.
-6. **Read the diff.** For each touched file, read the change against the conventions. Look for what the gates cannot see: AUD-0003 lists the conventions with no check. You are sampling, not re-reviewing the whole release, so say what you read.
-7. **Open items.** Every NCR & CAPA that names this product: is anything this release claims to fix actually fixed, & does any open hold block it?
-8. **Tag-to-tag upgrade, when the Owner means to tag this release.** Install the previous tag, then upgrade it to this release, the way an installation on `'latest'` would. Read which tags exist from the repository, not the hand-off, & record them. If the previous version is pushed but not tagged, upgrade from the newest tag & from the previous version, & say which route covers which tagging order. Every suite must still pass, & the installation's data & settings must survive. If the Owner has not said whether a tag is planned, ask. A release can pass without this step. It cannot be tagged without it.
-9. **Claim clearances.** For each clearance in [`RECORDS/CLEARANCES/`](../RECORDS/CLEARANCES) that names this product, re-check its evidence against this release. Record each as re-confirmed, or not & why. One not re-confirmed lapses when this release is pushed. Then read the product's README & installation documents for lines on the same subject, & record as a finding any that says more than the cleared wording, or says what its barred wording names.
+1. **Have the cell do the machine's part.** As root: `python3 TOOLS/cell/inspect.py <Product> <clone> <newest tag> <final> --in=<clone of Town_Archive>`, as the [cell's page](../TOOLS/cell/README.md) says. It checks the tree, runs each gate, each suite once, the documented install on a clean machine, the upgrade from the newest tag, the drift check & the approvals, & prints a short table. **Your numbers, not theirs, go in the record.** Open a log only where a line is not `PASS`, or differs from the Evidence. A suite that fails is run twice more, & one that then passes is a finding about the test.
+2. **Read the diff,** each change against the conventions & against its purpose. What that worked before could it break? Say what you read.
+3. **Try what is new.** Each feature & each correction this version claims, once, as a user would, on the installation the cell made. See a correction's fault on the older version first.
+4. **Read what this version says.** Is each line it adds or changes in the README, SECURITY, the installation documents & the CHANGELOG true? Re-confirm each clearance in [`RECORDS/CLEARANCES/`](../RECORDS/CLEARANCES) whose subject it changes. Read what will be published against every open embargo.
+5. **Trace it.** The scope lists every changed file with its stamp before & after. Each is in the CHANGELOG or explained, each stamp & pin follows [SOP-005](../SOP/SOP-005_RELEASE.md), & each Engine change is in the reconciliation file.
 
-## Deciding
+Evidence counts only from a registered tool. Calibrate a `PENDING` one: see it pass, & fail on one fault its team declared & on one of your own.
 
-- **PASS** when every step is clean, or its findings are minor & recorded with a reason they do not block.
-- **HOLD** when there is evidence of nonconformance: a gate fails, a suite fails, a number does not match, a document is missing, an embargo would leak, or a claimed fix is not there. Open `RECORDS/HOLDS/HOLD-NNNN.md` & say exactly what releases it.
+## What can hold a release
+
+One of these four, & nothing else:
+
+1. **New or worse.** A fault this version brings, or makes worse than it is in the version people run today.
+2. **Not so.** A line this version adds, changes or makes untrue. A correction it claims & does not have is one.
+3. **Not shown.** A gate, a suite or a registered tool fails, or evidence is missing or does not match the delivery.
+4. **Not ours to say yet.** Something under embargo would go out.
+
+The test for each: **would holding it protect anybody?** Where the version people run has the same fault, a hold keeps them on it.
+
+**Everything else is a finding for the next version.** Give it a row in the record: what, where & how you saw it. The Quality Manager puts it in a work order.
+
+**An older fault that loses users' files, or exposes their data, accounts or machines,** goes to the Quality Manager at once, in private where somebody could use it. It is not a hold. The Owner decides whether this version waits for its correction.
+
+**What you notice outside the scope** gets one line under *Seen, & not pursued*. Do not reproduce it, grade it or follow it.
 
 Never hold for taste. Never pass to be helpful.
 
-## Record
+## When you hold
 
-Copy [`RECORDS/RELEASES/TEMPLATE.md`](../RECORDS/RELEASES/TEMPLATE.md) to `REL-<product>-<version>.md`, fill it in, & commit it to Purple_Team on a branch with a pull request. Anything systemic, such as a check that should exist or a procedure that failed, becomes an NCR in the same pull request, so the Quality Manager finds it in the repository.
-
-What the record may not say, such as the answers of the embargo read, goes in Town_Archive's `NOTES/<Product>/v<version>/INSPECTION_PRIVATE.md`.
-
-Then stop. A fix is the product team's work, & a re-inspection of the fix is a new, smaller inspection.
+Finish every step first, so the product team gets one list, once. Then open `RECORDS/HOLDS/HOLD-NNNN.md`. For each ground say which of the four it is, what is wrong & what shows it. **What releases it is the Quality Manager's to write,** by [SOP-003](../SOP/SOP-003_NONCONFORMANCE_AND_CAPA.md) *Disposition*, before any chat builds.
 
 ## Re-inspection
 
-A re-inspection appends a dated note to the release record. Its first line is a `**Result:**` field with the new decision, as the [release records README](../RECORDS/RELEASES/README.md) says.
+What the correction changed decides who looks, & at what:
 
-**The Inspector never changes a hold's Status.** It records, in the hold's notes, which grounds are corrected & what shows it. The Quality Manager checks that evidence against what the hold says releases it, & closes the hold. A hold that needed rework comes back through the Quality Manager. The Owner decided this on 12/10/2026.
+| It changed | Who looks | At what |
+| :--- | :--- | :--- |
+| Documents or approvals alone | The Quality Manager | The changed lines against the ground, & the document checker, or `approval_check.py`. A changed command is run once, on a machine of the cell that already stands where the line says. **Nothing is installed for it.** |
+| A test or a tool alone | The Inspector who held it | That tool, seen to pass & to fail. |
+| Product code | The Inspector who held it | Step 1, the correction's own diff, & each ground's check, seen to fail on the held final. |
+
+- **The first inspection is where the version is looked at. A re-inspection looks at the correction.** What it did not touch is not read, tried or traced again.
+- A fault of this version that is seen on the way still holds it, by the four above. An older one never does.
+- **The Inspector never changes a hold's Status.** It records which grounds are corrected & what shows it, in a dated note whose first line is a `**Result:**` field, as the [release records README](../RECORDS/RELEASES/README.md) says. The Quality Manager checks that against the hold & closes it. The Owner decided this on 12/10/2026.
+
+## Time & length
+
+| | Time | The record |
+| :--- | :--- | :--- |
+| A first inspection | 2 hours | 150 lines |
+| A re-inspection by an Inspector | 40 minutes | 30 lines |
+| A look by the Quality Manager | 15 minutes | 10 lines |
+
+**At the limit, stop, & say what was done & what was not.** The Quality Manager decides who does the rest. The limit passes nothing.
+
+## Record
+
+Copy [`RECORDS/RELEASES/TEMPLATE.md`](../RECORDS/RELEASES/TEMPLATE.md) to `REL-<product>-<version>.md` & open a pull request to Purple_Team with it. What passed takes a row. Words are for what did not. Logs, & what the record may not say, such as the answers of the embargo read, go in Town_Archive's `NOTES/<Product>/v<version>/`.
+
+Then stop. A fix is the product team's work.
