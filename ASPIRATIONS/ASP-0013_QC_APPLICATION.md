@@ -45,3 +45,5 @@ At 17:49 EST the Owner took the name **HRDyno** & asked for the order: [WO-0014]
 - **Updates.** It cannot take them from HRProprietary's tags. The updater looks for the application at the top of the package, & the kit is not one. A registered tool packs one & runs the upgrade.
 - **The report.** Its manifest names what canon's library runs, & not what a product holds ahead of canon, so rule 5 becomes a check that names the difference.
 - **The questions.** `Example/HRConvert2` goes, in the last part. The terminal comes first & the buttons after. It follows WO-0012, & a chat of its own builds it, in canon's repository.
+
+2026-12-23, recorded by the Quality Manager. **Part 1 is built,** & waits for the Owner's freeze. [WO-0021](../WORK_ORDERS/WO-0021_CANON_NEXT.md) brings it into canon.

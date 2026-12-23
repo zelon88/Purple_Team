@@ -30,7 +30,7 @@ Fails if any record in `RECORDS/` marked `EMBARGOED` carries a line other than t
 
 ```
 mkdir ../clones && cd ../clones
-git clone --depth 1 https://github.com/zelon88/HRProprietary
+git clone https://github.com/zelon88/HRProprietary
 git clone --depth 1 https://github.com/zelon88/HRConvert2
 git clone --depth 1 https://github.com/zelon88/HRCloud3
 git clone --depth 1 https://github.com/zelon88/HRProtect
@@ -45,6 +45,7 @@ Reads [`drift_manifest.txt`](drift_manifest.txt) & reports. Its `policy` rule ho
 | :--- | :--- |
 | `OK` | The copy matches canon, or the link resolves. |
 | `UNRECON` | The copy differs from canon & carries an `ur` stamp. Declared drift. Does not fail. |
+| `BEHIND` | An older copy of canon's, unchanged. The product takes canon's at its next sync. Does not fail. It needs canon's clone with its history. |
 | `FAIL` | Undeclared drift, a missing file, or a link to nothing. |
 | `NOTE` | Information only. |
 

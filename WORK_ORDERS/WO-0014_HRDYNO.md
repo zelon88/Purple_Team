@@ -1,7 +1,7 @@
 # WO-0014 HRDyno, an application that runs the whole Engine
 
 **ID:** WO-0014
-**Status:** READY
+**Status:** IN PROGRESS
 **For:** HRDyno's own chat, which hands each part to Canon
 **Size:** Large, in four parts. Each part can ship by itself, & is worth having if the next one never comes.
 **Waits for:** [WO-0012](WO-0012_CANON_KIT_MATCHES_ITS_APPROVALS.md), which settles what it starts from
@@ -93,3 +93,7 @@ The Owner may set any of these aside.
 ## Done means
 
 The Owner opens HRDyno on his own machine before a canon release, runs what he wants to see, & writes his acceptance from it. An Inspector's upgrade test of canon is evidence, & NCR-0016 item 7 is closed. `Example/HRConvert2` is gone, & canon holds no copy of a product.
+
+2026-12-23, recorded by the Quality Manager. **Part 1 is built, & waits for the Owner's freeze.** HRDyno's chat began it at 12:59 AM EST, from canon v5.1.7. It has more than part 1 asked for, at the Owner's word: one command that starts it in memory, a page that shows what `-v` prints, & buttons that run the kit's own suites. [WO-0021](WO-0021_CANON_NEXT.md) says how it comes into canon.
+
+**What v5.1.7 changed since this order was measured:** the Engine has thirteen cores, the App Core among them, which comes with part 3; the library calls seven functions that only the Example defines, `previewOperationFormats()` being the new one; & there are 30 suites.

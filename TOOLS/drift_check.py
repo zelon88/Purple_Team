@@ -12,6 +12,8 @@
 #
 # Exit 0: no undeclared drift.
 # Exit 1: undeclared drift, a missing shared file, a mirror pair that differs, or a broken link.
+# A copy canon has had & has since changed is reported as BEHIND & fails nothing. That needs canon's clone with its history:
+# from a shallow one it cannot be told from a changed copy, & fails.
 # Exit 2: the manifest or the clone folder could not be read.
 #
 # A copy that differs from canon but carries an "ur" Engine stamp (for example v5.0.0ur)
@@ -23,6 +25,7 @@
 import hashlib
 import os
 import re
+import subprocess
 import sys
 
 LINK = re.compile(r'\]\(([^)\s]+)\)')
@@ -40,6 +43,26 @@ def fileHash(filePath):
       return hashlib.sha256(handle.read()).hexdigest()
   except OSError:
     return None
+
+
+# Return git's name for a file's content, or None when it cannot be read.
+def gitBlob(filePath):
+  try:
+    with open(filePath, 'rb') as handle:
+      data = handle.read()
+  except OSError:
+    return None
+  return hashlib.sha1(b'blob ' + str(len(data)).encode() + b'\0' + data).hexdigest()
+
+
+# Return git's name for every version of a file canon has had, newest first. Empty where canon's clone has no history.
+def canonVersions(canonRoot, relPath):
+  try:
+    result = subprocess.run(['git', '-C', canonRoot, 'log', '--format=', '--raw', '--no-abbrev', '--no-renames', 'HEAD', '--', relPath],
+      capture_output=True, text=True, check=False)
+  except OSError:
+    return []
+  return [line.split()[3] for line in result.stdout.splitlines() if line.startswith(':') and set(line.split()[3]) != {'0'}]
 
 
 # Return True when the file's own stamp is an "ur" stamp: its header's version line, or a version variable.
@@ -77,8 +100,8 @@ def readManifest(manifestPath):
       canon = values[0]
     elif kind == 'repos' and values:
       repos.extend(values)
-    elif kind == 'shared' and len(values) == 1:
-      shared.append(values[0])
+    elif kind == 'shared' and (len(values) == 1 or (len(values) == 3 and values[1] == 'was')):
+      shared.append((values[0], values[2] if len(values) == 3 else None))
     elif kind == 'mirror' and len(values) == 2:
       mirrors.append((values[0], values[1]))
     elif kind == 'links' and len(values) == 1:
@@ -97,9 +120,11 @@ def readManifest(manifestPath):
 
 
 # Check every shared file against canon. Return the number of failures.
+# A copy canon has had, & has since changed, is behind & not drift: the product takes canon's at its next sync. A file canon
+# has renamed is read under its old name until then.
 def checkShared(cloneRoot, canon, repos, shared):
   failures = 0
-  for relPath in shared:
+  for relPath, oldPath in shared:
     canonHash = fileHash(os.path.join(cloneRoot, canon, relPath))
     if canonHash is None:
       print('FAIL     ' + canon + '/' + relPath + '  Canon copy is missing. Restore it in canon first.')
@@ -108,17 +133,22 @@ def checkShared(cloneRoot, canon, repos, shared):
     for repo in repos:
       if repo == canon:
         continue
-      copyPath = os.path.join(cloneRoot, repo, relPath)
+      heldPath = relPath
+      if oldPath and not os.path.isfile(os.path.join(cloneRoot, repo, relPath)):
+        heldPath = oldPath
+      copyPath = os.path.join(cloneRoot, repo, heldPath)
       copyHash = fileHash(copyPath)
       if copyHash is None:
         print('FAIL     ' + repo + '/' + relPath + '  Missing. Copy it from ' + canon + '.')
         failures += 1
       elif copyHash == canonHash:
-        print('OK       ' + repo + '/' + relPath)
+        print('OK       ' + repo + '/' + heldPath)
       elif carriesUrStamp(copyPath):
-        print('UNRECON  ' + repo + '/' + relPath + '  Differs from canon & carries an ur stamp. Reconcile in ' + canon + '.')
+        print('UNRECON  ' + repo + '/' + heldPath + '  Differs from canon & carries an ur stamp. Reconcile in ' + canon + '.')
+      elif gitBlob(copyPath) in canonVersions(os.path.join(cloneRoot, canon), heldPath):
+        print('BEHIND   ' + repo + '/' + heldPath + '  An older copy of canon\'s, unchanged. It takes canon\'s at its next sync.')
       else:
-        print('FAIL     ' + repo + '/' + relPath + '  Differs from canon with no ur stamp. Reconcile it or stamp it ur.')
+        print('FAIL     ' + repo + '/' + heldPath + '  Differs from canon with no ur stamp. Reconcile it or stamp it ur.')
         failures += 1
   return failures
 

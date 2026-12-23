@@ -1,7 +1,7 @@
 # WO-0018 What the three holds of December 22nd ask for, & who writes it
 
 **ID:** WO-0018
-**Status:** READY
+**Status:** DONE
 **For:** HRConvert2, Canon, HRCloud3 & the dependency approval chat. The Quality Manager's part is at the end.
 **Size:** Medium for HRConvert2 & Canon, Small to Medium for HRCloud3
 **Waits for:** nothing, to begin. HRConvert2 & Canon each take the other's part before their new finals.
@@ -79,3 +79,5 @@ Each hold & each record names its own, & which version it must fail on. Beside t
 The three versions are public, each with its hold released, & every later item is done or has an order of its own.
 
 2026-12-23, recorded by the Quality Manager. HRConvert2 v4.4.9 is public, #189. Canon v5.1.7 & HRCloud3 v1.1.6 have their release pull requests open.
+
+2026-12-23, recorded by the Quality Manager. **Done.** The three versions are public, each with its hold released. What this order kept for later is in an order: canon's in [WO-0021](WO-0021_CANON_NEXT.md), HRConvert2's in [WO-0022](WO-0022_HRCONVERT2_NEXT.md) & [WO-0019](WO-0019_UEFI_IMAGES_THAT_BOOT.md), & HRCloud3's in [WO-0023](WO-0023_HRCLOUD3_NEXT.md). Of the Quality Manager's part, items 1 to 3 are done. Item 4 is [NCR-0044](../RECORDS/NCR/NCR-0044.md), the Owner's. Item 5 is still to do, & is in no product's way.

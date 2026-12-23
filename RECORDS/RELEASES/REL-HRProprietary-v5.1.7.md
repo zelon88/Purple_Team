@@ -444,3 +444,7 @@ None blocks. The release does what it says in each case but 12's, where it refus
 **PASS.** The corrected delivery, commit `c86ccaa`, git tree `2b193d7`, answers HOLD-0009's four grounds as it words them, each with a check that was seen to fail without the correction. Its gates & suites give the Evidence's numbers from both assemblies & from an installation updated from v5.1.6, its 22 changed or new tools are calibrated, & CLR-0004 stands.
 
 What is pushed should have tree `2b193d7`, or that tree with v5.1.7's `COMMIT` dates moved & nothing else. The merge waits for the Quality Manager to close HOLD-0009, for HRConvert2 v4.4.9 to be public & for the Owner's acceptance.
+
+## Pushed, 2026-12-23
+
+Recorded by the Quality Manager. Release pull request: HRProprietary [#27](https://github.com/zelon88/HRProprietary/pull/27), commit `bf5b46d657eb73684e486dba2b88fb1b10f72730`, tree `2b193d718aba833858b667a794b685bc01fcf77f`, the tree that passed. The Owner merged it at 3:43 AM EST as `457427e`, with the gate green, & tagged it v5.1.7. [NCR-0069](../NCR/NCR-0069.md) goes out open, by his concession in [HOLD-0008](../HOLDS/HOLD-0008.md).

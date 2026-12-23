@@ -50,7 +50,8 @@ jobs:
           git -C purple_team fetch -q --depth 1 "$GITHUB_SERVER_URL/$GITHUB_REPOSITORY" "$GITHUB_SHA"
           git -C purple_team checkout -q FETCH_HEAD
           mkdir clones
-          for repo in HRProprietary HRConvert2 HRCloud3 HRProtect ScanCore; do
+          git clone -q "$GITHUB_SERVER_URL/zelon88/HRProprietary" clones/HRProprietary
+          for repo in HRConvert2 HRCloud3 HRProtect ScanCore; do
             git clone -q --depth 1 "$GITHUB_SERVER_URL/zelon88/$repo" "clones/$repo"
           done
       - name: Drift check

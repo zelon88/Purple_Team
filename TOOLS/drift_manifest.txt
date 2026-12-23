@@ -5,6 +5,7 @@
 # repos   <repo> ...        Repositories that carry the shared files.
 # also    <repo> ...        Repositories held to the policy rule only, such as standalone components.
 # shared  <path>            A file every listed repository should carry byte for byte.
+# shared  <path> was <path> The same, for a file canon renamed. A product that has not taken the new name is read under the old one.
 # mirror  <path> <path>     Two copies of one document inside a single repository.
 # links   <path>            A document whose relative links must lead to files that exist.
 # policy  <path>            A document GitHub renders outside the file tree. Absolute links only.
@@ -13,12 +14,12 @@ canon   HRProprietary
 repos   HRProprietary HRConvert2 HRCloud3 HRProtect
 also    ScanCore
 
-shared  Documentation/Build/hrconvert2-check.py
-shared  Documentation/Build/hrconvert2-check.sh
-shared  Documentation/Build/hrconvert2-doccheck.py
-shared  Documentation/Build/hrconvert2-messages-cli.php
-shared  Documentation/Build/hrconvert2-approvals.py
-shared  Documentation/Build/hrconvert2-release-fetch.sh
+shared  Documentation/Build/engine-check.py was Documentation/Build/hrconvert2-check.py
+shared  Documentation/Build/engine-check.sh was Documentation/Build/hrconvert2-check.sh
+shared  Documentation/Build/engine-doccheck.py was Documentation/Build/hrconvert2-doccheck.py
+shared  Documentation/Build/engine-messages-cli.php was Documentation/Build/hrconvert2-messages-cli.php
+shared  Documentation/Build/engine-approvals.py was Documentation/Build/hrconvert2-approvals.py
+shared  Documentation/Build/engine-release-fetch.sh was Documentation/Build/hrconvert2-release-fetch.sh
 shared  Documentation/CODING_CONVENTIONS.txt
 shared  Documentation/CODING_CONVENTIONS.md
 
