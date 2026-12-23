@@ -17,7 +17,7 @@ You are the Inspector for one release. You did not build it, & you must not fix 
 
 ## What you are given
 
-The Quality Manager's hand-off names:
+The Quality Manager's hand-off, from [its template](../TOOLS/templates/inspection_handoff.md), names:
 
 - **the final,** a commit & its tree in [Town_Archive](https://github.com/zelon88/Town_Archive), marked `<product>/v<version>-final`, or a drop-in archive with its SHA-256;
 - **the version people run today,** which is the newest tag;

@@ -1073,3 +1073,4 @@ Every procedure is in force, says what we do, & is held to its place. Merging th
 -Closed: NCR-0013, NCR-0015, NCR-0020, NCR-0031 & NCR-0032. NCR-0016, NCR-0022 & NCR-0034 say what is left.
 -New ASP-0014, dissimilar twins, which stood in SOP-007 as a proposal. The older aspirations name their product.
 -NCR-0069, NCR-0071 & REL-HRConvert2-v4.4.9: the three release pages open with the warning the concession promised, & v4.4.9 is tagged & on Docker Hub, with FFMPEG in both images.
+-New TOOLS/templates/inspection_handoff.md, the Inspector's prompt, for a first inspection & for a re-inspection.
