@@ -19,7 +19,8 @@ The Owner decided on 12/19 that the whole fix is HRProtect's next version: never
 2. **A scan still reads every account's files,** still stops when it is told to, & leaves nothing behind.
 3. **`ABOUT_SCANNING.txt`** says which account builds the sandbox & which reads the files.
 4. **What canon would need.** If a change belongs in the Engine, the reconciliation record says so, & the Quality Manager writes canon's order.
-5. **What v1.0.0's inspection left,** in [REL-HRProtect-v1.0.0](../RECORDS/RELEASES/REL-HRProtect-v1.0.0.md): findings 1 & 7, three lines of `README.md`; findings 2 & 3, the tests' needs, with [NCR-0034](../RECORDS/NCR/NCR-0034.md); & finding 6, the number of sessions in the Evidence.
+5. **What v1.0.0's inspection left,** in [REL-HRProtect-v1.0.0](../RECORDS/RELEASES/REL-HRProtect-v1.0.0.md): findings 1 & 7, three lines of `README.md`; findings 2 & 3, the tests' needs, with [NCR-0034](../RECORDS/NCR/NCR-0034.md); & finding 6, the number of sessions in the Evidence. *In v1.0.1, but for the need [NCR-0034](../RECORDS/NCR/NCR-0034.md)'s last note adds.*
+6. **What v1.0.1's inspection left,** in [REL-HRProtect-v1.0.1](../RECORDS/RELEASES/REL-HRProtect-v1.0.1.md): finding 2, a line of `README_HRPROTECT.txt` whose reason is not so. Finding 1 is canon's, [NCR-0080](../RECORDS/NCR/NCR-0080.md), & so is what writes finding 3's line.
 
 ## Tests, including the ones that must fail
 
@@ -33,3 +34,5 @@ The Owner decided on 12/19 that the whole fix is HRProtect's next version: never
 An HRProtect release carries it, & its inspection under WI-003 saw the tests pass & fail as above. The approvals of ClamAV & ScanCore for HRProtect are then judged again under [SOP-008](../SOP/SOP-008_DEPENDENCY_APPROVAL.md), which ends an approval for a use when another account runs it.
 
 2026-12-23, recorded by the Quality Manager. HRProtect's chat has it.
+
+2026-12-23, recorded by the Quality Manager. HRProtect v1.0.1 went out first, as the sync with canon & what item 5 owed. Items 1 to 4 & 6 are its next version's.

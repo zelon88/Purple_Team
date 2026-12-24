@@ -39,7 +39,7 @@ The methodology itself has a lineage. The Engine's major version counts its gene
 3. **Every pin of a changed component moves in the same release:** the Engine's exact pins, both examples, test rows that print versions & README rows. config.php's minimum moves only when a required setting is added or removed.
 4. **A MINOR, a MAJOR or a skipped number is the Owner's,** & the work order names it. Without one, rule 1 applies.
 5. **The status notes name each stamp & the rule that gave it.** The Owner can change any stamp with a word before the push. A stamp changed after inspection is re-inspected for its version rows & pins only.
-6. **Only Canon advances the Engine's number.** A product chat's copy of the Engine keeps the canon number it started from, with `ur` appended. Canon numbers the merged Engine by this same rule when it reconciles. Each file follows its own number, the one canon's copy of that file carries, not the kit's: an Authentication Core taken at v5.1.1 & changed reads v5.1.1ur, whatever engine.php reads. An Engine document a product changes takes `ur` as code does.
+6. **Only Canon advances the Engine's number.** A product chat's copy of the Engine keeps the canon number it started from, with `ur` appended. Canon numbers the merged Engine by this same rule when it reconciles. Each file follows its own number, the one canon's copy of that file carries, not the kit's: an Authentication Core taken at v5.1.1 & changed reads v5.1.1ur, whatever engine.php reads. An Engine document a product changes takes `ur` as code does. **So does a file taken from a canon that is not released yet,** until it is.
 
 Still the Owner's alone: a MINOR or MAJOR, a skipped number, re-stamping anything published, release timing & disclosure timing.
 - An application's copy of the Engine carries the canon stamp, plus `ur` while it holds unreconciled kits, or `r` once reconciled.
@@ -62,7 +62,7 @@ Running less is allowed only in an emergency, & the status notes must say what w
 | **Engine reconciliation** | What this version changed in the Engine & why, so canon can merge it & keep its intent. | `Documentation/ENGINE_RECONCILIATION_<APP>.txt`. For Canon, which reconciles rather than being reconciled: the version's section in `DEVELOPMENT_NOTES.txt` & the status notes. |
 | **Status notes** | The Owner's ledger: what was done, the evidence, what is open, what comes next. | `NOTES/<Product>/v<version>/STATUS.md` in [Town_Archive](https://github.com/zelon88/Town_Archive), the private development repository, published with the product when the Owner chooses. Notes from before 2026-12-18 are Project docs. |
 
-When a version changes a security control, its status notes come with a short audit & security brief. A brief about an embargoed finding stays private.
+When a version changes a security control, its status notes come with a short audit & security brief. What it says of a fault of ours is in that fault's record too, in the open, under [SOP-002](SOP-002_COORDINATED_DISCLOSURE.md).
 
 **The status notes also name**
 
@@ -105,14 +105,14 @@ A chat that cannot use Town_Archive delivers a cumulative drop-in archive of the
 
 **What a user has to do comes first.** The page on GitHub is where most users meet a release, & some read nothing else.
 
-- The Quality Manager writes it for every release, in Town_Archive's `NOTES/<Product>/v<version>/RELEASE_NOTES.md`, before the release pull request is merged: a warning where one is needed, what to do before & after upgrading, what is new, what is known to be wrong, & then the CHANGELOG entry.
+- The Quality Manager writes it for every release, in Town_Archive's `NOTES/<Product>/v<version>/RELEASE_NOTES.md`, before the release pull request is merged: a warning where one is needed, what to do before & after upgrading, what was wrong & is fixed, what is new, what is known to be wrong, & then the CHANGELOG entry. A security fix is told there in plain words, with its record.
 - **The Owner publishes it whole,** with the tag. A concession that promises its warning on that page is not met until the page has it ([NCR-0069](../RECORDS/NCR/NCR-0069.md)).
 
 ## Publishing status notes
 
 Status notes open with **where things stand**: each repository, tag & pull request they name, & its state, as of a stated time. The Owner's read before publishing brings that up to date, because notes written at the freeze go stale by the push. ([NCR-0021](../RECORDS/NCR/NCR-0021.md) item 3.)
 
-Before status notes are published with a product, read them against every open embargo. Status notes record evidence in detail, & evidence can describe an attack. Anything embargoed comes out, or the notes wait. The check that keeps this repository clean, `embargo_check.py`, cannot read prose, so this step is the Owner's.
+Before status notes are published with a product, the Quality Manager takes two things out: a flaw we reported to another project whose day has not come, & anything that does an attack where it should describe one. [SOP-002](SOP-002_COORDINATED_DISCLOSURE.md) says why. The notes wait for nothing else.
 
 ## Tags
 
@@ -120,7 +120,7 @@ Before status notes are published with a product, read them against every open e
 
 ### When to decide
 
-- **At once, for a security fix.** Once a version carrying a security fix passes inspection & is pushed, tag it without waiting. Every day it stays untagged, installations on `'latest'` stay exposed. See R-009.
+- **At once, for a security fix.** Once a version carrying a security fix passes inspection & is pushed, tag it without waiting, for another product's release least of all. Every day it stays untagged, installations on `'latest'` stay exposed. See R-009.
 - **Before the next version is merged.** A pushed version that is to be tagged is tagged before the next version is merged, so installations on `'latest'` step through it. (NCR-0021 item 2.)
 - **At every planning cycle,** under [SOP-006](SOP-006_PLANNING_AND_QUALITY_CYCLE.md), for every product: is the default branch far enough ahead of the newest tag, & solid enough, to tag?
 

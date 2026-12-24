@@ -14,6 +14,8 @@ HonestRepair software is used by people we will never meet, on machines we will 
 - A finding is fixed, not noted. Documenting a finding without resolving it is not an acceptable close.
 - The sandbox is the security boundary. Filters, sanitizers & linters are convenience layers & are never treated as boundaries.
 - Procedures belong in this repository, not in any one chat's memory or any one person's head.
+- **We tell people what is wrong in what they run.** A finding in our own products is recorded here in full, the day it is known, with what to do about it. We disclose. We do not conceal. [SOP-002](SOP/SOP-002_COORDINATED_DISCLOSURE.md).
+- **The Engine is developed at the edge.** Features & corrections are built in the product that needs them, ship there, & reach canon when canon reconciles. No product waits for canon, or for another product. [SOP-004](SOP/SOP-004_ORCHESTRATION.md).
 
 ## 2. Scope
 
@@ -21,7 +23,7 @@ Every product released under the HonestRepair name, & the processes that build, 
 
 | Product | Repository | Role |
 | :--- | :--- | :--- |
-| HRProprietary Engine | zelon88/HRProprietary | Canon. Every Engine change is merged here. |
+| HRProprietary Engine | zelon88/HRProprietary | Canon. Every Engine change is merged here, after it has shipped in the product that made it. |
 | HRConvert2 | zelon88/HRConvert2 | Engine application. |
 | HRCloud3 | zelon88/HRCloud3 | Engine application. |
 | HRProtect | zelon88/HRProtect | Engine application. |
@@ -40,16 +42,16 @@ Every product released under the HonestRepair name, & the processes that build, 
 
 | Role | Who | Responsible for |
 | :--- | :--- | :--- |
-| Owner | Justin Grimes | Accountable for every decision. Approves SOPs. Owns the version rule & its exceptions, release timing & disclosure timing. |
+| Owner | Justin Grimes | Accountable for every decision. Approves SOPs. Owns the version rule & its exceptions, release timing & the one exception to telling what we find. |
 | Orchestrator | The Owner, today | Chooses the next job & hands it to a chat, under [SOP-004](SOP/SOP-004_ORCHESTRATION.md). Written as a role, not a person, so the chair can change hands. |
-| Purple Team: Quality Manager | The "Purple Team / QC" chat | Writes & maintains this repository: SOPs, records, the control matrix, the cross-repository checks & the test cell. Sets each inspection's scope & gives each finding its disposition. Ships no product code. |
+| Purple Team: Quality Manager | The "Purple Team / QC" chat | Writes & maintains this repository: SOPs, records, the control matrix, the cross-repository checks & the test cell. Tells people what is wrong in our products, under [SOP-002](SOP/SOP-002_COORDINATED_DISCLOSURE.md). Sets each inspection's scope & gives each finding its disposition. Ships no product code. |
 | Purple Team: Inspector | A fresh chat for each release | Inspects what one release changes, under [WI-003](WI/WI-003_RELEASE_INSPECTION.md), & records PASS or HOLD. Has not seen the build. Fixes nothing. |
-| Canon | The HRProprietary chat | Engine development & reconciliation of Engine changes made in the application chats. |
+| Canon | The HRProprietary chat | Reconciles the Engine changes the application chats make & ship, & keeps the kit, the library & the Example. |
 | Process owners | Each application chat & the ScanCore chat | Carry out corrective actions in the code they own. |
 | Dependency approval | The dependency approval chat | Audits every dependency & writes each approval it proposes into the [dependency register](REGISTERS/DEPENDENCIES/README.md), under [SOP-008](SOP/SOP-008_DEPENDENCY_APPROVAL.md). Approves none: the Owner does. Is never the Quality Manager or an Inspector, who hold the products to what it wrote. |
 | Town_Crier: marketing manager | The "Town_Crier" chat, under its charter, TC-001, in [zelon88/Town_Crier](https://github.com/zelon88/Town_Crier) | Drafts what HonestRepair says in public, & works only from its Claims Register. States a security or privacy claim only in the words of a clearance record here, word for word, & never clears its own. Sends nothing: the Owner sends, posts & submits, as himself. Holds its own work when a claim, a hold or an embargo says so. Changes no product code & no record here. |
 
-The Purple Team finds & specifies. The chat that owns the code makes the change. This keeps one source of Engine changes & one source of product changes, & keeps this repository from becoming another fork to reconcile.
+The Purple Team finds & specifies. The chat that owns the code makes the change, in its own copy of the Engine where the change is the Engine's. This keeps this repository from becoming another fork to reconcile.
 
 Town_Crier tells. It reads the products' release documents & this repository's records, & changes neither. A security or privacy claim it may make is cleared here, in a [`CLR-` record](RECORDS/CLEARANCES), & the record says when the claim must come down.
 
@@ -65,7 +67,7 @@ Town_Crier tells. It reads the products' release documents & this repository's r
 ## 5. Record control
 
 - A record states what happened, the evidence, & what was done. It is never rewritten after it is closed. A correction is appended & dated.
-- **Embargo.** This repository is public. A record about a vulnerability still under coordinated disclosure is kept here only as a stub, per [WI-001](WI/WI-001_EMBARGOED_RECORD_STUB.md). The full record is held privately by the Owner. [`TOOLS/embargo_check.py`](TOOLS/embargo_check.py) fails if a stub carries more than it may. When the Owner publishes, the stub is replaced by the full record & the status changes.
+- **In the open.** This repository is public, & a record of a fault in our own products is written here in full, under [SOP-002](SOP/SOP-002_COORDINATED_DISCLOSURE.md). No record is a stub, & [`TOOLS/embargo_check.py`](TOOLS/embargo_check.py) fails where one is. A flaw we reported to another project is left out until they publish it or its day comes.
 
 ## 6. ISO 9001:2015 & AS9100D map
 
@@ -99,7 +101,7 @@ No chat, agent or orchestrator makes these. Reaching one is a halt: stop & ask.
 
 - Choosing a MINOR or MAJOR, skipping a number, or changing a published stamp. Ordinary stamps follow the rule in [SOP-005](SOP/SOP-005_RELEASE.md).
 - Cutting, moving or deleting a tag or a release.
-- The timing & content of any disclosure, & publishing an advisory.
+- Publishing an advisory, & holding a finding back under [SOP-002](SOP/SOP-002_COORDINATED_DISCLOSURE.md)'s one exception. That our own findings are told as they are found is his standing decision, of 2026-12-23.
 - Changing a repository's settings, permissions or integrations.
 - Approving an SOP or work instruction, or changing one's status. Some changes also need the Quality Manager: see *Changing the quality policy*, below.
 - Approving a dependency, or renewing an approval.

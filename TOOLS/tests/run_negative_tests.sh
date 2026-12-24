@@ -113,7 +113,7 @@ expect 2 "drift: missing clone exits 2" $D "$WORK/clones" "$WORK/manifest.txt"
 
 E="python3 $TOOLS/embargo_check.py"
 
-# Build a records folder holding one clean embargoed stub, so the tests never depend on a live embargo.
+# Build a records folder that holds one stub, as they were until 2026-12-23.
 makeStub() {
   rm -rf "$WORK/repo"; mkdir -p "$WORK/repo/RECORDS/NCR"
   cat > "$WORK/repo/RECORDS/NCR/NCR-9999.md" <<'STUB'
@@ -136,19 +136,16 @@ STUB
 expect 0 "embargo: this repository passes" $E "$REPO"
 
 makeStub
-expect 0 "embargo: a clean stub passes" $E "$WORK/repo"
+expect 1 "embargo: a stub fails" $E "$WORK/repo"
 
-makeStub; printf 'The attack works by doing X.\n' >> "$WORK/repo/RECORDS/NCR/NCR-9999.md"
-expect 1 "embargo: detail in a stub fails" $E "$WORK/repo"
+makeStub; sed -i '/^> Embargoed\./d' "$WORK/repo/RECORDS/NCR/NCR-9999.md"
+expect 1 "embargo: a stub with no notice fails on its status" $E "$WORK/repo"
 
-makeStub; printf '**Severity:** Critical\n' >> "$WORK/repo/RECORDS/NCR/NCR-9999.md"
-expect 1 "embargo: a field outside the list fails" $E "$WORK/repo"
+makeStub; sed -i 's/^\*\*Status:\*\* EMBARGOED$/**Status:** OPEN/' "$WORK/repo/RECORDS/NCR/NCR-9999.md"
+expect 1 "embargo: a stub called open fails on its notice" $E "$WORK/repo"
 
-makeStub; sed -i 's/^# NCR-9999$/# NCR-9999 A descriptive title/' "$WORK/repo/RECORDS/NCR/NCR-9999.md"
-expect 1 "embargo: a heading with a title fails" $E "$WORK/repo"
-
-makeStub; sed -i 's/^> Embargoed\..*/> Embargoed. It concerns the sign in page./' "$WORK/repo/RECORDS/NCR/NCR-9999.md"
-expect 1 "embargo: text added to the notice fails" $E "$WORK/repo"
+makeStub; sed -i -e 's/^\*\*Status:\*\* EMBARGOED$/**Status:** OPEN/' -e 's/^> Embargoed\..*/> Until 2026-12-23 this record was an embargoed stub./' "$WORK/repo/RECORDS/NCR/NCR-9999.md"
+expect 0 "embargo: a record that says it was a stub passes" $E "$WORK/repo"
 
 rm -rf "$WORK/repo"; mkdir -p "$WORK/repo"
 expect 2 "embargo: no RECORDS folder exits 2" $E "$WORK/repo"
@@ -522,7 +519,7 @@ expectSaying 1 "documents: one ID on two files fails" "A number is never used tw
 makeDocuments; sed -i '/^\*\*Effective:\*\*/d' "$WORK/docs/SOP/SOP-007_TEST_AND_TOOL_REGISTRATION.md"
 expectSaying 1 "documents: one in force that does not say since when fails" "does not say since when" $M "$WORK/docs"
 
-makeDocuments; sed -i 's/^\*\*Status:\*\* EFFECTIVE/**Status:** SUPERSEDED/' "$WORK/docs/WI/WI-001_EMBARGOED_RECORD_STUB.md"
+makeDocuments; sed -i 's/^\*\*Status:\*\* EFFECTIVE/**Status:** SUPERSEDED/' "$WORK/docs/WI/WI-002_QUALIFIED_MODELS.md"
 expectSaying 1 "documents: one superseded by nothing fails" "links to nothing that replaces it" $M "$WORK/docs"
 
 makeDocuments; sed -i 's/^\*\*Status:\*\* .*/**Status:** ALMOST/' "$WORK/docs/WORK_ORDERS/WO-0004"_*.md

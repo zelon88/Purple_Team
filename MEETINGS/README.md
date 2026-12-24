@@ -11,7 +11,7 @@ Write notes when a discussion produces at least one of:
 - an **action** with an owner;
 - a **reason** a future orchestrator would need, to understand why something is the way it is.
 
-A discussion that explored & changed nothing gets no notes. A discussion that touches an open embargo gets private notes, held by the Owner, & at most a stub here under [WI-001](../WI/WI-001_EMBARGOED_RECORD_STUB.md).
+A discussion that explored & changed nothing gets no notes. Notes that touch a flaw we reported to another project leave out what the flaw is, until its day comes ([SOP-002](../SOP/SOP-002_COORDINATED_DISCLOSURE.md)).
 
 ## Who writes them
 

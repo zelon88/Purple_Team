@@ -69,7 +69,7 @@ NO_UPDATE = {'HRCloud3': 'Its -u installs no release yet, as its README.md says.
              'HRProprietary': 'No installation updates from the kit\'s own tags. NCR-0016 item 7.'}
 TESTS = 'Documentation/Build/Tests'
 # Suites that judge what a program does on a computer with nothing else to do. They run first, one at a time, before any load.
-QUIET = ('test_listener',)
+QUIET = ('test_listener', 'test_looking_glass')
 
 
 class CannotStart(Exception):

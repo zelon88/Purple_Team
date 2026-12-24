@@ -13,9 +13,11 @@ Write down how the next piece of work is chosen, so the chair can be filled by t
 
 1. **Kits.** A product chat builds an Engine feature it needs, inside its own copy of the Engine. That copy is non-canon & carries an `ur` stamp: unreconciled.
 2. **Canon.** The HRProprietary chat merges the kits from every product into the Engine, normalizing them, & stamps a canon release. The reconciliation files keep each kit's intent.
-3. **Push back.** Each product takes the canon Engine at its next sync, & its stamp drops the `ur`.
+3. **Push back.** Each product takes the canon Engine at its next sync, as canon stands that day, & its stamp drops the `ur`. What canon has not released yet keeps it.
 
-Products move asynchronously. None waits for another.
+**The Engine is developed at the edge.** The products give it its direction, & are where it is tried. A feature or a correction of the Engine's is built in the product that needs it, ships in that product, & reaches canon when canon reconciles. Until then that product's Engine is ahead of canon. That is the process working: it is neither broken nor insecure.
+
+**Products move asynchronously. None waits for another, & none waits for canon.** No build, freeze, inspection, release or tag is put off, or put in an order, because canon has not taken a change, has not released it or has not been inspected. The same holds the other way: canon reconciles what is there, & waits for no product.
 
 ## Who plans
 
@@ -24,7 +26,7 @@ Products move asynchronously. None waits for another.
 - **A product chat** plans how to build what it was given. It reads its own product's work, & another product's only where its plan or work order names it.
 - **What it notices elsewhere,** it tells the Quality Manager in a line or two of its status notes: what it saw, & where. It offers no options for another product's work, & carries on.
 - **The dependency approval chat & an Inspector** say what is wrong in the release in front of them, & what would satisfy them.
-- **Each item goes to one chat.** Where two products need the same change, the plan names who writes it, & the other takes that commit or waits for canon. A chat that finds it was given another chat's item tells the Owner before it builds.
+- **Each item goes to one chat: the one whose product needs it first.** What is the Engine's is no exception. That chat builds it in its own copy, marks it `ur` & writes it in its reconciliation file. Another product that needs it takes that commit, & canon takes it when it reconciles. An order for canon is for what begins in canon: a merge, the kit, the library & the Example. A chat that finds it was given another chat's item tells the Owner before it builds.
 - **Whoever plans a version reads every open record that names its product first,** & the plan says of each whether it goes in. A correction promised in a note was missed twice ([NCR-0048](../RECORDS/NCR/NCR-0048.md)).
 
 ## Quota decides the size of the job

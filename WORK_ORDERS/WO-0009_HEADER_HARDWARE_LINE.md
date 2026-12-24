@@ -22,4 +22,4 @@ Canon's `CODING_CONVENTIONS.txt` carries both. Each product takes it with its ne
 
 2026-12-23, recorded by the Quality Manager. It is in [WO-0021](WO-0021_CANON_NEXT.md), bite 4.
 
-2026-12-23, recorded by the Quality Manager. **The Owner approved the words,** as canon v5.1.8's final has them: "See the application's README, where its requirements are kept & checked." His answer: "Yes that's fine". Canon's part is done once v5.1.8 is public.
+2026-12-23, recorded by the Quality Manager. **The Owner approved the words,** as canon v5.1.8's final has them: "See the application's README, where its requirements are kept & checked." His answer: "Yes that's fine". Canon's part is done once v5.2.1 is public, which has it from v5.1.8.

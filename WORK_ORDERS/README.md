@@ -10,7 +10,7 @@ An order says what must be true when it is done, & the tests that show it. **Wha
 - **One version may carry several orders, & one order may take several versions.** The status notes say which items of which order a version carries. An order is `DONE` when the last of its items has shipped & its tests were seen.
 - **Advice on size, timing or sequence is marked as advice.** The Owner may set it aside, & needs no reason.
 
-None of this loosens what every release meets: the freeze, the approvals, the inspection & the embargoes.
+None of this loosens what every release meets: the freeze, the approvals & the inspection.
 
 ## Lifecycle
 
@@ -36,7 +36,7 @@ Copy this:
 **Status:** READY
 **For:** the chat that owns the code
 **Size:** Small / Medium / Large, & what that buys
-**Waits for:** what must ship first, where something must
+**Waits for:** what it cannot be built without. Never canon, & never another product's release
 **Answers:** the record or aspiration this comes from
 **Opened:** YYYY-MM-DD
 
@@ -46,9 +46,9 @@ Copy this:
 ## Done means
 ```
 
-## Embargo
+## In the open
 
-A work order for a vulnerability still under disclosure is not written here. It goes to the Owner privately, & a stub follows the rules of [WI-001](../WI/WI-001_EMBARGOED_RECORD_STUB.md).
+An order for a fault of ours is written here like any other, & says what is wrong. [SOP-002](../SOP/SOP-002_COORDINATED_DISCLOSURE.md).
 
 ## Index
 
@@ -75,6 +75,6 @@ A work order for a vulnerability still under disclosure is not written here. It 
 | [WO-0019](WO-0019_UEFI_IMAGES_THAT_BOOT.md) | A bootable image boots by UEFI | HRConvert2, then Canon | Medium | The Owner's four decisions | READY |
 | [WO-0020](WO-0020_CONFIG_UTILITY_READS_AS_PHP_DOES.md) | The configuration utility reads config.php as PHP does | Canon, first in its next version | Small | – | READY |
 | [WO-0021](WO-0021_CANON_NEXT.md) | **Canon's next version:** HRDyno comes in, & what has built up | Canon | Large, in 4 bites | – | IN PROGRESS |
-| [WO-0022](WO-0022_HRCONVERT2_NEXT.md) | **HRConvert2 v4.5.0:** what reading it by hand found, & what v4.4.9 left | HRConvert2 | Large | Canon v5.1.8 & WO-0024 part 1, for the sync alone | READY |
-| [WO-0023](WO-0023_HRCLOUD3_NEXT.md) | HRCloud3's next version: the canon sync, & what v1.1.6 left | HRCloud3 | Medium | WO-0021, for the sync | READY |
+| [WO-0022](WO-0022_HRCONVERT2_NEXT.md) | **HRConvert2 v4.5.0:** what reading it by hand found, & what v4.4.9 left | HRConvert2 | Large | – | READY |
+| [WO-0023](WO-0023_HRCLOUD3_NEXT.md) | HRCloud3's next version: the canon sync, & what v1.1.6 left | HRCloud3 | Medium | – | READY |
 | [WO-0024](WO-0024_CANON_AFTER_V518.md) | **Canon after v5.1.8:** five faults of the Engine's, & what v5.1.8 left | Canon | Small, then Medium | – | READY |

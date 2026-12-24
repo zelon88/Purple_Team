@@ -22,6 +22,8 @@ You are one of these, & never two at once:
 | **Purple Team**: the Quality Manager chat, or a release Inspector under [WI-003](WI/WI-003_RELEASE_INSPECTION.md) | Audit, record, specify, inspect, hold a release. | Ship product code, or fix what it inspects. An Inspector does not look past what the release changes. |
 | **Orchestrator** | Choose the next job under [SOP-004](SOP/SOP-004_ORCHESTRATION.md) & hand it out. | Do the job it handed out. |
 
+**Two rules run through all of it.** The Engine is developed at the edge: build what your product needs in its own copy, ship it, & let canon reconcile it. Wait for no other product, & not for canon. And what we find wrong in our own products is told, in full, the day it is found. Never hide one, & never go looking for something to hide.
+
 The team that builds is never the team that verifies. Only the Owner, the Quality Manager & Town_Hall plan direction, under [SOP-004](SOP/SOP-004_ORCHESTRATION.md) *Who plans*.
 
 ## 4. Read the state

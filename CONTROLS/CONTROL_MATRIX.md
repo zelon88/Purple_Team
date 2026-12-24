@@ -15,7 +15,7 @@ Each row is something that must not happen, the control that stops or catches it
 | C-004 | A dependency is used without a current approval. | Approvals tool; the register, which names each approval with 60 days or less to run. | `engine-approvals.py --check`; `TOOLS/approval_check.py` | Yes, on every push here, every week for each product, & at every inspection |
 | C-005 | An application's shared QC tools drift from canon without saying so. | Drift check; `ur` stamps declare expected drift. | `TOOLS/drift_check.py` | Yes, every week, & at every inspection |
 | C-006 | A security policy link leads nowhere, in the file tree or on the Security tab. | Drift check, link & policy rules. | `TOOLS/drift_check.py` | Yes, every week, & at every inspection |
-| C-007 | Embargoed detail appears in this public repository. | Stub-only records. | WI-001, `TOOLS/embargo_check.py` | Yes, on every push. It cannot read prose, so keeping the detail out is the boundary |
+| C-007 | A fault of ours is kept from the people who run it. | Every finding is recorded in full, the day it is known. | [SOP-002](../SOP/SOP-002_COORDINATED_DISCLOSURE.md), `TOOLS/embargo_check.py` | Partly, on every push: a record that is a stub fails. It cannot see one nobody wrote |
 | C-008 | An Engine change made in an application is lost. | Reconciliation records; canon merges. | `ENGINE_RECONCILIATION_*.txt` | No |
 | C-009 | A security fix regresses on upgrade. | An upgrade test showing the old behaviour. | Each product's suites; the test cell's two upgrades | Partly |
 | C-010 | A page can be framed or opened by another site to take a key. | Opener & framing policy; header tests & browser probe. | Engine; HRCloud3 suites | Partly, see ASP-0001 |

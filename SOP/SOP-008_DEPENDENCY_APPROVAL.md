@@ -32,7 +32,7 @@ Every dependency a product's manifest names, in `Resources/Engine/depends.php` o
 
 *Adopting* means: we approve this dependency for use as it is. The dependency approval chat does steps 1 to 6.
 
-**1. Ask the Owner about embargoes, privately, before writing anything.** If the dependency is under an embargoed report, its record says no more than [SOP-002](SOP-002_COORDINATED_DISCLOSURE.md) allows. A condition is written in words that do not identify the report.
+**1. See whether we have reported a flaw in it that its maintainers have not published.** The list is in Town_Archive, `NOTES/HonestRepair/EMBARGOES_PRIVATE.md`. If it is there, the record says what we do about it, & leaves out what the flaw is, under [SOP-002](SOP-002_COORDINATED_DISCLOSURE.md) *Somebody else's software*. Nobody has to be asked.
 
 **2. Answer every question.** Each is a line of the record, so the codes are fixed.
 
