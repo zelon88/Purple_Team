@@ -1137,3 +1137,6 @@ The products lead & canon follows, & what we find is told. MN-0013.
 -embargo_check.py fails where a record is a stub. 6 negative tests, where it had 7.
 -The embargo read & its box are gone from the inspection, the hand-off, the release form & the templates.
 -SOP-008 step 1 looks in one short list of our open reports to other projects, each with the day it may be told. 90 days, unless the Owner says otherwise.
+-MN-0013, decisions 6 to 8: canon's next release is one, v5.2.1, of v5.1.8 & the six corrections after it. It is tested once & inspected once, & each product takes that copy.
+-WO-0021 to WO-0024, NCR-0016, NCR-0073, NCR-0078, NCR-0082 & R-001 name v5.2.1 where they named v5.1.8 as a release.
+-The test cell runs test_looking_glass by itself, as it runs test_listener, because each needs a quiet machine.

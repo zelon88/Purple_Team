@@ -13,7 +13,7 @@
 
 Canon v5.1.7 is out, & what waited for it can come in. The products are ahead of canon again, HRDyno has an application for canon to be tried with, & the last round's inspections left small things. The Owner asked on 2026-12-23 for one order that holds all of it.
 
-**The version number is v5.1.8,** by SOP-005's first rule, unless the Owner names another.
+**The version number is v5.2.1,** the Owner's, of 12/23/2026. It was built as v5.1.8, & its files keep that stamp.
 
 ## How HRDyno comes in
 
@@ -86,3 +86,5 @@ Each item has shipped in a canon release, or has an order of its own, & its insp
 2026-12-23, recorded by the Quality Manager. **Canon's chat has it,** by the Owner's word, all four bites, & with his freeze given in advance. By 5:38 AM EST bites 1, 2 & 3 were built, HRDyno's part 1 merged among them. HRDyno is tested in canon's one full run, & inspected with canon. *The Owner's to add, or leave* is left out of v5.1.8.
 
 2026-12-23, recorded by the Quality Manager. **v5.1.8's final holds all four bites,** but for the few items its notes leave out with a reason, **& everything under *The Owner's to add, or leave*.** The last sentence of the note above is not so: the Owner's instructions to canon's chat ended with "The Owner section is approved in full including all 3 items especially WO-0017 Looking Glass." What it leaves out is in [WO-0024](WO-0024_CANON_AFTER_V518.md), part 2. The records it answers are brought up to date once it is public.
+
+2026-12-23, recorded by the Quality Manager. **It is released as v5.2.1, with the first part of [WO-0024](WO-0024_CANON_AFTER_V518.md),** by the Owner's word in [MN-0013](../MEETINGS/MN-0013.md). v5.1.8 goes out by itself no more, & its inspection is v5.2.1's. The final is `canon/v5.2.1-final`, `93ec4c4`.

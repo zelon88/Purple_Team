@@ -4,7 +4,7 @@
 **Status:** READY
 **For:** Canon
 **Size:** Part 1 Small. Part 2 Medium.
-**Waits for:** nothing. A correction to v5.1.8, if its inspection asks for one, comes first.
+**Waits for:** nothing. Part 1 is built, & goes out in v5.2.1. A correction to that, if its inspection asks for one, comes first.
 **Answers:** [NCR-0076](../RECORDS/NCR/NCR-0076.md), items 3, 5 & 7 of [NCR-0078](../RECORDS/NCR/NCR-0078.md), [NCR-0018](../RECORDS/NCR/NCR-0018.md), & what [WO-0021](WO-0021_CANON_NEXT.md) left
 **Opened:** 2026-12-23
 
@@ -14,7 +14,7 @@ HRConvert2's chat read v4.4.9 by hand, & five of what it found is the Engine's. 
 
 ## Part 1. The five, in one small candidate, now
 
-Built on `canon/v5.1.8-final` & marked as the first candidate of canon's next version. HRConvert2 takes these lines from it & does not wait for that version, so push it by itself.
+Built on `canon/v5.1.8-final`, as v5.1.9's three candidates. **It is in v5.2.1,** with v5.1.8, by the Owner's word in [MN-0013](../MEETINGS/MN-0013.md).
 
 | | What must be so | Record |
 | :---: | :--- | :--- |
@@ -77,3 +77,5 @@ Part 1 is in a release of canon's & in HRConvert2's. Each item of part 2 has shi
 2026-12-23, recorded by the Quality Manager. **Part 1's first five are built,** `canon/v5.1.9-c2`, & HRConvert2 can take them. Item 6 & part 2's item 10 are new today.
 
 2026-12-23, recorded by the Quality Manager. **Nobody waits for this order,** by [MN-0013](../MEETINGS/MN-0013.md). Part 1 sent to canon what HRConvert2's chat had found & could have written, & HRConvert2 then stood still for it. All six are written now, `canon/v5.1.9-c3`, & HRConvert2 takes them into its own copy. From here on what a product finds in the Engine it corrects itself, & canon reconciles.
+
+2026-12-23, recorded by the Quality Manager. **Part 1 is in `canon/v5.2.1-final`, & nothing of part 2 is.** The Owner made one version of it & v5.1.8, [MN-0013](../MEETINGS/MN-0013.md). There is no v5.1.9.

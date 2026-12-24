@@ -35,7 +35,7 @@ HRConvert2's chat read v4.4.9 by hand. None of the faults it found is new, & two
 | A13 | Where every visitor must sign in, a request with no sign in is refused in words | NCR-0078, its note |
 | A14 | **A type an administrator turned off is refused where each operation is run,** & so is a format taken out of any list, whatever a page draws. The page draws no Archive controls where Archive is off | [NCR-0079](../RECORDS/NCR/NCR-0079.md) |
 
-**Five more are in the Engine,** WO-0024 part 1: the time zones, the turn of the day, a file that is gone, a workflow's names & a result's default name. Canon's chat has written them, `canon/v5.1.9-c2`, so take its lines into your copy.
+**Five more are in the Engine,** WO-0024 part 1: the time zones, the turn of the day, a file that is gone, a workflow's names & a result's default name. Canon's chat has written them, & `canon/v5.2.1-final` has them. That is the one copy of canon this version takes.
 
 **The lines that are not so:**
 
@@ -58,7 +58,7 @@ HRConvert2's chat read v4.4.9 by hand. None of the faults it found is new, & two
 | 7 | *Canon's, WO-0024 part 2.* The Engine builds the Scad pipeline's sandbox, & not the pipeline | [NCR-0063](../RECORDS/NCR/NCR-0063.md) |
 | 8 | Whether any conversion needs ImageMagick's HDRI, which makes each picture take four times the memory. Then an approval | WO-0018 |
 
-### C. Canon v5.1.8
+### C. Canon v5.2.1
 
 Whole, as it stands. The twelve functions leave the core, the contract maps the two lists canon's `README.txt` names, the tools go by canon's new names, & each page HRConvert2 draws itself is held to `engine-headers.txt` with `headersLacking()`, which [CAPA-0001](../RECORDS/CAPA/CAPA-0001.md) waits for. The configuration utility comes with it, [NCR-0069](../RECORDS/NCR/NCR-0069.md).
 
@@ -96,3 +96,5 @@ Each item has shipped, or has an order of its own, & its record is closed.
 2026-12-23, recorded by the Quality Manager. **B2 is worded again,** because the option it asked for does not work, & part C has the line for a file that is gone. Canon's five are built: `canon/v5.1.9-c2`, & its notes say how each fits. **Parts A & B are built as well,** `hrconvert2/v4.5.0-c1`, but for A13 & what B2 has now. The chat found A13 as it worked.
 
 2026-12-23, recorded by the Quality Manager. **It waits for nothing,** by the Owner's word in [MN-0013](../MEETINGS/MN-0013.md). Part C had this version wait for canon v5.1.8's inspection, which was my doing. The sync is prepared & tested, so it goes in as this version's own copy of the Engine, marked `ur` where canon has not released it, & the chat goes on to its final. **A14 was built & kept out of this order,** as a finding to be told later. It is in it now.
+
+2026-12-23, recorded by the Quality Manager. **The Engine it takes is `canon/v5.2.1-final`, & no other,** by the Owner's word in [MN-0013](../MEETINGS/MN-0013.md). It is the code this version is prepared with, under one number. A file of it that is canon's byte for byte is read in canon's inspection, & not again in this one's.

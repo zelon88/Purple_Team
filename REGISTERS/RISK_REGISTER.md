@@ -9,7 +9,7 @@ Risks to the products & to the organization that are not yet fully controlled. L
 
 | ID | Risk | Likelihood | Impact | Control today | Next action |
 | :--- | :--- | :---: | :---: | :--- | :--- |
-| R-001 | Every dependency approval given in 2026 expires on 2027-01-01, at once. | High | High | `approval_check.py` names each approval with 60 days or less to run, every week. | Renewed in every product: WO-0003 is DONE with HRProtect v1.0.0. MeshLab & PyMeshLab lapse by decision, WO-0007. Leaves when canon's `engine-approvals.py --check` has the same expiry rule, WO-0008, in v5.1.8. |
+| R-001 | Every dependency approval given in 2026 expires on 2027-01-01, at once. | High | High | `approval_check.py` names each approval with 60 days or less to run, every week. | Renewed in every product: WO-0003 is DONE with HRProtect v1.0.0. MeshLab & PyMeshLab lapse by decision, WO-0007. Leaves when canon's `engine-approvals.py --check` has the same expiry rule, WO-0008, in v5.2.1. |
 | R-002 | Procedures held only in chat memory are lost, or followed differently by different chats. | Low | High | Every SOP, work instruction & register here is EFFECTIVE since 2026-12-23, & `document_check.py` holds each to its place & its index on every push. `AGENTS.md` sends every chat to them. | A procedure found only in a chat is written here the day it is found. The next planning cycle asks each chat for one. |
 | R-003 | An application lags canon on a security fix. | Medium | High | `drift_check.py` shows tool drift; reconciliation files show Engine drift. | Extend the drift check to Engine stamps (see AUD-0001). |
 | R-004 | A documented security behaviour is untrue. | Medium | High | None. | CAPA-0002. |

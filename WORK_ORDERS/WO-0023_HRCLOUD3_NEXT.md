@@ -16,7 +16,7 @@ HRCloud3 still carries canon v5.1.5. Its own Storage & App Cores go to canon by 
 
 | | What | Record |
 | :---: | :--- | :--- |
-| 1 | **The canon sync,** to canon as it stands when this version is begun. `canon/v5.1.8-final` has WO-0021's bites 1 & 3. The Model pipeline without MeshLab comes with it | [WO-0007](WO-0007_MODEL_PIPELINE_WITHOUT_MESHLAB.md) |
+| 1 | **The canon sync,** to canon as it stands when this version is begun. `canon/v5.2.1-final` has WO-0021 whole & WO-0024's first part. The Model pipeline without MeshLab comes with it | [WO-0007](WO-0007_MODEL_PIPELINE_WITHOUT_MESHLAB.md) |
 | 2 | The repair keeps every value, as README.md's *Upgrading* says. Until then that line is not so | [NCR-0069](../RECORDS/NCR/NCR-0069.md) |
 | 3 | An upload to a full NFS share is refused, & never called finished | [NCR-0065](../RECORDS/NCR/NCR-0065.md) |
 | 4 | A manager that does not answer no longer refuses the job. An update reads every setting | [NCR-0037](../RECORDS/NCR/NCR-0037.md), [NCR-0043](../RECORDS/NCR/NCR-0043.md) |
