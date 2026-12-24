@@ -1140,3 +1140,4 @@ The products lead & canon follows, & what we find is told. MN-0013.
 -MN-0013, decisions 6 to 8: canon's next release is one, v5.2.1, of v5.1.8 & the six corrections after it. It is tested once & inspected once, & each product takes that copy.
 -WO-0021 to WO-0024, NCR-0016, NCR-0073, NCR-0078, NCR-0082 & R-001 name v5.2.1 where they named v5.1.8 as a release.
 -The test cell runs test_looking_glass by itself, as it runs test_listener, because each needs a quiet machine.
+-SOP-005 rule 6: a file taken whole from canon's final keeps canon's stamp. One from a candidate takes ur.
