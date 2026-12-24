@@ -14,7 +14,7 @@ You are the Inspector for PRODUCT vX.Y.Z, under WI-003 in https://github.com/zel
 - **Its notes:** Town_Archive, `NOTES/PRODUCT/vX.Y.Z/`. **Its tools:** Purple_Team #N.
 - **The scope:** WHAT `inspection_scope.py --quiet` PRINTED
 - **Hosts its documents reach:** HOSTS, allowed for you.
-- **A tag is planned:** YES OR NO. **Open embargoes:** WHERE THE LIST IS.
+- **A tag is planned:** YES OR NO. **Reports of ours to other projects that bear on it:** NONE, OR WHICH.
 - **Beside the steps:** NOTHING, OR WHAT THIS VERSION NEEDS LOOKED AT ONCE.
 
 Set up the test cell as `TOOLS/cell/README.md` says, start its part, & read the diff while it runs. You have 2 hours & 150 lines. Work quietly, & end with one summary: PASS or HOLD, what it rests on, & your pull request.

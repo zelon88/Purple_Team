@@ -32,7 +32,7 @@ Fails when a controlled document is in the wrong folder, is named for another ID
 python3 TOOLS/embargo_check.py
 ```
 
-Fails if any record in `RECORDS/` marked `EMBARGOED` carries a line other than those [WI-001](../WI/WI-001_EMBARGOED_RECORD_STUB.md) allows. Run it before every commit. It cannot judge whether a title says too much; you must.
+Fails if any record in `RECORDS/` is marked `EMBARGOED`, or carries the notice our stubs had. A finding of ours is recorded in full, under [SOP-002](../SOP/SOP-002_COORDINATED_DISCLOSURE.md). Until 2026-12-23 it held each stub to a few allowed lines. It cannot see a record nobody wrote.
 
 ## drift_check.py
 
@@ -104,7 +104,7 @@ Checks that a release may be merged: its release record says PASS, or its hold i
 
 ## Automation
 
-`.github/workflows/checks.yml` runs the embargo check, the negative tests, the link check, the record check, the document check & the dependency register's own check on every push & pull request. It runs the drift check every Monday, & holds each product's approvals to the register with it, & on demand from the Actions tab. It uses no third party action, not even `actions/checkout`: every step is git & Python against public repositories.
+`.github/workflows/checks.yml` runs the check that nothing is kept behind a stub, the negative tests, the link check, the record check, the document check & the dependency register's own check on every push & pull request. It runs the drift check every Monday, & holds each product's approvals to the register with it, & on demand from the Actions tab. It uses no third party action, not even `actions/checkout`: every step is git & Python against public repositories.
 
 ## Negative tests
 

@@ -38,7 +38,7 @@ A defect caught before it left a working tree is ordinary development & needs no
 
 ## Procedure
 
-1. **Open.** Give it its disposition, above. Copy [`RECORDS/NCR/TEMPLATE.md`](../RECORDS/NCR/TEMPLATE.md) to the next free number. If the finding is a vulnerability under embargo, write the stub only, per [WI-001](../WI/WI-001_EMBARGOED_RECORD_STUB.md).
+1. **Open.** Give it its disposition, above. Copy [`RECORDS/NCR/TEMPLATE.md`](../RECORDS/NCR/TEMPLATE.md) to the next free number. Write it in full, a security finding too, under [SOP-002](SOP-002_COORDINATED_DISCLOSURE.md).
 2. **Contain.** Stop it spreading: say which products & versions are affected, & what users should do meanwhile. If an unreleased version carries it, place a hold under the Quality Manual, section 7.
 3. **Correct.** Fix the instance. The chat that owns the code makes the fix. **A note that says which version will carry it puts it in a work order the same day,** because whoever builds that version reads its orders, & not the notes of every record ([NCR-0048](../RECORDS/NCR/NCR-0048.md)).
 4. **Find the escape.** Ask why the defect happened, & then why no control caught it. The second answer is usually the more useful one.

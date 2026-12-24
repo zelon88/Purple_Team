@@ -31,6 +31,6 @@ Renewal is done in November or December. The Purple Team renews a clearance by r
 
 When an NCR, CAPA or hold linked to a clearance closes, the commit that closes it appends a dated note to the clearance, saying what changes: its status, its wording, its barred wording, or nothing. Town_Crier reads it there.
 
-## Embargo
+## A flaw we reported elsewhere
 
-A claim that touches an open embargo is decided in private records. Here it appears only as *held*.
+A claim that touches a flaw we reported to another project is *held* here until its day comes, under [SOP-002](../../SOP/SOP-002_COORDINATED_DISCLOSURE.md). A fault of our own is in its record, & the claim is judged against that.

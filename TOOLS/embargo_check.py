@@ -1,43 +1,23 @@
 #!/usr/bin/env python3
-# Purple Team embargo check.
-# This repository is public. A record about a vulnerability still under coordinated
-# disclosure may exist here only as a stub. This check fails if an embargoed record
-# carries anything beyond the stub's allowed fields.
+# Purple Team check that nothing of ours is kept behind a stub.
+# A finding in our own products is recorded here in full, the day it is known: SOP-002.
+# Until 2026-12-23 a finding could stand here as an embargoed stub that said nothing. This check fails where one does.
 #
 # Usage:  python3 TOOLS/embargo_check.py [repository root]
 #
-# Exit 0: every embargoed record is a clean stub.
-# Exit 1: an embargoed record holds text it must not.
+# Exit 0: no record is a stub.
+# Exit 1: a record is. Write it in full: what is wrong, which versions, who it reaches & what to do.
 # Exit 2: the records folder could not be read.
 #
-# This is a convenience layer, not a boundary. The boundary is that embargoed detail
-# never enters this repository. Run this before every commit anyway.
+# It cannot see a record nobody wrote. A flaw we reported to another project has no record here until its day comes, & is on
+# the list SOP-002 names.
 
 import os
 import re
 import sys
 
-EMBARGO_LINE = re.compile(r'^\*\*Status:\*\*\s*EMBARGOED\s*$', re.MULTILINE)
-ALLOWED_FIELDS = (
-  'ID', 'Title', 'Status', 'Opened', 'Owner', 'Products',
-  'Private record', 'Release condition', 'Linked',
-)
-FIELD_LINE = re.compile(r'^\*\*(' + '|'.join(re.escape(field) for field in ALLOWED_FIELDS) + r'):\*\*')
-STUB_NOTICE = '> Embargoed. Details will be published here when the owner releases them.'
-HEADING_LINE = re.compile(r'^# [A-Z]+-\d{4}$')
-
-
-# Return the list of lines in an embargoed record that are not allowed.
-def offendingLines(text):
-  offending = []
-  for number, line in enumerate(text.splitlines(), 1):
-    stripped = line.strip()
-    if not stripped or HEADING_LINE.match(stripped) or stripped == STUB_NOTICE:
-      continue
-    if FIELD_LINE.match(stripped):
-      continue
-    offending.append((number, stripped))
-  return offending
+STUB_STATUS = re.compile(r'^\*\*Status:\*\*\s*EMBARGOED\b', re.MULTILINE | re.IGNORECASE)
+STUB_NOTICE = re.compile(r'^> Embargoed\.', re.MULTILINE | re.IGNORECASE)
 
 
 def main():
@@ -54,14 +34,11 @@ def main():
       path = os.path.join(folder, name)
       with open(path, 'r', encoding='utf-8', errors='replace') as handle:
         text = handle.read()
-      if not EMBARGO_LINE.search(text):
-        continue
       checked += 1
-      rel = os.path.relpath(path, repoRoot)
-      for number, line in offendingLines(text):
-        print('FAIL  ' + rel + ':' + str(number) + '  Not allowed in an embargoed stub. Move it to the private record: ' + line[:80])
+      if STUB_STATUS.search(text) or STUB_NOTICE.search(text):
+        print('FAIL  ' + os.path.relpath(path, repoRoot) + '  Is a stub. Record it in full, under SOP-002.')
         failures += 1
-  print(str(checked) + ' embargoed record(s) checked, ' + str(failures) + ' failure(s).')
+  print(str(checked) + ' record(s) checked, ' + str(failures) + ' kept behind a stub.')
   return 1 if failures else 0
 
 

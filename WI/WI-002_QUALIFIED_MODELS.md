@@ -47,12 +47,12 @@ A product changes model at the start of a cycle. Until then it is built & inspec
 
 1. **The product chat starts afresh.** It is told which model it was & which it is now. It reads the SOPs, the product & its recent pull requests again, & sets out its workspace as it likes.
 2. **It inspects the product as it was released, by hand:** what [WI-003](WI-003_RELEASE_INSPECTION.md) has an Inspector read & try for itself. The prompt names the release's tag, commit & tree. Nothing has changed since, so the suites of that release still count, & are not run again.
-3. **The Quality Manager sorts what it found.** What breaks a written rule is a defect, & gets an NCR where a release carries it. What the new model would only rather see becomes a proposed rule, or is dropped. So the standard is in these documents & not in a model, & the next change starts from it. What is the Engine's goes to canon's calibration release.
+3. **The Quality Manager sorts what it found.** What breaks a written rule is a defect, & gets an NCR where a release carries it. What the new model would only rather see becomes a proposed rule, or is dropped. So the standard is in these documents & not in a model, & the next change starts from it. What is the Engine's is corrected where it was found, & canon takes it by the reconciliation file.
 4. **It plans, shows the Owner the plan, & stops.** The Owner changes what he likes & freezes it.
 5. **The list is then closed.** What anybody finds after that waits for the next release, & only the Owner puts it in this one.
 6. **It builds the plan & nothing else,** & its final inspection judges that.
 
-One product goes first, & the others follow when it has passed.
+Each product does this in its own time, & none waits for another. What the first one learns is written down for the rest.
 
 ## Why
 
@@ -85,3 +85,5 @@ If a qualified model is unavailable, the work it is qualified for pauses. It doe
 2026-12-22, recorded by the Quality Manager. **The builder & the Inspector move together, & a hold is a clean break, added**, in the Purple Team chat. The Quality Manager asked whether to move the three building chats to Opus 5.6 for this round & write the rule here, & the Owner answered at 08:51 EST: "Yes". It relaxes *No model change mid-cycle*, so under QM-001 section 7 it took both keys. The Quality Manager agreed, because that rule's reason, that a change destroys context, is not what happened when this chat changed in place on 2026-12-21, & because a hold leaves what a new start needs: a frozen final, its status notes & one list of what to fix. [MN-0011](../MEETINGS/MN-0011.md).
 
 2026-12-22, recorded by the Quality Manager. **The first release on a new model, added.** The plan is the Owner's, given in the Town Hall chat at 17:43 EST: "This entire release is just to calibrate the existing product to the new inspector." It is D19 on [Town_Hall](https://github.com/zelon88/Town_Hall)'s docket. At 18:13 EST he told the Quality Manager that it does no good for the round in hand, "but we need to not make this mistake again". Three details are the Clerk's advice: step 3, naming the exact release in step 2, & one product going first. Two are the Quality Manager's: step 5, & what to do where the old model can no longer be chosen. Step 5 answers what went wrong in that round: the Quality Manager gave the teams one list & called it complete, & then went on adding to it. It adds a control, so under QM-001 section 7 it takes the Owner's approval alone.
+
+2026-12-23, recorded by the Quality Manager. **No product waits for another here either.** *The first release on a new model* had one product go first & the others follow, & sent what is the Engine's to canon. The first was the Clerk's advice, & the second mine. Both are taken out at the Owner's word, [MN-0013](../MEETINGS/MN-0013.md).

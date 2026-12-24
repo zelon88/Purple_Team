@@ -75,3 +75,5 @@ Each of part 1's fails on v5.1.8.
 Part 1 is in a release of canon's & in HRConvert2's. Each item of part 2 has shipped, or has an order of its own.
 
 2026-12-23, recorded by the Quality Manager. **Part 1's first five are built,** `canon/v5.1.9-c2`, & HRConvert2 can take them. Item 6 & part 2's item 10 are new today.
+
+2026-12-23, recorded by the Quality Manager. **Nobody waits for this order,** by [MN-0013](../MEETINGS/MN-0013.md). Part 1 sent to canon what HRConvert2's chat had found & could have written, & HRConvert2 then stood still for it. All six are written now, `canon/v5.1.9-c3`, & HRConvert2 takes them into its own copy. From here on what a product finds in the Engine it corrects itself, & canon reconciles.

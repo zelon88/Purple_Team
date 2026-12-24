@@ -1122,3 +1122,18 @@ HRProtect v1.0.1 is public: its register, & what its inspection left.
 -NCR-0034: HRProtect's part is met, but for one need more. NCR-0069 & NCR-0076: v1.0.1 goes out with both open.
 -CLR-0005 confirmed again at v1.0.1. CAPA-0004: the first of its three inspections.
 -WO-0013: item 5 is in v1.0.1, & item 6 is what its inspection left. WO-0024: part 2 gains items 11 & 12.
+
+--------------------
+COMMIT 12/23/2026
+The products lead & canon follows, & what we find is told. MN-0013.
+
+-SOP-002 is written again. A finding in our own products is recorded in full, the day it is found. One exception, the Owner's. WI-001 is superseded.
+-SOP-004 & QM-001: the Engine is developed at the edge. No product waits for canon or for another product. WI-003: neither is ever a ground to hold.
+-NCR-0025 & NCR-0079 were stubs & are told in full.
+-New NCR-0073: a converter that had been taken over could reach files outside its user's session. Fixed in v4.4.9 & v5.1.7 but for two places.
+-New NCR-0083: a conversion could take several times the memory it is allowed. Fixed in v4.4.9, v5.1.7 & v1.0.1.
+-Notes on NCR-0033 & NCR-0065 tell what was left out of each.
+-WO-0022, WO-0023 & WO-0024 make nobody wait. WO-0022 gains A14, which was kept out of it.
+-embargo_check.py fails where a record is a stub. 6 negative tests, where it had 7.
+-The embargo read & its box are gone from the inspection, the hand-off, the release form & the templates.
+-SOP-008 step 1 looks in one short list of our open reports to other projects, each with the day it may be told. 90 days, unless the Owner says otherwise.
