@@ -51,11 +51,13 @@ Either way:
 3. **The Engine builds the Scad pipeline's sandbox,** & not the pipeline. [WO-0018](WO-0018_AFTER_THE_THREE_HOLDS.md) left it for later, after [NCR-0063](../RECORDS/NCR/NCR-0063.md).
 4. **The code checkers find a global that is set & never read.** [CAPA-0005](../RECORDS/CAPA/CAPA-0005.md) action 5.
 5. **HRConvert2 v4.5.0's Scan pipeline & its core's corrections,** in the library & the Example, once it is public. [NCR-0075](../RECORDS/NCR/NCR-0075.md).
-6. **HRProtect's changes to the Engine,** once its next version is public.
+6. **HRProtect's changes to the Engine,** now that its v1.0.1 is public.
 7. **The six wrappers under the tools' old names go,** once HRConvert2 & HRCloud3 run the new ones.
 8. **NumPy's 32 bit `arm` build,** once its command is approved.
 9. **Where the scanners' scratch folder is, in a DATA folder that is served.** HRCloud3's proposal, which wants thinking through first.
 10. **A name with two dots together keeps its extension.** `photo..jpg` cannot be uploaded today, & the answer does not say why.
+11. **`test_kernel-cli.php` always ends.** [NCR-0080](../RECORDS/NCR/NCR-0080.md).
+12. **What the manifest says PHP Zlib is for names ScanCore too.** A scanner's documents are written from it, & they no longer say that a compressed file is read with it, or that a scan calls one incomplete without it. [REL-HRProtect-v1.0.1](../RECORDS/RELEASES/REL-HRProtect-v1.0.1.md), finding 3.
 
 ## Tests, including the ones that must fail
 
