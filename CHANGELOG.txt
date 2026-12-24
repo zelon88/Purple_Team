@@ -1118,4 +1118,4 @@ The Quality Manager is replaced, & the chair's duty is to disclose.
 -CAPA-0006: what was kept private is told, & a new model is on probation.
 -QM-001: the Quality Manager's row carries the Owner's words. Disclose, not conceal.
 -WI-002: probation after a model change.
--AUD-0004 is opened, on every push of the Opus 5.6 Quality Manager.
+-AUD-0005 is opened, on every push of the Opus 5.6 Quality Manager. AUD-0004 is WO-0022's, for HRConvert2's hand inspection.

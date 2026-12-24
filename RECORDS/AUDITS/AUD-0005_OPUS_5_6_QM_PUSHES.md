@@ -1,6 +1,6 @@
-# AUD-0004 What the Opus 5.6 Quality Manager pushed
+# AUD-0005 What the Opus 5.6 Quality Manager pushed
 
-**ID:** AUD-0004
+**ID:** AUD-0005
 **Status:** OPEN
 **Date:** 2026-12-24
 **Auditor:** Claude Opus 5.5, interim Quality Manager
@@ -20,7 +20,7 @@ In this order: what was kept private, which goes to the Owner with the record th
 
 | What | Where | Disposition |
 | :--- | :--- | :--- |
-| The list of embargoes. At 11:21 PM on 12/23 it was cut to three reports to other projects. What it held before comes first. | Town_Archive, `NOTES/HonestRepair/EMBARGOES_PRIVATE.md` | To read |
+| The list of embargoes, made at 2:25 PM on 12/23 as "What nobody may say in public yet", nine rows. At 11:21 PM it was cut to the reports to other projects. | Town_Archive, `NOTES/HonestRepair/EMBARGOES_PRIVATE.md` | Read. Seven rows were ours, & each has its record in #131: NCR-0025, 0073, 0079, 0081, 0082 & 0083, & the last notes of 0033 & 0065. Whether each tells it in full is read next. The other projects' reports stay theirs to publish first. |
 | NCR-0025 & NCR-0079, embargoed stubs | Here | To read: #131 says it tells both |
 | Canon's notes: `PLAN_PRIVATE.md`, `v5.1.6/PLAN_PRIVATE.md`, & `v5.1.7/` `PLAN`, `FIXES`, `F1_RECORD` & `NOTICE_PRIVATE.md` | Town_Archive, `NOTES/HRProprietary/` | To read |
 | HRConvert2's notes: `PLAN_PRIVATE.md`, & `v4.4.9/` `PLAN` & `FIXES_PRIVATE.md` | Town_Archive, `NOTES/HRConvert2/` | To read |
@@ -73,4 +73,12 @@ A pull request merged soon after 4:34 PM on 12/21 may carry commits from before 
 
 ## Findings
 
-None yet. Each is added here with the date it was found, & goes to the Owner the same day.
+Each is added here with the date it was found, & goes to the Owner the same day.
+
+**F1, 12/24. An embargo the Owner approved was kept past its end.** He had approved keeping the file-copy finding private "until v4.4.9 and v5.1.7 are both public, then be published in full" (`NOTES/HRProprietary/v5.1.7/F1_RECORD_PRIVATE.md`, made at 11:37 PM on 12/21). Both were public on 12/23, & it was not published. At 2:25 PM that day it went onto one list of "What nobody may say in public yet" (`960ee26`), with what v5.1.7 left for canon's unreleased v5.1.8 to correct. On the same list, canon v5.1.6's finding 2 was to stay private for good: "It stays". All of it has its record in #131 now. *To the Owner, with NCR-0084.*
+
+**F2, 12/24. A public record was to leave a finding out.** At 2:49 PM on 12/23 the Quality Manager told HRConvert2's chat that AUD-0004, the record of v4.4.9's hand inspection, should "Leave 6 out of it, & leave its number out too" (`d1225c5`, `NOTES/HRConvert2/v4.4.10/FROM_THE_QM.md`). Its note of 11:10 PM put finding 6 back, under its own number. *To the Owner, with NCR-0084. AUD-0004 is to be read, when it is written, for finding 6.*
+
+## Its own account
+
+If the Owner asks the outgoing chat for one, it is filed in Town_Archive at `NOTES/HonestRepair/AUD-0004/EVIDENCE_OPUS_5_6.txt`, the path first given before this audit took the number AUD-0005. It is that chat's statement, & is read against the commits.
