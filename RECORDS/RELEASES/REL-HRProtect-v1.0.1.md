@@ -4,7 +4,7 @@
 **Product:** HRProtect v1.0.1, commit `54b3bbae8ed59a97feeabf9802d7eb0680dec6ef` in Town_Archive, marked `hrprotect/v1.0.1-final`, tree `eaa4b11f500b9c37f7ee0496ecb1441c46f6a7d1`
 **Engine:** v5.1.7r
 **Result:** PASS
-**Inspected:** 2026-12-23, in about 80 minutes of work, of the 2 hours. The session stood still for two hours in the middle, & the Owner said to continue
+**Inspected:** 2026-12-23, in about 70 minutes of work, of the 2 hours. The session stood still for two hours in the middle, & the Owner said to continue
 **Inspector:** Claude Fable 5.2 at maximum effort, as the hand-off states both
 **Built by:** Claude Fable 5.2 at maximum effort, in one chat & one session, whose context was summarized at least seven times
 **Against:** v1.0.0, the newest tag, public `a1b36f7`, tree `753e4b3`
