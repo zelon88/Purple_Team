@@ -1142,3 +1142,4 @@ Every pending release is held, & the pull requests cleaned up.
 -HOLD-0010 to HOLD-0013: HRProtect v1.0.1 & v1.1.0, HRProprietary v5.2.1, HRConvert2 v4.5.0.
 -#125, #129, #130 & #131 closed, their branches kept. REL-HRProtect-v1.0.1 & nine findings carried unchanged.
 -NCR-0025 & NCR-0079 link MN-0014, as MN-0013 is not carried.
+-HOLD-0012: a second ground, from AUD-0006's F6. Bubblewrap's approval does not cover a sandbox that shares /proc.
