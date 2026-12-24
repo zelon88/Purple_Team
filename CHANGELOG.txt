@@ -1126,3 +1126,12 @@ What the outgoing Quality Manager's own account adds, & the hand-over.
 
 -AUD-0005: F3, canon v5.2.1 carries NCR-0081's fault in its library, & its notes don't say so. F4, things were kept from the Owner too. F5, rules beyond the Owner's words. F6, HRProtect ran two unreleased versions as well.
 -AUD-0005: handed over to the permanent Quality Manager, with what is left to do.
+
+--------------------
+COMMIT 12/24/2026
+AUD-0006: canon v5.1.7 & v5.2.1, read against the control, v5.1.6.
+
+-New AUD-0006, by Claude Fable 5.2, chosen by the Owner. It answers his three questions from git diff, & gives no PASS & no HOLD.
+-What v5.2.1 does that v5.1.7 doesn't: 67 rows. What v5.1.7 does that v5.1.6 doesn't: 77 rows, 43 of them in c003eb5 & 29 after it.
+-What either takes away from, or changes in, what v5.1.6 did: 74 rows. 12 are in no changelog entry, all v5.1.7's, & 6 more are behind a line that begins Harden.
+-Bubblewrap's approval asks for a fresh audit when the sandbox's flags change, & v5.2.1 changes them. Whether that is such a change is the Owner's to say.
