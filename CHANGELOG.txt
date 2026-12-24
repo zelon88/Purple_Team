@@ -1116,6 +1116,8 @@ HRProtect v1.0.1 is public: its register, & what its inspection left.
 -REL-HRProtect-v1.0.1: PASS, on its first inspection. Its four findings go to the next versions.
 -TR-HRProtect is at v1.0.1. 21 entries, 17 of them calibrated again, T-HRPROTECT-021 new. Three lines corrected, finding 4.
 -New NCR-0080: canon's kernel suite can wait for good, run from HRProtect's root.
+-New NCR-0081: a file put back from HRProtect's quarantine could be written somewhere else. Critical, fixed in v1.0.1.
+-New NCR-0082: a scan read ScanCore's log by its name, whatever stood there. Fixed in v1.0.1, open in HRConvert2 & HRProprietary.
 -NCR-0038 & NCR-0043: HRProtect's part is met. ScanCore is left of the first & HRCloud3 of the second.
 -NCR-0034: HRProtect's part is met, but for one need more. NCR-0069 & NCR-0076: v1.0.1 goes out with both open.
 -CLR-0005 confirmed again at v1.0.1. CAPA-0004: the first of its three inspections.
