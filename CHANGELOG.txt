@@ -1143,3 +1143,12 @@ Every pending release is held, & the pull requests cleaned up.
 -#125, #129, #130 & #131 closed, their branches kept. REL-HRProtect-v1.0.1 & nine findings carried unchanged.
 -NCR-0025 & NCR-0079 link MN-0014, as MN-0013 is not carried.
 -HOLD-0012: a second ground, from AUD-0006's F6. Bubblewrap's approval does not cover a sandbox that shares /proc.
+
+--------------------
+COMMIT 12/24/2026
+AUD-0006: canon v5.1.7 & v5.2.1, read against the control, v5.1.6.
+
+-New AUD-0006, by Claude Fable 5.2, chosen by the Owner. It answers his three questions from git diff, & gives no PASS & no HOLD.
+-What v5.2.1 does that v5.1.7 doesn't: 67 rows. What v5.1.7 does that v5.1.6 doesn't: 77 rows, 43 of them in c003eb5 & 29 after it.
+-What either takes away from, or changes in, what v5.1.6 did: 74 rows. 12 are in no changelog entry, all v5.1.7's, & 6 more are behind a line that begins Harden.
+-Bubblewrap's approval asks for a fresh audit when the sandbox's flags change, & v5.2.1 changes them. Whether that is such a change is the Owner's to say.
