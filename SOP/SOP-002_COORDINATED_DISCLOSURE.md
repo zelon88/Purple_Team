@@ -13,7 +13,7 @@ Tell people what is wrong in the software they run, as soon as we know it, in wo
 
 ## Our own products
 
-A finding of our own & a report from outside are treated alike.
+This is for what we find ourselves. *A report from outside*, below, is for what somebody else brings us.
 
 1. **Record it in full, the day it is known to be so.** An NCR here, in the open: what is wrong, which versions of which products, who it reaches & what that takes, how it was seen, & what to do until a fix is installed. No stub, & no title that says nothing.
 2. **Fix it where it was found,** in that product's own copy of the Engine, & write it in the reconciliation file. Another product that has it takes the same lines. Nobody waits for canon, & canon takes it when it reconciles.
@@ -21,9 +21,12 @@ A finding of our own & a report from outside are treated alike.
 4. **Say it plainly.** The CHANGELOG has its one line of what was wrong, with the record's number. The release page puts it first, with what to do. Neither says *Harden* where something was broken.
 5. **An advisory** goes out where somebody who runs the product has to act: a Critical finding, or a way round the sandbox. The Quality Manager writes it, & the Owner publishes it.
 6. **The record stays open** until each product that has the fault has released its fix. Its *Products* line says which has.
-7. **Credit.** Whoever reported it is told first, & is named, unless they ask not to be.
 
 **A working exploit is never published.** A record says what is wrong, where & how bad it is. It holds no code & no file that does it.
+
+### A report from outside
+
+It comes through the affected repository's **Security** tab, & is the reporter's as much as ours. Each product's `SECURITY.md` promises them a private advisory that is published once the fix has shipped, & we keep that. So its fix is made first of everything, & waits for nothing. The record is written here in full with the advisory, & names whoever reported it, unless they ask not to be named.
 
 ### The one exception, which is the Owner's
 
