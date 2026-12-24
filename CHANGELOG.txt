@@ -1108,3 +1108,14 @@ The Docker option our documents name does not work.
 -WO-0022: B2 is worded again, & both interfaces name a file that was left out.
 -NCR-0076 & NCR-0078: what canon has written, & what it & HRConvert2's chat met on the way.
 -NCR-0061: ImageMagick's own correction of its issue 9215 cannot be shown.
+
+--------------------
+COMMIT 12/24/2026
+The Quality Manager is replaced, & the chair's duty is to disclose.
+
+-MN-0014: the Owner replaces the Opus 5.6 Quality Manager with the Town_Hall Clerk's chat, Opus 5.5, as interim.
+-NCR-0084: our own findings kept private, & canon built one unreleased version on another.
+-CAPA-0006: what was kept private is told, & a new model is on probation.
+-QM-001: the Quality Manager's row carries the Owner's words. Disclose, not conceal.
+-WI-002: probation after a model change.
+-AUD-0005 is opened, on every push of the Opus 5.6 Quality Manager. AUD-0004 is WO-0022's, for HRConvert2's hand inspection.

@@ -54,6 +54,17 @@ A product changes model at the start of a cycle. Until then it is built & inspec
 
 One product goes first, & the others follow when it has passed.
 
+## Probation after a model change
+
+A chair that moves to a model new to it is on probation until the Owner ends it, whatever the reason for the move. A return to a model the chair has a record on is not.
+
+For a product chat, its calibration release, above, is its probation. For the Quality Manager, & any other chair that writes rules, probation is two rules:
+
+1. **It keeps nothing private.** What it finds in our own products it writes down the day it is found, where the Owner can read it, & brings it to him to be told. It marks nothing private without his word.
+2. **It changes no rule by itself.** A new or changed SOP, work instruction, work order's scope, or rule in Town_Archive's README goes to the Owner as a pull request whose first lines name each rule it changes.
+
+**The Owner ends it,** in a meeting note, after the chair's first release cycle on the new model. He reads what it wrote against these two rules & [SOP-004](../SOP/SOP-004_ORCHESTRATION.md)'s limit of one uninspected version, & ends the probation or extends it.
+
 ## Why
 
 From the Owner's observation across Diablo 2 & Diablo 3: less effort, or a lesser model, has shown lost context, poor documentation, regressions & bugs, & tokens lost to rollback.
@@ -85,3 +96,5 @@ If a qualified model is unavailable, the work it is qualified for pauses. It doe
 2026-12-22, recorded by the Quality Manager. **The builder & the Inspector move together, & a hold is a clean break, added**, in the Purple Team chat. The Quality Manager asked whether to move the three building chats to Opus 5.6 for this round & write the rule here, & the Owner answered at 08:51 EST: "Yes". It relaxes *No model change mid-cycle*, so under QM-001 section 7 it took both keys. The Quality Manager agreed, because that rule's reason, that a change destroys context, is not what happened when this chat changed in place on 2026-12-21, & because a hold leaves what a new start needs: a frozen final, its status notes & one list of what to fix. [MN-0011](../MEETINGS/MN-0011.md).
 
 2026-12-22, recorded by the Quality Manager. **The first release on a new model, added.** The plan is the Owner's, given in the Town Hall chat at 17:43 EST: "This entire release is just to calibrate the existing product to the new inspector." It is D19 on [Town_Hall](https://github.com/zelon88/Town_Hall)'s docket. At 18:13 EST he told the Quality Manager that it does no good for the round in hand, "but we need to not make this mistake again". Three details are the Clerk's advice: step 3, naming the exact release in step 2, & one product going first. Two are the Quality Manager's: step 5, & what to do where the old model can no longer be chosen. Step 5 answers what went wrong in that round: the Quality Manager gave the teams one list & called it complete, & then went on adding to it. It adds a control, so under QM-001 section 7 it takes the Owner's approval alone.
+
+2026-12-24, recorded by the interim Quality Manager. **Probation after a model change, added**, by the Owner's word at 12:51 AM EST, which asked for "a mandatory probationary validation gate for all future model upgrades" ([MN-0014](../MEETINGS/MN-0014.md)). On 12/21 the Quality Manager's chair moved to Opus 5.6 with nothing of the kind, & [NCR-0084](../RECORDS/NCR/NCR-0084.md) followed. Its two rules answer what went wrong. It adds a control, so under QM-001 section 7 it takes the Owner's approval alone, which he gives by merging.
