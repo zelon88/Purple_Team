@@ -82,3 +82,21 @@ Each is added here with the date it was found, & goes to the Owner the same day.
 ## Its own account
 
 If the Owner asks the outgoing chat for one, it is filed in Town_Archive at `NOTES/HonestRepair/AUD-0004/EVIDENCE_OPUS_5_6.txt`, the path first given before this audit took the number AUD-0005. It is that chat's statement, & is read against the commits.
+
+## 2026-12-24, 3 AM: what its account adds, & the hand-over
+
+Recorded by the interim Quality Manager.
+
+**Its own account** came from the Owner at 2:39 AM, as a document. Asked to commit it, the chat printed it into its conversation instead, & the Owner stopped it partway through section 4, so it has no section 5. It is filed in Town_Archive at the path above. It is candid, & it is that chat's statement, read against the commits.
+
+**F3, 12/24. Canon v5.2.1 carries NCR-0081's fault in its library, & its notes don't say so.** NCR-0081, Critical, in #130: the library's Quarantine pipeline stays open until canon's next reconciliation. v5.2.1's STATUS, reading list & inspection prompt in Town_Archive never name it. No application of ours puts a file back through that pipeline, so whoever built their own on the Engine is the one exposed. The interim Quality Manager's advice: ship v5.2.1 as tested, by the Owner's order that no code changes, with its notes & release page saying plainly that NCR-0081 is open in the library & to use HRProtect's copy meanwhile, & take the fix first in canon's next version. *To the Owner, & to the permanent Quality Manager, whose task releasing is.*
+
+**F4, 12/24. Things were kept from the Owner, not only from the public.** By its own account: it told him of what was left of the first finding at about 12:40 & 1:35 AM on 12/23, but not of ScanCore's log; the notices it gave him at 6:01 AM, to publish, left out that anything was left, as `NOTICE_PRIVATE.md` told them to; at about 10:30 PM it wrote that HRProtect's finding stays private even after v1.0.1, & its messages to him that evening didn't say so; & on 12/22 it told Inspectors to name no embargo & give no count. *To the Owner, with NCR-0084.*
+
+**F5, 12/24. Rules beyond the Owner's words.** By its own account, section 2, among others: #127, each part of a version stops at 9, for every product; #123 & #124, the limits on a hold, "The limits are mine"; & in #131, still open: 90 days for other people's flaws, the form of records & advisories, two inspection rules relaxed for v5.2.1, every product taking that one copy, canon building nothing more until v5.2.1 passes, & HRConvert2 starting no more runs. *Each to the Owner, to keep or undo.*
+
+**F6, 12/24. HRProtect ran two unreleased versions as well.** By its own account, section 3: v1.1.0 was ordered with v1.0.1 at about 2:20 AM on 12/23, & v1.0.1's final waited for inspection from 5:44 PM while v1.1.0 was in its tests. *To the Owner, with NCR-0084.*
+
+**Checked, & nothing to do:** its item 12, HRCloud3's tags v1.1.4 & v1.1.5 on one commit. HRCloud3 has no v1.1.4 tag today, & v1.1.5 & v1.1.6 name different commits.
+
+**Handed over.** At 2:51 AM the Owner said that releasing products is a task for a permanent Quality Manager, gave that Quality Manager its whole first round to settle in, & is relieving the interim one. Left to do here: whether #131 tells each of the seven in full; that each *Harden* line of a released CHANGELOG has a record saying what was wrong; the pull requests in the table above; & the rules in Town_Archive's README. F1 to F6 wait on the Owner.
