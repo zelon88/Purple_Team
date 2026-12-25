@@ -455,10 +455,10 @@ commitProduct() { git -C "$WORK/product" add -A && git -C "$WORK/product" -c use
 S="python3 $TOOLS/inspection_scope.py $WORK/product HEAD~1 HEAD"
 
 makeProduct; printf 'It runs on Ubuntu too.\n' >> "$WORK/product/README.md"; commitProduct words
-expectSaying 0 "scope: a document alone goes to the Quality Manager" "WORDS ALONE. The Quality Manager" $S --held
+expectSaying 0 "scope: a document alone goes to the Inspector who held it" "WORDS ALONE. The Inspector who held it" $S --held
 
 makeProduct; sed -i 's/^\/\/ v1.0.0./\/\/ v1.0.0. The answer./' "$WORK/product/Resources/core.php"; commitProduct comment
-expectSaying 0 "scope: a comment alone is words" "WORDS ALONE. The Quality Manager" $S --held
+expectSaying 0 "scope: a comment alone is words" "WORDS ALONE. The Inspector who held it" $S --held
 
 makeProduct; sed -i 's/42/43/' "$WORK/product/Resources/core.php"; commitProduct code
 expectSaying 0 "scope: a line of code goes back to the Inspector" "CODE. The Inspector" $S --held
@@ -475,7 +475,7 @@ makeProduct; printf 'F02 planted\n' >> "$WORK/product/Documentation/Build/faults
 expectSaying 0 "scope: a list of faults is a tool, though it is a text file" "A TOOL. The Inspector" $S --held
 
 makeProduct; sed -i 's/APPROVED/UNAPPROVED/' "$WORK/product/Resources/Pipelines/Model/DEPENDENCY_APPROVALS.txt"; commitProduct approval
-expectSaying 0 "scope: an approval is no document, though it is a text file" "APPROVALS. The Quality Manager" $S --held
+expectSaying 0 "scope: an approval is no document, though it is a text file" "APPROVALS. The Inspector who held it" $S --held
 
 makeProduct; sed -i 's/APPROVED/UNAPPROVED/' "$WORK/product/Resources/Pipelines/Model/DEPENDENCY_APPROVALS.txt"; sed -i 's/42/43/' "$WORK/product/Resources/core.php"; commitProduct approval
 expectSaying 0 "scope: an approval beside a line of code is code" "CODE. The Inspector" $S --held
@@ -522,7 +522,7 @@ expectSaying 1 "documents: one ID on two files fails" "A number is never used tw
 makeDocuments; sed -i '/^\*\*Effective:\*\*/d' "$WORK/docs/SOP/SOP-007_TEST_AND_TOOL_REGISTRATION.md"
 expectSaying 1 "documents: one in force that does not say since when fails" "does not say since when" $M "$WORK/docs"
 
-makeDocuments; sed -i 's/^\*\*Status:\*\* EFFECTIVE/**Status:** SUPERSEDED/' "$WORK/docs/WI/WI-001_EMBARGOED_RECORD_STUB.md"
+makeDocuments; sed -i 's/^\*\*Status:\*\* EFFECTIVE/**Status:** SUPERSEDED/' "$WORK/docs/SOP/SOP-007_TEST_AND_TOOL_REGISTRATION.md"
 expectSaying 1 "documents: one superseded by nothing fails" "links to nothing that replaces it" $M "$WORK/docs"
 
 makeDocuments; sed -i 's/^\*\*Status:\*\* .*/**Status:** ALMOST/' "$WORK/docs/WORK_ORDERS/WO-0004"_*.md

@@ -83,7 +83,7 @@ Every check exits `0` when clean, `1` when it finds something & `2` when it coul
 
 ## 🔐 Security
 
-This repository is public. A vulnerability still under coordinated disclosure appears here only as an embargoed stub, & its details are published when the fix has reached users.
+This repository is public. A fault in our own products is recorded here in full the day it is known, by [SOP-002](SOP/SOP-002_COORDINATED_DISCLOSURE.md), which also says what waits, & until when.
 
 To report a vulnerability, use **Security → Report a vulnerability** on the affected product's repository. Every report is read, & every reporter is credited.
 

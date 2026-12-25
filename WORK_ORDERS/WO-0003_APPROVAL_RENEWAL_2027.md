@@ -54,9 +54,9 @@ For each dependency, in its record's existing fields:
 4. **Conditions**, if any. An approval may carry them, such as the configuration it was approved under.
 5. Expires on **01/01/2028**.
 
-## Embargoed reports
+## Flaws we reported
 
-The records are public. Before writing a batch, ask the Owner privately whether any dependency in it is under an embargoed report. If one is, its record says no more than SOP-002 allows until the disclosure date. The renewal may carry a condition, but the condition is written in terms that do not identify the report. This work order names none, deliberately.
+The records are public. Before writing a batch, ask the Owner whether we have reported a flaw in any dependency in it that its maintainers have not published yet. If we have, its record says no more of that flaw than SOP-002 allows until they do. The renewal may carry a condition, but the condition is written in terms that do not identify the report.
 
 ## Batches
 
