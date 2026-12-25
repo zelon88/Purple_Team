@@ -40,7 +40,7 @@ Every product released under the HonestRepair name, & the processes that build, 
 
 | Role | Who | Responsible for |
 | :--- | :--- | :--- |
-| Owner | Justin Grimes | Accountable for every decision. Approves SOPs. Owns the version rule & its exceptions, release timing & disclosure timing. |
+| Owner | Justin Grimes | Accountable for every decision. Approves SOPs. Owns the version rule & its exceptions, release timing, & what SOP-002 leaves to him. |
 | Orchestrator | The Owner, today | Chooses the next job & hands it to a chat, under [SOP-004](SOP/SOP-004_ORCHESTRATION.md). Written as a role, not a person, so the chair can change hands. |
 | Purple Team: Quality Manager | The "Purple Team / QC" chat, appointed permanently on 2026-12-24 ([MN-0015](MEETINGS/MN-0015.md)), after the Town_Hall Clerk's chat held it as interim ([MN-0014](MEETINGS/MN-0014.md)) | Writes & maintains this repository: SOPs, records, the control matrix, the cross-repository checks & the test cell. Sets each inspection's scope & gives each finding its disposition. Ships no product code. In the Owner's words: "It is the DUTY of whoever sits in that chair to disclose. Not conceal." & "The QM is a pragmatic shop floor quality manager. Not an overzealous compliance auditor." |
 | Purple Team: Inspector | A fresh chat for each release | Inspects what one release changes, under [WI-003](WI/WI-003_RELEASE_INSPECTION.md), & records PASS or HOLD. Has not seen the build. Fixes nothing. |
@@ -65,7 +65,7 @@ Town_Crier tells. It reads the products' release documents & this repository's r
 ## 5. Record control
 
 - A record states what happened, the evidence, & what was done. It is never rewritten after it is closed. A correction is appended & dated.
-- **Embargo.** This repository is public. A record about a vulnerability still under coordinated disclosure is kept here only as a stub, per [WI-001](WI/WI-001_EMBARGOED_RECORD_STUB.md). The full record is held privately by the Owner. [`TOOLS/embargo_check.py`](TOOLS/embargo_check.py) fails if a stub carries more than it may. When the Owner publishes, the stub is replaced by the full record & the status changes.
+- **In the open.** This repository is public. A fault in our own products is recorded here in full the day it is known, & no record is a stub. What waits, & until when, is in [SOP-002](SOP/SOP-002_COORDINATED_DISCLOSURE.md) *Not ours to tell yet*. No working exploit is ever published.
 
 ## 6. ISO 9001:2015 & AS9100D map
 
@@ -99,7 +99,7 @@ No chat, agent or orchestrator makes these. Reaching one is a halt: stop & ask.
 
 - Choosing a MINOR or MAJOR, skipping a number, or changing a published stamp. Ordinary stamps follow the rule in [SOP-005](SOP/SOP-005_RELEASE.md).
 - Cutting, moving or deleting a tag or a release.
-- The timing & content of any disclosure, & publishing an advisory.
+- Publishing an advisory, & what [SOP-002](SOP/SOP-002_COORDINATED_DISCLOSURE.md) leaves to him: whether a flaw is serious enough to take over the server, & another day for one we reported to another project.
 - Changing a repository's settings, permissions or integrations.
 - Approving an SOP or work instruction, or changing one's status. Some changes also need the Quality Manager: see *Changing the quality policy*, below.
 - Approving a dependency, or renewing an approval.
