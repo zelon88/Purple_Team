@@ -9,7 +9,7 @@ Under [SOP-008](../../SOP/SOP-008_DEPENDENCY_APPROVAL.md). [The register](README
 ## Approval 1
 
 **Use:** Takes HRProtect's digest, as root, where an administrator names a recipient.
-**Approved:** 12/25/2026, by the Owner: [#PRNUM](https://github.com/zelon88/Purple_Team/pull/PRNUM), for HRProtect v1.1.0
+**Approved:** 12/25/2026, by the Owner: [#145](https://github.com/zelon88/Purple_Team/pull/145), for HRProtect v1.1.0
 **Expires:** 01/01/2028
 **Facts from:** HRProtect v1.1.0's candidate 9, `164dece`, tree `be1ab259aa97`
 
