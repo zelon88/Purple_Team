@@ -1224,3 +1224,11 @@ What the private notes held is told, & the Quality Manager's probation ends. MN-
 -AUD-0005: each private note's disposition, every *Harden* line's record, & what the prompts did. CAPA-0006: actions 2, 4 & 5 done.
 -MN-0019: canon v5.2.1's Inspector runs each suite once on the final, & v5.2.1 goes out with NCR-0086 on its release page, by the Owner's word.
 -New WO-0025: in a container, HRProtect & HRCloud3 sandbox, or say that they do not. NCR-0086 & HOLD-0012 say where each part stands.
+
+--------------------
+COMMIT 12/25/2026
+HRProtect v1.1.0 takes the container setting, & goes to its final. MN-0020.
+
+-MN-0020: HRProtect v1.1.0 ships with a scan refused where a container gives it no sandbox, & says so, by the Owner's word. His freeze for its final is given.
+-HOLD-0011 & HOLD-0013: their orders read against what was built, & they hold. HRProtect v1.1.0 takes v1.0.1's release first. Each held version's list is in Town_Archive.
+-WO-0025: HRProtect's small half goes into v1.1.0.
