@@ -1165,3 +1165,11 @@ HRProtect v1.0.1 is released from its hold, & the product teams take a new shape
 
 -MN-0017: building stays on Opus 5.6. The Owner's product teams, with the Quality Manager's five refinements, are drafted as rules after AUD-0007. Purple_Team's tools are calibrated again. Bubblewrap & Prlimit are audited again on Opus 5.5.
 -HOLD-0010: RELEASED: CORRECTED. HRProtect v1.0.1 may ship.
+
+--------------------
+COMMIT 12/25/2026
+Bubblewrap & Prlimit audited again, on Opus 5.5. MN-0017.
+
+-DR-Bubblewrap: approval 5, & approval 6 for Blender, replace approvals 3 & 4, for canon v5.1.7 & v5.2.1, HRConvert2 v4.4.9 & HRProtect v1.0.1. They cover the sandbox v5.2.1 builds in a container, which shares its /proc. AUD-0006 F6.
+-HRProtect's three records leave approval 1 for approval 5. Approval 1 stays for HRCloud3.
+-DR-Prlimit: approval 2 replaces approval 1, & covers HRProtect.
