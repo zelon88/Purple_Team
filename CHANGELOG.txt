@@ -1235,8 +1235,9 @@ HRProtect v1.1.0 takes the container setting, & goes to its final. MN-0020.
 
 --------------------
 COMMIT 12/25/2026
-The advisories are out, chats get identities, & the test cell is tried in use. MN-0021.
+The advisories are out, ScanCore's folder is told, chats get identities, & the test cell is tried in use. MN-0021.
 
 -MN-0021: the Owner published the three advisories, & NCR-0073 & NCR-0081 link them.
--New ASP-0016: every chat has an identity, & signs what it writes, with the Owner's own key at the root.
+-New NCR-0090: ScanCore writes its log in the folder the conversions work in. A ScanCore taken over could leave a link there, & with LaTeX a conversion could then write in any folder the web server may. No flaw is known that takes ScanCore over. Told on the Owner's word; canon's next version corrects it.
+-New ASP-0016: every chat has an identity, & signs what it writes, with the Owner's own key at the root. A key signs only its role's files, & nothing is granted in conversation.
 -The test cell, T-PURPLE-009 & 010, is tried in use on canon v5.2.1's & HRConvert2 v4.5.0's inspections. Until then its rows are evidence, & not the verdict alone.
