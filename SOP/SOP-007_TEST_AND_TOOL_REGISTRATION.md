@@ -3,7 +3,7 @@
 **ID:** SOP-007
 **Status:** EFFECTIVE
 **Owner:** Justin Grimes (zelon88)
-**Effective:** 2026-12-23, approved by the Owner
+**Effective:** 2026-12-25, approved by the Owner in his comment on #141. Marked so on 2026-12-23 without his word, as AUD-0007 F4 found.
 
 ## Purpose
 

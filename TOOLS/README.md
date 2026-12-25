@@ -34,6 +34,8 @@ python3 TOOLS/embargo_check.py
 
 Fails if any record in `RECORDS/` marked `EMBARGOED` carries a line other than those [WI-001](../WI/WI-001_EMBARGOED_RECORD_STUB.md) allows. Run it before every commit. It cannot judge whether a title says too much; you must.
 
+Since 2026-12-25 no record is a stub & WI-001 is superseded, so it has nothing to check. Retiring it is a change to a registered tool, under SOP-007.
+
 ## drift_check.py
 
 ```
@@ -64,7 +66,7 @@ python3 TOOLS/inspection_scope.py <repository> <newest tag> <final>             
 python3 TOOLS/inspection_scope.py <repository> <held final> <corrected> --held      A re-inspection.
 ```
 
-Says what an inspection looks at, from what changed between two commits: which kinds of file, which pipelines, each file's stamp before & after, & which files the CHANGELOG does not name. For a correction it says who looks, the Quality Manager or the Inspector who held it. It decides scope under [WI-003](../WI/WI-003_RELEASE_INSPECTION.md), & judges nothing. With `--quiet` it prints the decision alone.
+Says what an inspection looks at, from what changed between two commits: which kinds of file, which pipelines, each file's stamp before & after, & which files the CHANGELOG does not name. For a correction it says what the Inspector who held it looks at. It decides scope under [WI-003](../WI/WI-003_RELEASE_INSPECTION.md), & judges nothing. With `--quiet` it prints the decision alone.
 
 ## cell/
 

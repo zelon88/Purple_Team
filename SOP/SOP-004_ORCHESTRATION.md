@@ -3,7 +3,7 @@
 **ID:** SOP-004
 **Status:** EFFECTIVE
 **Owner:** Justin Grimes (zelon88)
-**Effective:** 2026-12-23, approved by the Owner
+**Effective:** 2026-12-25, approved by the Owner in his comment on #141. Marked so on 2026-12-23 without his word, as AUD-0007 F4 found.
 
 ## Purpose
 
@@ -15,7 +15,7 @@ Write down how the next piece of work is chosen, so the chair can be filled by t
 2. **Canon.** The HRProprietary chat merges the kits from every product into the Engine, normalizing them, & stamps a canon release. The reconciliation files keep each kit's intent.
 3. **Push back.** Each product takes the canon Engine at its next sync, & its stamp drops the `ur`.
 
-Products move asynchronously. None waits for another.
+Products move asynchronously. "we develop edge features at the source and reconcile them into the engine later", the Owner, 12/23. A product builds what it needs of the Engine in its own copy & ships it, & canon takes it when it reconciles. No product waits for another, or for canon.
 
 ## Who plans
 
@@ -24,7 +24,7 @@ Products move asynchronously. None waits for another.
 - **A product chat** plans how to build what it was given. It reads its own product's work, & another product's only where its plan or work order names it.
 - **What it notices elsewhere,** it tells the Quality Manager in a line or two of its status notes: what it saw, & where. It offers no options for another product's work, & carries on.
 - **The dependency approval chat & an Inspector** say what is wrong in the release in front of them, & what would satisfy them.
-- **Each item goes to one chat.** Where two products need the same change, the plan names who writes it, & the other takes that commit or waits for canon. A chat that finds it was given another chat's item tells the Owner before it builds.
+- **Each item goes to one chat.** Where two products need the same change, the plan names who writes it, & the other takes that commit. A chat that finds it was given another chat's item tells the Owner before it builds.
 - **Whoever plans a version reads every open record that names its product first,** & the plan says of each whether it goes in. A correction promised in a note was missed twice ([NCR-0048](../RECORDS/NCR/NCR-0048.md)).
 
 ## Quota decides the size of the job

@@ -178,10 +178,10 @@ def main(arguments):
         if not changed:
             decision = 'Nothing changed. There is nothing to look at.'
         elif len(kinds['words']) == len(changed):
-            decision = 'WORDS ALONE. The Quality Manager looks: the changed lines against the ground, & the document checker.\n' \
+            decision = 'WORDS ALONE. The Inspector who held it looks: the changed lines against the ground, & the document checker.\n' \
                        'A changed command is run once, on a machine of the cell that already stands where the line says. Nothing is installed for it.'
         elif len(kinds['words']) + len(kinds['an approval']) == len(changed):
-            decision = 'APPROVALS. The Quality Manager looks: approval_check.py on the corrected tree, & the changed lines of any document. Nothing is installed for it.'
+            decision = 'APPROVALS. The Inspector who held it looks: approval_check.py on the corrected tree, & the changed lines of any document. Nothing is installed for it.'
         elif not kinds['code'] and not kinds['set up'] and not kinds['a page']:
             decision = 'A TOOL. The Inspector who held it looks at the tool: it passes, & it fails on a planted fault. Nothing else is run.'
         else:

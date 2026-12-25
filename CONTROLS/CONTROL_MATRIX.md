@@ -3,7 +3,7 @@
 **ID:** CTL-001
 **Status:** EFFECTIVE
 **Owner:** Justin Grimes (zelon88)
-**Effective:** 2026-12-23, approved by the Owner
+**Effective:** 2026-12-25, approved by the Owner in his comment on #141. Marked so on 2026-12-23 without his word, as AUD-0007 F4 found.
 
 Each row is something that must not happen, the control that stops or catches it, & whether that control runs without anyone remembering it. A control counts as **Automated** only once it has been seen to fail against the defect it targets.
 
@@ -15,7 +15,7 @@ Each row is something that must not happen, the control that stops or catches it
 | C-004 | A dependency is used without a current approval. | Approvals tool; the register, which names each approval with 60 days or less to run. | `engine-approvals.py --check`; `TOOLS/approval_check.py` | Yes, on every push here, every week for each product, & at every inspection |
 | C-005 | An application's shared QC tools drift from canon without saying so. | Drift check; `ur` stamps declare expected drift. | `TOOLS/drift_check.py` | Yes, every week, & at every inspection |
 | C-006 | A security policy link leads nowhere, in the file tree or on the Security tab. | Drift check, link & policy rules. | `TOOLS/drift_check.py` | Yes, every week, & at every inspection |
-| C-007 | Embargoed detail appears in this public repository. | Stub-only records. | WI-001, `TOOLS/embargo_check.py` | Yes, on every push. It cannot read prose, so keeping the detail out is the boundary |
+| C-007 | A fault of ours is kept from the people who run it, or a working exploit is published. | Each finding recorded in full the day it is known, with no code that does it. | SOP-002 | No. The Quality Manager's sweep, & whoever writes a record |
 | C-008 | An Engine change made in an application is lost. | Reconciliation records; canon merges. | `ENGINE_RECONCILIATION_*.txt` | No |
 | C-009 | A security fix regresses on upgrade. | An upgrade test showing the old behaviour. | Each product's suites; the test cell's two upgrades | Partly |
 | C-010 | A page can be framed or opened by another site to take a key. | Opener & framing policy; header tests & browser probe. | Engine; HRCloud3 suites | Partly, see ASP-0001 |

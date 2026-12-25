@@ -1,9 +1,10 @@
 # WI-001 Writing an Embargoed Record Stub
 
 **ID:** WI-001
-**Status:** EFFECTIVE
+**Status:** SUPERSEDED
 **Owner:** Justin Grimes (zelon88)
 **Effective:** 2026-12-11, approved by the Owner
+**Superseded by:** [SOP-002](../SOP/SOP-002_COORDINATED_DISCLOSURE.md), written again & approved by the Owner in his comment on #141, 2026-12-25. No record is a stub.
 
 Use this when a record concerns a vulnerability still under coordinated disclosure ([SOP-002](../SOP/SOP-002_COORDINATED_DISCLOSURE.md)).
 
