@@ -162,7 +162,8 @@ expect 1 "links: a link to nothing fails" $L "$WORK/links"
 
 expect 2 "links: no repository exits 2" $L "$WORK/no-such-folder"
 
-G="python3 $TOOLS/release_gate.py"
+# The gate reads a pull request's tree in a workflow, so these cases run as if outside one.
+G="env -u GITHUB_EVENT_PATH python3 $TOOLS/release_gate.py"
 
 # Build a Purple_Team fixture with one passing release record, & a release description.
 makeGate() {
@@ -228,6 +229,53 @@ expect 1 "gate: template text as acceptance fails" $G Prod 1.2.3 --pr-body "$WOR
 
 makeGate
 expect 2 "gate: a bad version exits 2" $G Prod banana --purple-team "$WORK/pt"
+
+makeGate; printf '# HOLD-0001\n\n**Status:** OPEN\n**Product:** Prod v1.2.3r, its final\n' > "$WORK/pt/RECORDS/HOLDS/HOLD-0001.md"
+expect 1 "gate: an open hold that marks its version, v1.2.3r, fails" $G Prod 1.2.3 --purple-team "$WORK/pt"
+
+makeGate; printf '# HOLD-0001\n\n**Status:** OPEN\n**Product:** Prod v11.2.3\n' > "$WORK/pt/RECORDS/HOLDS/HOLD-0001.md"
+expect 0 "gate: an open hold on v11.2.3 lets v1.2.3 merge" $G Prod 1.2.3 --pr-body "$WORK/body.md" --purple-team "$WORK/pt"
+
+makeGate; printf '# HOLD-0001\n\n**Status:** OPEN\n**Product:** Prod v1.2.3.4\n' > "$WORK/pt/RECORDS/HOLDS/HOLD-0001.md"
+expect 0 "gate: an open hold on v1.2.3.4 lets v1.2.3 merge" $G Prod 1.2.3 --pr-body "$WORK/body.md" --purple-team "$WORK/pt"
+
+# The tree a pull request carries is the one the record's last decision judged.
+TA=aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa; TB=bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+makeTree() {
+  makeGate
+  printf '# REL\n\n**Product:** Prod v1.2.3, tree `%s`\n\n**Result:** PASS\n' "$TA" > "$WORK/pt/RECORDS/RELEASES/REL-Prod-v1.2.3.md"
+}
+makeTree
+expect 0 "gate: a pull request carrying the tree the record passed may merge" $G Prod 1.2.3 --pr-body "$WORK/body.md" --purple-team "$WORK/pt" --tree "$TA"
+
+makeTree
+expect 1 "gate: a pull request carrying another tree fails" $G Prod 1.2.3 --pr-body "$WORK/body.md" --purple-team "$WORK/pt" --tree "$TB"
+
+makeGate; printf '# REL\n\n**Product:** Prod v1.2.3, tree `%s`\n\n**Result:** HOLD\n\n## Re-inspection\n\n**Result:** PASS, on tree `%s`\n' "$TB" "$TA" > "$WORK/pt/RECORDS/RELEASES/REL-Prod-v1.2.3.md"
+expect 1 "gate: the tree a record held, & did not pass, fails" $G Prod 1.2.3 --pr-body "$WORK/body.md" --purple-team "$WORK/pt" --tree "$TB"
+expect 0 "gate: the tree a record passed on re-inspection may merge" $G Prod 1.2.3 --pr-body "$WORK/body.md" --purple-team "$WORK/pt" --tree "$TA"
+
+makeTree
+expect 2 "gate: a tree that is not 40 characters exits 2" $G Prod 1.2.3 --purple-team "$WORK/pt" --tree aaaaaaa
+
+# In a release pull request's workflow it reads the tree of GitHub's test merge, from a stand-in here.
+makeServer() {
+  makeTree
+  rm -rf "$WORK/srv"; mkdir -p "$WORK/srv/x/prod"; printf 'a\n' > "$WORK/srv/x/prod/a"
+  git -C "$WORK/srv/x/prod" init -q && git -C "$WORK/srv/x/prod" add a && git -C "$WORK/srv/x/prod" -c user.name=t -c user.email=t@t commit -q -m one
+  git -C "$WORK/srv/x/prod" update-ref refs/pull/7/merge HEAD
+  printf '{"pull_request": {"number": %s}, "repository": {"full_name": "x/prod"}}' "$1" > "$WORK/event.json"
+  printf '# REL\n\n**Product:** Prod v1.2.3, tree `%s`\n\n**Result:** PASS\n' "$(git -C "$WORK/srv/x/prod" rev-parse HEAD^{tree})" > "$WORK/pt/RECORDS/RELEASES/REL-Prod-v1.2.3.md"
+}
+W="env GITHUB_EVENT_PATH=$WORK/event.json GITHUB_SERVER_URL=file://$WORK/srv python3 $TOOLS/release_gate.py"
+makeServer 7
+expect 0 "gate: in the workflow, the test merge's tree is the one the record passed" $W Prod 1.2.3 --pr-body "$WORK/body.md" --purple-team "$WORK/pt"
+
+makeServer 7; printf '# REL\n\n**Product:** Prod v1.2.3, tree `%s`\n\n**Result:** PASS\n' "$TA" > "$WORK/pt/RECORDS/RELEASES/REL-Prod-v1.2.3.md"
+expect 1 "gate: in the workflow, a test merge with another tree fails" $W Prod 1.2.3 --pr-body "$WORK/body.md" --purple-team "$WORK/pt"
+
+makeServer 8
+expect 2 "gate: in the workflow, a test merge it cannot read exits 2" $W Prod 1.2.3 --pr-body "$WORK/body.md" --purple-team "$WORK/pt"
 
 R="python3 $TOOLS/record_check.py"
 

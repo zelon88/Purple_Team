@@ -1189,6 +1189,15 @@ Disclosure, & building at the edge, in the Owner's words. MN-0018.
 
 --------------------
 COMMIT 12/25/2026
+The release gate is calibrated again, & checks the tree.
+
+-release_gate.py: an open hold that marks its version, as v1.2.3r, now stops the release. A hold on v11.2.3 or v1.2.3.4 no longer stops v1.2.3.
+-release_gate.py fails a release pull request whose tree is not the one its record's last decision names. In the workflow it reads GitHub's test merge. SOP-005 lists it.
+-Eleven negative tests for the two. 134 in all.
+-TR-Purple_Team: T-PURPLE-007 calibrated again by the Quality Manager, Opus 5.5. The rest wait, by MN-0017.
+
+--------------------
+COMMIT 12/25/2026
 AUD-0007: every rule the Opus 5.6 Quality Manager made, each with the Owner's words for it or "None found".
 
 -New AUD-0007, by Claude Fable 5.2, chosen by the Owner. It judges no rule. He keeps or undoes each.
