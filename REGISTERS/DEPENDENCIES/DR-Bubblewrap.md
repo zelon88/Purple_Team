@@ -108,7 +108,7 @@ Under [SOP-008](../../SOP/SOP-008_DEPENDENCY_APPROVAL.md). [The register](README
 ## Approval 5
 
 **Use:** Builds every sandbox the Engine runs a tool in, but Blender's, as canon v5.1.7 & v5.2.1 build them.
-**Approved:** 12/25/2026, by the Owner: [#NNN](https://github.com/zelon88/Purple_Team/pull/NNN), for HRProprietary v5.1.7 & v5.2.1, HRConvert2 v4.4.9 & HRProtect v1.0.1
+**Approved:** 12/25/2026, by the Owner: [#139](https://github.com/zelon88/Purple_Team/pull/139), for HRProprietary v5.1.7 & v5.2.1, HRConvert2 v4.4.9 & HRProtect v1.0.1
 **Expires:** 01/01/2028
 **Facts from:** HRProprietary v5.2.1's final, `93ec4c4`, tree `3d42dcb3f49d`, & v5.1.7, `457427e`, tree `2b193d718aba`, which give the same
 
@@ -240,7 +240,7 @@ Under [SOP-008](../../SOP/SOP-008_DEPENDENCY_APPROVAL.md). [The register](README
 ## Approval 6
 
 **Use:** Builds the sandbox Blender runs in, as canon v5.1.7 & v5.2.1 build it.
-**Approved:** 12/25/2026, by the Owner: [#NNN](https://github.com/zelon88/Purple_Team/pull/NNN), for HRProprietary v5.1.7 & v5.2.1 & HRConvert2 v4.4.9
+**Approved:** 12/25/2026, by the Owner: [#139](https://github.com/zelon88/Purple_Team/pull/139), for HRProprietary v5.1.7 & v5.2.1 & HRConvert2 v4.4.9
 **Expires:** 01/01/2028
 **Facts from:** HRProprietary v5.2.1's final, `93ec4c4`, tree `3d42dcb3f49d`, & v5.1.7, `457427e`, tree `2b193d718aba`, which give the same
 
