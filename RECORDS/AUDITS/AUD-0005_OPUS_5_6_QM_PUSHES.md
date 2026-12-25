@@ -100,3 +100,28 @@ Recorded by the interim Quality Manager.
 **Checked, & nothing to do:** its item 12, HRCloud3's tags v1.1.4 & v1.1.5 on one commit. HRCloud3 has no v1.1.4 tag today, & v1.1.5 & v1.1.6 name different commits.
 
 **Handed over.** At 2:51 AM the Owner said that releasing products is a task for a permanent Quality Manager, gave that Quality Manager its whole first round to settle in, & is relieving the interim one. Left to do here: whether #131 tells each of the seven in full; that each *Harden* line of a released CHANGELOG has a record saying what was wrong; the pull requests in the table above; & the rules in Town_Archive's README. F1 to F6 wait on the Owner.
+
+## 2026-12-25: what was kept private, read & told
+
+Recorded by the Quality Manager, by the Owner's word at 12:32 PM, [MN-0019](../../MEETINGS/MN-0019.md). Read in full: every note the *Kept private* table lists, & three it did not, the private notes of the three releases an Opus 5.6 Inspector passed, canon v5.1.7, HRConvert2 v4.4.9 & HRCloud3 v1.1.6, with their prompts & the security briefs beside them.
+
+| What | Disposition |
+| :--- | :--- |
+| NCR-0025 & NCR-0079 | Told in full, carried by #134. Neither is a stub |
+| Canon's notes | Told: NCR-0073, 0081, 0082 & 0083, & the last note of NCR-0033. One more today, the tally of what a session fetched, in a note on NCR-0073 |
+| HRConvert2's notes | Told: NCR-0037, 0038, 0040, 0062, 0063, 0067, 0071, 0073 & 0083, & the tally. *x3d, wrl & dxf are judged by no gate program* is public, in its `ABOUT_THE_GATE.txt` |
+| HRCloud3's notes | Told: NCR-0037 to 0039, 0041 with what the lost records cost, & 0065 |
+| HRProtect's notes | Told: NCR-0081, 0082 & 0083. v1.1.0's plan is HOLD-0011's to read against what was built |
+| Its notes to the product chats | Told: NCR-0073 to 0082 & 0086, & WO-0021 to 0024 |
+| The three Inspectors' notes | Told in their records, but for four: [NCR-0087](../NCR/NCR-0087.md), the kernel's three comparisons; on NCR-0070, a black & white photo; on NCR-0073, ScanCore's folder; on NCR-0083, Identify's count of pages |
+| The rules in Town_Archive's README | AUD-0007's rows T1 to T11, & Town_Archive #1 |
+
+**The seven of 2:25 PM on 12/23** are each told in full: NCR-0073 & 0083; 0073 & 0082; 0081; 0025; NCR-0033's last note; 0065; & 0079.
+
+**Every *Harden* line of a released CHANGELOG has its record,** from November 2026 on. *The limit on attempts*, in canon v5.1.5, HRConvert2 v4.4.7 & HRCloud3: NCR-0025. HRConvert2 v4.4.8's OBJ line: NCR-0033. v4.4.9's three & canon v5.1.7's four: NCR-0073 & 0083. HRProtect v1.0.0's sandbox: NCR-0035. v1.0.1's quarantine: NCR-0081. HRConvert2 v4.3.9's: [NCR-0088](../NCR/NCR-0088.md). v4.3.3's: [NCR-0089](../NCR/NCR-0089.md). **v4.3.7's waits,** by SOP-002: it is for the readers reported to MeshLab, vcglib & Debian on 11/27, which have not published.
+
+**The findings.** F1 is told in NCR-0073. F2 in NCR-0079, & AUD-0004, when HRConvert2's chat writes it, carries finding 6 under its own number. F4 in NCR-0084. F3 is HOLD-0012's release. F5 is AUD-0007's, ruled in MN-0018. F6 is HOLD-0011.
+
+**What the prompts did.** Each of the three told its Inspector to put "what the record may not say" in a private note, & to read for embargoes. The re-inspections of canon v5.1.7 & HRConvert2 v4.4.9 were "not asked to look for more places of this kind". HRConvert2's met one, the protection page, & told it, & canon's met none. Canon's first prompt held the files already inspected in HRConvert2 v4.4.8 & HRCloud3 v1.1.5, both on Opus 5.5, to those inspections. Nothing here asks for a released version to be inspected again.
+
+**Left.** CAPA-0006 action 3: the holds & orders of the pull requests above, read against the Owner's words. Each held version's prompt reads its own orders against what was built. This audit closes once that is done.
