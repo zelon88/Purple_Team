@@ -1232,3 +1232,11 @@ HRProtect v1.1.0 takes the container setting, & goes to its final. MN-0020.
 -MN-0020: HRProtect v1.1.0 ships with a scan refused where a container gives it no sandbox, & says so, by the Owner's word. His freeze for its final is given.
 -HOLD-0011 & HOLD-0013: their orders read against what was built, & they hold. HRProtect v1.1.0 takes v1.0.1's release first. Each held version's list is in Town_Archive.
 -WO-0025: HRProtect's small half goes into v1.1.0.
+
+--------------------
+COMMIT 12/25/2026
+REL-HRProprietary-v5.2.1: PASS.
+
+-New REL-HRProprietary-v5.2.1. PASS, with nine minor findings & one Major, of the test cell. Every gate & every suite once, the upgrade from v5.1.7 & a clean install, in the test cell, on Town_Archive's 25edbc2, git tree db368e9. The corrections it claims were tried, & the release page read line by line.
+-The 42 tools #146 marks PENDING were each seen to fail on a planted fault & to say what failed. The register is the Quality Manager's to mark.
+-The test cell, tried in use by MN-0021: on v5.1.7 against v5.1.6, on a copy of the final with a fault planted, & against one suite run outside it.
