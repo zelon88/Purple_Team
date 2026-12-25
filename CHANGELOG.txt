@@ -1210,3 +1210,15 @@ COMMIT 12/25/2026
 NCR-0086: in a container, nothing is sandboxed, & the documents say otherwise.
 
 -New NCR-0086, Major. Found by #139's dependency audit, which ran each Engine's sandbox in Docker. Every product ships --Require Sandbox On Docker-- FALSE.
+
+--------------------
+COMMIT 12/25/2026
+What the private notes held is told, & the Quality Manager's probation ends. MN-0019.
+
+-MN-0019: the Owner ends the Quality Manager's probation, & this release cycle finishes under the rules as they stand. The product teams take MN-0017's shape after it.
+-Every private note AUD-0005 lists, & the private notes, prompts & briefs of the three releases an Opus 5.6 Inspector passed, were read.
+-New NCR-0087: three of the kernel's checks are held by no suite.
+-New NCR-0088: v4.3.9's *Harden handling of OBJ, glTF, OFF, STL, PLY, 3DS & DAE files.* was five faults in HRConvert2's own gate. Closed.
+-New NCR-0089: v4.3.3's *Harden handling of OFF files.* was a check in front of vcglib's reader, whose four faults its maintainer corrected in public on 11/21. Closed.
+-NCR-0073: the tally of what a session fetched, ScanCore's folder, & what canon v5.1.7's *Harden* lines meant. NCR-0070: a black & white photo. NCR-0083: Identify's count of pages.
+-AUD-0005: each private note's disposition, every *Harden* line's record, & what the prompts did. CAPA-0006: actions 2, 4 & 5 done.
