@@ -1,13 +1,13 @@
-# SOP-002 Coordinated Disclosure & Quiet Fixes
+# SOP-002 Disclosure
 
 **ID:** SOP-002
 **Status:** EFFECTIVE
 **Owner:** Justin Grimes (zelon88)
-**Effective:** 2026-12-11, approved by the Owner
+**Effective:** 2026-12-25, approved by the Owner in his comment on #141. First approved 2026-12-11, as *Coordinated Disclosure & Quiet Fixes*.
 
 ## Purpose
 
-Protect users first, then tell the whole story. A vulnerability is fixed for our users as soon as we can, before the details are public, & documented in full once it is safe to.
+"Your job is disclosure. Not concealment." The Owner, 12/23. What is wrong in what people run is told to them in full, the day it is known, so they can act on it.
 
 ## Scope
 
@@ -20,22 +20,31 @@ Security fixes are made for the latest tagged release, the `latest` Docker image
 ## Procedure
 
 1. **Receive.** Reports arrive through the affected repository's **Security** tab. Every report is accepted & answered. A finding of our own is treated the same way.
-2. **Record privately.** The full record is kept private: a draft security advisory on the affected repository, or a document the Owner holds. This repository gets a stub only, per [WI-001](../WI/WI-001_EMBARGOED_RECORD_STUB.md).
-3. **Fix canon first.** If the Engine is affected, the fix lands in HRProprietary at once & is noted in the reconciliation record. Each affected application then adopts it.
-4. **Ship quietly.** The mitigation ships to users without waiting for upstream or for the disclosure date. Its CHANGELOG entry & documentation stay vague & terse, for example *"Harden handling of OFF files."*
-5. **Track adoption.** The stub's **Products** field lists every affected product. The record stays open until each one has shipped the fix or is recorded as not exposed.
-6. **Publish.** On the disclosure date, which the Owner sets, the full account is published: in the advisory, in the product documentation, & here, where the stub is replaced by the full record.
+2. **Record it in full,** here, the day it is known: what is wrong, where, how bad it is, which versions have it, & what a user can do. No record is a stub. Only what *Not ours to tell yet* names waits.
+3. **Fix it where it is.** The product that has it fixes it & ships, without waiting for canon or for another product. Where the Engine has it, canon takes the fix when it reconciles, & the reconciliation record names the code that changed.
+4. **Say it plainly.** The fix ships at once. Its CHANGELOG entry says what was wrong & what a user should do.
+5. **Track adoption.** The record's **Products** field lists every affected product. It stays open until each one has shipped the fix or is recorded as not exposed.
+6. **Advise.** The Quality Manager drafts the security advisory, & the Owner publishes it.
 7. **Credit.** Reporters are credited publicly once the fix ships, unless they ask not to be.
+
+## Not ours to tell yet
+
+Three kinds wait, each until its day. Nothing else does.
+
+| It is | It waits | Meanwhile it is kept |
+| :--- | :--- | :--- |
+| A flaw serious enough to take over the server. The Owner's rule of 12/19. | Until it is fixed. It is told in full the day its fix ships. | In Town_Archive, written the day it is found, & the Owner is told that day. He says whether it is one. |
+| A flaw we report to another project. | Until its maintainers publish it, unless the Owner sets another day. | In our report to them, & in Town_Archive. |
+| A report from outside. | As its product's `SECURITY.md` promises the reporter: until the fix has shipped. | In its private advisory. |
 
 ## Rules
 
-- Disclosure timing is the Owner's decision alone.
-- Anyone who asks the Owner directly what a quiet fix changed may be told. That is the Owner's discretion & does not loosen what goes in public text.
-- The reconciliation record may name the code that changed. It does not describe the attack.
+- A working exploit is never published. A record says what is wrong, where & how bad it is, & holds no code or file that does it.
+- Publishing an advisory, & whether a flaw takes over the server, are the Owner's decisions.
 
 ## Controls
 
 | Control | Automated |
 | :--- | :--- |
-| No embargoed detail in this public repository. | Yes: [`embargo_check.py`](../TOOLS/embargo_check.py). This is a convenience layer. Keeping the detail out is the boundary. |
+| A fault of ours is kept from the people who run it. | No. Whoever finds it records it that day, & an Inspector's record holds every finding, by [WI-003](../WI/WI-003_RELEASE_INSPECTION.md). |
 | Every affected product adopts the fix. | Partly: [`drift_check.py`](../TOOLS/drift_check.py) shows which applications lag canon. |

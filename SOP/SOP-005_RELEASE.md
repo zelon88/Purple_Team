@@ -112,7 +112,7 @@ A chat that cannot use Town_Archive delivers a cumulative drop-in archive of the
 
 Status notes open with **where things stand**: each repository, tag & pull request they name, & its state, as of a stated time. The Owner's read before publishing brings that up to date, because notes written at the freeze go stale by the push. ([NCR-0021](../RECORDS/NCR/NCR-0021.md) item 3.)
 
-Before status notes are published with a product, read them against every open embargo. Status notes record evidence in detail, & evidence can describe an attack. Anything embargoed comes out, or the notes wait. The check that keeps this repository clean, `embargo_check.py`, cannot read prose, so this step is the Owner's.
+Before status notes are published with a product, read them for anything [SOP-002](SOP-002_COORDINATED_DISCLOSURE.md) says waits, & for a working exploit. Status notes record evidence in detail, & evidence can hold either. It comes out, or the notes wait. No check reads prose, so this step is the Owner's.
 
 ## Tags
 

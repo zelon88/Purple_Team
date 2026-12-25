@@ -30,9 +30,9 @@ Every dependency a HonestRepair product runs, & whether it is approved, for what
 | [7-Zip](DR-7-Zip.md) | 1 | 01/01/2028 | JUDGED 4 | AUDITED 4 | NOT RUN 4 | – |
 | [Assimp](DR-Assimp.md) | 1 | 01/01/2028 | JUDGED 1 | AUDITED 1 | NOT RUN 1 | – |
 | [Blender](DR-Blender.md) | 2 | 01/01/2028 | JUDGED 2 | AUDITED 2 | – | – |
-| [Bubblewrap](DR-Bubblewrap.md) | 1 | 01/01/2028 | – | – | CARRIED 1, NOT RUN 26 | CARRIED 3 |
-| [Bubblewrap](DR-Bubblewrap.md) | 3 | 01/01/2028 | AUDITED 27 | AUDITED 27 | – | – |
-| [Bubblewrap](DR-Bubblewrap.md) | 4 | 01/01/2028 | JUDGED 2 | AUDITED 2 | – | – |
+| [Bubblewrap](DR-Bubblewrap.md) | 1 | 01/01/2028 | – | – | CARRIED 1, NOT RUN 26 | – |
+| [Bubblewrap](DR-Bubblewrap.md) | 5 | 01/01/2028 | AUDITED 27 | AUDITED 27 | – | AUDITED 3 |
+| [Bubblewrap](DR-Bubblewrap.md) | 6 | 01/01/2028 | AUDITED 2 | AUDITED 2 | – | – |
 | [Calibre](DR-Calibre.md) | 1 | 01/01/2028 | JUDGED 1 | AUDITED 1 | NOT RUN 1 | – |
 | [ClamAV](DR-ClamAV.md) | 1 | 01/01/2028 | JUDGED 2 | AUDITED 2 | NOT RUN 2 | JUDGED 1 |
 | [Dia](DR-Dia.md) | 1 | 01/01/2028 | JUDGED 1 | AUDITED 1 | NOT RUN 1 | – |
@@ -57,7 +57,7 @@ Every dependency a HonestRepair product runs, & whether it is approved, for what
 | [pip 3.14](DR-pip-3.14.md) | 2 | 01/01/2028 | – | AUDITED 1 | – | – |
 | [pip 3.14](DR-pip-3.14.md) | 4 | 01/01/2028 | AUDITED 1 | – | – | – |
 | [Poppler Utils](DR-Poppler-Utils.md) | 1 | 01/01/2028 | JUDGED 2 | AUDITED 2 | NOT RUN 2 | – |
-| [Prlimit](DR-Prlimit.md) | 1 | 01/01/2028 | AUDITED 1 | AUDITED 1 | – | – |
+| [Prlimit](DR-Prlimit.md) | 2 | 01/01/2028 | AUDITED 1 | AUDITED 1 | – | AUDITED 1 |
 | [PyMeshLab](DR-PyMeshLab.md) | 1 | 01/01/2027 | – | – | NOT RUN 1 | – |
 | [Python 3.12](DR-Python-3.12.md) | 1 | 01/01/2028 | JUDGED 2 | AUDITED 2 | – | – |
 | [Python 3.14](DR-Python-3.14.md) | 1 | 01/01/2028 | – | – | NOT RUN 1 | – |

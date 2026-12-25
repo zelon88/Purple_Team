@@ -10,7 +10,7 @@ An order says what must be true when it is done, & the tests that show it. **Wha
 - **One version may carry several orders, & one order may take several versions.** The status notes say which items of which order a version carries. An order is `DONE` when the last of its items has shipped & its tests were seen.
 - **Advice on size, timing or sequence is marked as advice.** The Owner may set it aside, & needs no reason.
 
-None of this loosens what every release meets: the freeze, the approvals, the inspection & the embargoes.
+None of this loosens what every release meets: the freeze, the approvals & the inspection.
 
 ## Lifecycle
 
@@ -46,9 +46,9 @@ Copy this:
 ## Done means
 ```
 
-## Embargo
+## Not ours to tell yet
 
-A work order for a vulnerability still under disclosure is not written here. It goes to the Owner privately, & a stub follows the rules of [WI-001](../WI/WI-001_EMBARGOED_RECORD_STUB.md).
+A work order for something [SOP-002](../SOP/SOP-002_COORDINATED_DISCLOSURE.md) says waits is written in Town_Archive, & comes here the day it may be told. Any other is written here.
 
 ## Index
 

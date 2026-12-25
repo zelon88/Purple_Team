@@ -3,7 +3,7 @@
 **ID:** SOP-006
 **Status:** EFFECTIVE
 **Owner:** Justin Grimes (zelon88)
-**Effective:** 2026-12-23, approved by the Owner
+**Effective:** 2026-12-25, approved by the Owner in his comment on #141. Marked so on 2026-12-23 without his word, as AUD-0007 F4 found.
 
 ## Purpose
 
@@ -22,7 +22,7 @@ After each round of releases, & about every two weeks, or when the Owner sees th
 | [`WORK_ORDERS/`](../WORK_ORDERS) | What each product builds next. One order for each version holds every correction that waits for it. |
 | [`ASPIRATIONS/`](../ASPIRATIONS) | What is not decided yet. |
 | [`MEETINGS/`](../MEETINGS) | What was agreed, in whose words. |
-| Town_Archive's `NOTES/<Product>/PLAN_PRIVATE.md` | What may not be said in public yet. |
+| Town_Archive's `NOTES/<Product>/PLAN_PRIVATE.md` | The working detail of a plan. What is wrong in our products is in its record here. |
 
 **At the end of each round, the Quality Manager sweeps the records:** every open NCR, CAPA, work order, aspiration, risk & control is read, & closed, moved or left with a line that says why.
 
@@ -50,6 +50,6 @@ Each cycle, at least one subsystem, file or component is read in full by hand: e
 This is not redundant with the checkers. Two checks exist only because a manual pass found what every tool missed: `frame` & `globals`, & a third, `static`, was found the same way at v4.2.4. A hand pass is how the next check gets discovered.
 
 - Record each pass as an `AUD-` record: what was read, at which version, by which model at what effort, & what was found.
-- **Whoever reads writes the record.** Where a product chat makes the pass, it writes it from its notes, in the pull request that brings its release's register entries, with nothing embargoed in it. The Inspector sees that the record is there, & holds what it says was fixed to the diff. ([NCR-0022](../RECORDS/NCR/NCR-0022.md) item 1.)
+- **Whoever reads writes the record.** Where a product chat makes the pass, it writes it from its notes, in the pull request that brings its release's register entries, with every finding in it. The Inspector sees that the record is there, & holds what it says was fixed to the diff. ([NCR-0022](../RECORDS/NCR/NCR-0022.md) item 1.)
 - [`REGISTERS/HAND_INSPECTION.md`](../REGISTERS/HAND_INSPECTION.md) keeps the rotation, so coverage builds up over time & the component inspected longest ago is next.
 - A finding that a tool could have caught becomes a proposal for that tool.
