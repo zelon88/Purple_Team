@@ -31,9 +31,11 @@ A tool here is the copy in this repository at the commit that is read. Git keeps
 
 - **Measures, run & limits:** as each one's part of [`TOOLS/README.md`](../../TOOLS/README.md) says, & its own header.
 - **Needs:** Python 3 & git. `publish_check.py` reads GitHub & Docker Hub. `record_check.py` needs a full clone, & `drift_check.py` canon's with its history.
-- **Can fail:** 106 negative tests: 33 of `approval_check.py`, 21 of `drift_check.py`, 16 of `release_gate.py`, 12 of `document_check.py`, 9 of `record_check.py`, 7 of `embargo_check.py`, 5 of `publish_check.py` & 3 of `link_check.py`. Each hands the checker a good case or one with a fault planted, & expects one answer.
+- **Can fail:** 109 negative tests: 33 of `approval_check.py`, 21 of `drift_check.py`, 19 of `release_gate.py`, 12 of `document_check.py`, 9 of `record_check.py`, 7 of `embargo_check.py`, 5 of `publish_check.py` & 3 of `link_check.py`. Each hands the checker a good case or one with a fault planted, & expects one answer.
 - **Twin:** none. Each reads plain text by a few rules, & its negative tests are what stands in for one.
-- **Status:** CALIBRATED on 2026-12-23, by the Quality Manager. Expires 2028-01-01.
+- **Status:** CALIBRATED on 2026-12-23, by the Quality Manager, then Claude Opus 5.6. Expires 2028-01-01. [MN-0017](../../MEETINGS/MN-0017.md) has each calibrated again.
+- **T-PURPLE-007, calibrated again on 2026-12-25** by the Quality Manager, Claude Opus 5.5, by a pass of its own beside the 16 tests it had, each of which was read & plants a real fault. It passed a good record & description. Of 11 faults planted, it failed on 9. It let a release merge past an open hold that marks its version, `v1.2.3r`, & held a release for an open hold on `v11.2.3`. Both are corrected, & three tests are added that fail on the gate before & pass after. Run on Purple_Team's own records, it passes every released version & fails every held one.
+- **Cannot fail:** a release pull request whose tree is not the tree its record inspected. A person checks that, & the release pull request says it.
 
 ## T-PURPLE-008 `inspection_scope.py`
 

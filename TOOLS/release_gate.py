@@ -38,6 +38,12 @@ def lastField(text, name):
   return matches[-1].strip() if matches else None
 
 
+# Say whether a hold's Product line names this version. 1.2.3 is named by v1.2.3, 1.2.3, v1.2.3r or v1.2.3-final,
+# & not by v11.2.3, v1.2.30 or v1.2.3.4.
+def namesVersion(held, version):
+  return re.search(r'(?<![\d.])v?' + re.escape(version) + r'(?!\d|\.\d)', held) is not None
+
+
 # Find the hold whose written concession lets a held version out. Return its ID, or None, & what is wrong with it.
 # The Quality Manual, section 7, lets the Owner release a held version by a concession written into the hold, in public,
 # with a reason. So the hold names this product & version, its status is RELEASED: CONCESSION, the reason is there, & it
@@ -53,7 +59,7 @@ def concededHold(root, product, version, lastDecision):
     with open(os.path.join(folder, name), 'r', encoding='utf-8', errors='replace') as handle:
       text = handle.read()
     held = field(text, 'Product') or ''
-    if (field(text, 'Status') or '').upper() != 'RELEASED: CONCESSION' or product.lower() not in held.lower() or not re.search(r'v?' + re.escape(version) + r'\b', held):
+    if (field(text, 'Status') or '').upper() != 'RELEASED: CONCESSION' or product.lower() not in held.lower() or not namesVersion(held, version):
       continue
     reasons = [reason.strip() for reason in re.findall(r'^- \*\*By concession[^*\n]*\*\*[ \t]*(.*)$', text, re.MULTILINE)]
     reasons = [reason for reason in reasons if len(reason) >= MIN_ACCEPTANCE]
@@ -99,7 +105,7 @@ def checkHolds(root, product, version):
       text = handle.read()
     status = (field(text, 'Status') or '').upper()
     held = field(text, 'Product') or ''
-    if status.startswith('OPEN') and product.lower() in held.lower() and re.search(r'v?' + re.escape(version) + r'\b', held):
+    if status.startswith('OPEN') and product.lower() in held.lower() and namesVersion(held, version):
       problems.append(name[:-3] + ' is open on ' + product + ' v' + version + '. A held release is not merged.')
   return problems
 

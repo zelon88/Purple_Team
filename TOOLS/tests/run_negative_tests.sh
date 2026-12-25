@@ -229,6 +229,15 @@ expect 1 "gate: template text as acceptance fails" $G Prod 1.2.3 --pr-body "$WOR
 makeGate
 expect 2 "gate: a bad version exits 2" $G Prod banana --purple-team "$WORK/pt"
 
+makeGate; printf '# HOLD-0001\n\n**Status:** OPEN\n**Product:** Prod v1.2.3r, its final\n' > "$WORK/pt/RECORDS/HOLDS/HOLD-0001.md"
+expect 1 "gate: an open hold that marks its version, v1.2.3r, fails" $G Prod 1.2.3 --purple-team "$WORK/pt"
+
+makeGate; printf '# HOLD-0001\n\n**Status:** OPEN\n**Product:** Prod v11.2.3\n' > "$WORK/pt/RECORDS/HOLDS/HOLD-0001.md"
+expect 0 "gate: an open hold on v11.2.3 lets v1.2.3 merge" $G Prod 1.2.3 --pr-body "$WORK/body.md" --purple-team "$WORK/pt"
+
+makeGate; printf '# HOLD-0001\n\n**Status:** OPEN\n**Product:** Prod v1.2.3.4\n' > "$WORK/pt/RECORDS/HOLDS/HOLD-0001.md"
+expect 0 "gate: an open hold on v1.2.3.4 lets v1.2.3 merge" $G Prod 1.2.3 --pr-body "$WORK/body.md" --purple-team "$WORK/pt"
+
 R="python3 $TOOLS/record_check.py"
 
 # Build a records repository with one committed record, so each case changes it & commits again.
