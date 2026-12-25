@@ -28,3 +28,5 @@ In a Docker container, every released version builds no sandbox, & says otherwis
 ## Done means
 
 Each product's released version sandboxes in a container or says that it does not, & NCR-0086 has each part closed.
+
+2026-12-25, recorded by the Quality Manager. **HRProtect v1.1.0 takes the small half,** by the Owner's word at 1:59 PM, [MN-0020](../MEETINGS/MN-0020.md): `$RequireSandboxOnDocker = TRUE;` & what it says of a container, items 1 & 3. Taking canon's sandbox in a container is HRProtect's version after.
