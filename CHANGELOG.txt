@@ -1204,3 +1204,9 @@ AUD-0007: every rule the Opus 5.6 Quality Manager made, each with the Owner's wo
 -Purple_Team: 150 rows. 119 were merged, & 78 of those have none of his words in a meeting note, a note in WI-002 or the CHANGELOG. 31 are #131's, which was never merged.
 -Town_Archive's README: 11 rows, pushed to main with no pull request. Three cite SOP-002 & SOP-004 as #131 would have made them.
 -Its own account, MN-0013 & AUD-0005's F5 were read after the tables were committed. They added no row.
+
+--------------------
+COMMIT 12/25/2026
+NCR-0086: in a container, nothing is sandboxed, & the documents say otherwise.
+
+-New NCR-0086, Major. Found by #139's dependency audit, which ran each Engine's sandbox in Docker. Every product ships --Require Sandbox On Docker-- FALSE.
