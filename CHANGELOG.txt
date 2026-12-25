@@ -1232,3 +1232,11 @@ HRProtect v1.1.0 takes the container setting, & goes to its final. MN-0020.
 -MN-0020: HRProtect v1.1.0 ships with a scan refused where a container gives it no sandbox, & says so, by the Owner's word. His freeze for its final is given.
 -HOLD-0011 & HOLD-0013: their orders read against what was built, & they hold. HRProtect v1.1.0 takes v1.0.1's release first. Each held version's list is in Town_Archive.
 -WO-0025: HRProtect's small half goes into v1.1.0.
+
+--------------------
+COMMIT 12/25/2026
+The advisories are out, chats get identities, & the test cell is tried in use. MN-0021.
+
+-MN-0021: the Owner published the three advisories, & NCR-0073 & NCR-0081 link them.
+-New ASP-0016: every chat has an identity, & signs what it writes, with the Owner's own key at the root.
+-The test cell, T-PURPLE-009 & 010, is tried in use on canon v5.2.1's & HRConvert2 v4.5.0's inspections. Until then its rows are evidence, & not the verdict alone.
