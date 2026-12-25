@@ -1168,6 +1168,27 @@ HRProtect v1.0.1 is released from its hold, & the product teams take a new shape
 
 --------------------
 COMMIT 12/25/2026
+Bubblewrap & Prlimit audited again, on Opus 5.5. MN-0017.
+
+-DR-Bubblewrap: approval 5, & approval 6 for Blender, replace approvals 3 & 4, for canon v5.1.7 & v5.2.1, HRConvert2 v4.4.9 & HRProtect v1.0.1. They cover the sandbox v5.2.1 builds in a container, which shares its /proc. AUD-0006 F6.
+-HRProtect's three records leave approval 1 for approval 5. Approval 1 stays for HRCloud3.
+-DR-Prlimit: approval 2 replaces approval 1, & covers HRProtect.
+
+--------------------
+COMMIT 12/25/2026
+Disclosure, & building at the edge, in the Owner's words. MN-0018.
+
+-MN-0018: the Owner agrees to the Quality Manager's five recommendations on AUD-0007. The words MN-0013 quotes as his, of 11:02 PM & 11:27 PM on 12/23, are his.
+-SOP-002 is written again, as *Disclosure*: a fault in our own products is told in full the day it is known. Three kinds wait, each until its day: a flaw serious enough to take over the server, until it is fixed; a flaw we report to another project, until its maintainers publish it; & a report from outside, as its product's SECURITY.md promises. No working exploit is published.
+-WI-001 is superseded. No record is a stub.
+-The rules that kept our findings private are undone: SOP-006, SOP-008 step 1, WI-003's hand-off, step 4, fourth ground, older faults & record, the control matrix's C-007, the templates, the Quality Manual's sections 5 & 7, & the indexes of meetings, work orders & clearances.
+-SOP-004 has the Owner's words of 12/23: a product builds what it needs of the Engine in its own copy & ships it, & canon takes it when it reconciles. No product waits for another, or for canon.
+-WI-003: a correction of documents or approvals alone goes to the Inspector who held it, not to the Quality Manager. `inspection_scope.py` says so, & three of its negative tests with it.
+-SOP-001, SOP-004, SOP-006, SOP-007 & the control matrix are EFFECTIVE by the Owner's comment on #141. They were marked so on 12/23 without his word.
+-The risk register: R-005 is what waits being told early, & R-015 is a fault of ours kept from the people who run it.
+
+--------------------
+COMMIT 12/25/2026
 NCR-0086: in a container, nothing is sandboxed, & the documents say otherwise.
 
 -New NCR-0086, Major. Found by #139's dependency audit, which ran each Engine's sandbox in Docker. Every product ships --Require Sandbox On Docker-- FALSE.

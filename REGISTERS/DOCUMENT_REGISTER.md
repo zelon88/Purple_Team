@@ -15,14 +15,14 @@ Every controlled document: this repository's own, & those that live in the produ
 | :--- | :--- | :--- |
 | [QM-001](../QUALITY_MANUAL.md) | Quality Manual | EFFECTIVE |
 | [SOP-001](../SOP/SOP-001_UPSTREAM_DEFECTS.md) | Upstream Defects: Fork, Patch, Build, Point, Pull | EFFECTIVE |
-| [SOP-002](../SOP/SOP-002_COORDINATED_DISCLOSURE.md) | Coordinated Disclosure & Quiet Fixes | EFFECTIVE |
+| [SOP-002](../SOP/SOP-002_COORDINATED_DISCLOSURE.md) | Disclosure | EFFECTIVE |
 | [SOP-003](../SOP/SOP-003_NONCONFORMANCE_AND_CAPA.md) | Nonconformance & Corrective / Preventive Action | EFFECTIVE |
 | [SOP-004](../SOP/SOP-004_ORCHESTRATION.md) | Orchestration: choosing the next job | EFFECTIVE |
 | [SOP-005](../SOP/SOP-005_RELEASE.md) | Release & Versioning | EFFECTIVE |
 | [SOP-006](../SOP/SOP-006_PLANNING_AND_QUALITY_CYCLE.md) | Planning & Quality Cycle | EFFECTIVE |
 | [SOP-007](../SOP/SOP-007_TEST_AND_TOOL_REGISTRATION.md) | Test & Tool Registration & Calibration | EFFECTIVE |
 | [SOP-008](../SOP/SOP-008_DEPENDENCY_APPROVAL.md) | Dependency Approval | EFFECTIVE |
-| [WI-001](../WI/WI-001_EMBARGOED_RECORD_STUB.md) | Writing an Embargoed Record Stub | EFFECTIVE |
+| [WI-001](../WI/WI-001_EMBARGOED_RECORD_STUB.md) | Writing an Embargoed Record Stub | SUPERSEDED |
 | [WI-002](../WI/WI-002_QUALIFIED_MODELS.md) | Qualified Models & Effort | EFFECTIVE |
 | [WI-003](../WI/WI-003_RELEASE_INSPECTION.md) | Release Inspection | EFFECTIVE |
 | [CTL-001](../CONTROLS/CONTROL_MATRIX.md) | Control Matrix | EFFECTIVE |
@@ -82,6 +82,6 @@ Each existed only in a chat's memory before this repository, & is now written do
 | Procedure | Now |
 | :--- | :--- |
 | Fork, patch, build, point, pull | [SOP-001](../SOP/SOP-001_UPSTREAM_DEFECTS.md) |
-| Quiet fixes & coordinated disclosure | [SOP-002](../SOP/SOP-002_COORDINATED_DISCLOSURE.md) |
+| Disclosure | [SOP-002](../SOP/SOP-002_COORDINATED_DISCLOSURE.md) |
 | Which job comes next, & the freeze | [SOP-004](../SOP/SOP-004_ORCHESTRATION.md) |
 | How a dependency is audited & approved | [SOP-008](../SOP/SOP-008_DEPENDENCY_APPROVAL.md) |

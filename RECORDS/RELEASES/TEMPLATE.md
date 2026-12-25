@@ -23,7 +23,7 @@ The table `inspect.py` prints, & each line that differs from the Evidence.
 | :--- | :--- | :--- |
 
 ## What it says
-Its lines, its clearances & the embargo read.
+Its lines, its clearances, & anything SOP-002 says waits.
 
 ## Trace
 Stamps, pins, the CHANGELOG & the reconciliation file.
