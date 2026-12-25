@@ -16,7 +16,7 @@ Under [SOP-008](../../SOP/SOP-008_DEPENDENCY_APPROVAL.md). [The register](README
 | Product | Records | Standing | Facts of its own | How it was judged |
 | :--- | :--- | :--- | :--- | :--- |
 | HRProprietary | Ebook | JUDGED | Build: 79c96f2c9248959d; Build files: engine-release-fetch.sh 1e5a975853d68c55 | 12/21/2026, on v5.1.7's candidate, tree `41313d3416e3`. HRConvert2's own copy of 9.13.0, by the same address & SHA-256, for the same pipeline under the same profile. The script that fetches it is HRConvert2's under canon's new name, & differs from it in names & a stamp alone. The distribution's package, which [NCR-0036](../../RECORDS/NCR/NCR-0036.md) named, is gone. |
-| HRConvert2 | Ebook | AUDITED | – | – |
+| HRConvert2 | Ebook | AUDITED | Build: 79c96f2c9248959d; Build files: engine-release-fetch.sh 1e5a975853d68c55 | 12/25/2026, judged to hold for v4.5.0, which takes canon's `engine-release-fetch.sh` in place of `hrconvert2-release-fetch.sh`, as its notes say. Canon v5.1.8's & v5.2.1's are the same file, & differ from candidate 2's in the product's name, the Engine's stamp, three examples & one comment the launcher it writes carries. The manifest's entry changes the script's name alone: the same address & SHA-256 of 9.13.0 for each architecture, under the same profile. A copy of candidate 2 with the name changed gives these facts. v4.4.9 ships its own name. |
 | HRCloud3 | Ebook | NOT RUN | – | – |
 
 ```text

@@ -18,7 +18,7 @@ Under [SOP-008](../../SOP/SOP-008_DEPENDENCY_APPROVAL.md). [The register](README
 | HRProprietary | ClamAV, Scan | JUDGED | – | 12/21/2026, on v5.1.7's candidate, tree `41313d3416e3`. The two pipelines & the clamav profile are HRConvert2's, & the web server's account scans uploads with clamscan alone, as there. A host requires the sandbox by default & a container does not, & without one it runs outside this approval. |
 | HRConvert2 | ClamAV, Scan | AUDITED | – | – |
 | HRCloud3 | ClamAV, Scan | NOT RUN | – | – |
-| HRProtect | ClamAV | JUDGED | Package: clamav | 12/19/2026, for its own package & its scans as root: [NCR-0035](../../RECORDS/NCR/NCR-0035.md), & its ABOUT_DEPENDENCIES.txt |
+| HRProtect | ClamAV | JUDGED | Package: clamav | 12/25/2026, on v1.1.0's candidate 9, `164dece`, & v1.0.1, `3cf56df`. Each runs the distribution's clamscan under the clamav profile, which is canon's. v1.0.1 has root run it & build its sandbox. v1.1.0 has its scanners' account run it on root's copies & build the sandbox itself, as the web server's account does in HRConvert2: an account with no home, no shell & a group of its own, which holds the web server's group too where the kernel restricts namespaces. On a host v1.1.0 refuses a scan it cannot sandbox. In a container candidate 9 runs it unprotected, outside this approval, because its config.php ships `--Require Sandbox On Docker--` FALSE, & the final ships TRUE, by [MN-0020](../../MEETINGS/MN-0020.md). Ubuntu 24.04's 1.5.5 carries the ten fixes, & Debian 12's 1.4.6 does not. [WO-0013](../../WORK_ORDERS/WO-0013_NO_SCANNER_SANDBOX_AS_ROOT.md). |
 
 ```text
   Facts this approval was given for

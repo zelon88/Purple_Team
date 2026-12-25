@@ -27,22 +27,26 @@ Every dependency a HonestRepair product runs, & whether it is approved, for what
 <!-- approval_check.py --index writes from here -->
 | Dependency | Approval | Expires on | HRProprietary | HRConvert2 | HRCloud3 | HRProtect |
 | :--- | :---: | :--- | :--- | :--- | :--- | :--- |
-| [7-Zip](DR-7-Zip.md) | 1 | 01/01/2028 | JUDGED 4 | AUDITED 4 | NOT RUN 4 | – |
+| [7-Zip](DR-7-Zip.md) | 1 | 01/01/2028 | JUDGED 4 | AUDITED 4 | NOT RUN 4 | JUDGED 1 |
+| [Account Tools](DR-Account-Tools.md) | 1 | 01/01/2028 | – | – | – | AUDITED 1 |
 | [Assimp](DR-Assimp.md) | 1 | 01/01/2028 | JUDGED 1 | AUDITED 1 | NOT RUN 1 | – |
 | [Blender](DR-Blender.md) | 2 | 01/01/2028 | JUDGED 2 | AUDITED 2 | – | – |
 | [Bubblewrap](DR-Bubblewrap.md) | 1 | 01/01/2028 | – | – | CARRIED 1, NOT RUN 26 | – |
-| [Bubblewrap](DR-Bubblewrap.md) | 5 | 01/01/2028 | AUDITED 27 | AUDITED 27 | – | AUDITED 3 |
+| [Bubblewrap](DR-Bubblewrap.md) | 5 | 01/01/2028 | AUDITED 27 | AUDITED 27 | – | AUDITED 5 |
 | [Bubblewrap](DR-Bubblewrap.md) | 6 | 01/01/2028 | AUDITED 2 | AUDITED 2 | – | – |
 | [Calibre](DR-Calibre.md) | 1 | 01/01/2028 | JUDGED 1 | AUDITED 1 | NOT RUN 1 | – |
 | [ClamAV](DR-ClamAV.md) | 1 | 01/01/2028 | JUDGED 2 | AUDITED 2 | NOT RUN 2 | JUDGED 1 |
 | [Dia](DR-Dia.md) | 1 | 01/01/2028 | JUDGED 1 | AUDITED 1 | NOT RUN 1 | – |
 | [FFMPEG](DR-FFMPEG.md) | 1 | 01/01/2028 | JUDGED 5 | AUDITED 5 | NOT RUN 5 | – |
+| [File](DR-File.md) | 1 | 01/01/2028 | – | – | – | AUDITED 1 |
 | [Genisoimage](DR-Genisoimage.md) | 1 | 01/01/2028 | JUDGED 2 | AUDITED 2 | NOT RUN 2 | – |
 | [Ghostscript](DR-Ghostscript.md) | 1 | 01/01/2028 | AUDITED 2 | AUDITED 2 | – | – |
 | [ImageMagick](DR-ImageMagick.md) | 2 | 01/01/2028 | AUDITED 4 | AUDITED 4 | NOT RUN 4 | – |
 | [Inkscape](DR-Inkscape.md) | 1 | 01/01/2028 | JUDGED 1 | AUDITED 1 | NOT RUN 1 | – |
+| [Journalctl](DR-Journalctl.md) | 1 | 01/01/2028 | – | – | – | AUDITED 1 |
 | [libOpenGL](DR-libOpenGL.md) | 1 | 01/01/2028 | JUDGED 1 | AUDITED 1 | – | – |
 | [LibreOffice](DR-LibreOffice.md) | 2 | 01/01/2028 | AUDITED 2 | AUDITED 2 | NOT RUN 2 | – |
+| [Mail Program](DR-Mail-Program.md) | 1 | 01/01/2028 | – | – | – | AUDITED 1 |
 | [Mesa](DR-Mesa.md) | 1 | 01/01/2028 | JUDGED 1 | AUDITED 1 | – | – |
 | [Mesa](DR-Mesa.md) | 2 | 01/01/2028 | JUDGED 1 | AUDITED 1 | – | – |
 | [MeshLab](DR-MeshLab.md) | 1 | 01/01/2027 | – | – | NOT RUN 1 | – |
@@ -66,7 +70,7 @@ Every dependency a HonestRepair product runs, & whether it is approved, for what
 | [RAR](DR-RAR.md) | 1 | 01/01/2028 | JUDGED 3 | AUDITED 3 | NOT RUN 3 | – |
 | [ScanCore](DR-ScanCore.md) | 1 | 01/01/2028 | JUDGED 2 | AUDITED 2 | NOT RUN 2 | JUDGED 1 |
 | [Syslinux Utils](DR-Syslinux-Utils.md) | 1 | 01/01/2028 | JUDGED 1 | AUDITED 1 | NOT RUN 1 | – |
-| [Tar](DR-Tar.md) | 1 | 01/01/2028 | JUDGED 3 | AUDITED 3 | CARRIED 1, NOT RUN 2 | CARRIED 1 |
+| [Tar](DR-Tar.md) | 1 | 01/01/2028 | JUDGED 3 | AUDITED 3 | CARRIED 1, NOT RUN 2 | JUDGED 1 |
 | [Tesseract](DR-Tesseract.md) | 2 | 01/01/2028 | AUDITED 1 | AUDITED 1 | NOT RUN 1 | – |
 | [trimesh](DR-trimesh.md) | 1 | 01/01/2028 | JUDGED 1 | AUDITED 1 | – | – |
 | [Zip](DR-Zip.md) | 1 | 01/01/2028 | JUDGED 3 | AUDITED 3 | NOT RUN 3 | – |
@@ -90,7 +94,6 @@ Named in the products' records & approved in none. The number is how many of the
 | DNF | 1 | 1 | 1 | 1 |
 | E2fsprogs | 1 | 1 | 1 | 1 |
 | FFprobe | 1 | 1 | 1 | – |
-| File | 1 | 1 | 1 | – |
 | Findutils | 1 | 1 | 1 | 1 |
 | Git | 2 | 2 | 2 | 1 |
 | Graphviz | 1 | 1 | 1 | – |
