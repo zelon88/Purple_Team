@@ -141,6 +141,7 @@ The tag-to-tag upgrade is best run on a real installation that has been on the p
 A release reaches the default branch through a pull request titled `Release <Product> vX.Y.Z`, using [`TOOLS/templates/release_pull_request.md`](../TOOLS/templates/release_pull_request.md). [`TOOLS/release_gate.py`](../TOOLS/release_gate.py) runs on it & fails unless:
 
 - the release record says PASS, or the Owner released its hold by a concession written into the hold, with the reason & the commit, which the description names. Either way no hold is open;
+- the tree the pull request would put on the default branch is the one the release record's last decision names;
 - every checklist box is ticked;
 - **Owner acceptance says, in the Owner's own words, what was tested by hand.**
 
