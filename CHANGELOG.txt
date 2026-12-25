@@ -1186,3 +1186,12 @@ Disclosure, & building at the edge, in the Owner's words. MN-0018.
 -WI-003: a correction of documents or approvals alone goes to the Inspector who held it, not to the Quality Manager. `inspection_scope.py` says so, & three of its negative tests with it.
 -SOP-001, SOP-004, SOP-006, SOP-007 & the control matrix are EFFECTIVE by the Owner's comment on #141. They were marked so on 12/23 without his word.
 -The risk register: R-005 is what waits being told early, & R-015 is a fault of ours kept from the people who run it.
+
+--------------------
+COMMIT 12/25/2026
+The release gate is calibrated again, & checks the tree.
+
+-release_gate.py: an open hold that marks its version, as v1.2.3r, now stops the release. A hold on v11.2.3 or v1.2.3.4 no longer stops v1.2.3.
+-release_gate.py fails a release pull request whose tree is not the one its record's last decision names. In the workflow it reads GitHub's test merge. SOP-005 lists it.
+-Eleven negative tests for the two. 134 in all.
+-TR-Purple_Team: T-PURPLE-007 calibrated again by the Quality Manager, Opus 5.5. The rest wait, by MN-0017.
