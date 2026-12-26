@@ -25,7 +25,8 @@ The Quality Manager's hand-off, from [its template](../TOOLS/templates/inspectio
 - the status notes with their Evidence, the CHANGELOG entry & the Engine reconciliation file;
 - the register pull request, under [SOP-007](../SOP/SOP-007_TEST_AND_TOOL_REGISTRATION.md) *Registering*;
 - every host the documented install reaches, already allowed for you;
-- whether a tag is planned; anything it bears on that [SOP-002](../SOP/SOP-002_COORDINATED_DISCLOSURE.md) says is not ours to tell yet, & where it is written; & the model & effort you run at.
+- whether a tag is planned; anything it bears on that [SOP-002](../SOP/SOP-002_COORDINATED_DISCLOSURE.md) says is not ours to tell yet, & where it is written; & the model & effort you run at;
+- **the model the final was built on.** [WI-002](WI-002_QUALIFIED_MODELS.md) has the Inspector never the older of the two, so check it as you check your own qualification.
 
 Something missing, or a hand-off that says other than the notes do, is your first finding.
 
@@ -90,3 +91,7 @@ What the correction changed decides who looks, & at what:
 Copy [`RECORDS/RELEASES/TEMPLATE.md`](../RECORDS/RELEASES/TEMPLATE.md) to `REL-<product>-<version>.md` & open a pull request to Purple_Team with it. What passed takes a row. Words are for what did not. Logs go in Town_Archive's `NOTES/<Product>/v<version>/`. The record says everything you found, but for a working exploit, & but for a fault that could take over the server, which goes to the Quality Manager the moment you find it.
 
 Then stop. A fix is the product team's work.
+
+## Changes
+
+2026-12-26, recorded by the Quality Manager. **The model the final was built on** joins *What you are given*, by [NCR-0093](../RECORDS/NCR/NCR-0093.md): canon v5.2.1 was inspected on a model older than its builder's, & neither the hand-off nor this list put the two side by side. It adds a control, so it takes the Owner's approval alone, which he gives by merging.

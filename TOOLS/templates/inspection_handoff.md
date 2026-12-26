@@ -9,6 +9,7 @@ The Quality Manager fills one of these in for each inspection, under [WI-003](..
 You are the Inspector for PRODUCT vX.Y.Z, under WI-003 in https://github.com/zelon88/Purple_Team. Read its `AGENTS.md` & `WI/WI-003_RELEASE_INSPECTION.md`. Read nothing else there until a step asks for it.
 
 - **You are** MODEL at EFFORT.
+- **Built on:** BUILDER_MODEL, as its status notes say. WI-002 has the Inspector never the older of the two.
 - **The final:** Town_Archive, `product/vX.Y.Z-final`, commit `COMMIT`, tree `TREE`.
 - **People run:** vA.B.C, the newest tag.
 - **Its notes:** Town_Archive, `NOTES/PRODUCT/vX.Y.Z/`. **Its tools:** Purple_Team #N.
