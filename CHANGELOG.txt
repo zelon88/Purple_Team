@@ -1268,3 +1268,12 @@ COMMIT 12/26/2026
 NCR-0092: three of the checkers' checks fail when the suite is started with sudo.
 
 -New NCR-0092: test_checkers' checks 1.3, 1.4 & 1.7 expect the message checker to name user 65534, & it names the account sudo was run from, as it should. The Owner found it by hand; the Quality Manager ran it both ways. The product is right, & canon's next version corrects the test.
+
+--------------------
+COMMIT 12/26/2026
+HRProprietary v5.2.1 pushed: its register entries take the release commit, & the 42 calibrations are written in.
+
+-TR-HRProprietary: every entry is at 9a7eb95, HRProprietary v5.2.1, merged by #28 as 896f239, tree db368e9, the tree REL-HRProprietary-v5.2.1 passed. Each blob compared. The 42 copies v5.2.1 changes or adds are CALIBRATED, each as the record saw it: 33 on a fault their team declared, four seen to refuse or fail as they should, & five on a fault of the Inspector's own. WI-003's own fault waits for the next Inspector who runs each of the 37.
+-test_checkers & test_sessions name NCR-0092 & NCR-0091 among their limits, & NCR-0092 notes that v5.2.1 went out with it.
+-Fourteen open NCRs note the release. None closes yet: each waits on another product, or on a check seen to fail without its correction.
+
