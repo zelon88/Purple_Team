@@ -46,6 +46,7 @@ Every product released under the HonestRepair name, & the processes that build, 
 | Purple Team: Inspector | A fresh chat for each release | Inspects what one release changes, under [WI-003](WI/WI-003_RELEASE_INSPECTION.md), & records PASS or HOLD. Has not seen the build. Fixes nothing. |
 | Canon | The HRProprietary chat | Engine development & reconciliation of Engine changes made in the application chats. |
 | Process owners | Each application chat & the ScanCore chat | Carry out corrective actions in the code they own. |
+| Product team | For each product, a Leader, Builders & Testers, under [SOP-009](SOP/SOP-009_PRODUCT_TEAMS.md), each on the model the [model & chair register](REGISTERS/MODELS.md) pins | The Leader sets a version's requirements & accepts its candidates. The Builders build, & the Testers run the suites. Canon is HRProprietary's team. |
 | Dependency approval | The dependency approval chat | Audits every dependency & writes each approval it proposes into the [dependency register](REGISTERS/DEPENDENCIES/README.md), under [SOP-008](SOP/SOP-008_DEPENDENCY_APPROVAL.md). Approves none: the Owner does. Is never the Quality Manager or an Inspector, who hold the products to what it wrote. |
 | Town_Crier: marketing manager | The "Town_Crier" chat, under its charter, TC-001, in [zelon88/Town_Crier](https://github.com/zelon88/Town_Crier) | Drafts what HonestRepair says in public, & works only from its Claims Register. States a security or privacy claim only in the words of a clearance record here, word for word, & never clears its own. Sends nothing: the Owner sends, posts & submits, as himself. Holds its own work when a claim, a hold or an embargo says so. Changes no product code & no record here. |
 
@@ -103,6 +104,7 @@ No chat, agent or orchestrator makes these. Reaching one is a halt: stop & ask.
 - Changing a repository's settings, permissions or integrations.
 - Approving an SOP or work instruction, or changing one's status. Some changes also need the Quality Manager: see *Changing the quality policy*, below.
 - Approving a dependency, or renewing an approval.
+- Pinning a model to a role, qualifying one, or seating a chair, in the [model & chair register](REGISTERS/MODELS.md), under [SOP-010](SOP/SOP-010_MODEL_QUALIFICATION.md).
 - Releasing a hold by concession (below).
 - Deleting anything that cannot be restored: a branch with unmerged work, a record, a file outside a working copy.
 - Anything that spends money, or speaks for HonestRepair in public.

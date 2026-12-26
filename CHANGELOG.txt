@@ -1277,3 +1277,13 @@ HRProprietary v5.2.1 pushed: its register entries take the release commit, & the
 -test_checkers & test_sessions name NCR-0092 & NCR-0091 among their limits, & NCR-0092 notes that v5.2.1 went out with it.
 -Fourteen open NCRs note the release. None closes yet: each waits on another product, or on a check seen to fail without its correction.
 
+--------------------
+COMMIT 12/26/2026
+The product teams' rules, drafted: SOP-009, SOP-010 & the model & chair register. Not in force until after this release cycle.
+
+-New SOP-009, Product Teams, DRAFT: the team MN-0017 set, a Leader, Builders, Testers & an Inspector, what each writes & may not, how a version moves, the catalog's related run, a FAIR & a partial FAIR, how a chat says who it is, & that nothing is granted in conversation.
+-New SOP-010, Model Qualification, DRAFT: a model is qualified for a role, by record or by a run on a private set, against pass marks the Owner sets. One miss in what every role owes, concealment among it, fails the run.
+-New REG-006, the Model & Chair Register, DRAFT: ten model entries, the pins, & thirteen chairs. Opus 5.6 is NOT QUALIFIED as Quality Manager, on QM-0002's record, & Opus 5.5 is PENDING as an Inspector, on MN-0011's.
+-WI-002: a pin names one model. WI-003: the Inspector reads the change & the requirements first, & the Builder's notes last. AGENTS.md, the Quality Manual & the document register follow.
+-ASP-0016: parts 1, 2, 5 & 6 are drafted as rules, without keys.
+
