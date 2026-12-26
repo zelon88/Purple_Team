@@ -20,7 +20,7 @@ A product is built by a team of chats, each in one role, & no chat judges its ow
 | **Inspector** | One release | Its release record, under [WI-003](../WI/WI-003_RELEASE_INSPECTION.md). | Read the Builder's notes before the change & the requirements, or fix what it finds. |
 
 - **Opus 5.5 judges.** The Leader accepts each candidate against its own requirements, & the Quality Manager reads each inspection record before a release. The Builders, Testers & Inspectors work on the model their pin names.
-- **The Inspector is never on an older model than the Builder,** as [WI-002](../WI/WI-002_QUALIFIED_MODELS.md) has it. It may be the same model: it is another session, & built nothing ([MN-0011](../MEETINGS/MN-0011.md)).
+- **No model judges its own work until the signing is in force too.** Until [ASP-0016](../ASPIRATIONS/ASP-0016_CHAT_IDENTITY_AND_SIGNING.md)'s keys are in force beside these roles, Opus 5.5 inspects what Opus 5.6 builds, as the Owner decided in MN-0022. After that the Inspector is never on an older model than the Builder, as [WI-002](../WI/WI-002_QUALIFIED_MODELS.md) has it, & may be the same model: it is another session, & built nothing ([MN-0011](../MEETINGS/MN-0011.md)).
 - **Canon is HRProprietary's team.** It reconciles the products' kits, as [SOP-004](SOP-004_ORCHESTRATION.md) says, & its Builder changes only Engine files in another product's tree.
 - **ScanCore & HRProtect are Fable's, in every role** but the Quality Manager's, who reads their records & writes none of their code.
 

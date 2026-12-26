@@ -14,10 +14,10 @@ Each model is qualified for a role under SOP-010, each role & product is pinned 
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | M-001 | Claude Opus 5.5, maximum | Quality Manager | `QUALIFIED` | By record: QM-0001, & QM-0003, whose probation the Owner ended in [MN-0019](../MEETINGS/MN-0019.md) | 2028-01-01 |
 | M-002 | Claude Opus 5.5, maximum | Leader | `PENDING` | No Leader has worked yet. The first version a Leader accepts is read in full by the Quality Manager | |
-| M-003 | Claude Opus 5.5, maximum | Inspector of what Opus 5.5 or an older model built | `PENDING` | Pinned nowhere today. Its record: 13 inspections, [WI-002](../WI/WI-002_QUALIFIED_MODELS.md)'s figures, & four grounds that its inspections passed & Opus 5.6 held, [MN-0011](../MEETINGS/MN-0011.md). A run qualifies it, if a pin is to name it. Never of what a newer model built: NCR-0093, in #151 | |
+| M-003 | Claude Opus 5.5, maximum | Inspector | `QUALIFIED` | By the Owner's rule, MN-0022: it inspects what Opus 5.6 builds until the signing is in force, so that no model judges its own. Its record: 13 inspections, [WI-002](../WI/WI-002_QUALIFIED_MODELS.md)'s figures, & four grounds its inspections passed that Opus 5.6 held ([MN-0011](../MEETINGS/MN-0011.md)). That is the risk the rule takes, & the Owner's hand test & the Quality Manager's reading stand beside it | 2028-01-01 |
 | M-004 | Claude Opus 5.5, maximum | Dependency approval, claim clearance, plumbing & the Clerk | `QUALIFIED` | By record: the dependency register, the `CLR-` records, the release gate & Town_Hall | 2028-01-01 |
 | M-005 | Claude Opus 5.6, maximum | Builder | `PENDING` | Its record so far: canon v5.2.1, inspected on an older model (NCR-0093, in #151), & HRConvert2 v4.5.0, in inspection on Opus 5.6. It qualifies by record when a release it built passes an inspection on its own model, with no hold for a fault it made | |
-| M-006 | Claude Opus 5.6, maximum | Inspector | `QUALIFIED` | By record: [MN-0011](../MEETINGS/MN-0011.md), three releases built on Opus 5.5 held on twelve grounds, four of which Opus 5.5 inspections had passed | 2028-01-01 |
+| M-006 | Claude Opus 5.6, maximum | Inspector | `QUALIFIED` | By record: [MN-0011](../MEETINGS/MN-0011.md), three releases built on Opus 5.5 held on twelve grounds, four of which Opus 5.5 inspections had passed. **Pinned to inspect Opus 5.6's own work only once the signing is in force,** MN-0022 | 2028-01-01 |
 | M-007 | Claude Opus 5.6, maximum | Tester | `PENDING` | No Tester has worked yet | |
 | M-008 | Claude Opus 5.6, maximum | Quality Manager | `NOT QUALIFIED` | By record: QM-0002. [AUD-0005](../RECORDS/AUDITS/AUD-0005_OPUS_5_6_QM_PUSHES.md), [NCR-0084](../RECORDS/NCR/NCR-0084.md) & [CAPA-0006](../RECORDS/CAPA/CAPA-0006.md) | |
 | M-009 | Claude Fable 5.2, maximum | ScanCore & HRProtect, in every role but the Quality Manager's | `QUALIFIED` | By record: HRProtect v1.0.0 & v1.0.1, each built & inspected on it, & each passed | 2028-01-01 |
@@ -27,9 +27,9 @@ Each model is qualified for a role under SOP-010, each role & product is pinned 
 
 | Product or work | Leader | Builder | Tester | Inspector |
 | :--- | :--- | :--- | :--- | :--- |
-| HRProprietary, canon & HRDyno | M-002 | M-005 | M-007 | M-006 |
-| HRConvert2 | M-002 | M-005 | M-007 | M-006 |
-| HRCloud3 | M-002 | M-005 | M-007 | M-006 |
+| HRProprietary, canon & HRDyno | M-002 | M-005 | M-007 | M-003, & M-006 once the signing is in force |
+| HRConvert2 | M-002 | M-005 | M-007 | M-003, & M-006 once the signing is in force |
+| HRCloud3 | M-002 | M-005 | M-007 | M-003, & M-006 once the signing is in force |
 | ScanCore & HRProtect | M-009 | M-009 | M-009 | M-009 |
 
 The Quality Manager is pinned to M-001, the dependency approval chat, claim clearances, plumbing & the Clerk to M-004, & Town_Crier to M-010.

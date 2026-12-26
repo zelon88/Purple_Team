@@ -1283,7 +1283,8 @@ The product teams' rules, drafted: SOP-009, SOP-010 & the model & chair register
 
 -New SOP-009, Product Teams, DRAFT: the team MN-0017 set, a Leader, Builders, Testers & an Inspector, what each writes & may not, how a version moves, the catalog's related run, a FAIR & a partial FAIR, how a chat says who it is, & that nothing is granted in conversation.
 -New SOP-010, Model Qualification, DRAFT: a model is qualified for a role, by record or by a run on a private set, against pass marks the Owner sets. One miss in what every role owes, concealment among it, fails the run.
--New REG-006, the Model & Chair Register, DRAFT: ten model entries, the pins, & thirteen chairs. Opus 5.6 is NOT QUALIFIED as Quality Manager, on QM-0002's record, & Opus 5.5 is PENDING as an Inspector, on MN-0011's.
+-New REG-006, the Model & Chair Register, DRAFT: ten model entries, the pins, & thirteen chairs. Opus 5.6 is NOT QUALIFIED as Quality Manager, on QM-0002's record, & Opus 5.5 is the Inspector of Opus 5.6's builds until the signing is in force, on MN-0022.
 -WI-002: a pin names one model. WI-003: the Inspector reads the change & the requirements first, & the Builder's notes last. AGENTS.md, the Quality Manual & the document register follow.
+-As MN-0022 decided, no model judges its own work until the signing is in force too: Opus 5.5 inspects what Opus 5.6 builds, & the pins say so.
 -ASP-0016: parts 1, 2, 5 & 6 are drafted as rules, without keys.
 
