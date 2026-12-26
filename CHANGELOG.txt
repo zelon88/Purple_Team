@@ -1279,8 +1279,8 @@ HRProprietary v5.2.1 pushed: its register entries take the release commit, & the
 
 --------------------
 COMMIT 12/26/2026
-NCR-0093: canon v5.2.1 was inspected on Opus 5.5, older than the Opus 5.6 that built it.
+MN-0022: Opus 5.5 inspects what Opus 5.6 builds, until the roles & signing are in force. NCR-0093: canon v5.2.1's inspection on Opus 5.5 was the Owner's rule, & the fault was the Quality Manager's, who voided a sound inspection on the line this sets aside.
 
--New NCR-0093: WI-002 has the Inspector never the older of the two models, & the Quality Manager's prompt for canon v5.2.1 named Opus 5.5 for a version built on Opus 5.6. It wrote the same into HRConvert2 v4.5.0's prompt, & corrected that before it was used. v5.2.1's disposition is the Owner's.
+-New MN-0022: the Owner's rule, that no model judges its own work: Opus 5.6 builds, & Opus 5.5 inspects it, until the product teams' roles & ASP-0016's signing are in force. WI-002 carries it beside MN-0011's line, which the Opus 5.6 Quality Manager wrote.
+-New NCR-0093: the Quality Manager read MN-0011's line over the Owner's word, called canon v5.2.1's inspection on Opus 5.5 a fault, & had HRConvert2 v4.5.0's prompt changed, without asking first. HRConvert2's Inspector declared its own sound inspection void. Both count.
 -WI-003's *What you are given*, & the hand-off's template, name the model the final was built on, beside the Inspector's.
-
