@@ -18,7 +18,7 @@ Under [SOP-008](../../SOP/SOP-008_DEPENDENCY_APPROVAL.md). [The register](README
 | HRProprietary | Scan, ScanCore | JUDGED | – | 12/21/2026, on v5.1.7's candidate, tree `41313d3416e3`. The bundled copy is HRConvert2's byte for byte, v2.0.0's, & the web server's account runs it on uploads under the same profile. |
 | HRConvert2 | Scan, ScanCore | AUDITED | – | – |
 | HRCloud3 | Scan, ScanCore | NOT RUN | – | – |
-| HRProtect | ScanCore | JUDGED | – | 12/19/2026, for its scans as root: [NCR-0035](../../RECORDS/NCR/NCR-0035.md), & its ABOUT_DEPENDENCIES.txt |
+| HRProtect | ScanCore | JUDGED | – | 12/25/2026, on v1.1.0's candidate 9, `164dece`, & v1.0.1, `3cf56df`, which each bundle v2.0.0, HRConvert2's file byte for byte, under the scancore profile, which is canon's. v1.0.1 has root run it & build its sandbox. v1.1.0 has its scanners' account run it on root's copies & build the sandbox itself, as the web server's account does in HRConvert2. On a host v1.1.0 refuses a scan it cannot sandbox, & in a container candidate 9 runs it unprotected, outside this approval, as ClamAV's row says. [WO-0013](../../WORK_ORDERS/WO-0013_NO_SCANNER_SANDBOX_AS_ROOT.md). |
 
 ```text
   Facts this approval was given for

@@ -19,7 +19,7 @@ Under [SOP-008](../../SOP/SOP-008_DEPENDENCY_APPROVAL.md). [The register](README
 | HRConvert2 | Application, Archive, Archiver | AUDITED | – | – |
 | HRCloud3 | Application | CARRIED | – | – |
 | HRCloud3 | Archive, Archiver | NOT RUN | – | – |
-| HRProtect | Application | CARRIED | Sandbox profile: archive none | It has no Archive pipeline. It runs tar for the Engine's update alone, which the approval names |
+| HRProtect | Application | JUDGED | Sandbox profile: archive 69f3603a6a70dc54 | 12/25/2026, on v1.1.0's candidate 9, `164dece`, & v1.0.1, `3cf56df`. HRProtect has no Archive pipeline, & its manifest builds nothing from a fetched release. Root runs tar for the Engine's update alone, by the lines of setupCore.php HRConvert2's Engine carries, outside any sandbox, as the approval names. The archive profile v1.1.0 adds is Identify's, for 7-Zip, & tar never runs under it. v1.0.1 has no such profile. |
 
 ```text
   Facts this approval was given for

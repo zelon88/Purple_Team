@@ -16,7 +16,7 @@ Under [SOP-008](../../SOP/SOP-008_DEPENDENCY_APPROVAL.md). [The register](README
 | Product | Records | Standing | Facts of its own | How it was judged |
 | :--- | :--- | :--- | :--- | :--- |
 | HRProprietary | Audio, Metadata, Stream, Subtitle, Video | JUDGED | – | 12/21/2026, on v5.1.7's candidate, tree `41313d3416e3`. It builds the approved build, by HRConvert2's `ffmpeg-build2.sh` at the commit that script pins, & the five pipelines & the profile are HRConvert2's. The unpinned head of release/6.1, which [NCR-0036](../../RECORDS/NCR/NCR-0036.md) named, is gone. |
-| HRConvert2 | Audio, Metadata, Stream, Subtitle, Video | AUDITED | – | – |
+| HRConvert2 | Audio, Metadata, Stream, Subtitle, Video | AUDITED | Build files: ffmpeg-build.sh 6117948c1cbfa5e5, ffmpeg-build2.sh 68e3469b9d4034e1 | 12/25/2026, judged to hold for v4.5.0's candidate 2, `898ac10`. Its `ffmpeg-build2.sh` differs from v4.4.9's in line 431 alone, which fetches libtool 2.4.7 from GNU's own server, as the script fetches m4, autoconf, automake, GMP & Nettle, & no longer through GNU's redirector to a mirror of its choosing, [NCR-0071](../../RECORDS/NCR/NCR-0071.md). The same release comes from either, & no hash is checked of it, as of no tarball the script fetches. The pin, the build & the profile are unchanged. Not new, & not in answer 1h: for libtheora the script fetches config.guess from the head of GCC's mirror on GitHub, & runs it. v4.4.9 ships `952d5fd1a6e407d1`. |
 | HRCloud3 | Audio, Metadata, Stream, Subtitle, Video | NOT RUN | – | – |
 
 ```text
