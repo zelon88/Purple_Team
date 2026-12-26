@@ -1235,6 +1235,28 @@ HRProtect v1.1.0 takes the container setting, & goes to its final. MN-0020.
 
 --------------------
 COMMIT 12/25/2026
+HRConvert2 v4.5.0's & HRProtect v1.1.0's dependencies judged, on Opus 5.5. SOP-008, MN-0019.
+
+-New DR-Account-Tools, DR-Journalctl, DR-Mail-Program & DR-File: approval 1 of each, for HRProtect v1.1.0. File leaves *Not yet audited*, & stays unaudited in HRProprietary, HRConvert2 & HRCloud3.
+-DR-FFMPEG & DR-Calibre: HRConvert2's rows hold for v4.5.0, with facts of their own: libtool from GNU's own server, NCR-0071, & canon's engine-release-fetch.sh. FFMPEG's row also says that config.guess is fetched from an unpinned branch, which is not new.
+-DR-ClamAV & DR-ScanCore: HRProtect's rows judged again, for v1.1.0's scanners' account. WO-0013.
+-DR-Bubblewrap approval 5: HRProtect's row covers Identify & Inspector, & the sandboxes its scanners' account builds. DR-Prlimit approval 2: HRProtect's row covers that account.
+-DR-Tar: HRProtect's row is judged, & no longer carried, with v1.1.0's archive profile, which tar never runs under.
+-DR-7-Zip approval 1: HRProtect's Identify is judged, for a distribution's 7-Zip that lists & never unpacks, in a sandbox it requires.
+
+--------------------
+COMMIT 12/25/2026
+The advisories are out, ScanCore's folder is told, chats get identities, & the test cell is tried in use. MN-0021.
+
+-MN-0021: the Owner published the three advisories, & NCR-0073 & NCR-0081 link them.
+-New NCR-0090: ScanCore writes its log in the folder the conversions work in. A ScanCore taken over could leave a link there, & with LaTeX a conversion could then write in any folder the web server may. No flaw is known that takes ScanCore over. Told on the Owner's word; canon's next version corrects it.
+-New ASP-0016: every chat has an identity, & signs what it writes, with the Owner's own key at the root. A key signs only its role's files, & nothing is granted in conversation.
+-HOLD-0012 released by correction: canon v5.2.1's inspection, REL-HRProprietary-v5.2.1 in #147, is PASS, & the final carries Bubblewrap's approvals 5 & 6 & Prlimit's 2.
+-New NCR-0091: the test cell can write a failing suite SKIP, where a suite prints FAIL & then stops with status 4. Found by the cell's first trial. Until it is corrected, an Inspector reads every SKIP row's log.
+-The test cell, T-PURPLE-009 & 010, is tried in use on canon v5.2.1's & HRConvert2 v4.5.0's inspections. Until then its rows are evidence, & not the verdict alone.
+
+--------------------
+COMMIT 12/25/2026
 REL-HRProprietary-v5.2.1: PASS.
 
 -New REL-HRProprietary-v5.2.1. PASS, with nine minor findings & one Major, of the test cell. Every gate & every suite once, the upgrade from v5.1.7 & a clean install, in the test cell, on Town_Archive's 25edbc2, git tree db368e9. The corrections it claims were tried, & the release page read line by line.

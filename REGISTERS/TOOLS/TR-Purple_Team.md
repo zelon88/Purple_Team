@@ -58,6 +58,7 @@ A tool here is the copy in this repository at the commit that is read. Git keeps
 - **Twin:** none.
 - **Limits:** *What it cannot see*, on its page: no systemd, no AppArmor of its own, & this computer's kernel.
 - **Status:** CALIBRATED on 2026-12-23, by the Quality Manager. Expires 2028-01-01.
+- **2026-12-25:** tried in use on its first two inspections, canon v5.2.1's & HRConvert2 v4.5.0's, [MN-0021](../../MEETINGS/MN-0021.md). Until both have seen it do what its page says, a row it gives is evidence, & never the verdict alone.
 
 ## T-PURPLE-010 `inspect.py`
 
@@ -81,3 +82,4 @@ A tool here is the copy in this repository at the commit that is read. Git keeps
 - **Twin:** the product teams' own runs, in their status notes.
 - **Limits:** those of T-PURPLE-009. It changes one number, one text & one switch before an upgrade, & no array. It does not run the browser checks, the fault planters, or a product's tests that need systemd.
 - **Status:** CALIBRATED on 2026-12-23, by the Quality Manager. Expires 2028-01-01.
+- **2026-12-25:** tried in use on its first two inspections, canon v5.2.1's & HRConvert2 v4.5.0's, [MN-0021](../../MEETINGS/MN-0021.md). Until both have seen it do what its page says, a row it gives is evidence, & never the verdict alone.
