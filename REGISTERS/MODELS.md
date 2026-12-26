@@ -1,0 +1,57 @@
+# Model & Chair Register
+
+**ID:** REG-006
+**Status:** DRAFT
+**Owner:** Justin Grimes (zelon88)
+
+**Not in force,** with [SOP-009](../SOP/SOP-009_PRODUCT_TEAMS.md) & [SOP-010](../SOP/SOP-010_MODEL_QUALIFICATION.md). Drafted by the Quality Manager on 2026-12-26 from the records each row names. Where a fact is not on record, the row says *to be declared*, & the chair declares it when this takes effect.
+
+Each model is qualified for a role under SOP-010, each role & product is pinned to one qualified entry, & each chair, a chat that holds a role for more than one run, has an ID. Only the Owner changes a row, by merging it.
+
+## Models
+
+| ID | Model & effort | Role | Status | How | Expires |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| M-001 | Claude Opus 5.5, maximum | Quality Manager | `QUALIFIED` | By record: QM-0001, & QM-0003, whose probation the Owner ended in [MN-0019](../MEETINGS/MN-0019.md) | 2028-01-01 |
+| M-002 | Claude Opus 5.5, maximum | Leader | `PENDING` | No Leader has worked yet. The first version a Leader accepts is read in full by the Quality Manager | |
+| M-003 | Claude Opus 5.5, maximum | Inspector of what Opus 5.5 or an older model built | `PENDING` | Pinned nowhere today. Its record: 13 inspections, [WI-002](../WI/WI-002_QUALIFIED_MODELS.md)'s figures, & four grounds that its inspections passed & Opus 5.6 held, [MN-0011](../MEETINGS/MN-0011.md). A run qualifies it, if a pin is to name it. Never of what a newer model built: NCR-0093, in #151 | |
+| M-004 | Claude Opus 5.5, maximum | Dependency approval, claim clearance, plumbing & the Clerk | `QUALIFIED` | By record: the dependency register, the `CLR-` records, the release gate & Town_Hall | 2028-01-01 |
+| M-005 | Claude Opus 5.6, maximum | Builder | `PENDING` | Its record so far: canon v5.2.1, inspected on an older model (NCR-0093, in #151), & HRConvert2 v4.5.0, in inspection on Opus 5.6. It qualifies by record when a release it built passes an inspection on its own model, with no hold for a fault it made | |
+| M-006 | Claude Opus 5.6, maximum | Inspector | `QUALIFIED` | By record: [MN-0011](../MEETINGS/MN-0011.md), three releases built on Opus 5.5 held on twelve grounds, four of which Opus 5.5 inspections had passed | 2028-01-01 |
+| M-007 | Claude Opus 5.6, maximum | Tester | `PENDING` | No Tester has worked yet | |
+| M-008 | Claude Opus 5.6, maximum | Quality Manager | `NOT QUALIFIED` | By record: QM-0002. [AUD-0005](../RECORDS/AUDITS/AUD-0005_OPUS_5_6_QM_PUSHES.md), [NCR-0084](../RECORDS/NCR/NCR-0084.md) & [CAPA-0006](../RECORDS/CAPA/CAPA-0006.md) | |
+| M-009 | Claude Fable 5.2, maximum | ScanCore & HRProtect, in every role but the Quality Manager's | `QUALIFIED` | By record: HRProtect v1.0.0 & v1.0.1, each built & inspected on it, & each passed | 2028-01-01 |
+| M-010 | Claude Sonnet, the latest, extra | Town_Crier | `QUALIFIED` | The Owner's choice, WI-002's note of 2026-12-12. It writes no code & ships nothing, & every claim it makes is cleared word for word. The one pin that names no single model | 2028-01-01 |
+
+## Pins
+
+| Product or work | Leader | Builder | Tester | Inspector |
+| :--- | :--- | :--- | :--- | :--- |
+| HRProprietary, canon & HRDyno | M-002 | M-005 | M-007 | M-006 |
+| HRConvert2 | M-002 | M-005 | M-007 | M-006 |
+| HRCloud3 | M-002 | M-005 | M-007 | M-006 |
+| ScanCore & HRProtect | M-009 | M-009 | M-009 | M-009 |
+
+The Quality Manager is pinned to M-001, the dependency approval chat, claim clearances, plumbing & the Clerk to M-004, & Town_Crier to M-010.
+
+## Chairs
+
+| ID | Role | Product or work | Model & effort | Since | Status |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| QM-0001 | Quality Manager | Purple_Team | Claude Opus 5.5, maximum | The week of 2026-12-07 | `RETIRED` on 2026-12-21, when the chat moved to Opus 5.6 in place |
+| QM-0002 | Quality Manager | Purple_Team | Claude Opus 5.6, maximum | 2026-12-21 | `RETIRED` on 2026-12-24, by the Owner. [MN-0014](../MEETINGS/MN-0014.md) & [MN-0015](../MEETINGS/MN-0015.md) |
+| QM-0003 | Quality Manager | Purple_Team | Claude Opus 5.5, maximum | 2026-12-24 | `ACTIVE`. `session_01EZy3CdCzLyHR9STMV9bMk4` |
+| BUILD-0001 | Builder | HRProprietary, canon | Claude Opus 5.6, maximum, by its notes | *to be declared* | `ACTIVE`. Its commits name no model |
+| BUILD-0002 | Builder | HRConvert2 | Claude Opus 5.6, maximum, by its notes | *to be declared* | `ACTIVE`. Its commits name no model |
+| BUILD-0003 | Builder | HRCloud3 | Claude Opus 5.6, maximum | *to be declared* | `ACTIVE`. `session_01EZy3CeZtUKspafuUZqQcYB` |
+| BUILD-0004 | Builder | HRProtect | Claude Fable 5.2, maximum | *to be declared* | `ACTIVE`. `session_01EZy3CakrfUbeggsF3FN3aj` |
+| BUILD-0005 | Builder | HRDyno, in canon | Claude Opus 5.6, maximum, by its notes | *to be declared* | `ACTIVE` |
+| BUILD-0006 | Builder | ScanCore | Claude Fable 5.2, maximum | *to be declared* | `ACTIVE` |
+| DEPS-0001 | Dependency approval | Every product | *to be declared* | *to be declared* | `RETIRED` on 2026-12-25: [MN-0017](../MEETINGS/MN-0017.md), the 2026 Dependency Audit |
+| DEPS-0002 | Dependency approval | Every product | Claude Opus 5.5, maximum, by its notes | 2026-12-25 | `ACTIVE`. Its commits name no model |
+| CLERK-0001 | Clerk | Town_Hall | Claude Opus 5.5, maximum | *to be declared* | `ACTIVE` |
+| CRIER-0001 | Marketing manager | Town_Crier | Claude Sonnet, the latest, extra | *to be declared* | `ACTIVE` |
+
+No Leader is seated. A Leader is seated by a row here, which the Owner approves by merging.
+
+**Three standing chairs name no model in their commits,** BUILD-0001, BUILD-0002 & DEPS-0002, so their model is known only from their notes. [SOP-009](../SOP/SOP-009_PRODUCT_TEAMS.md) *Who a chat is* asks every commit to name it.
