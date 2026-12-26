@@ -1277,3 +1277,10 @@ HRProprietary v5.2.1 pushed: its register entries take the release commit, & the
 -test_checkers & test_sessions name NCR-0092 & NCR-0091 among their limits, & NCR-0092 notes that v5.2.1 went out with it.
 -Fourteen open NCRs note the release. None closes yet: each waits on another product, or on a check seen to fail without its correction.
 
+--------------------
+COMMIT 12/26/2026
+NCR-0093: canon v5.2.1 was inspected on Opus 5.5, older than the Opus 5.6 that built it.
+
+-New NCR-0093: WI-002 has the Inspector never the older of the two models, & the Quality Manager's prompt for canon v5.2.1 named Opus 5.5 for a version built on Opus 5.6. It wrote the same into HRConvert2 v4.5.0's prompt, & corrected that before it was used. v5.2.1's disposition is the Owner's.
+-WI-003's *What you are given*, & the hand-off's template, name the model the final was built on, beside the Inspector's.
+
