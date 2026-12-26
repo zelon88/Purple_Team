@@ -1235,6 +1235,17 @@ HRProtect v1.1.0 takes the container setting, & goes to its final. MN-0020.
 
 --------------------
 COMMIT 12/25/2026
+HRConvert2 v4.5.0's & HRProtect v1.1.0's dependencies judged, on Opus 5.5. SOP-008, MN-0019.
+
+-New DR-Account-Tools, DR-Journalctl, DR-Mail-Program & DR-File: approval 1 of each, for HRProtect v1.1.0. File leaves *Not yet audited*, & stays unaudited in HRProprietary, HRConvert2 & HRCloud3.
+-DR-FFMPEG & DR-Calibre: HRConvert2's rows hold for v4.5.0, with facts of their own: libtool from GNU's own server, NCR-0071, & canon's engine-release-fetch.sh. FFMPEG's row also says that config.guess is fetched from an unpinned branch, which is not new.
+-DR-ClamAV & DR-ScanCore: HRProtect's rows judged again, for v1.1.0's scanners' account. WO-0013.
+-DR-Bubblewrap approval 5: HRProtect's row covers Identify & Inspector, & the sandboxes its scanners' account builds. DR-Prlimit approval 2: HRProtect's row covers that account.
+-DR-Tar: HRProtect's row is judged, & no longer carried, with v1.1.0's archive profile, which tar never runs under.
+-DR-7-Zip approval 1: HRProtect's Identify is judged, for a distribution's 7-Zip that lists & never unpacks, in a sandbox it requires.
+
+--------------------
+COMMIT 12/25/2026
 The advisories are out, ScanCore's folder is told, chats get identities, & the test cell is tried in use. MN-0021.
 
 -MN-0021: the Owner published the three advisories, & NCR-0073 & NCR-0081 link them.
