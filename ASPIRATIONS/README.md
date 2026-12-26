@@ -53,3 +53,4 @@ Added when DONE.
 | [ASP-0013](ASP-0013_QC_APPLICATION.md) | A QC application that runs the whole Engine | READY |
 | [ASP-0014](ASP-0014_DISSIMILAR_TWINS.md) | A tool that gates a release has a twin | IDEA |
 | [ASP-0015](ASP-0015_RESIZE_AND_KEEP_THE_FORMAT.md) | Resize or turn a picture & keep its format | IDEA |
+| [ASP-0016](ASP-0016_CHAT_IDENTITY_AND_SIGNING.md) | Every chat has an identity, & signs what it writes | IDEA |
