@@ -1274,6 +1274,6 @@ COMMIT 12/26/2026
 HRProprietary v5.2.1 pushed: its register entries take the release commit, & the 42 calibrations are written in.
 
 -TR-HRProprietary: every entry is at 9a7eb95, HRProprietary v5.2.1, merged by #28 as 896f239, tree db368e9, the tree REL-HRProprietary-v5.2.1 passed. Each blob compared. The 42 copies v5.2.1 changes or adds are CALIBRATED, each as the record saw it: 33 on a fault their team declared, four seen to refuse or fail as they should, & five on a fault of the Inspector's own. WI-003's own fault waits for the next Inspector who runs each of the 37.
--test_checkers & test_sessions name NCR-0092 & NCR-0091 among their limits, & NCR-0092 notes that v5.2.1 went out with it.
+-test_checkers & test_sessions name NCR-0092 & NCR-0091 among their limits, & NCR-0092 notes that v5.2.1 went out with it. Its containment is corrected: `sudo su -` gives a root shell where the three pass, & `sudo -i` keeps SUDO_UID.
 -Fourteen open NCRs note the release. None closes yet: each waits on another product, or on a check seen to fail without its correction.
 
