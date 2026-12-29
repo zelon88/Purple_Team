@@ -3,7 +3,7 @@
 **Product:** HRConvert2
 **Repository:** https://github.com/zelon88/HRConvert2
 **Owning chat:** the HRConvert2 product chat: its Builder from v4.5.1, under SOP-009
-**Last updated:** 2026-12-29, by the Quality Manager, at v4.5.0's push, with the calibrations of the 15 copies [REL-HRConvert2-v4.5.0](../../RECORDS/RELEASES/REL-HRConvert2-v4.5.0.md) calibrated. Before that 2026-12-26, by the HRConvert2 product chat, with v4.5.0's final. Before that 2026-12-23, by the Quality Manager, with v4.4.9's push: its entries take the release pull request's commit, & T-HRCONVERT2-006 the broken images it has passed. Before that the same day, by the Inspector for [REL-HRConvert2-v4.4.9](../../RECORDS/RELEASES/REL-HRConvert2-v4.4.9.md), on its re-inspection, with the calibrations of the copies v4.4.9's new final changes or adds, & of T-HRCONVERT2-005. Before that 2026-12-22, by the HRConvert2 product chat, with that final, for HOLD-0008
+**Last updated:** 2026-12-29, by the Quality Manager, with the smoke set HRConvert2's Lead chose for v4.5.1, [MN-0027](../../MEETINGS/MN-0027.md). Before that the same day, by the Quality Manager, at v4.5.0's push, with the calibrations of the 15 copies [REL-HRConvert2-v4.5.0](../../RECORDS/RELEASES/REL-HRConvert2-v4.5.0.md) calibrated. Before that 2026-12-26, by the HRConvert2 product chat, with v4.5.0's final. Before that 2026-12-23, by the Quality Manager, with v4.4.9's push: its entries take the release pull request's commit, & T-HRCONVERT2-006 the broken images it has passed. Before that the same day, by the Inspector for [REL-HRConvert2-v4.4.9](../../RECORDS/RELEASES/REL-HRConvert2-v4.4.9.md), on its re-inspection, with the calibrations of the copies v4.4.9's new final changes or adds, & of T-HRCONVERT2-005. Before that 2026-12-22, by the HRConvert2 product chat, with that final, for HOLD-0008
 
 Registered under [SOP-007](../../SOP/SOP-007_TEST_AND_TOOL_REGISTRATION.md). T-HRCONVERT2-001 to 008 were registered at commit `84bf0944196fe540d8768d6c09647baec99112ec`, where HRConvert2's v4.4.3 tag points. v4.4.4 changes 001, 003, 004 & 005, adds 009 to 014 under [NCR-0010](../../RECORDS/NCR/NCR-0010.md), & retires 007. Those entries are at commit `2f9473c0b24311bdcc8d4faa96d210f3de2981e4`, HRConvert2 v4.4.4, whose tree, `b16ff80f8c0b0ea47fe19dbb490cbaf783030b22`, is the tree REL-HRConvert2-v4.4.4 inspected, with v4.4.3's file modes kept. Before the push they named the drop in `HRConvert2-v4.4.4.tar.gz`, SHA-256 `7635221666a0dec0ef60ad5b429e8f92546b296fdb15c73d7967ee7e17521d82`, which the Inspector received.
 
@@ -87,6 +87,25 @@ No "Can fail" line below is a calibration. Each fault was planted by the HRConve
 | T-HRCONVERT2-032 | `Documentation/Build/Tests/test_updater-cli.php`, HRConvert2's copy | Suite | CALIBRATED, v4.5.0's, this commit's | 2028-01-01 |
 
 The four suites run the same way. Each runs from the root of the tree, beside `convertCore.php`, as any user, & a suite started as root drops its privilege first & says so. Each lifts the functions it tests out of their source file & runs them alone, so it loads no configuration, writes nothing & needs no network. Each exits `0` when every case is right, `1` when any is wrong, & `2` when it cannot find its source file from where it was started.
+
+## The smoke set
+
+[SOP-009](../../SOP/SOP-009_PRODUCT_TEAMS.md) *The catalog*. It runs on every candidate, beside what failed on the candidate before it & what covers what changed. HRConvert2's Lead chose it on 2026-12-29, in v4.5.1's requirements. By the times v4.5.0's inspection logged, it takes about ten minutes, most of it the end to end test.
+
+| Tool | Entry | What it covers |
+| :--- | :--- | :--- |
+| `engine-check.py` & `engine-check.sh` | T-HRPROPRIETARY-001 & 002 | The code's shape & its pins |
+| `engine-doccheck.py` & `engine-messages-cli.php` | T-HRPROPRIETARY-003 & 004 | The documents, & every message |
+| `hrconvert2-test-requests-cli.php` | T-HRCONVERT2-029 | What the core makes of each request |
+| `hrconvert2-test-config-cli.php` | T-HRCONVERT2-027 | The shipped `config.php` |
+| test_session_files | T-HRPROPRIETARY-040 | What each pipeline & a workflow's scan read & write in a session's folder |
+| test_folders | T-HRPROPRIETARY-036 | The folders a request works in, & a sandbox's scratch |
+| test_outputs & test_pipeline_output | T-HRCONVERT2-022 & T-HRPROPRIETARY-034 | What a tool leaves, & what is taken from it |
+| test_fallback | T-HRCONVERT2-021 | Nothing a failed attempt left is beside an output |
+| test_sandbox_root & test_limits | T-HRPROPRIETARY-031 & 029 | How a command is sandboxed & limited |
+| `hrconvert2-test-e2e.py` | T-HRCONVERT2-010 | Every kind of conversion & a scan, on a fresh installation |
+
+A version's new tests join it once they are registered. Canon registers the suites HRConvert2 carries byte for byte, as above. An entry of a copy whose *Measures* says *as* its twin measures what its twin's says, in TR-HRProprietary.
 
 ## T-HRCONVERT2-001 `hrconvert2-test-addresses-cli.php`
 

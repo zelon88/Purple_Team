@@ -1346,3 +1346,12 @@ MN-0026: HRCloud2 is end of life, & a gift to the community. The Quality Manual 
 -New MN-0026: HonestRepair fixes nothing in HRCloud2 & looks for a community home for it. Its maintainer reviews pull requests to it as a steward until then, & no later than June 30, 2027.
 -Each report on HRCloud2 is checked against our products first, & published on a date agreed with its reporter, without how to exploit it. Seven reports were checked, & none reaches HRConvert2, HRCloud3 or the Engine.
 -QUALITY_MANUAL.md section 2: HRCloud2 is outside the scope.
+
+--------------------
+COMMIT 12/29/2026
+MN-0027: HRConvert2 v4.5.1's scope is the Owner's, he approves its Lead's four decisions, & a container with no sandbox refuses.
+
+-New MN-0027: v4.5.1 is WO-0026's four items, REL-HRConvert2-v4.5.0's findings 4 & 5, & `--Require Sandbox On Docker--` shipped TRUE. Findings 3, 6 & 7, & NCR-0078's item about OCR & the Archiver, wait.
+-The Owner's standing word: a container started with no sandbox refuses, & says why, & nothing routes around it. The Quality Manager's reading of it is in BUILD-0007's prompt, for him to correct.
+-WO-0026 is IN PROGRESS, & it & NCR-0094 note the Owner's word.
+-TR-HRConvert2 names its smoke set, as HRConvert2's Lead chose it.

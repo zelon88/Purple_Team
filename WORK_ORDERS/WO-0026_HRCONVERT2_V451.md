@@ -1,7 +1,7 @@
 # WO-0026 HRConvert2 v4.5.1: every tool writes in a folder of its own, & a workflow hands on what a scan found
 
 **ID:** WO-0026
-**Status:** READY
+**Status:** IN PROGRESS
 **For:** HRConvert2's new team, [MN-0023](../MEETINGS/MN-0023.md). Its Lead writes the version's requirements from this order before its Builder starts
 **Size:** Medium. 16 pipelines, the Engine & the full suite
 **Waits for:** nothing. The base is HRConvert2 v4.5.0, `cf130c6`, git tree `8b64bbc`
@@ -59,3 +59,5 @@ The Inspector sees each fail before its correction & pass after it, as NCR-0090'
 ## Done means
 
 HRConvert2 v4.5.1 is released with items 1 to 4, inspected. NCR-0094 is corrected or shown to be no fault. NCR-0090 & NCR-0073's item 3 then wait only for canon's next reconcile.
+
+2026-12-29, recorded by the Quality Manager. **The Owner set v4.5.1's scope,** [MN-0027](../MEETINGS/MN-0027.md): this order's four items, findings 4 & 5 of those listed above, & `--Require Sandbox On Docker--` shipped TRUE. Findings 3, 6 & 7, & NCR-0078's item about OCR & the Archiver, wait. HRConvert2's Lead wrote the requirements from this order, R1 to R10, in Town_Archive's `NOTES/HRConvert2/v4.5.1/REQUIREMENTS.md`. Its Builder is BUILD-0007, once the Owner seats it.
