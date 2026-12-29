@@ -1310,3 +1310,13 @@ MN-0023: HRConvert2 gets a new team, & its v4.5.1 gives every tool a folder of i
 -New WO-0026: HRConvert2 v4.5.1. ScanCore's log & every tool's output each get a new folder of their own, a check finds a pipeline that hands a tool any other, & a workflow's steps hand on what a scan found. Where no sandbox is built, the requirements say what it claims.
 -New NCR-0094: in his acceptance of v4.5.0, the Owner saw what may be faults in how a workflow's steps hand on a virus scan. Not yet confirmed.
 -NCR-0073's item 3 & NCR-0090 name their order.
+
+--------------------
+COMMIT 12/29/2026
+HRConvert2 v4.5.0 pushed: its register takes the release commit & 15 calibrations, five records close, & WO-0022 is done.
+
+-TR-HRConvert2: every entry v4.5.0 changes or adds is at 6d02cdc, merged by #190 as cf130c6, the v4.5.0 tag. 15 of its 16 tools are CALIBRATED from REL-HRConvert2-v4.5.0. T-HRCONVERT2-006 stays PENDING: GitHub has run it & seen it pass, & nobody has seen it fail.
+-TR-HRProprietary: T-HRPROPRIETARY-001 & 004 have the Inspector's own fault, from the same inspection. 35 tools still wait for theirs.
+-Closed: NCR-0068, NCR-0073, NCR-0074, NCR-0077 & NCR-0082. NCR-0073's item 3 is WO-0026.
+-NCR-0018, 0061, 0066, 0069, 0071, 0075, 0076, 0078, 0079, 0086, 0090 & 0092 note the release, & what each still waits for.
+-WO-0022 is DONE, in v4.5.0. MN-0021 & TR-Purple_Team: the test cell's two trials are done & it is not validated. Its rows stay evidence, & never the verdict alone.

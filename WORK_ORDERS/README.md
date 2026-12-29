@@ -75,7 +75,7 @@ A work order for something [SOP-002](../SOP/SOP-002_COORDINATED_DISCLOSURE.md) s
 | [WO-0019](WO-0019_UEFI_IMAGES_THAT_BOOT.md) | A bootable image boots by UEFI | HRConvert2, then Canon | Medium | The Owner's four decisions | READY |
 | [WO-0020](WO-0020_CONFIG_UTILITY_READS_AS_PHP_DOES.md) | The configuration utility reads config.php as PHP does | Canon, first in its next version | Small | – | READY |
 | [WO-0021](WO-0021_CANON_NEXT.md) | **Canon's next version:** HRDyno comes in, & what has built up | Canon | Large, in 4 bites | – | IN PROGRESS |
-| [WO-0022](WO-0022_HRCONVERT2_NEXT.md) | **HRConvert2 v4.5.0:** what reading it by hand found, & what v4.4.9 left | HRConvert2 | Large | Canon v5.1.8 & WO-0024 part 1, for the sync alone | READY |
+| [WO-0022](WO-0022_HRCONVERT2_NEXT.md) | **HRConvert2 v4.5.0:** what reading it by hand found, & what v4.4.9 left | HRConvert2 | Large | Canon v5.1.8 & WO-0024 part 1, for the sync alone | DONE |
 | [WO-0023](WO-0023_HRCLOUD3_NEXT.md) | HRCloud3's next version: the canon sync, & what v1.1.6 left | HRCloud3 | Medium | WO-0021, for the sync | READY |
 | [WO-0024](WO-0024_CANON_AFTER_V518.md) | **Canon after v5.1.8:** five faults of the Engine's, & what v5.1.8 left | Canon | Small, then Medium | – | READY |
 | [WO-0025](WO-0025_SANDBOX_IN_A_CONTAINER.md) | In a container, HRProtect & HRCloud3 sandbox, or say that they do not | HRProtect & HRCloud3 | Small | – | READY |
