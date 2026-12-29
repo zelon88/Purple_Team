@@ -1318,3 +1318,12 @@ SOP-009, SOP-010 & the model & chair register are EFFECTIVE, approved by the Own
 -New MN-0024: the Owner's approval, & his rule for the pins. The Tester is pinned to Opus 5.5, a new entry M-011, & M-007 retires unused. SOP-010's pass marks stand as drafted.
 -SOP-009, SOP-010 & REG-006 are in force from 2026-12-29. SOP-009 governs a product from the first version begun once its Lead is seated, HRConvert2 v4.5.1 first.
 -The document register, the risk register's R-002 & WI-002 say so.
+
+--------------------
+COMMIT 12/29/2026
+MN-0025: no keys. A chat is known by what it declares, & Opus 5.5 inspects what Opus 5.6 builds, with nothing that waits for a signing.
+
+-New MN-0025: the Owner drops ASP-0016's keys, which every chat could share & which would not stop collusion or sandbagging. ASP-0016 is CLOSED. Its identity rules stay in SOP-009 & the register.
+-SOP-009, WI-002 & the register: no model judges its own work, & only a pin the Owner sets changes that. The Inspector is pinned to Opus 5.5, & M-006 retires.
+-SOP-010: the qualification set is made fresh for each run in the Quality Manager's own workspace, & not kept in Town_Archive, where any chat can read it.
+-MN-0022, MN-0024 & CAPA-0006 say so.
