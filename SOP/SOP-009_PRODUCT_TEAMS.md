@@ -1,10 +1,11 @@
 # SOP-009 Product Teams
 
 **ID:** SOP-009
-**Status:** DRAFT
+**Status:** EFFECTIVE
 **Owner:** Justin Grimes (zelon88)
+**Effective:** 2026-12-29, approved by the Owner
 
-**Not in force.** The Owner set the shape of the teams in [MN-0017](../MEETINGS/MN-0017.md), & it takes effect after the release cycle of December 2026, when he approves this procedure. Until then every product is built as [AGENTS.md](../AGENTS.md) says today.
+**In force from 2026-12-29,** approved by the Owner, [MN-0024](../MEETINGS/MN-0024.md). He set the shape of the teams in [MN-0017](../MEETINGS/MN-0017.md). It governs a product from the first version begun once its Lead is seated, HRConvert2 v4.5.1 first, [MN-0023](../MEETINGS/MN-0023.md). Until then a product's one chat does the Builder's part, as Town_Archive's README says.
 
 ## Purpose
 
@@ -68,4 +69,4 @@ A run the catalog cannot choose, because what changed is in no entry, is the who
 - The [Quality Manual](../QUALITY_MANUAL.md), section 3, names the team's roles, & section 7 adds a pin to what only the Owner decides.
 - [WI-002](../WI/WI-002_QUALIFIED_MODELS.md)'s table becomes the register's pins, & a pin names one model.
 - [WI-003](../WI/WI-003_RELEASE_INSPECTION.md) has the Inspector read the change & the requirements first, & the Builder's notes last.
-- Town_Archive's README takes the Lead's & the Tester's notes, by a pull request of its own.
+- Town_Archive's README takes the Lead's & the Tester's notes, by [its pull request #2](https://github.com/zelon88/Town_Archive/pull/2).

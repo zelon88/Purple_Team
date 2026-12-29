@@ -104,3 +104,5 @@ If a qualified model is unavailable, the work it is qualified for pauses. It doe
 2026-12-26, recorded by the Quality Manager. **Opus 5.5 inspects what Opus 5.6 builds,** until the roles & signing are in force, by the Owner's word in [MN-0022](../MEETINGS/MN-0022.md), with the Quality Manager's agreement. It sets aside, for those versions, the line from MN-0011 that the Opus 5.6 Quality Manager wrote.
 
 2026-12-26, drafted by the Quality Manager. **A pin names one model,** with [SOP-009](../SOP/SOP-009_PRODUCT_TEAMS.md), [SOP-010](../SOP/SOP-010_MODEL_QUALIFICATION.md) & the [model & chair register](../REGISTERS/MODELS.md), on the Owner's asks of 2026-12-25 for "Model / project declaration and pins" & "model type as calibrated tooling" ([MN-0021](../MEETINGS/MN-0021.md)). It adds a control, & takes effect with them, after the release cycle of December 2026.
+
+2026-12-29, recorded by the Quality Manager. **The pins are in force,** with SOP-009, SOP-010 & the model & chair register, approved by the Owner, [MN-0024](../MEETINGS/MN-0024.md). Opus 5.6 builds, & Opus 5.5 does every other role, but ScanCore's & HRProtect's, which are Fable's.
