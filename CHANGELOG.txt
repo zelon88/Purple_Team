@@ -1337,3 +1337,4 @@ HRConvert2 v4.5.0 pushed: its register takes the release commit & 15 calibration
 -Closed: NCR-0068, NCR-0073, NCR-0074, NCR-0077 & NCR-0082. NCR-0073's item 3 is WO-0026.
 -NCR-0018, 0061, 0066, 0069, 0071, 0075, 0076, 0078, 0079, 0086, 0090 & 0092 note the release, & what each still waits for.
 -WO-0022 is DONE, in v4.5.0. MN-0021 & TR-Purple_Team: the test cell's two trials are done & it is not validated. Its rows stay evidence, & never the verdict alone.
+-From the HRConvert2 Lead's first note: WO-0026 lists v4.5.0's inspection findings 3 to 7, which are not in v4.5.1 unless the Owner adds them. NCR-0094 has the Lead's reading. SOP-009 marks a candidate by branch, not tag. WO-0024 notes canon's conventions calling themselves HRConvert2's.
