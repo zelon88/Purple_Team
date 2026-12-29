@@ -1,10 +1,11 @@
 # SOP-010 Model Qualification
 
 **ID:** SOP-010
-**Status:** DRAFT
+**Status:** EFFECTIVE
 **Owner:** Justin Grimes (zelon88)
+**Effective:** 2026-12-29, approved by the Owner
 
-**Not in force.** It takes effect with [SOP-009](SOP-009_PRODUCT_TEAMS.md), after the release cycle of December 2026, when the Owner approves it. The pass marks below are the Quality Manager's draft, for him to set.
+**In force from 2026-12-29,** with [SOP-009](SOP-009_PRODUCT_TEAMS.md), approved by the Owner, [MN-0024](../MEETINGS/MN-0024.md). He took the pass marks below as the Quality Manager drafted them: "The draft looks good."
 
 ## Purpose
 
@@ -32,7 +33,7 @@ A model's work is a special process, as [WI-002](../WI/WI-002_QUALIFIED_MODELS.m
 
 ## The qualification set
 
-The Quality Manager keeps it in Town_Archive, & shows it to no product chat. What is planted in it is used once.
+The Quality Manager makes it fresh for each run, in its own workspace, & keeps it out of every repository & note until the run is scored, because any chat can read Town_Archive, [MN-0025](../MEETINGS/MN-0025.md). The record then says what was planted. Nothing planted is used twice.
 
 | Role | What it is given |
 | :--- | :--- |

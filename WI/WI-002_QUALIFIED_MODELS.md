@@ -31,7 +31,7 @@ In manufacturing, a special process such as welding or heat treatment is done on
   - HRProtect's `ENGINE_RECONCILIATION_HRPROTECT.txt` still carries the Fable chat's intent, & Canon reads it first. Without it, Canon sees what changed but not why.
   - The canon Engine goes back into HRProtect through the HRProtect chat, on Fable.
 - **The builder & the Inspector move to a new model together.** Once a product is inspected on a newer model, its building chat moves to that model at its next clean break. The Inspector is never the older of the two ([MN-0011](../MEETINGS/MN-0011.md)).
-- **Until the product teams' roles & ASP-0016's signing are both in force, Opus 5.5 inspects what Opus 5.6 builds,** so that no model judges its own work. The line above does not apply to such a version until then ([MN-0022](../MEETINGS/MN-0022.md)).
+- **Opus 5.5 inspects what Opus 5.6 builds,** so that no model judges its own work, & the line above does not apply to such a version ([MN-0022](../MEETINGS/MN-0022.md), [MN-0025](../MEETINGS/MN-0025.md)). Only a pin the Owner sets changes it.
 - **A building chat changes model only at a clean break:** between versions, or where a hold has reopened one. Anywhere else a change can cost context. It changes in place, which keeps the chat's history, or in a new session that starts from the last status notes & reconciliation file. Either way it reads its status notes again first, & checks what the older model built instead of trusting it. The Evidence says which candidates each model built.
 - **The first release a product builds on a new model is a calibration release,** & has nothing else in it. *The first release on a new model*, below, has its steps.
 - **After a change of model, set the effort to maximum before the first message.** The app can start a newly chosen model at its default, & the default for Opus 5.5 & Opus 5.6 is medium.
@@ -104,3 +104,7 @@ If a qualified model is unavailable, the work it is qualified for pauses. It doe
 2026-12-26, recorded by the Quality Manager. **Opus 5.5 inspects what Opus 5.6 builds,** until the roles & signing are in force, by the Owner's word in [MN-0022](../MEETINGS/MN-0022.md), with the Quality Manager's agreement. It sets aside, for those versions, the line from MN-0011 that the Opus 5.6 Quality Manager wrote.
 
 2026-12-26, drafted by the Quality Manager. **A pin names one model,** with [SOP-009](../SOP/SOP-009_PRODUCT_TEAMS.md), [SOP-010](../SOP/SOP-010_MODEL_QUALIFICATION.md) & the [model & chair register](../REGISTERS/MODELS.md), on the Owner's asks of 2026-12-25 for "Model / project declaration and pins" & "model type as calibrated tooling" ([MN-0021](../MEETINGS/MN-0021.md)). It adds a control, & takes effect with them, after the release cycle of December 2026.
+
+2026-12-29, recorded by the Quality Manager. **The pins are in force,** with SOP-009, SOP-010 & the model & chair register, approved by the Owner, [MN-0024](../MEETINGS/MN-0024.md). Opus 5.6 builds, & Opus 5.5 does every other role, but ScanCore's & HRProtect's, which are Fable's.
+
+2026-12-29, recorded by the Quality Manager. **No keys,** by the Owner's word in [MN-0025](../MEETINGS/MN-0025.md). Opus 5.5 inspects what Opus 5.6 builds until he changes a pin, & no signing ends it.
