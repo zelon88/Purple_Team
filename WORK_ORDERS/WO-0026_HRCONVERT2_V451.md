@@ -1,0 +1,51 @@
+# WO-0026 HRConvert2 v4.5.1: every tool writes in a folder of its own, & a workflow hands on what a scan found
+
+**ID:** WO-0026
+**Status:** READY
+**For:** HRConvert2's new team, [MN-0023](../MEETINGS/MN-0023.md). Its Lead writes the version's requirements from this order before its Builder starts
+**Size:** Medium. 16 pipelines, the Engine & the full suite
+**Waits for:** nothing. The base is HRConvert2 v4.5.0, `cf130c6`, git tree `8b64bbc`
+**Answers:** [NCR-0073](../RECORDS/NCR/NCR-0073.md) correction item 3, [NCR-0090](../RECORDS/NCR/NCR-0090.md), [NCR-0094](../RECORDS/NCR/NCR-0094.md)
+**Opened:** 2026-12-29
+
+## Why
+
+- **16 of HRConvert2's pipelines let their tool write in the folder that holds the session's own files,** a signed in user's among them. The sandbox mounts the output's folder writable. So a converter a hostile file had taken over could change files it was never given, & a file a tool is still making shows in the user's list. NCR-0073's correction item 3 is the cure, for a later version.
+- **ScanCore writes its log in the temporary folder** where eight other parts make their work folders, NCR-0090. A ScanCore that had been taken over could put a link in the place of one.
+- **The Owner chose the cure on 12/25, for canon:** every tool nested, by one rule with nothing special to forget or remember. On 12/29 he put it in HRConvert2 first, & canon takes it at its next reconcile, MN-0023.
+- **The Owner's acceptance of v4.5.0 found what may be a fault** in how a workflow's steps hand on a virus scan, NCR-0094.
+
+Canon's chat wrote the design in its brief of v5.2.1, under *What cures it*: Town_Archive's `NOTES/HRProprietary/v5.2.1/SECURITY_BRIEF_PRIVATE.md`. This order names that brief, so HRConvert2's team may read it.
+
+## What to build
+
+| | What | Answers |
+| :---: | :--- | :--- |
+| 1 | **ScanCore's log goes in a new folder of its own,** made for each scan & removed after it, as the ClamAV pipeline makes one. The change is in our pipeline, `Resources/Pipelines/ScanCore/pipeline.php`. ScanCore's own source, `Resources/Pipelines/ScanCore/ScanCore/`, stays canon v5.2.1's to the byte | NCR-0090 |
+| 2 | **The Engine gives every tool a folder of its own to write in, & takes the finished file out of it.** Three things make it a cure: the tool may write in its folder & in nothing above it; the folder is new for each run & removed after it; & no other tool may write in the folder that holds them. The Engine makes the folder, hands it to the tool, takes the result out by `placeSessionFile()` & removes the folder. So no pipeline names an output in a session's folder, & a new one has nothing to forget. Canon read 16 that write in the session's folder today, in its Example: Archive, Archiver, Audio, Document, Drawing, Ebook, Email, Graph, Image, Markup, OCR, Stream, Subtitle, SVG, Trace & Video. HRConvert2's own reading decides its list | NCR-0073, item 3 |
+| 3 | **Nothing hands a tool any other folder to write in.** `sandboxCommand()` refuses it, or `engine-check.py` finds the call, or both, so a pipeline that forgets fails before it ships | NCR-0073, item 3 |
+| 4 | **A workflow's steps hand on what a scan found.** Find what a step after a scan is given, with a file the scan flags & one it passes, & correct what is wrong. If nothing is, say so & why | NCR-0094 |
+
+**What would make it worse,** as canon's brief has it: one lasting folder for each dependency, where one run leaves something for the next, or folders made where any tool may still write.
+
+**The Engine's files are changed in HRConvert2's own copy,** marked `ur` & written in its reconciliation file for canon, as Town_Archive's README & [SOP-004](../SOP/SOP-004_ORCHESTRATION.md) say.
+
+## Not in this version
+
+- **Anything in ScanCore's own source.** It is Fable's, under [WI-002](../WI/WI-002_QUALIFIED_MODELS.md), & waits for Fable's quota. If an item cannot be met without it, the Lead stops & tells the Owner & the Quality Manager.
+- **ScanCore writing nothing on the host,** the brief's third row. It can follow whenever somebody wants it.
+- **What v4.5.0's status notes leave for a later version,** under *For the Quality Manager* item 6, unless the Owner adds it. What goes into a version is his.
+
+## Tests, including the ones that must fail
+
+- **Item 1:** a stand-in in ScanCore's place tries to put a link in the place of another part's work folder. It succeeds on v4.5.0 & fails on v4.5.1.
+- **Item 2:** for each pipeline, a stand-in in its tool's place tries to change a file of the session's beside its input, & to replace the folder above its own. On v4.5.0 it changes the file for each of the 16, & on v4.5.1 for none. A file still being made never shows in the session's list.
+- **Item 3:** the check fails on v4.5.0's tree, naming each pipeline it finds. It passes on v4.5.1's, & fails again on one planted pipeline that hands a tool the session's folder.
+- **Item 4:** a workflow that scans, then converts or identifies, is run with a file the scan flags & one it passes, & shows what the next step got. It fails on v4.5.0 if the fault is there.
+- **The full suite** on the final, as every version runs it.
+
+The Inspector sees each fail before its correction & pass after it, as NCR-0090's closure asks.
+
+## Done means
+
+HRConvert2 v4.5.1 is released with items 1 to 4, inspected. NCR-0094 is corrected or shown to be no fault. NCR-0090 & NCR-0073's item 3 then wait only for canon's next reconcile.

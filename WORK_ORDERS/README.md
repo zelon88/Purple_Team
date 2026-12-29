@@ -79,3 +79,4 @@ A work order for something [SOP-002](../SOP/SOP-002_COORDINATED_DISCLOSURE.md) s
 | [WO-0023](WO-0023_HRCLOUD3_NEXT.md) | HRCloud3's next version: the canon sync, & what v1.1.6 left | HRCloud3 | Medium | WO-0021, for the sync | READY |
 | [WO-0024](WO-0024_CANON_AFTER_V518.md) | **Canon after v5.1.8:** five faults of the Engine's, & what v5.1.8 left | Canon | Small, then Medium | – | READY |
 | [WO-0025](WO-0025_SANDBOX_IN_A_CONTAINER.md) | In a container, HRProtect & HRCloud3 sandbox, or say that they do not | HRProtect & HRCloud3 | Small | – | READY |
+| [WO-0026](WO-0026_HRCONVERT2_V451.md) | **HRConvert2 v4.5.1:** every tool writes in a folder of its own, & a workflow hands on what a scan found | HRConvert2 | Medium | – | READY |

@@ -1291,3 +1291,12 @@ HOLD-0013 released by correction: HRConvert2 v4.5.0's inspection, REL-HRConvert2
 
 -HOLD-0013: its orders were read against what was built on 12/25, & the final, candidate 3 on canon v5.2.1's released Engine, passed its inspection on Opus 5.5, as MN-0022 has. What the inspection's limit left undone is not done again, since none of it bears on the version.
 
+
+--------------------
+COMMIT 12/29/2026
+MN-0023: HRConvert2 gets a new team, & its v4.5.1 gives every tool a folder of its own before canon does. WO-0026 orders it. NCR-0094: the Owner's finding in a workflow's virus scan.
+
+-New MN-0023: the HRConvert2 chat on Opus 5.6 retires & a new Lead on Opus 5.5 is seated. The roles are the Lead, the Builder & the Tester. Canon takes the change at its next reconcile.
+-New WO-0026: HRConvert2 v4.5.1. ScanCore's log & every tool's output each get a new folder of their own, a check finds a pipeline that hands a tool any other, & a workflow's steps hand on what a scan found.
+-New NCR-0094: in his acceptance of v4.5.0, the Owner saw what may be faults in how a workflow's steps hand on a virus scan. Not yet confirmed.
+-NCR-0073's item 3 & NCR-0090 name their order.
