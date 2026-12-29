@@ -51,3 +51,5 @@ What it would take, in four parts. The first two need no key, & are most of what
 1. Does the Owner keep a signing key of his own, & where?
 2. Which repositories hold the register: Purple_Team alone, or Town_Archive too, where most commits are?
 3. Are Inspectors & Testers, who live for one task, registered, or named only by their session links?
+
+2026-12-26, recorded by the Quality Manager. **Parts 1, 2, 5 & 6 are drafted as rules, without keys,** in [SOP-009](../SOP/SOP-009_PRODUCT_TEAMS.md) *Who a chat is* & *What each role may change*, & in the [model & chair register](../REGISTERS/MODELS.md)'s chairs. Not in force until the Owner approves them, after the release cycle of December 2026. Parts 3 & 4, the keys, stay here.

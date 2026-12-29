@@ -22,6 +22,8 @@ Every controlled document: this repository's own, & those that live in the produ
 | [SOP-006](../SOP/SOP-006_PLANNING_AND_QUALITY_CYCLE.md) | Planning & Quality Cycle | EFFECTIVE |
 | [SOP-007](../SOP/SOP-007_TEST_AND_TOOL_REGISTRATION.md) | Test & Tool Registration & Calibration | EFFECTIVE |
 | [SOP-008](../SOP/SOP-008_DEPENDENCY_APPROVAL.md) | Dependency Approval | EFFECTIVE |
+| [SOP-009](../SOP/SOP-009_PRODUCT_TEAMS.md) | Product Teams | DRAFT |
+| [SOP-010](../SOP/SOP-010_MODEL_QUALIFICATION.md) | Model Qualification | DRAFT |
 | [WI-001](../WI/WI-001_EMBARGOED_RECORD_STUB.md) | Writing an Embargoed Record Stub | SUPERSEDED |
 | [WI-002](../WI/WI-002_QUALIFIED_MODELS.md) | Qualified Models & Effort | EFFECTIVE |
 | [WI-003](../WI/WI-003_RELEASE_INSPECTION.md) | Release Inspection | EFFECTIVE |
@@ -31,6 +33,7 @@ Every controlled document: this repository's own, & those that live in the produ
 | [REG-003](HAND_INSPECTION.md) | Hand Inspection Register | EFFECTIVE |
 | [REG-004](TOOLS/README.md) | Tool Register | EFFECTIVE |
 | [REG-005](DEPENDENCIES/README.md) | Dependency Register | EFFECTIVE |
+| [REG-006](MODELS.md) | Model & Chair Register | DRAFT |
 
 Work orders, aspirations & meeting notes are listed in their own folders. Records are not documents: each is numbered in its folder in [`RECORDS/`](../RECORDS), & `record_check.py` holds it to what it was.
 
