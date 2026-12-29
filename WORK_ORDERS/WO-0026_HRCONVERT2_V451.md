@@ -28,6 +28,8 @@ Canon's chat wrote the design in its brief of v5.2.1, under *What cures it*: Tow
 
 **What would make it worse,** as canon's brief has it: one lasting folder for each dependency, where one run leaves something for the next, or folders made where any tool may still write.
 
+**Where no sandbox is built, a folder of its own holds nothing back.** In a container started without README.md's two options, with `--Require Sandbox On Docker--` off as it ships, a tool runs unprotected & may write wherever the web server's account may. The requirements say what v4.5.1 claims there, & `-v` & the documents say the same. Whether a container refuses such a conversion by default instead is the Owner's to decide.
+
 **The Engine's files are changed in HRConvert2's own copy,** marked `ur` & written in its reconciliation file for canon, as Town_Archive's README & [SOP-004](../SOP/SOP-004_ORCHESTRATION.md) say.
 
 ## Not in this version
