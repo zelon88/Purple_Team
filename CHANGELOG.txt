@@ -1284,3 +1284,10 @@ MN-0022: Opus 5.5 inspects what Opus 5.6 builds, until the roles & signing are i
 -New MN-0022: the Owner's rule, that no model judges its own work: Opus 5.6 builds, & Opus 5.5 inspects it, until the product teams' roles & ASP-0016's signing are in force. WI-002 carries it beside MN-0011's line, which the Opus 5.6 Quality Manager wrote.
 -New NCR-0093: the Quality Manager read MN-0011's line over the Owner's word, called canon v5.2.1's inspection on Opus 5.5 a fault, & had HRConvert2 v4.5.0's prompt changed, without asking first. HRConvert2's Inspector declared its own sound inspection void. Both count.
 -WI-003's *What you are given*, & the hand-off's template, name the model the final was built on, beside the Inspector's.
+
+--------------------
+COMMIT 12/29/2026
+HOLD-0013 released by correction: HRConvert2 v4.5.0's inspection, REL-HRConvert2-v4.5.0 in #153, is PASS.
+
+-HOLD-0013: its orders were read against what was built on 12/25, & the final, candidate 3 on canon v5.2.1's released Engine, passed its inspection on Opus 5.5, as MN-0022 has. What the inspection's limit left undone is not done again, since none of it bears on the version.
+
