@@ -20,7 +20,7 @@ You are one of these, & never two at once:
 
 | Role | You may | You may not |
 | :--- | :--- | :--- |
-| **Leader**: of a product team, under [SOP-009](SOP/SOP-009_PRODUCT_TEAMS.md) | Write a version's requirements from its work order, & accept or send back each candidate against them. | Build, test, or tell the Builder how. |
+| **Lead**: of a product team, under [SOP-009](SOP/SOP-009_PRODUCT_TEAMS.md) | Write a version's requirements from its work order, & accept or send back each candidate against them. | Build, test, or tell the Builder how. |
 | **Builder**: a product chat, or Canon | Change the code you own, & plan how to build what you were given. | Verify your own work as final, touch another product's code, or plan what any product does next. |
 | **Tester**: one run, for one candidate | Run the suites the catalog chooses & hand over their output unedited. | Fix, judge or leave out a failure. |
 | **Purple Team**: the Quality Manager chat, or a release Inspector under [WI-003](WI/WI-003_RELEASE_INSPECTION.md) | Audit, record, specify, inspect, hold a release. | Ship product code, or fix what it inspects. An Inspector does not look past what the release changes. |

@@ -13,7 +13,7 @@ Each model is qualified for a role under SOP-010, each role & product is pinned 
 | ID | Model & effort | Role | Status | How | Expires |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | M-001 | Claude Opus 5.5, maximum | Quality Manager | `QUALIFIED` | By record: QM-0001, & QM-0003, whose probation the Owner ended in [MN-0019](../MEETINGS/MN-0019.md) | 2028-01-01 |
-| M-002 | Claude Opus 5.5, maximum | Leader | `PENDING` | No Leader has worked yet. The first version a Leader accepts is read in full by the Quality Manager | |
+| M-002 | Claude Opus 5.5, maximum | Lead | `PENDING` | No Lead has worked yet. The first version a Lead accepts is read in full by the Quality Manager | |
 | M-003 | Claude Opus 5.5, maximum | Inspector | `QUALIFIED` | By the Owner's rule, MN-0022: it inspects what Opus 5.6 builds until the signing is in force, so that no model judges its own. Its record: 13 inspections, [WI-002](../WI/WI-002_QUALIFIED_MODELS.md)'s figures, & four grounds its inspections passed that Opus 5.6 held ([MN-0011](../MEETINGS/MN-0011.md)). That is the risk the rule takes, & the Owner's hand test & the Quality Manager's reading stand beside it | 2028-01-01 |
 | M-004 | Claude Opus 5.5, maximum | Dependency approval, claim clearance, plumbing & the Clerk | `QUALIFIED` | By record: the dependency register, the `CLR-` records, the release gate & Town_Hall | 2028-01-01 |
 | M-005 | Claude Opus 5.6, maximum | Builder | `PENDING` | Its record so far: canon v5.2.1, inspected on an older model (NCR-0093, in #151), & HRConvert2 v4.5.0, in inspection on Opus 5.6. It qualifies by record when a release it built passes an inspection on its own model, with no hold for a fault it made | |
@@ -25,7 +25,7 @@ Each model is qualified for a role under SOP-010, each role & product is pinned 
 
 ## Pins
 
-| Product or work | Leader | Builder | Tester | Inspector |
+| Product or work | Lead | Builder | Tester | Inspector |
 | :--- | :--- | :--- | :--- | :--- |
 | HRProprietary, canon & HRDyno | M-002 | M-005 | M-007 | M-003, & M-006 once the signing is in force |
 | HRConvert2 | M-002 | M-005 | M-007 | M-003, & M-006 once the signing is in force |
@@ -52,6 +52,6 @@ The Quality Manager is pinned to M-001, the dependency approval chat, claim clea
 | CLERK-0001 | Clerk | Town_Hall | Claude Opus 5.5, maximum | *to be declared* | `ACTIVE` |
 | CRIER-0001 | Marketing manager | Town_Crier | Claude Sonnet, the latest, extra | *to be declared* | `ACTIVE` |
 
-No Leader is seated. A Leader is seated by a row here, which the Owner approves by merging.
+No Lead is seated. A Lead is seated by a row here, which the Owner approves by merging.
 
 **Three standing chairs name no model in their commits,** BUILD-0001, BUILD-0002 & DEPS-0002, so their model is known only from their notes. [SOP-009](../SOP/SOP-009_PRODUCT_TEAMS.md) *Who a chat is* asks every commit to name it.
