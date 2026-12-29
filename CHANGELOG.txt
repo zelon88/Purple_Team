@@ -1321,6 +1321,15 @@ SOP-009, SOP-010 & the model & chair register are EFFECTIVE, approved by the Own
 
 --------------------
 COMMIT 12/29/2026
+MN-0025: no keys. A chat is known by what it declares, & Opus 5.5 inspects what Opus 5.6 builds, with nothing that waits for a signing.
+
+-New MN-0025: the Owner drops ASP-0016's keys, which every chat could share & which would not stop collusion or sandbagging. ASP-0016 is CLOSED. Its identity rules stay in SOP-009 & the register.
+-SOP-009, WI-002 & the register: no model judges its own work, & only a pin the Owner sets changes that. The Inspector is pinned to Opus 5.5, & M-006 retires.
+-SOP-010: the qualification set is made fresh for each run in the Quality Manager's own workspace, & not kept in Town_Archive, where any chat can read it.
+-MN-0022, MN-0024 & CAPA-0006 say so.
+
+--------------------
+COMMIT 12/29/2026
 HRConvert2 v4.5.0 pushed: its register takes the release commit & 15 calibrations, five records close, & WO-0022 is done.
 
 -TR-HRConvert2: every entry v4.5.0 changes or adds is at 6d02cdc, merged by #190 as cf130c6, the v4.5.0 tag. 15 of its 16 tools are CALIBRATED from REL-HRConvert2-v4.5.0. T-HRCONVERT2-006 stays PENDING: GitHub has run it & seen it pass, & nobody has seen it fail.

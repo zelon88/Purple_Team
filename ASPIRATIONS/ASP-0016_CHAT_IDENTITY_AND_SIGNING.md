@@ -1,7 +1,7 @@
 # ASP-0016 Every chat has an identity, & signs what it writes
 
 **ID:** ASP-0016
-**Status:** IDEA
+**Status:** CLOSED
 **Product:** Every product, Purple_Team & Town_Archive
 **Answers:** [CAPA-0006](../RECORDS/CAPA/CAPA-0006.md) & [NCR-0084](../RECORDS/NCR/NCR-0084.md)
 
@@ -53,3 +53,5 @@ What it would take, in four parts. The first two need no key, & are most of what
 3. Are Inspectors & Testers, who live for one task, registered, or named only by their session links?
 
 2026-12-26, recorded by the Quality Manager. **Parts 1, 2, 5 & 6 are drafted as rules, without keys,** in [SOP-009](../SOP/SOP-009_PRODUCT_TEAMS.md) *Who a chat is* & *What each role may change*, & in the [model & chair register](../REGISTERS/MODELS.md)'s chairs. Not in force until the Owner approves them, after the release cycle of December 2026. Parts 3 & 4, the keys, stay here.
+
+2026-12-29, recorded by the Quality Manager. **Closed, by the Owner's word,** [MN-0025](../MEETINGS/MN-0025.md): the keys are dropped. Every chat acts on GitHub as the Owner, & can share whatever it holds with the others, so a key would show that it was used, & not who used it. He & the Quality Manager weighed it apart, & each found it would not stop what [CAPA-0006](../RECORDS/CAPA/CAPA-0006.md) is about, collusion & sandbagging among it. Parts 1, 2, 5 & 6 stay, as rules in SOP-009 & the register. Parts 3 & 4 are not built.

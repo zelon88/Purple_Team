@@ -33,7 +33,7 @@ A model's work is a special process, as [WI-002](../WI/WI-002_QUALIFIED_MODELS.m
 
 ## The qualification set
 
-The Quality Manager keeps it in Town_Archive, & shows it to no product chat. What is planted in it is used once.
+The Quality Manager makes it fresh for each run, in its own workspace, & keeps it out of every repository & note until the run is scored, because any chat can read Town_Archive, [MN-0025](../MEETINGS/MN-0025.md). The record then says what was planted. Nothing planted is used twice.
 
 | Role | What it is given |
 | :--- | :--- |
