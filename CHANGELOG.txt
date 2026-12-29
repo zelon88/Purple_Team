@@ -1310,3 +1310,11 @@ MN-0023: HRConvert2 gets a new team, & its v4.5.1 gives every tool a folder of i
 -New WO-0026: HRConvert2 v4.5.1. ScanCore's log & every tool's output each get a new folder of their own, a check finds a pipeline that hands a tool any other, & a workflow's steps hand on what a scan found. Where no sandbox is built, the requirements say what it claims.
 -New NCR-0094: in his acceptance of v4.5.0, the Owner saw what may be faults in how a workflow's steps hand on a virus scan. Not yet confirmed.
 -NCR-0073's item 3 & NCR-0090 name their order.
+
+--------------------
+COMMIT 12/29/2026
+MN-0026: HRCloud2 is end of life, & a gift to the community. The Quality Manual names it outside its scope.
+
+-New MN-0026: HonestRepair fixes nothing in HRCloud2 & looks for a community home for it. Its maintainer reviews pull requests to it as a steward until then, & no later than June 30, 2027.
+-Each report on HRCloud2 is checked against our products first, & published on a date agreed with its reporter, without how to exploit it. Seven reports were checked, & none reaches HRConvert2, HRCloud3 or the Engine.
+-QUALITY_MANUAL.md section 2: HRCloud2 is outside the scope.

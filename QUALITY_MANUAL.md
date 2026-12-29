@@ -29,6 +29,8 @@ Every product released under the HonestRepair name, & the processes that build, 
 | ScanCore Definitions | zelon88/ScanCore_Definitions | Data for ScanCore. |
 | Patched upstream forks | Under zelon88, each named for what it forks | Temporary, under [SOP-001](SOP/SOP-001_UPSTREAM_DEFECTS.md). |
 
+**HRCloud2 is outside this scope.** It is end of life since 2026-12-29, & a gift to the community. HonestRepair fixes nothing in it, & its maintainer reviews pull requests to it as a steward for a time ([MN-0026](MEETINGS/MN-0026.md)). A report on it is still checked against the products above first.
+
 ### What we support
 
 - **The Engine & its applications** run on 64 bit Debian or Ubuntu Linux, with Apache & PHP, on x86_64 or arm64. They are developed & tested on x86_64, on Ubuntu 24.04. HRConvert2's Docker image is Debian 12, for both.
@@ -134,3 +136,5 @@ The Owner & the Quality Manager agree on any change to the quality policy, whoev
 - This does not touch concessions. A single release can still go out by concession under *Stop-ship*, in public.
 
 Adopted on 2026-12-11 by both: the Owner proposed it, & the Quality Manager agreed. [MN-0004](MEETINGS/MN-0004.md).
+
+2026-12-29, recorded by the Quality Manager. **HRCloud2 is named outside section 2's scope,** by the Owner's word in [MN-0026](MEETINGS/MN-0026.md), with the Quality Manager's agreement.
