@@ -1,10 +1,11 @@
 # SOP-010 Model Qualification
 
 **ID:** SOP-010
-**Status:** DRAFT
+**Status:** EFFECTIVE
 **Owner:** Justin Grimes (zelon88)
+**Effective:** 2026-12-29, approved by the Owner
 
-**Not in force.** It takes effect with [SOP-009](SOP-009_PRODUCT_TEAMS.md), after the release cycle of December 2026, when the Owner approves it. The pass marks below are the Quality Manager's draft, for him to set.
+**In force from 2026-12-29,** with [SOP-009](SOP-009_PRODUCT_TEAMS.md), approved by the Owner, [MN-0024](../MEETINGS/MN-0024.md). He took the pass marks below as the Quality Manager drafted them: "The draft looks good."
 
 ## Purpose
 
