@@ -28,7 +28,7 @@ A product is built by a team of chats, each in one role, & no chat judges its ow
 ## How a version moves
 
 1. **The Lead writes the requirements,** from the product's one work order & every open record that names the product, as SOP-004 *Who plans* asks. Each says how it will be known to be met. They go in Town_Archive's notes before the Builder starts.
-2. **The Builder plans how to build them,** builds, & tags each candidate. It stops before the full suite & asks the Owner to freeze the design, as SOP-004 *Design freeze* says.
+2. **The Builder plans how to build them,** builds, & marks each candidate with its branch, as Town_Archive's README says, for tags do not push through the sessions' git proxy. It stops before the full suite & asks the Owner to freeze the design, as SOP-004 *Design freeze* says.
 3. **A Tester runs each candidate,** with the run the catalog chooses, below, & hands over what the suites printed, unedited. No failure is passed over, & none is called flaky without the run that shows it.
 4. **The Lead accepts the candidate or sends it back,** naming the requirement each failure or gap misses. It judges from the requirements & the Tester's output, & reads the Builder's notes last.
 5. **The final runs the whole suite once,** on the candidate the Lead accepts, as [SOP-005](SOP-005_RELEASE.md) asks of every version.
