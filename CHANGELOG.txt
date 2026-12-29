@@ -1313,7 +1313,14 @@ MN-0023: HRConvert2 gets a new team, & its v4.5.1 gives every tool a folder of i
 
 --------------------
 COMMIT 12/29/2026
-<<<<<<< HEAD
+SOP-009, SOP-010 & the model & chair register are EFFECTIVE, approved by the Owner. MN-0024: Opus 5.6 builds, & Opus 5.5 does every other role.
+
+-New MN-0024: the Owner's approval, & his rule for the pins. The Tester is pinned to Opus 5.5, a new entry M-011, & M-007 retires unused. SOP-010's pass marks stand as drafted.
+-SOP-009, SOP-010 & REG-006 are in force from 2026-12-29. SOP-009 governs a product from the first version begun once its Lead is seated, HRConvert2 v4.5.1 first.
+-The document register, the risk register's R-002 & WI-002 say so.
+
+--------------------
+COMMIT 12/29/2026
 HRConvert2 v4.5.0 pushed: its register takes the release commit & 15 calibrations, five records close, & WO-0022 is done.
 
 -TR-HRConvert2: every entry v4.5.0 changes or adds is at 6d02cdc, merged by #190 as cf130c6, the v4.5.0 tag. 15 of its 16 tools are CALIBRATED from REL-HRConvert2-v4.5.0. T-HRCONVERT2-006 stays PENDING: GitHub has run it & seen it pass, & nobody has seen it fail.
@@ -1321,10 +1328,3 @@ HRConvert2 v4.5.0 pushed: its register takes the release commit & 15 calibration
 -Closed: NCR-0068, NCR-0073, NCR-0074, NCR-0077 & NCR-0082. NCR-0073's item 3 is WO-0026.
 -NCR-0018, 0061, 0066, 0069, 0071, 0075, 0076, 0078, 0079, 0086, 0090 & 0092 note the release, & what each still waits for.
 -WO-0022 is DONE, in v4.5.0. MN-0021 & TR-Purple_Team: the test cell's two trials are done & it is not validated. Its rows stay evidence, & never the verdict alone.
-=======
-SOP-009, SOP-010 & the model & chair register are EFFECTIVE, approved by the Owner. MN-0024: Opus 5.6 builds, & Opus 5.5 does every other role.
-
--New MN-0024: the Owner's approval, & his rule for the pins. The Tester is pinned to Opus 5.5, a new entry M-011, & M-007 retires unused. SOP-010's pass marks stand as drafted.
--SOP-009, SOP-010 & REG-006 are in force from 2026-12-29. SOP-009 governs a product from the first version begun once its Lead is seated, HRConvert2 v4.5.1 first.
--The document register, the risk register's R-002 & WI-002 say so.
->>>>>>> origin/rules-in-force
