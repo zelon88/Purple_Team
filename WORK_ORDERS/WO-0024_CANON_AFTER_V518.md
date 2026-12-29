@@ -73,3 +73,5 @@ Each of part 1's fails on v5.1.8.
 Part 1 is in a release of canon's & in HRConvert2's. Each item of part 2 has shipped, or has an order of its own.
 
 2026-12-23, recorded by the Quality Manager. **Part 1's first five are built,** `canon/v5.1.9-c2`, & HRConvert2 can take them. Item 6 & part 2's item 10 are new today.
+
+2026-12-29, recorded by the Quality Manager. **Noted for canon, by HRConvert2's Lead:** canon's `Documentation/CODING_CONVENTIONS.txt` calls itself HRConvert2's, in its *File Information* & *Build Process*, though every product reads it as canon's. A line to correct when canon is in that file, & no reason to open it.

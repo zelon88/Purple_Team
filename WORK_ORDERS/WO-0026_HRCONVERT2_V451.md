@@ -37,6 +37,14 @@ Canon's chat wrote the design in its brief of v5.2.1, under *What cures it*: Tow
 - **Anything in ScanCore's own source.** It is Fable's, under [WI-002](../WI/WI-002_QUALIFIED_MODELS.md), & waits for Fable's quota. If an item cannot be met without it, the Lead stops & tells the Owner & the Quality Manager.
 - **ScanCore writing nothing on the host,** the brief's third row. It can follow whenever somebody wants it.
 - **What v4.5.0's status notes leave for a later version,** under *For the Quality Manager* item 6, unless the Owner adds it. What goes into a version is his.
+- **The findings [REL-HRConvert2-v4.5.0](../RECORDS/RELEASES/REL-HRConvert2-v4.5.0.md) left for the next version,** unless the Owner adds them. Each is Minor or an observation:
+  - 3: the HTML check fails 3.2 on a PDF's row, where two ids appear twice. v4.4.9 fails the same;
+  - 4: test_fallback's 8.3 sees only pairs some pipeline declares both ends of. Its *Limits* says so now;
+  - 5: T-HRCONVERT2-030 has no declared fault;
+  - 6: T-HRCONVERT2-006, the Docker smoke test, has never been seen to fail;
+  - 7: the CHANGELOG names neither of two changed tools.
+
+  4 & 5 are tests that v4.5.1's own proofs lean on.
 
 ## Tests, including the ones that must fail
 

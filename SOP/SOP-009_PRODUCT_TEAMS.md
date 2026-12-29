@@ -1,10 +1,11 @@
 # SOP-009 Product Teams
 
 **ID:** SOP-009
-**Status:** DRAFT
+**Status:** EFFECTIVE
 **Owner:** Justin Grimes (zelon88)
+**Effective:** 2026-12-29, approved by the Owner
 
-**Not in force.** The Owner set the shape of the teams in [MN-0017](../MEETINGS/MN-0017.md), & it takes effect after the release cycle of December 2026, when he approves this procedure. Until then every product is built as [AGENTS.md](../AGENTS.md) says today.
+**In force from 2026-12-29,** approved by the Owner, [MN-0024](../MEETINGS/MN-0024.md). He set the shape of the teams in [MN-0017](../MEETINGS/MN-0017.md). It governs a product from the first version begun once its Lead is seated, HRConvert2 v4.5.1 first, [MN-0023](../MEETINGS/MN-0023.md). Until then a product's one chat does the Builder's part, as Town_Archive's README says.
 
 ## Purpose
 
@@ -20,14 +21,14 @@ A product is built by a team of chats, each in one role, & no chat judges its ow
 | **Inspector** | One release | Its release record, under [WI-003](../WI/WI-003_RELEASE_INSPECTION.md). | Read the Builder's notes before the change & the requirements, or fix what it finds. |
 
 - **Opus 5.5 judges.** The Lead accepts each candidate against its own requirements, & the Quality Manager reads each inspection record before a release. The Builders, Testers & Inspectors work on the model their pin names.
-- **No model judges its own work until the signing is in force too.** Until [ASP-0016](../ASPIRATIONS/ASP-0016_CHAT_IDENTITY_AND_SIGNING.md)'s keys are in force beside these roles, Opus 5.5 inspects what Opus 5.6 builds, as the Owner decided in MN-0022. After that the Inspector is never on an older model than the Builder, as [WI-002](../WI/WI-002_QUALIFIED_MODELS.md) has it, & may be the same model: it is another session, & built nothing ([MN-0011](../MEETINGS/MN-0011.md)).
+- **No model judges its own work.** Opus 5.5 inspects what Opus 5.6 builds, as the Owner decided in [MN-0022](../MEETINGS/MN-0022.md), & no key or signature ends that, [MN-0025](../MEETINGS/MN-0025.md). A pin that let a model inspect its own model's work would relax this control, so it is the Owner's to set, with the Quality Manager's agreement, as the [Quality Manual](../QUALITY_MANUAL.md)'s section 7, *Changing the quality policy*, says of a change that weakens a control.
 - **Canon is HRProprietary's team.** It reconciles the products' kits, as [SOP-004](SOP-004_ORCHESTRATION.md) says, & its Builder changes only Engine files in another product's tree.
 - **ScanCore & HRProtect are Fable's, in every role** but the Quality Manager's, who reads their records & writes none of their code.
 
 ## How a version moves
 
 1. **The Lead writes the requirements,** from the product's one work order & every open record that names the product, as SOP-004 *Who plans* asks. Each says how it will be known to be met. They go in Town_Archive's notes before the Builder starts.
-2. **The Builder plans how to build them,** builds, & tags each candidate. It stops before the full suite & asks the Owner to freeze the design, as SOP-004 *Design freeze* says.
+2. **The Builder plans how to build them,** builds, & marks each candidate with its branch, as Town_Archive's README says, for tags do not push through the sessions' git proxy. It stops before the full suite & asks the Owner to freeze the design, as SOP-004 *Design freeze* says.
 3. **A Tester runs each candidate,** with the run the catalog chooses, below, & hands over what the suites printed, unedited. No failure is passed over, & none is called flaky without the run that shows it.
 4. **The Lead accepts the candidate or sends it back,** naming the requirement each failure or gap misses. It judges from the requirements & the Tester's output, & reads the Builder's notes last.
 5. **The final runs the whole suite once,** on the candidate the Lead accepts, as [SOP-005](SOP-005_RELEASE.md) asks of every version.
@@ -68,4 +69,4 @@ A run the catalog cannot choose, because what changed is in no entry, is the who
 - The [Quality Manual](../QUALITY_MANUAL.md), section 3, names the team's roles, & section 7 adds a pin to what only the Owner decides.
 - [WI-002](../WI/WI-002_QUALIFIED_MODELS.md)'s table becomes the register's pins, & a pin names one model.
 - [WI-003](../WI/WI-003_RELEASE_INSPECTION.md) has the Inspector read the change & the requirements first, & the Builder's notes last.
-- Town_Archive's README takes the Lead's & the Tester's notes, by a pull request of its own.
+- Town_Archive's README takes the Lead's & the Tester's notes, by [its pull request #2](https://github.com/zelon88/Town_Archive/pull/2).

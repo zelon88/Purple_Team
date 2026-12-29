@@ -1,7 +1,7 @@
 # WO-0022 HRConvert2 v4.5.0: what reading it by hand found, & what v4.4.9 left
 
 **ID:** WO-0022
-**Status:** READY
+**Status:** DONE
 **For:** HRConvert2
 **Size:** Large, in small corrections
 **Waits for:** nothing, to begin. The sync waits for canon v5.1.8 to pass its inspection, & canon's five for [WO-0024](WO-0024_CANON_AFTER_V518.md), part 1.
@@ -93,3 +93,5 @@ Each item has shipped, or has an order of its own, & its record is closed.
 2026-12-23, recorded by the Quality Manager. **The version is v4.5.0,** & not v4.4.10, by the Owner: "we've never done a pin like that 4.4.10 I think we should bump to 4.5.0." [SOP-005](../SOP/SOP-005_RELEASE.md) rule 1 has it for every product. What the version holds does not change.
 
 2026-12-23, recorded by the Quality Manager. **B2 is worded again,** because the option it asked for does not work, & part C has the line for a file that is gone. Canon's five are built: `canon/v5.1.9-c2`, & its notes say how each fits. **Parts A & B are built as well,** `hrconvert2/v4.5.0-c1`, but for A13 & what B2 has now. The chat found A13 as it worked.
+
+2026-12-29, recorded by the Quality Manager. **Done,** in HRConvert2 v4.5.0, released on 12/29: `cf130c6`, the v4.5.0 tag, merged by #190 from `6d02cdc`, & passed by [REL-HRConvert2-v4.5.0](../RECORDS/RELEASES/REL-HRConvert2-v4.5.0.md). What changed from the order: B7 went to canon, WO-0024 part 2. B8's answer is that HDRI stays, so no approval was asked. NCR-0061's item 4 waits for ImageMagick. The records still open wait for canon's reconcile or another product, & no longer for this order. HRConvert2's next order is [WO-0026](WO-0026_HRCONVERT2_V451.md).
