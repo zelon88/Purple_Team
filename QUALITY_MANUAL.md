@@ -128,7 +128,7 @@ The Purple Team may not hold a release for anything but evidence of nonconforman
 
 The Owner & the Quality Manager agree on any change to the quality policy, whoever holds each chair. The quality policy is this manual, & any change to an SOP or work instruction that removes or weakens a control.
 
-- Either may propose a change. Neither can make one alone. Both agreements are written down, in a meeting note or in the pull request that makes the change.
+- Either may propose a change. Neither can make one alone. Both agreements are written down, in a meeting note or in the pull request that makes the change. **A merge is not one,** by the Owner's word of 12/30: "Going forward we need explicit written text from the qm and orchestrator in addition to a merged PR." The Orchestrator is the Owner today, section 3. [MN-0030](MEETINGS/MN-0030.md).
 - **If they disagree, the current text stands.** The disagreement is recorded in a meeting note, with each side's reason.
 - The Quality Manager agrees or refuses on evidence & on this manual, never on preference. A refusal names the control the change would weaken.
 - **Replacing the Quality Manager is recorded**, with the reason, in a meeting note. A change one Quality Manager refused is not put to another until that note exists.
