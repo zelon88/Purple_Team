@@ -1405,3 +1405,4 @@ HRProtect v1.1.1's candidate 1 is marked & waits for canon. HOLD-0011 corrects w
 
 -HOLD-0011: candidate 1 does what its list asks & no more. Candidate 9's full pass was never finished, & its README said it was.
 -NCR-0090: HRProtect has the fault, & nothing was found that it reaches.
+-New NCR-0104, Major: HRConvert2's image holds the repository's .git, with the token its build checked out with, which ended with its job.
