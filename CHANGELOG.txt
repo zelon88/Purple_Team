@@ -1406,3 +1406,12 @@ HRProtect v1.1.1's candidate 1 is marked & waits for canon. HOLD-0011 corrects w
 -HOLD-0011: candidate 1 does what its list asks & no more. Candidate 9's full pass was never finished, & its README said it was.
 -NCR-0090: HRProtect has the fault, & nothing was found that it reaches.
 -New NCR-0104, Major: HRConvert2's image holds the repository's .git, with the token its build checked out with, which ended with its job.
+
+--------------------
+COMMIT 12/30/2026
+MN-0029: the Owner approves the aspirations waiting on him, by timing, & the short-straw board goes to Town_Hall.
+
+-ASP-0001 & ASP-0010 come in canon's version after its reconcile. ASP-0014 comes after HRConvert2 v4.5.1's release cycle.
+-ASP-0011: the Clerk keeps the short-straw board in Town_Hall, with the Owner's regular planning.
+-New ASP-0017: weekly & monthly quality checks that do some of the paperwork, as the Owner & the Clerk shaped them.
+-REG-006: CLERK-0001's row gives its session.

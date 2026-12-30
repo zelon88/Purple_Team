@@ -53,7 +53,7 @@ The Quality Manager is pinned to M-001, the dependency approval chat, claim clea
 | BUILD-0007 | Builder | HRConvert2 | Claude Opus 5.6, maximum | 2026-12-29 | `ACTIVE`, seated by the Owner: [MN-0023](../MEETINGS/MN-0023.md), [MN-0027](../MEETINGS/MN-0027.md). Its session is in the first lines of Town_Archive's `NOTES/HRConvert2/v4.5.1/STATUS.md` |
 | DEPS-0001 | Dependency approval | Every product | *to be declared* | *to be declared* | `RETIRED` on 2026-12-25: [MN-0017](../MEETINGS/MN-0017.md), the 2026 Dependency Audit |
 | DEPS-0002 | Dependency approval | Every product | Claude Opus 5.5, maximum, by its notes | 2026-12-25 | `ACTIVE`. Its commits name no model |
-| CLERK-0001 | Clerk | Town_Hall | Claude Opus 5.5, maximum | *to be declared* | `ACTIVE` |
+| CLERK-0001 | Clerk | Town_Hall | Claude Opus 5.5, maximum | 2026-12-25 | `ACTIVE`, by the Owner's word of 12/25, in Town_Hall's charter. `session_01EZy3CdarjrkYVBhKfUBGyz` |
 | CRIER-0001 | Marketing manager | Town_Crier | Claude Sonnet, the latest, extra | *to be declared* | `ACTIVE` |
 
 LEAD-0001 is the first Lead. A Lead is seated by a row here, which the Owner approves by merging.
@@ -67,3 +67,5 @@ LEAD-0001 is the first Lead. A Lead is seated by a row here, which the Owner app
 2026-12-29, recorded by the Quality Manager. **No keys,** [MN-0025](../MEETINGS/MN-0025.md). The Inspector is pinned to M-003, Opus 5.5, with nothing that waits for a signing, & M-006 retires. M-005 qualifies by a release it builds under SOP-009.
 
 2026-12-29, recorded by the Quality Manager. **BUILD-0007 is seated,** by the Owner on 12/29, on Claude Opus 5.6 at maximum effort, & declared its session in the first lines of its status notes. HRConvert2 v4.5.1 is the release M-005 qualifies by.
+
+2026-12-30, recorded by the Quality Manager. **CLERK-0001's row gives its session & its day,** [MN-0029](../MEETINGS/MN-0029.md). Its commits to Town_Hall since 12/25 are by "Clerk CLERK-0001 (Claude Opus 5.5)" & name that session. They name no effort, which SOP-009 *Who a chat is* also asks.
