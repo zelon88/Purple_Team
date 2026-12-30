@@ -1398,3 +1398,10 @@ MN-0028: HRProtect v1.0.1 & v1.1.0 merge into v1.1.1, & v1.1.2 is the release. T
 -New NCR-0102, Major: one folder the sweep cannot open makes every page fail, until an administrator opens it.
 -New NCR-0103, Major: three faults of v4.5.0's that v4.5.1's second bite corrects: Dia's icon over a user's picture, streams a request no longer watches, & a sandbox that outlives its starter.
 -NCR-0101 notes that NCR-0098's advisory covers it.
+
+--------------------
+COMMIT 12/30/2026
+HRProtect v1.1.1's candidate 1 is marked & waits for canon. HOLD-0011 corrects what it said of candidate 9.
+
+-HOLD-0011: candidate 1 does what its list asks & no more. Candidate 9's full pass was never finished, & its README said it was.
+-NCR-0090: HRProtect has the fault, & nothing was found that it reaches.
