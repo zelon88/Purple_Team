@@ -1355,3 +1355,15 @@ MN-0027: HRConvert2 v4.5.1's scope is the Owner's, he approves its Lead's four d
 -The Owner's standing word: a container started with no sandbox refuses, & says why, & nothing routes around it. The Quality Manager's reading of it is in BUILD-0007's prompt, for him to correct.
 -WO-0026 is IN PROGRESS, & it & NCR-0094 note the Owner's word.
 -TR-HRConvert2 names its smoke set, as HRConvert2's Lead chose it.
+
+--------------------
+COMMIT 12/29/2026
+HRConvert2 v4.5.1's first bite confirms NCR-0094 & finds three faults in v4.5.0 & canon. The Owner settles what a refusal says.
+
+-NCR-0094 is confirmed by HRConvert2's Builder: in a group, the listener ends a scan part way, an infected file goes unnamed, & the next step is given the report. It stays Major, & fails safe. No suite ran a workflow.
+-New NCR-0095, Minor: two requests that sweep the same expired session at once can end one with a fatal error.
+-New NCR-0096, Major: where the listener runs, as shipped, an operation is ended about three minutes after it starts.
+-New NCR-0097, Major: ClamAV alone calls an encrypted archive clean, & a file a scanner named as infected before it failed was reported as not scanned.
+-NCR-0090 notes what the new test shows on v4.5.0 & on the bite.
+-MN-0027 notes the Owner's rule for a refusal: the command line & the log name the fix, & each error's description names the setting as a workaround, what it exposes, & whether it releases that conversion at all.
+-REG-006: BUILD-0007 is seated.
