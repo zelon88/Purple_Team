@@ -104,9 +104,21 @@ python3 TOOLS/release_gate.py <Product> <version> [--pr-body <file>] [--purple-t
 
 Checks that a release may be merged: its release record says PASS, or its hold is released by a written concession that names the commit held; no hold is open; the tree the pull request would put on the default branch is the one the record's last decision names; & the release pull request's checklist is ticked with the Owner's acceptance written in their own words. In the workflow it reads that tree from GitHub's test merge of the pull request, so the workflow passes nothing for it. Elsewhere `--tree` gives it, & without it the tree is not checked, & the tool says so. [`templates/`](templates) holds the pull request template & the workflow a product repository copies to run it.
 
+## weekly_lists.py
+
+```
+python3 TOOLS/weekly_lists.py [repository] [--today YYYY-MM-DD] [--tags FILE]
+```
+
+The Monday lists of SOP-006 *Weekly & monthly*, in Markdown: open records whose last word leaves something to the Owner; open NCRs, holds & CAPAs, & work orders in progress, with no dated note for 14 days; calibrations that expire within 60 days, or have; & tags with no passing release record, & passing release records with no tag. It reads each product's tags with `git ls-remote`, or from `--tags`, a file of `<Product> <tag>` lines, for the negative tests. It changes nothing, & exits 1 when any list holds something, which the Monday run does not fail on.
+
+- **Waiting** is found by the words our records use: "the Owner's to say", "for the Owner to decide", "waits on the Owner", "awaiting the Owner" & "To the Owner", in a record's last dated note, or the whole record where it has none. A header's field is not read. Write the Owner's word in a dated note after it, & the record leaves the list.
+- **Passing** is a release record whose last **Result:** is PASS, or a version a released hold names.
+- **A missing tag is explained** where its release record says "no tag for this release", "No tag is planned" or "**Tag:** none", or where it, or any record or meeting that names the product, says "no tag for v1.2.3", "v1.2.3 was never tagged" or "v1.2.3's tag is superseded".
+
 ## Automation
 
-`.github/workflows/checks.yml` runs the embargo check, the negative tests, the link check, the record check, the document check & the dependency register's own check on every push & pull request. It runs the drift check every Monday, & holds each product's approvals to the register with it, & on demand from the Actions tab. It uses no third party action, not even `actions/checkout`: every step is git & Python against public repositories.
+`.github/workflows/checks.yml` runs the embargo check, the negative tests, the link check, the record check, the document check & the dependency register's own check on every push & pull request. It runs the drift check every Monday, & holds each product's approvals to the register with it, & on demand from the Actions tab. The Monday run also shows the weekly lists in its summary, & does not fail on them. It uses no third party action, not even `actions/checkout`: every step is git & Python against public repositories.
 
 ## Negative tests
 

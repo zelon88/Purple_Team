@@ -47,3 +47,5 @@ At 17:49 EST the Owner took the name **HRDyno** & asked for the order: [WO-0014]
 - **The questions.** `Example/HRConvert2` goes, in the last part. The terminal comes first & the buttons after. It follows WO-0012, & a chat of its own builds it, in canon's repository.
 
 2026-12-23, recorded by the Quality Manager. **Part 1 is built,** & waits for the Owner's freeze. [WO-0021](../WORK_ORDERS/WO-0021_CANON_NEXT.md) brings it into canon.
+
+2026-12-30, recorded by the Quality Manager. **Part 1 shipped in canon v5.2.1,** which [REL-HRProprietary-v5.2.1](../RECORDS/RELEASES/REL-HRProprietary-v5.2.1.md) passed. Part 2, the bench in a terminal, is still [WO-0014](../WORK_ORDERS/WO-0014_HRDYNO.md)'s.

@@ -1,7 +1,7 @@
 # ASP-0017 Weekly & monthly quality checks that do some of the paperwork
 
 **ID:** ASP-0017
-**Status:** SHAPED
+**Status:** DONE
 **Product:** Purple_Team, with Town_Hall
 **Answers:** [NCR-0084](../RECORDS/NCR/NCR-0084.md)'s missing check, that no product has two versions unreleased at once; & records that wait on the Owner unseen
 **Discussion:** Town_Hall's `PLANNER.md`, D18, & its journal of 12/30, on the Clerk's branch `clerk/2026-12-29-b`. [MN-0029](../MEETINGS/MN-0029.md)
@@ -35,3 +35,12 @@ It fits as the Clerk shaped it, & is Small: one section in SOP-006, & one report
 3. **What the machine can read.** The Monday run reads Purple_Team & the products' public tags. Town_Archive is private, so the check for two unreleased versions stays the Clerk's.
 
 ## As built
+
+2026-12-30, recorded by the Quality Manager. **Built, by the Owner's "Yes" of 2:49 PM EST** to building the Monday checks now, & starting the monthly sessions once HRConvert2 v4.5.1 ships:
+
+- **SOP-006 has its section,** *Weekly & monthly*, as the Clerk shaped it. It changes nothing else.
+- **[`TOOLS/weekly_lists.py`](../TOOLS/weekly_lists.py), T-PURPLE-012,** makes the four lists, & the Monday run of `checks.yml` shows them in its summary. They warn, & never fail the run.
+- **The three things to settle,** as built. 1: the Clerk reads the lists into the planner, & anyone may run the tool for them. 2: waiting on the Owner is found by five phrases our records use, which the tool's page names. 3: as conceived, two unreleased versions are the Clerk's to name.
+- **One change from the Clerk's shape:** a work order in progress is quiet when it has no dated note for 14 days, & not no commit. Its commits are in the products & Town_Archive, which the Monday run does not read.
+- **Its first run,** on 2026-12-30, lists NCR-0099 as waiting on the Owner, & nothing else, once the faults it found in itself & in three records were corrected. T-PURPLE-012 says which.
+- **Still to start:** the Clerk's weekly part, at the Owner's word to the Clerk, & the first monthly session, once v4.5.1 ships.

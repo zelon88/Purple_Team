@@ -1415,3 +1415,14 @@ MN-0029: the Owner approves the aspirations waiting on him, by timing, & the sho
 -ASP-0011: the Clerk keeps the short-straw board in Town_Hall, with the Owner's regular planning.
 -New ASP-0017: weekly & monthly quality checks that do some of the paperwork, as the Owner & the Clerk shaped them.
 -REG-006: CLERK-0001's row gives its session.
+
+--------------------
+COMMIT 12/30/2026
+ASP-0017's Monday lists are built: what waits on the Owner, what has gone quiet, calibrations near expiry, & tags that do not match their release records.
+
+-New TOOLS/weekly_lists.py, T-PURPLE-012, with 15 negative tests. checks.yml runs it each Monday & shows the lists in its summary. They warn, & never fail the run.
+-SOP-006: new section, Weekly & monthly. The Monday lists, the Clerk's weekly sweep, & once HRConvert2 v4.5.1 ships, a monthly session for loose ends & one aspiration.
+-ASP-0017 is DONE. NCR-0084 notes the Clerk's weekly check for two unreleased versions.
+-NCR-0102 & NCR-0104 note the Owner's word: v4.5.1 takes both. ASP-0013 notes that HRDyno's part 1 shipped in canon v5.2.1.
+-New NCR-0105, Minor: every start of HRConvert2's container writes an error where nothing is wrong. v4.5.1 corrects it, as R17.
+-REG-006: CRIER-0001's row gives its model, session & day.

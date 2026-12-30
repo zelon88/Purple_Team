@@ -53,3 +53,25 @@ This is not redundant with the checkers. Two checks exist only because a manual 
 - **Whoever reads writes the record.** Where a product chat makes the pass, it writes it from its notes, in the pull request that brings its release's register entries, with every finding in it. The Inspector sees that the record is there, & holds what it says was fixed to the diff. ([NCR-0022](../RECORDS/NCR/NCR-0022.md) item 1.)
 - [`REGISTERS/HAND_INSPECTION.md`](../REGISTERS/HAND_INSPECTION.md) keeps the rotation, so coverage builds up over time & the component inspected longest ago is next.
 - A finding that a tool could have caught becomes a proposal for that tool.
+
+## Weekly & monthly
+
+Small upkeep between the rounds above, so loose ends are found while they are small. [ASP-0017](../ASPIRATIONS/ASP-0017_WEEKLY_AND_MONTHLY_CHECKS.md).
+
+**Each Monday, by machine, at no quota.** The Monday run of [`checks.yml`](../.github/workflows/checks.yml) shows four lists in its summary, from [`TOOLS/weekly_lists.py`](../TOOLS/weekly_lists.py). They warn, & never fail the run. Anyone may run the tool for the same lists.
+
+- Open records whose last word leaves something to the Owner.
+- Open NCRs, holds & CAPAs, & work orders in progress, with no dated note for 14 days.
+- Calibrations that expire within 60 days, or have.
+- Tags with no passing release record, & passing releases with no tag & no record that says why.
+
+**Each week, by the Clerk,** in Town_Hall: the lists go into the Owner's planner, so he looks in one place. The planner is swept from the tags & records, & any product with two versions unreleased at once in Town_Archive is named.
+
+**Each month, once HRConvert2 v4.5.1 has shipped, one session** of the Quality Manager, or of a fresh chat on its pin:
+
+- It reads the weekly lists, walks Purple_Team for loose ends, & hands the Owner one list of at most ten.
+- Each item becomes a small pull request or a work order.
+- It changes no SOP, WI or QM-001. A rule it would change goes to the Owner as a pull request of its own.
+- It has the quota the Owner sets for it, & stops & reports when that is spent.
+
+**Each month, one aspiration** moves one stage, or a new one is written. Nothing is built in that slot.

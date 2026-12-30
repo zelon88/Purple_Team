@@ -1,6 +1,7 @@
 # Purple Team checks.
 # Runs the repository's own checks on every push & pull request, the cross-repository
-# drift check every Monday & on demand, & the publish check every day & on demand.
+# drift check & the weekly lists every Monday & on demand, & the publish check every day
+# & on demand.
 # No third party action is used, not even actions/checkout. Every step is a shell command
 # against public repositories, so nothing outside GitHub's runner & git is trusted.
 
@@ -66,6 +67,25 @@ jobs:
             python3 purple_team/TOOLS/approval_check.py "$repo" "clones/$repo" || failed=1
           done
           exit "$failed"
+
+  weekly:
+    name: Weekly lists, what waits & what goes quiet
+    if: github.event.schedule == '17 9 * * 1' || github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Fetch this commit
+        run: |
+          git init -q purple_team
+          git -C purple_team fetch -q --depth 1 "$GITHUB_SERVER_URL/$GITHUB_REPOSITORY" "$GITHUB_SHA"
+          git -C purple_team checkout -q FETCH_HEAD
+      - name: The lists, which warn & never fail the run
+        run: |
+          set +e
+          python3 purple_team/TOOLS/weekly_lists.py purple_team > lists.md
+          code=$?
+          cat lists.md
+          cat lists.md >> "$GITHUB_STEP_SUMMARY"
+          [ "$code" -le 1 ]
 
   publish:
     name: Releases reached Docker Hub
