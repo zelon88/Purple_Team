@@ -1381,3 +1381,11 @@ Three public issues on HRConvert2 are recorded. One is Critical: replacing the c
 
 -New NCR-0098, Critical, from HRConvert2 #193: a new container installs the image's default config.php over the one on the data volume, so authentication is off & anyone may register. The documents say config.php on a volume is kept.
 -New NCR-0099, Minor, from HRConvert2 #191 & #192: German strings that say the wrong thing, & tooltips whose word order is fixed in code.
+
+--------------------
+COMMIT 12/30/2026
+The Quality Manager answers HRConvert2's Lead: two new NCRs, NCR-0098's advisory, & NCR-0048 stays open.
+
+-New NCR-0100, Major: the sweep can remove a session while an operation in it still runs. v4.5.1's R12.4 corrects it.
+-New NCR-0101, Major: installing a whole release over a server puts its default config.php back, & opens a closed server. It is NCR-0098's mechanism, by an administrator's hand.
+-NCR-0098: v4.5.1 takes it as R14, & its advisory is drafted for the Owner. NCR-0048 closes once v4.5.1 ships. WO-0026 notes R14 & the Lead's decisions 5 to 8.
