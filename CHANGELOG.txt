@@ -1367,3 +1367,4 @@ HRConvert2 v4.5.1's first bite confirms NCR-0094 & finds three faults in v4.5.0 
 -NCR-0090 notes what the new test shows on v4.5.0 & on the bite.
 -MN-0027 notes the Owner's rule for a refusal: the command line & the log name the fix, & each error's description names the setting as a workaround, what it exposes, & whether it releases that conversion at all.
 -REG-006: BUILD-0007 is seated.
+-The Owner adds NCR-0095, NCR-0096 & NCR-0097 to HRConvert2 v4.5.1, & WO-0026 & each record say so.
