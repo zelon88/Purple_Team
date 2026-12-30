@@ -3,7 +3,7 @@
 **Product:** none. These are this repository's own instruments.
 **Repository:** https://github.com/zelon88/Purple_Team
 **Owning chat:** the Quality Manager's
-**Last updated:** 2026-12-23
+**Last updated:** 2026-12-30
 
 Registered under [SOP-007](../../SOP/SOP-007_TEST_AND_TOOL_REGISTRATION.md), for [NCR-0015](../../RECORDS/NCR/NCR-0015.md) item 2. The Purple Team holds the products' tools to this register, so its own are held to it too.
 
@@ -26,6 +26,7 @@ A tool here is the copy in this repository at the commit that is read. Git keeps
 | T-PURPLE-009 | `TOOLS/cell/cell.sh`, with `fetch.sh` | Harness | CALIBRATED | 2028-01-01 |
 | T-PURPLE-010 | `TOOLS/cell/inspect.py`, with `TOOLS/cell/inside/` | Harness | CALIBRATED | 2028-01-01 |
 | T-PURPLE-011 | `TOOLS/document_check.py` | Checker | CALIBRATED | 2028-01-01 |
+| T-PURPLE-012 | `TOOLS/weekly_lists.py` | Reader | CALIBRATED | 2028-01-01 |
 
 ## T-PURPLE-001 to 007, & 011 The checkers
 
@@ -85,3 +86,14 @@ A tool here is the copy in this repository at the commit that is read. Git keeps
 - **Status:** CALIBRATED on 2026-12-23, by the Quality Manager. Expires 2028-01-01.
 - **2026-12-25:** tried in use on its first two inspections, canon v5.2.1's & HRConvert2 v4.5.0's, [MN-0021](../../MEETINGS/MN-0021.md). Until both have seen it do what its page says, a row it gives is evidence, & never the verdict alone.
 - **2026-12-29:** both trials are done, & neither saw it do all its page says: [NCR-0091](../../RECORDS/NCR/NCR-0091.md), & [REL-HRConvert2-v4.5.0](../../RECORDS/RELEASES/REL-HRConvert2-v4.5.0.md) Findings 1 & 2. A row it gives stays evidence, & never the verdict alone, until they are corrected & it is tried again.
+
+## T-PURPLE-012 `weekly_lists.py`
+
+- **Measures:** nothing that passes or fails. It lists what the records let slip: what waits on the Owner, what has gone quiet, calibrations near their expiry, & tags & release records that do not match. SOP-006 *Weekly & monthly*, [ASP-0017](../../ASPIRATIONS/ASP-0017_WEEKLY_AND_MONTHLY_CHECKS.md).
+- **Run:** `python3 TOOLS/weekly_lists.py [repository] [--today YYYY-MM-DD] [--tags FILE]`. `checks.yml` runs it each Monday, & shows the lists in the run's summary.
+- **Needs:** Python 3 & git. It reads the products' tags from GitHub, or from `--tags`.
+- **Can fail:** 15 negative tests. Each list fills when its fault is planted, & empties when the fault is answered as our records answer it: the Owner's word written after, a hold released, a record that says why a version has no tag. A header's field, & another product's words, do not empty it.
+- **Seen on our records:** on 2026-12-30 it lists NCR-0099 as waiting on the Owner, & nothing else. Its first run had listed ten tags & five records. Four causes were the tool's, & are corrected: it read a release record's first result & not its last, counted no released hold, read no record for why a version has no tag, & read a header's field as a record's last word. Three were the records': NCR-0102 & NCR-0104 lacked the Owner's word of 12/30, & ASP-0013 that its part 1 shipped in canon v5.2.1. Each is noted.
+- **Twin:** the monthly session of SOP-006, which walks Purple_Team by hand with the lists beside it, once it starts.
+- **Limits:** it reads words, not meaning. A record that leaves the Owner a question in other words is not listed as waiting. A work order's commits are in the products & Town_Archive, which it does not read, so a work order is quiet when its notes are. Two versions of one product unreleased at once are in Town_Archive, & are the Clerk's to name.
+- **Status:** CALIBRATED on 2026-12-30, by the Quality Manager, Claude Opus 5.5. Expires 2028-01-01.

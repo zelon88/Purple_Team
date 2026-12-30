@@ -587,6 +587,97 @@ expectSaying 1 "documents: an order the README calls done, & is not, fails" "Its
 
 expectSaying 2 "documents: a folder that is not this repository exits 2" "name the root of this repository" $M "$WORK/product"
 
+# weekly_lists.py: each Monday list fills when its fault is planted, & a tree with nothing to say lists nothing.
+WL="python3 $TOOLS/weekly_lists.py"
+DAY="2026-12-30"
+makeWeekly() {
+  rm -rf "$WORK/weekly"
+  mkdir -p "$WORK/weekly/RECORDS/NCR" "$WORK/weekly/RECORDS/HOLDS" "$WORK/weekly/RECORDS/CAPA" "$WORK/weekly/RECORDS/RELEASES" \
+    "$WORK/weekly/WORK_ORDERS" "$WORK/weekly/ASPIRATIONS" "$WORK/weekly/REGISTERS/TOOLS"
+  cat > "$WORK/weekly/RECORDS/NCR/NCR-0001.md" <<'EOF'
+# NCR-0001 A fault
+
+**ID:** NCR-0001
+**Status:** OPEN
+**Opened:** 2026-12-20
+
+## Correction
+
+Not yet ordered.
+
+2026-12-28, recorded by the Quality Manager. **v1.0.1 takes it.**
+EOF
+  cat > "$WORK/weekly/WORK_ORDERS/WO-0001_NEXT.md" <<'EOF'
+# WO-0001 The next version
+
+**ID:** WO-0001
+**Status:** IN PROGRESS
+
+2026-12-29, recorded by the Quality Manager. Handed to a chat.
+EOF
+  cat > "$WORK/weekly/RECORDS/RELEASES/REL-App-v1.0.0.md" <<'EOF'
+# REL-App-v1.0.0 Release record
+
+**Result:** HOLD, [HOLD-0001](../HOLDS/HOLD-0001.md)
+**Result:** PASS, on re-inspection
+EOF
+  cat > "$WORK/weekly/RECORDS/HOLDS/HOLD-0001.md" <<'EOF'
+# HOLD-0001 Held
+
+**Status:** RELEASED: CORRECTED
+**Product:** App v1.0.0: its first final
+EOF
+  printf '| ID | Tool | Kind | Status | Expires |\n| :--- | :--- | :--- | :--- | :--- |\n| T-APP-001 | `check.py` | Checker | CALIBRATED | 2028-01-01 |\n' > "$WORK/weekly/REGISTERS/TOOLS/TR-App.md"
+  printf 'App v1.0.0\n' > "$WORK/weekly/tags.txt"
+}
+weekly() { $WL "$WORK/weekly" --today "$DAY" --tags "$WORK/weekly/tags.txt"; }
+
+makeWeekly
+expectSaying 0 "weekly: a tree with nothing to say lists nothing" "Waiting on the Owner: 0" weekly
+
+makeWeekly; printf '\n2026-12-29, recorded by the Quality Manager. Which version takes it is the Owner'"'"'s to say.\n' >> "$WORK/weekly/RECORDS/NCR/NCR-0001.md"
+expectSaying 1 "weekly: a record whose last word leaves it to the Owner is listed" "| NCR-0001 | NCR | OPEN | Which version takes it" weekly
+
+printf '\n2026-12-30, recorded by the Quality Manager. **v1.0.1 takes it,** by the Owner'"'"'s word.\n' >> "$WORK/weekly/RECORDS/NCR/NCR-0001.md"
+expectSaying 0 "weekly: the Owner's word written after it takes the record off the list" "Waiting on the Owner: 0" weekly
+
+makeWeekly; printf '**Answers:** what waits for the Owner unseen\n' >> "$WORK/weekly/WORK_ORDERS/WO-0001_NEXT.md"
+expectSaying 0 "weekly: a header's field that names the Owner is not read as waiting" "Waiting on the Owner: 0" weekly
+
+makeWeekly; sed -i 's/^2026-12-28,/2026-12-01,/; s/^\*\*Opened:\*\* 2026-12-20/**Opened:** 2026-11-20/' "$WORK/weekly/RECORDS/NCR/NCR-0001.md"
+expectSaying 1 "weekly: an open NCR with no dated note for 14 days is listed" "| NCR-0001 | NCR | OPEN | 2026-12-01 | 29 |" weekly
+
+makeWeekly; sed -i 's/^2026-12-29,/2026-12-10,/' "$WORK/weekly/WORK_ORDERS/WO-0001_NEXT.md"
+expectSaying 1 "weekly: a work order in progress with no dated note for 14 days is listed" "| WO-0001 | Work order | IN PROGRESS | 2026-12-10 | 20 |" weekly
+
+makeWeekly; sed -i 's/| CALIBRATED | 2028-01-01 |/| CALIBRATED | 2027-01-20 |/' "$WORK/weekly/REGISTERS/TOOLS/TR-App.md"
+expectSaying 1 "weekly: a calibration that expires within 60 days is listed" "| T-APP-001 | TR-App | CALIBRATED | 2027-01-20 |" weekly
+
+makeWeekly; printf 'App v1.0.1\n' >> "$WORK/weekly/tags.txt"
+expectSaying 1 "weekly: a tag no release record passes is listed" "| App | v1.0.1 | tagged, & no release record passes it" weekly
+
+makeWeekly; sed -i '/^\*\*Result:\*\* PASS/d' "$WORK/weekly/RECORDS/RELEASES/REL-App-v1.0.0.md"; sed -i 's/RELEASED: CORRECTED/OPEN/' "$WORK/weekly/RECORDS/HOLDS/HOLD-0001.md"
+expectSaying 1 "weekly: a tag whose record holds it, & whose hold is open, is listed" "| App | v1.0.0 | tagged, & no release record passes it" weekly
+
+makeWeekly; sed -i '/^\*\*Result:\*\* PASS/d' "$WORK/weekly/RECORDS/RELEASES/REL-App-v1.0.0.md"
+expectSaying 0 "weekly: a tag whose hold was released counts as passed" "Tags & release records that do not match: 0" weekly
+
+makeWeekly; : > "$WORK/weekly/tags.txt"
+expectSaying 1 "weekly: a passed release with no tag is listed" "| App | v1.0.0 | it passed, & it has no tag" weekly
+
+printf '\n2026-12-29, recorded by the Quality Manager. The Owner plans no tag for v1.0.0.\n' >> "$WORK/weekly/RECORDS/RELEASES/REL-App-v1.0.0.md"
+expectSaying 0 "weekly: a record that says why it has no tag is not listed" "Tags & release records that do not match: 0" weekly
+
+makeWeekly; : > "$WORK/weekly/tags.txt"; mkdir -p "$WORK/weekly/MEETINGS"
+printf '# MN-0001 A meeting\n\n1. App: v1.0.0'"'"'s tag is superseded by v1.0.1'"'"'s.\n' > "$WORK/weekly/MEETINGS/MN-0001.md"
+expectSaying 0 "weekly: a meeting that names the product & says why explains a missing tag" "Tags & release records that do not match: 0" weekly
+
+sed -i 's/App: /Other: /' "$WORK/weekly/MEETINGS/MN-0001.md"
+expectSaying 1 "weekly: words about another product's version explain nothing" "| App | v1.0.0 | it passed, & it has no tag" weekly
+
+mkdir -p "$WORK/notrepo"
+expectSaying 2 "weekly: a folder that is not this repository exits 2" "Name the root of this repository" $WL "$WORK/notrepo"
+
 echo
 echo "$PASS passed, $FAIL failed."
 [ "$FAIL" = 0 ]
