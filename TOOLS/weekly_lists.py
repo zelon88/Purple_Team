@@ -3,7 +3,8 @@
 #
 # Four lists, read from this repository & the products' public tags:
 #   1. records whose last word leaves something to the Owner;
-#   2. open NCRs, holds & CAPAs, & work orders in progress, with no dated note for 14 days;
+#   2. open NCRs, holds, CAPAs & audits, & work orders in progress, with no dated note
+#      for 14 days. A heading that starts with a date, as audits write theirs, is a dated note;
 #   3. calibrations in the tool registers that expire within 60 days, or have;
 #   4. tags with no passing release record, & passing release records with no tag.
 #      A hold released by correction or by concession counts as passing. A missing tag
@@ -30,12 +31,14 @@ import re
 import subprocess
 import sys
 
-DATED_NOTE = re.compile(r'^(\d{4}-\d{2}-\d{2}), ')
+DATED_NOTE = re.compile(r'^(?:#{2,6} )?(\d{4}-\d{2}-\d{2})(?:, |:|\s*$)')
 HEADER_DATE = re.compile(r'^\*\*[A-Za-z ]+:\*\*\s*(\d{4}-\d{2}-\d{2})\b')
 STATUS = re.compile(r'^\*\*Status:\*\*\s*([A-Z][A-Z ]*[A-Z])')
 TITLE = re.compile(r'^# (\S+)\s+(.*)')
 FIELD = re.compile(r'^\*\*[A-Za-z ,&]+:\*\*')
 HOLD_PRODUCT = re.compile(r'^\*\*Product:\*\*\s*([A-Za-z0-9_]+)[^\n]*?\bv(\d+(?:\.\d+)+)')
+# A sentence ends at . ! or ?, & at as many as three closing quotes, brackets or bold marks after it.
+SENTENCE_END = re.compile('|'.join(r'(?<=[.!?]' + r'["\'\u201d\u2019)\]*]' * count + r')\s+' for count in range(4)) + r'|\n')
 WAITING = [
     re.compile(r"\bthe Owner's to (say|decide|choose|set)\b"),
     re.compile(r"\bfor the Owner to (decide|say|choose|approve|set)\b"),
@@ -60,6 +63,7 @@ KINDS = [
     ('NCR', 'RECORDS/NCR', 'NCR-', {'OPEN'}, True),
     ('Hold', 'RECORDS/HOLDS', 'HOLD-', {'OPEN'}, True),
     ('CAPA', 'RECORDS/CAPA', 'CAPA-', {'OPEN'}, True),
+    ('Audit', 'RECORDS/AUDITS', 'AUD-', {'OPEN'}, True),
     ('Work order', 'WORK_ORDERS', 'WO-', {'READY', 'IN PROGRESS'}, False),
     ('Aspiration', 'ASPIRATIONS', 'ASP-', {'IDEA', 'SHAPED', 'READY'}, False),
 ]
@@ -127,7 +131,7 @@ def waitingSentence(text):
     """The first sentence of a record's last word that leaves something to the Owner.
     A header's field, such as **Answers:**, describes the record & is not read."""
     prose = '\n'.join(line for line in text.splitlines() if not FIELD.match(line))
-    for sentence in re.split(r'(?<=[.!?])\s+|\n', prose):
+    for sentence in SENTENCE_END.split(prose):
         if any(pattern.search(sentence) for pattern in WAITING):
             return sentence.replace('**', '').strip().lstrip('-* ').strip()
     return None
@@ -313,7 +317,7 @@ def main():
             'Open records whose last word leaves something to the Owner. Bring each to him, or write down his word.', '']
     out += table(['Record', 'Kind', 'Status', 'Its last word'], waiting) if waiting else ['None.']
     out += ['', '## Gone quiet: %d' % len(quiet), '',
-            'Open NCRs, holds & CAPAs, & work orders in progress, with no dated note for %d days. Note where each stands, or close it.' % options.quiet_days, '']
+            'Open NCRs, holds, CAPAs & audits, & work orders in progress, with no dated note for %d days. Note where each stands, or close it.' % options.quiet_days, '']
     out += table(['Record', 'Kind', 'Status', 'Last dated', 'Days'], quiet) if quiet else ['None.']
     out += ['', '## Calibrations that expire within %d days, or have: %d' % (options.expiry_days, len(expiring)), '',
             'Calibrate each again under SOP-007 before it expires, or say why it may lapse.', '']

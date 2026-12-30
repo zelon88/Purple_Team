@@ -675,6 +675,27 @@ expectSaying 0 "weekly: a meeting that names the product & says why explains a m
 sed -i 's/App: /Other: /' "$WORK/weekly/MEETINGS/MN-0001.md"
 expectSaying 1 "weekly: words about another product's version explain nothing" "| App | v1.0.0 | it passed, & it has no tag" weekly
 
+makeWeekly; mkdir -p "$WORK/weekly/RECORDS/AUDITS"
+cat > "$WORK/weekly/RECORDS/AUDITS/AUD-0001_A_LOOK.md" <<'EOF'
+# AUD-0001 A look at something
+
+**ID:** AUD-0001
+**Status:** OPEN
+**Date:** 2026-12-01
+
+## Findings
+
+**F1. A rule "binds no one."** Whether it binds is the Owner's to say. Nothing else waits.
+EOF
+expectSaying 1 "weekly: an open audit that leaves a finding to the Owner is listed, by its own sentence" "| AUD-0001 | Audit | OPEN | Whether it binds is the Owner's to say. |" weekly
+expectSaying 1 "weekly: an open audit with no dated note for 14 days is listed" "| AUD-0001 | Audit | OPEN | 2026-12-01 | 29 |" weekly
+
+printf '\n## 2026-12-28: the Owner'"'"'s word\n\nHe ruled that it binds.\n' >> "$WORK/weekly/RECORDS/AUDITS/AUD-0001_A_LOOK.md"
+expectSaying 0 "weekly: an audit's dated heading is a dated note, & starts its last word" "Gone quiet: 0" weekly
+
+sed -i 's/^\*\*Status:\*\* OPEN/**Status:** CLOSED/; /^## 2026-12-28/,$d' "$WORK/weekly/RECORDS/AUDITS/AUD-0001_A_LOOK.md"
+expectSaying 0 "weekly: a closed audit is not listed" "Waiting on the Owner: 0" weekly
+
 mkdir -p "$WORK/notrepo"
 expectSaying 2 "weekly: a folder that is not this repository exits 2" "Name the root of this repository" $WL "$WORK/notrepo"
 

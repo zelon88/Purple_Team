@@ -1,7 +1,7 @@
 # AUD-0006 Canon against the control
 
 **ID:** AUD-0006
-**Status:** OPEN
+**Status:** CLOSED
 **Date:** 2026-12-24
 **Auditor:** Claude Fable 5.2 at maximum effort, chosen by the Owner. [WI-002](../../WI/WI-002_QUALIFIED_MODELS.md)'s floor for canon is Opus 5.5 or greater.
 **Scope:** Three releases of HRProprietary, canon. The control, v5.1.6, the last canon release built & inspected on Opus 5.5 alone. v5.1.7, released, which Opus 5.5 built to the final that was held, `c003eb5` in Town_Archive, & Opus 5.6 from candidate 9 to the final. v5.2.1, not released, which is v5.1.8 & the corrections built after it as one version, all built after canon's chat moved to Opus 5.6 on 12/22. By the Owner's word.
@@ -381,3 +381,4 @@ Each answers one of the three questions, or is something they turned up. None sa
 
 **F7. The last commit of v5.2.1 changes labels, but for 7 lines of words in the changelog & `README.txt`.** The section above has them.
 
+2026-12-30, recorded by the Quality Manager. **Closed.** It answered the Owner's three questions, & he had it in #135, which he merged at 8:50 AM EST on 12/24. HOLD-0012's first ground rests on it. **F6's question was answered by what followed:** Bubblewrap & Prlimit were audited again in #139, which the Owner merged at 4:36 AM EST on 12/25, & their approvals cover a sandbox that shares the container's `/proc`, HOLD-0012's second ground. The Monday lists had named F6 as waiting on the Owner.

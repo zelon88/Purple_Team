@@ -61,7 +61,7 @@ Small upkeep between the rounds above, so loose ends are found while they are sm
 **Each Monday, by machine, at no quota.** The Monday run of [`checks.yml`](../.github/workflows/checks.yml) shows four lists in its summary, from [`TOOLS/weekly_lists.py`](../TOOLS/weekly_lists.py). They warn, & never fail the run. Anyone may run the tool for the same lists.
 
 - Open records whose last word leaves something to the Owner.
-- Open NCRs, holds & CAPAs, & work orders in progress, with no dated note for 14 days.
+- Open NCRs, holds, CAPAs & audits, & work orders in progress, with no dated note for 14 days.
 - Calibrations that expire within 60 days, or have.
 - Tags with no passing release record, & passing releases with no tag & no record that says why.
 
