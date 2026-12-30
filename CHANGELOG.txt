@@ -1426,3 +1426,12 @@ ASP-0017's Monday lists are built: what waits on the Owner, what has gone quiet,
 -NCR-0102 & NCR-0104 note the Owner's word: v4.5.1 takes both. ASP-0013 notes that HRDyno's part 1 shipped in canon v5.2.1.
 -New NCR-0105, Minor: every start of HRConvert2's container writes an error where nothing is wrong. v4.5.1 corrects it, as R17.
 -REG-006: CRIER-0001's row gives its model, session & day.
+
+--------------------
+COMMIT 12/30/2026
+The Monday lists take in audits, at the Clerk's ask.
+
+-TOOLS/weekly_lists.py lists open audits that wait on the Owner or go quiet, as it does NCRs, holds & CAPAs. A heading that starts with a date counts as a dated note, as audits write theirs. A sentence ends after closing quotes & bold marks too.
+-Four negative tests more, 153 in all. T-PURPLE-012 & TOOLS/README.md say what changed.
+-SOP-006 Weekly & monthly names audits in its second list.
+-AUD-0006 is closed. The Owner had it in #135, & #139's audit of Bubblewrap answered its F6. The lists had named it as waiting on him.
