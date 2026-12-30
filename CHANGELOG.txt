@@ -1389,3 +1389,12 @@ The Quality Manager answers HRConvert2's Lead: two new NCRs, NCR-0098's advisory
 -New NCR-0100, Major: the sweep can remove a session while an operation in it still runs. v4.5.1's R12.4 corrects it.
 -New NCR-0101, Major: installing a whole release over a server puts its default config.php back, & opens a closed server. It is NCR-0098's mechanism, by an administrator's hand, & v4.5.1 takes it, by the Owner's word.
 -NCR-0098: v4.5.1 takes it as R14, & its advisory is drafted for the Owner. NCR-0048 closes once v4.5.1 ships. WO-0026 notes R14 & the Lead's decisions 5 to 8.
+
+--------------------
+COMMIT 12/30/2026
+MN-0028: HRProtect v1.0.1 & v1.1.0 merge into v1.1.1, & v1.1.2 is the release. Two NCRs from HRConvert2 v4.5.1's second bite.
+
+-New MN-0028: v1.1.1 waits uninspected under HOLD-0011 for canon's reconcile, which takes HRConvert2 v4.5.1's & HRProtect v1.1.1's changes to the Engine. v1.1.2 takes that canon, & is inspected & released.
+-New NCR-0102, Major: one folder the sweep cannot open makes every page fail, until an administrator opens it.
+-New NCR-0103, Major: three faults of v4.5.0's that v4.5.1's second bite corrects: Dia's icon over a user's picture, streams a request no longer watches, & a sandbox that outlives its starter.
+-NCR-0101 notes that NCR-0098's advisory covers it.
