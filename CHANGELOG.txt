@@ -1374,3 +1374,10 @@ The Owner adds NCR-0095, NCR-0096 & NCR-0097 to HRConvert2 v4.5.1, & canon recon
 
 -NCR-0095, NCR-0096, NCR-0097 & WO-0026 note the Owner's word. HRConvert2's Lead adds their requirements.
 -What is left to settle in NCR-0096 & NCR-0097 is the Lead's, within the order, for the Owner to overturn.
+
+--------------------
+COMMIT 12/30/2026
+Three public issues on HRConvert2 are recorded. One is Critical: replacing the container turns authentication off.
+
+-New NCR-0098, Critical, from HRConvert2 #193: a new container installs the image's default config.php over the one on the data volume, so authentication is off & anyone may register. The documents say config.php on a volume is kept.
+-New NCR-0099, Minor, from HRConvert2 #191 & #192: German strings that say the wrong thing, & tooltips whose word order is fixed in code.
