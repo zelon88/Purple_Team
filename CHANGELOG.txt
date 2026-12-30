@@ -1435,3 +1435,11 @@ The Monday lists take in audits, at the Clerk's ask.
 -Four negative tests more, 153 in all. T-PURPLE-012 & TOOLS/README.md say what changed.
 -SOP-006 Weekly & monthly names audits in its second list.
 -AUD-0006 is closed. The Owner had it in #135, & #139's audit of Bubblewrap answered its F6. The lists had named it as waiting on him.
+
+--------------------
+COMMIT 12/30/2026
+MN-0030: a merge is not an agreement. A change to the quality policy needs written words from the Quality Manager & the Orchestrator, & a merged pull request.
+
+-QM-001 section 7, Changing the quality policy, says so, in the Owner's words of 12/30.
+-AUD-0007 notes that its question on merges is answered.
+-AUD-0006 stays closed, as #165 closes it, by the Owner's word.
