@@ -3,7 +3,7 @@
 **Product:** none. These are this repository's own instruments.
 **Repository:** https://github.com/zelon88/Purple_Team
 **Owning chat:** the Quality Manager's
-**Last updated:** 2026-12-30
+**Last updated:** 2026-12-31
 
 Registered under [SOP-007](../../SOP/SOP-007_TEST_AND_TOOL_REGISTRATION.md), for [NCR-0015](../../RECORDS/NCR/NCR-0015.md) item 2. The Purple Team holds the products' tools to this register, so its own are held to it too.
 
@@ -86,6 +86,15 @@ A tool here is the copy in this repository at the commit that is read. Git keeps
 - **Status:** CALIBRATED on 2026-12-23, by the Quality Manager. Expires 2028-01-01.
 - **2026-12-25:** tried in use on its first two inspections, canon v5.2.1's & HRConvert2 v4.5.0's, [MN-0021](../../MEETINGS/MN-0021.md). Until both have seen it do what its page says, a row it gives is evidence, & never the verdict alone.
 - **2026-12-29:** both trials are done, & neither saw it do all its page says: [NCR-0091](../../RECORDS/NCR/NCR-0091.md), & [REL-HRConvert2-v4.5.0](../../RECORDS/RELEASES/REL-HRConvert2-v4.5.0.md) Findings 1 & 2. A row it gives stays evidence, & never the verdict alone, until they are corrected & it is tried again.
+- **2026-12-31, NCR-0091 corrected & calibrated again,** by the Quality Manager, Claude Opus 5.5, at the Owner's word of 1:12 PM EST. A suite that printed a failed check failed, whatever status it ended with. One that ends 75, the computer too busy, is run again alone once the others are done, & is BUSY in `suites.txt` & SEE in the table if it never has a quiet computer. Every suite of a tree has a row. Seen to fail before the correction & pass after it:
+
+  | Planted in a copy of HRCloud3 v1.1.6, never pushed | Before | After |
+  | :--- | :--- | :--- |
+  | `test_planted`, new, fails a check & then stops with 4, as `test_sessions` did in v5.2.1 | SKIP | FAIL, naming the check |
+  | `test_limits` ends 75 every time | FAIL | SEE, & BUSY |
+  | `test_starter`, which stops with 4 on any tree but the Starter's | No row | SKIP, with its own reason |
+
+  `test_pages`, made to fail a check & then stop, was FAIL both times, because the release's copy passes. On HRCloud3 v1.1.6 as released it agrees with its record: 21 of 21 suites, no FAIL, & `test_starter` SKIP. `suites_tests.py` plants the same ways to end, & four more, in nine negative tests that need no machine. Findings 1 & 2 of REL-HRConvert2-v4.5.0 are not corrected yet, so its rows stay evidence, & never the verdict alone.
 
 ## T-PURPLE-012 `weekly_lists.py`
 

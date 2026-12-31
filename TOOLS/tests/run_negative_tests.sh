@@ -699,6 +699,18 @@ expectSaying 0 "weekly: a closed audit is not listed" "Waiting on the Owner: 0" 
 mkdir -p "$WORK/notrepo"
 expectSaying 2 "weekly: a folder that is not this repository exits 2" "Name the root of this repository" $WL "$WORK/notrepo"
 
+# The test cell's suites step, T-PURPLE-010, with no machine: each way a suite can end is planted, & the row it gets is read. NCR-0091.
+CELLSUITES="python3 $TOOLS/cell/tests/suites_tests.py"
+expectSaying 1 "cell: a suite that prints a failed check & then stops with 4 is a failure" "FAIL  final  test_x" $CELLSUITES fail-then-4
+expectSaying 0 "cell: a suite that stops with 4 & fails nothing, as the release's does, is SKIP" "SKIP  final  test_x" $CELLSUITES stopped-4
+expectSaying 1 "cell: a suite that stops with 4 where the release's copy passes is a failure" "FAIL  final  test_x" $CELLSUITES lost-part
+expectSaying 1 "cell: a suite that prints a failed check & then says the computer is busy is a failure" "FAIL  final  test_x" $CELLSUITES fail-then-75
+expectSaying 0 "cell: a suite that finds the computer busy & then passes is a pass, & never FLAKY" "& 1 once the computer was quiet" $CELLSUITES busy-then-pass
+expectSaying 0 "cell: a suite that finds the computer busy every time is BUSY, & no failure" "BUSY  final  test_x" $CELLSUITES busy-always
+expectSaying 1 "cell: a suite that finds the computer busy & then fails is a failure" "FAIL  final  test_x" $CELLSUITES busy-then-fail
+expectSaying 0 "cell: test_starter has a row on a tree it is not for" "SKIP  final  test_starter" $CELLSUITES every-row
+expectSaying 0 "cell: test_quarantine has a row on a tree it is not for" "SKIP  final  test_quarantine" $CELLSUITES every-row
+
 echo
 echo "$PASS passed, $FAIL failed."
 [ "$FAIL" = 0 ]
