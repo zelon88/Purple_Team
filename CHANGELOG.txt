@@ -1443,3 +1443,10 @@ MN-0030: a merge is not an agreement. A change to the quality policy needs writt
 -QM-001 section 7, Changing the quality policy, says so, in the Owner's words of 12/30.
 -AUD-0007 notes that its question on merges is answered.
 -AUD-0006 stays closed, as #165 closes it, by the Owner's word.
+
+--------------------
+COMMIT 12/30/2026
+NCR-0106: HRConvert2's Builder, on Opus 5.6, was told to run the full suite & plant the faults once the design was frozen. A Builder runs neither, before the freeze or after it.
+
+-New NCR-0106, Minor, by the Owner's word at 8:37 PM EST: "It clearly is not allowed to have done that, if so." Its Builder prompt, AGENTS.md section 6 & R10.2 had told it to.
+-SOP-009 How a version moves, step 2, & AGENTS.md section 6 say that the full suite & the planted faults are a Tester's.
