@@ -1457,3 +1457,9 @@ MN-0031: where the Owner's written approval is. #167 is approved in his words.
 
 -His approval of a pull request may be a comment of its own on it, because GitHub's mobile app gives him no place to write when he merges. In a browser he can write it in the merge.
 -Where he gives it in chat, the Quality Manager records it in a meeting note, as MN-0030 says.
+
+--------------------
+COMMIT 12/30/2026
+NCR-0099 leads HRConvert2's next version, by the Owner's word, & is not in v4.5.1.
+
+-If v4.5.1's candidate 1 is sent back for rework, its German words may go in with that rework. The tooltips joined in code wait for the next version either way.
