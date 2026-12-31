@@ -711,6 +711,17 @@ expectSaying 1 "cell: a suite that finds the computer busy & then fails is a fai
 expectSaying 0 "cell: test_starter has a row on a tree it is not for" "SKIP  final  test_starter" $CELLSUITES every-row
 expectSaying 0 "cell: test_quarantine has a row on a tree it is not for" "SKIP  final  test_quarantine" $CELLSUITES every-row
 
+# The links a workspace's tar saves as plain files, & relink.py puts back, T-PURPLE-009, with no machine. NCR-0107.
+RELINK="python3 $TOOLS/cell/tests/relink_tests.py"
+expectSaying 0 "cell: a link the tar saved as a plain file is put back" "root/usr/bin/php is a link to /etc/alternatives/php" $RELINK saved-as-file
+expectSaying 0 "cell: a plain file that holds more than the link's target is left as it is" "root/usr/bin/php is a plain file holding" $RELINK changed-since
+expectSaying 0 "cell: a plain file in the archive stays one, whatever it holds" "root/etc/motd is a plain file holding" $RELINK a-real-file
+expectSaying 0 "cell: a link the tar kept is left as it is" "root/usr/bin/vi is a link to vim.basic" $RELINK already-a-link
+expectSaying 0 "cell: a link whose name leaves the folder is refused" "& 1 refused" $RELINK leaves-folder
+expectSaying 0 "cell: nothing outside the folder is written for a name that leaves it" "escape is a plain file holding" $RELINK leaves-folder
+expectSaying 0 "cell: nothing is written through a folder that is a link out of it" "outside/lock is a plain file holding" $RELINK under-a-link
+expectSaying 2 "cell: words that are no archive exit 2" "It had put back 0 links." $RELINK not-an-archive
+
 echo
 echo "$PASS passed, $FAIL failed."
 [ "$FAIL" = 0 ]

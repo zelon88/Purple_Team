@@ -23,7 +23,7 @@ A tool here is the copy in this repository at the commit that is read. Git keeps
 | T-PURPLE-006 | `TOOLS/publish_check.py` | Checker | CALIBRATED | 2028-01-01 |
 | T-PURPLE-007 | `TOOLS/release_gate.py` | Gate | CALIBRATED | 2028-01-01 |
 | T-PURPLE-008 | `TOOLS/inspection_scope.py` | Reader | CALIBRATED | 2028-01-01 |
-| T-PURPLE-009 | `TOOLS/cell/cell.sh`, with `fetch.sh` | Harness | CALIBRATED | 2028-01-01 |
+| T-PURPLE-009 | `TOOLS/cell/cell.sh`, with `fetch.sh` & `relink.py` | Harness | CALIBRATED | 2028-01-01 |
 | T-PURPLE-010 | `TOOLS/cell/inspect.py`, with `TOOLS/cell/inside/` | Harness | CALIBRATED | 2028-01-01 |
 | T-PURPLE-011 | `TOOLS/document_check.py` | Checker | CALIBRATED | 2028-01-01 |
 | T-PURPLE-012 | `TOOLS/weekly_lists.py` | Reader | CALIBRATED | 2028-01-01 |
@@ -54,13 +54,14 @@ A tool here is the copy in this repository at the commit that is read. Git keeps
 
 - **Measures:** nothing. It gives each test a machine nothing else has touched.
 - **Run:** as root, as [its page](../../TOOLS/cell/README.md) says. `cell.sh` alone prints every command.
-- **Needs:** root, a kernel with overlayfs, `mmdebstrap` to build & `zstd` to pack.
+- **Needs:** root, a kernel with overlayfs, `mmdebstrap` to build & `zstd` to pack. `fetch.sh` needs `gh` & Python 3 too.
 - **Can fail:** a name that leaves its folder, an image that is not there or that something rests on, a file whose SHA-256 is another's, & a command that fails inside a machine each give their own exit status. What was written in a machine is gone after a reset. `TOOLS/cell/tests/cell_tests.sh` holds each, 31 tests, in two seconds. It is run by hand, because it needs root.
 - **Twin:** none.
 - **Limits:** *What it cannot see*, on its page: no systemd, no AppArmor of its own, & this computer's kernel.
 - **Status:** CALIBRATED on 2026-12-23, by the Quality Manager. Expires 2028-01-01.
 - **2026-12-25:** tried in use on its first two inspections, canon v5.2.1's & HRConvert2 v4.5.0's, [MN-0021](../../MEETINGS/MN-0021.md). Until both have seen it do what its page says, a row it gives is evidence, & never the verdict alone.
 - **2026-12-29:** both trials are done, & neither saw it do all its page says: [NCR-0091](../../RECORDS/NCR/NCR-0091.md), & [REL-HRConvert2-v4.5.0](../../RECORDS/RELEASES/REL-HRConvert2-v4.5.0.md) Findings 1 & 2. A row it gives stays evidence, & never the verdict alone, until they are corrected & it is tried again.
+- **2026-12-31, NCR-0107 corrected & calibrated again,** by the Quality Manager, Claude Opus 5.5, at the Owner's word of 4:45 PM EST. `fetch.sh` fetches by GitHub's REST API, which our sessions may use. The new `relink.py` puts back the links our sessions' tar saves as plain files, in the store's own images alone. An image found here is used only where it is the store's, by its SHA-256. Seen to fail: `relink_tests.py`, eight negative tests, & `fetch.sh` stopping with 2 over a base made here. Seen to work: `hrconvert2-v4.5.0-tests` fetched into an empty cell, every link, device, attribute, file & owner as its archives hold them, & `test_pdf_pages` on v4.5.0, 19 of 19, in a machine made from it.
 
 ## T-PURPLE-010 `inspect.py`
 

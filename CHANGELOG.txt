@@ -1479,3 +1479,12 @@ NCR-0091: the test cell no longer writes a failing suite SKIP. T-PURPLE-010 is c
 -New TOOLS/cell/tests/suites_tests.py: nine negative tests of how each suite is written, with no machine. 162 in all.
 -Seen on a planted copy of HRCloud3 v1.1.6: SKIP before & FAIL after, FAIL before & BUSY after, & no row before & SKIP after. On v1.1.6 as released, 21 of 21 & no FAIL.
 -MN-0032 notes the Owner's yes of 1:12 PM EST to its item 2, the comment clause.
+
+--------------------
+COMMIT 12/31/2026
+NCR-0107: the test cell keeps every image, & our sessions can use them. T-PURPLE-009 is corrected & calibrated again.
+
+-TOOLS/cell/fetch.sh: fetches by GitHub's REST API, puts back the links our sessions' tar saves as plain files, & uses an image it finds only where it is the store's.
+-New TOOLS/cell/relink.py & tests/relink_tests.py: eight negative tests. 170 in all.
+-Town_Archive ce0c3f9: the workflow makes room, & never keeps a part cut short.
+-The Owner confirmed at 4:45 PM EST that the images are ours, so their links are kept.
