@@ -18,7 +18,10 @@ Steps:
     gates      Each static checker, the document checker, the message checker & the approvals, on the final & on the release.
     register   This repository's own checks of a product: approval_check.py & drift_check.py.
     suites     Every suite once, each on a machine of its own. One that fails is run twice more, alone. One that needs a quiet computer
-               is run before anything else.
+               is run before anything else. One that printed a failed check failed, whatever status it ended with. One that found the
+               computer too busy to judge, 75, is run again alone once the others are done, & is neither a pass nor a failure until
+               it has run on a quiet one. Every suite of the tree has a row, & one that stopped with 4 for a part the tree does not
+               hold is SKIP, with its own reason.
     upgrade    From the installed release by hand, as its documents say, with settings an administrator changed & an account of theirs.
     update     The same by -u, with inside/github.sh answering for GitHub.
     use        The product's own end to end test, on what the upgrade left, where it has one.
@@ -32,7 +35,8 @@ Verdicts:
     SEE      Nothing failed, but the line says something to look at.
     SKIP     It was not run, & the line says why.
 
-Each step's output is in the logs folder, with summary.txt for the table & suites.txt for each suite's own last line.
+Each step's output is in the logs folder, with summary.txt for the table & suites.txt for each suite's own last line. suites.txt
+writes each suite PASS, FAIL, SKIP, or BUSY where it never had a quiet computer.
 Exit 0: no FAIL. 1: a FAIL. 2: it could not start.
 """
 import concurrent.futures
@@ -70,6 +74,10 @@ NO_UPDATE = {'HRCloud3': 'Its -u installs no release yet, as its README.md says.
 TESTS = 'Documentation/Build/Tests'
 # Suites that judge what a program does on a computer with nothing else to do. They run first, one at a time, before any load.
 QUIET = ('test_listener',)
+# How a suite says what it is not: 4, what it tests is not in this tree, & 75, this computer is too busy to judge, SOP-007.
+ABSENT, BUSY = 4, 75
+# The line canon's test library prints for a check that failed: FAIL, two spaces & the check's label.
+FAILED_CHECK = re.compile(r'^FAIL  \S.*$', re.M)
 
 
 class CannotStart(Exception):
@@ -96,6 +104,12 @@ def git(clone, *arguments):
 def last_line(text):
     lines = [line.strip() for line in text.splitlines() if line.strip()]
     return lines[-1].removeprefix('=== ')[:240] if lines else 'It said nothing.'
+
+
+def ended(status, text):
+    """How a suite ended. One that printed a failed check failed, whatever status it ended with, NCR-0091: a stop or a busy
+    computer after a failure hides nothing."""
+    return 1 if status in (0, ABSENT, BUSY) and FAILED_CHECK.search(text) else status
 
 
 def count_line(text):
@@ -340,10 +354,14 @@ class Inspection:
         return ['bash', f'{TESTS}/contained-install.sh' if installs else f'{TESTS}/contained.sh', 'php', path, *named]
 
     def suite(self, tree, name, path):
-        """Run one suite. Returns whether it passed, how long it took & its last line."""
+        """Run one suite. Returns how it ended, how long it took & its last line, or the first check it failed where it ended as
+        though none had."""
         began = time.time()
         status, text = self.on(tree, self.runner(tree, name, path), f'suite-{tree}-{name}')
-        return status, time.time() - began, count_line(text)
+        line = count_line(text)
+        if ended(status, text) != status:
+            line = f'{FAILED_CHECK.search(text).group(0).strip()[:120]}, & then it ended with {status}'
+        return ended(status, text), time.time() - began, line
 
     def all_suites(self):
         """Every suite of every tree under test: the tree, the suite's name & its path."""
@@ -356,10 +374,6 @@ class Inspection:
                     name = file.removesuffix('-cli.php')
                     if not re.match(r'(test_|[a-z0-9]+-test-)[A-Za-z0-9_-]+-cli\.php$', file):
                         continue
-                    if name == 'test_starter' and not tree.endswith('Starter'):
-                        continue
-                    if name == 'test_quarantine' and not os.path.exists(os.path.join(folder, 'Resources/Pipelines/Quarantine/pipeline.php')):
-                        continue
                     jobs.append((tree, name, f'{place}/{file}'))
         return jobs
 
@@ -369,21 +383,34 @@ class Inspection:
         # The ones that take longest lead, so that none of them is left to run alone at the end.
         loud = sorted((job for job in jobs if job not in results), key=lambda job: (not re.search(r'pdf_pages|hrcloud3|userkeys|fallback|administration|storage', job[1]), job))
         results.update(zip(loud, self.pool.map(lambda job: self.suite(*job), loud)))
+        # A suite that found the computer too busy to judge is run again, alone, now the others are done. It is neither a pass nor a
+        # failure until it has run on a quiet one, SOP-007 & NCR-0091.
+        quieted, busy = set(), set()
+        for job in sorted(job for job, (status, _, _) in results.items() if status == BUSY):
+            for _ in range(2):
+                results[job] = self.suite(*job)
+                if results[job][0] != BUSY:
+                    quieted.add(job)
+                    break
+            else:
+                busy.add(job)
         # A suite ends with 4 where what it tests is not there. That is no failure where it ran on another of a kit's examples, or where the
         # release has none of it either. Where the release has it & the final does not, the final lost something.
         passed_somewhere = {name for (_, name, _), (status, _, _) in results.items() if status == 0}
         unmeant = set()
-        for job in [job for job, (status, _, _) in results.items() if status == 4]:
+        for job in [job for job, (status, _, _) in results.items() if status == ABSENT]:
             tree, name, path = job
             before = tree.replace('final', 'release', 1)
             if name in passed_somewhere or not os.path.exists(os.path.join(self.work, before, path)) \
-                    or self.on(before, self.runner(before, name, path), f'suite-{tree}-{name}-release')[0] == 4:
+                    or ended(*self.on(before, self.runner(before, name, path), f'suite-{tree}-{name}-release')) == ABSENT:
                 unmeant.add(job)
         with open(os.path.join(self.logs, 'suites.txt'), 'w', encoding='utf-8') as handle:
             for job, (status, seconds, line) in sorted(results.items()):
-                handle.write(f'{"PASS" if status == 0 else "SKIP" if job in unmeant else "FAIL"}  {job[0]}  {job[1]}  {seconds:.0f} s  {line}\n')
+                handle.write(f'{"PASS" if status == 0 else "SKIP" if job in unmeant else "BUSY" if job in busy else "FAIL"}  {job[0]}  {job[1]}  {seconds:.0f} s  {line}\n')
+        for job in sorted(busy):
+            self.say('suites', f'{job[1]} {job[0][6:]}'.strip(), 'SEE', began, f'It found the computer too busy to judge, 75, all 3 times. Run it alone on a quiet one. {results[job][2]}')
         for job, (status, _, line) in sorted(results.items()):
-            if status == 0 or job in unmeant:
+            if status == 0 or job in unmeant or job in busy:
                 continue
             tree, name, path = job
             again = [self.suite(*job)[0] == 0 for _ in range(2)]
@@ -394,13 +421,17 @@ class Inspection:
             older, before = False, tree.replace('final', 'release', 1)
             if os.path.exists(os.path.join(self.work, before, path)):
                 status, said = self.on(before, self.runner(before, name, path), f'suite-{tree}-{name}-release')
+                status = ended(status, said)
                 with open(self.log(f'suite-{tree}-{name}'), encoding='utf-8') as handle:
                     failing = '\n'.join(re.findall(r'^.*(?:FAIL|STOPPED).*$', handle.read(), re.M))
                 older = status != 0 and not self.new_in(failing, said)
             self.say('suites', f'{name} {tree[6:]}'.strip(), 'OLDER' if older else 'FAIL', began, (f'{self.tag} fails it the same way. ' if older else '') + line)
-        passed, meant = sum(1 for status, _, _ in results.values() if status == 0), len(results) - len(unmeant)
-        self.say('suites', 'all of them', 'PASS' if passed == meant and meant else 'SEE', began, f'{passed} of {meant} passed the first time. suites.txt has each count'
-                 + (f', & {len(unmeant)} whose part of the Engine this tree does not hold' if unmeant else ''))
+        passed, meant = sum(1 for status, _, _ in results.values() if status == 0), len(results) - len(unmeant) - len(busy)
+        later = sum(1 for job in quieted if results[job][0] == 0)
+        self.say('suites', 'all of them', 'PASS' if passed == meant and meant and not busy else 'SEE', began, f'{passed - later} of {meant} passed the first time'
+                 + (f', & {later} once the computer was quiet' if later else '') + '. suites.txt has each count'
+                 + (f', & {len(unmeant)} whose part of the Engine this tree does not hold' if unmeant else '')
+                 + (f', & {len(busy)} that never had a quiet computer' if busy else ''))
 
     def package(self):
         """The final packed as GitHub packs a tag: beneath one folder named for the repository & the version, with no group-write bit."""

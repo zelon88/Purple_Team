@@ -61,6 +61,7 @@ bash TOOLS/cell/cell.sh drop look
 | :--- | :--- |
 | `cell.sh` | Makes, runs, resets & keeps machines. It needs root & a kernel with overlayfs. |
 | `inspect.py` | Runs each step of an inspection in machines of its own, several at once, & prints the table. |
+| `tests/` | `cell_tests.sh`, the machines' own tests, as root, & `suites_tests.py`, how each suite is written, with no machine. |
 | `inside/` | What runs inside a machine: the documented install, a look at what is installed, both ways of upgrading, & a stand-in for GitHub, so an installation can update to a release that is not out yet. |
 
 ## What it cannot see

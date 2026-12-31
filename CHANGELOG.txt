@@ -1470,3 +1470,11 @@ MN-0032: a final that differs only in words from a fully run candidate runs the 
 
 -SOP-009 step 5: the candidate's whole run stands for the rest. Where a comment changed in a file a program runs, the suites the catalog chooses for that file run too. That part waits for the Owner's written word.
 -SOP-004 Design freeze, step 5: on a product with a team, a Tester runs the full suite & plants the faults. #167 missed it, NCR-0106.
+
+--------------------
+COMMIT 12/31/2026
+NCR-0091: the test cell no longer writes a failing suite SKIP. T-PURPLE-010 is corrected & calibrated again.
+
+-TOOLS/cell/inspect.py: a suite that printed a failed check failed, whatever status it ended with. One that ends 75, the computer too busy, is run again alone once the others are done, & is BUSY & SEE where it never has a quiet computer. Every suite of a tree has a row.
+-New TOOLS/cell/tests/suites_tests.py: nine negative tests of how each suite is written, with no machine. 162 in all.
+-Seen on a planted copy of HRCloud3 v1.1.6: SKIP before & FAIL after, FAIL before & BUSY after, & no row before & SKIP after. On v1.1.6 as released, 21 of 21 & no FAIL.
