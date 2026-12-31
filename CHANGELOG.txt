@@ -1450,3 +1450,10 @@ NCR-0106: HRConvert2's Builder, on Opus 5.6, was told to run the full suite & pl
 
 -New NCR-0106, Minor, by the Owner's word at 8:37 PM EST: "It clearly is not allowed to have done that, if so." Its Builder prompt, AGENTS.md section 6 & R10.2 had told it to.
 -SOP-009 How a version moves, step 2, & AGENTS.md section 6 say that the full suite & the planted faults are a Tester's.
+
+--------------------
+COMMIT 12/30/2026
+MN-0031: where the Owner's written approval is. #167 is approved in his words.
+
+-His approval of a pull request may be a comment of its own on it, because GitHub's mobile app gives him no place to write when he merges. In a browser he can write it in the merge.
+-Where he gives it in chat, the Quality Manager records it in a meeting note, as MN-0030 says.
