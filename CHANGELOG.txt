@@ -1463,3 +1463,10 @@ COMMIT 12/30/2026
 NCR-0099 leads HRConvert2's next version, by the Owner's word, & is not in v4.5.1.
 
 -If v4.5.1's candidate 1 is sent back for rework, its German words may go in with that rework. The tooltips joined in code wait for the next version either way.
+
+--------------------
+COMMIT 12/31/2026
+MN-0032: a final that differs only in words from a fully run candidate runs the gates alone, by the Owner's word of 11:10 AM EST.
+
+-SOP-009 step 5: the candidate's whole run stands for the rest. Where a comment changed in a file a program runs, the suites the catalog chooses for that file run too. That part waits for the Owner's written word.
+-SOP-004 Design freeze, step 5: on a product with a team, a Tester runs the full suite & plants the faults. #167 missed it, NCR-0106.
