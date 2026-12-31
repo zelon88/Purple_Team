@@ -56,7 +56,7 @@ A version goes through these steps in this order:
 2. **Stop & ask for the freeze.** Before the full suite, before planted faults, & before the three release documents are finished. Say what was built & what is not done, in a few lines, & ask: *"Freeze vX.Y.Z as it stands?"*
 3. **The Owner reviews.** He may change the functionality now, while a change is cheap. Each change is built & delivered as another partial, & the team stops & asks again.
 4. **The freeze is one sentence from the Owner**, such as *"freeze v5.1.5 as it stands"*. The status notes record it, word for word, with the date & time.
-5. **Then finalize:** see that every stamp is right, run the full suite, plant the faults, & finish the three release documents. A stamp the freeze changes is changed before anything is tested.
+5. **Then finalize:** see that every stamp is right, run the full suite, plant the faults, & finish the three release documents. A stamp the freeze changes is changed before anything is tested. **On a product with a team,** the Builder sees to the stamps & the documents, & a Tester runs the full suite & plants the faults, [SOP-009](SOP-009_PRODUCT_TEAMS.md).
 
 **A freeze given in advance.** The freeze exists to save quota & to keep testing from starting before the Owner is ready to wrap the version up. When the Owner gives what he knows are the last instructions for a version, & says to test once they are done, such as *"add X, then test, no freeze"*, that instruction is the freeze. The team builds it & goes straight to finalizing, & the status notes record the instruction word for word as the freeze. Only the Owner can give a freeze in advance. A team never assumes one.
 
