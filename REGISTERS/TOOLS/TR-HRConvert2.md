@@ -3,7 +3,7 @@
 **Product:** HRConvert2
 **Repository:** https://github.com/zelon88/HRConvert2
 **Owning chat:** the HRConvert2 product chat: its Builder from v4.5.1, under SOP-009
-**Last updated:** 2026-12-29, by the Quality Manager, with the smoke set HRConvert2's Lead chose for v4.5.1, [MN-0027](../../MEETINGS/MN-0027.md). Before that the same day, by the Quality Manager, at v4.5.0's push, with the calibrations of the 15 copies [REL-HRConvert2-v4.5.0](../../RECORDS/RELEASES/REL-HRConvert2-v4.5.0.md) calibrated. Before that 2026-12-26, by the HRConvert2 product chat, with v4.5.0's final. Before that 2026-12-23, by the Quality Manager, with v4.4.9's push: its entries take the release pull request's commit, & T-HRCONVERT2-006 the broken images it has passed. Before that the same day, by the Inspector for [REL-HRConvert2-v4.4.9](../../RECORDS/RELEASES/REL-HRConvert2-v4.4.9.md), on its re-inspection, with the calibrations of the copies v4.4.9's new final changes or adds, & of T-HRCONVERT2-005. Before that 2026-12-22, by the HRConvert2 product chat, with that final, for HOLD-0008
+**Last updated:** 2027-01-01, by the Quality Manager, with HRConvert2 v4.5.1's twelve new tools, PENDING for its inspection, & what it changed in nine. Before that, 2026-12-29, by the Quality Manager, with the smoke set HRConvert2's Lead chose for v4.5.1, [MN-0027](../../MEETINGS/MN-0027.md). Before that the same day, by the Quality Manager, at v4.5.0's push, with the calibrations of the 15 copies [REL-HRConvert2-v4.5.0](../../RECORDS/RELEASES/REL-HRConvert2-v4.5.0.md) calibrated. Before that 2026-12-26, by the HRConvert2 product chat, with v4.5.0's final. Before that 2026-12-23, by the Quality Manager, with v4.4.9's push: its entries take the release pull request's commit, & T-HRCONVERT2-006 the broken images it has passed. Before that the same day, by the Inspector for [REL-HRConvert2-v4.4.9](../../RECORDS/RELEASES/REL-HRConvert2-v4.4.9.md), on its re-inspection, with the calibrations of the copies v4.4.9's new final changes or adds, & of T-HRCONVERT2-005. Before that 2026-12-22, by the HRConvert2 product chat, with that final, for HOLD-0008
 
 Registered under [SOP-007](../../SOP/SOP-007_TEST_AND_TOOL_REGISTRATION.md). T-HRCONVERT2-001 to 008 were registered at commit `84bf0944196fe540d8768d6c09647baec99112ec`, where HRConvert2's v4.4.3 tag points. v4.4.4 changes 001, 003, 004 & 005, adds 009 to 014 under [NCR-0010](../../RECORDS/NCR/NCR-0010.md), & retires 007. Those entries are at commit `2f9473c0b24311bdcc8d4faa96d210f3de2981e4`, HRConvert2 v4.4.4, whose tree, `b16ff80f8c0b0ea47fe19dbb490cbaf783030b22`, is the tree REL-HRConvert2-v4.4.4 inspected, with v4.4.3's file modes kept. Before the push they named the drop in `HRConvert2-v4.4.4.tar.gz`, SHA-256 `7635221666a0dec0ef60ad5b429e8f92546b296fdb15c73d7967ee7e17521d82`, which the Inspector received.
 
@@ -85,6 +85,18 @@ No "Can fail" line below is a calibration. Each fault was planted by the HRConve
 | T-HRCONVERT2-030 | `Documentation/Build/Tests/test_pdf_pages-cli.php`, HRConvert2's copy | Suite | CALIBRATED, v4.5.0's, this commit's | 2028-01-01 |
 | T-HRCONVERT2-031 | `Documentation/Build/Tests/test_sessions-cli.php`, HRConvert2's copy | Suite | CALIBRATED, v4.5.0's, this commit's | 2028-01-01 |
 | T-HRCONVERT2-032 | `Documentation/Build/Tests/test_updater-cli.php`, HRConvert2's copy | Suite | CALIBRATED, v4.5.0's, this commit's | 2028-01-01 |
+| T-HRCONVERT2-033 | `Documentation/Build/hrconvert2-test-layers.py` | Suite | PENDING | |
+| T-HRCONVERT2-034 | `Documentation/Build/hrconvert2-test-languages-cli.php` | Checker | PENDING | |
+| T-HRCONVERT2-035 | `Documentation/Build/hrconvert2-test-refusals-cli.php` | Checker | PENDING | |
+| T-HRCONVERT2-036 | `Documentation/Build/hrconvert2-test-container.py` | Suite | PENDING | |
+| T-HRCONVERT2-037 | `Documentation/Build/Tests/test_sweeps-cli.php` | Suite | PENDING | |
+| T-HRCONVERT2-038 | `Documentation/Build/Tests/test_budgets-cli.php` | Suite | PENDING | |
+| T-HRCONVERT2-039 | `Documentation/Build/Tests/test_scanners-cli.php` | Suite | PENDING | |
+| T-HRCONVERT2-040 | `Documentation/Build/Tests/test_reinstall-cli.php` | Suite | PENDING | |
+| T-HRCONVERT2-041 | `Documentation/Build/Tests/test_scans-cli.php` | Suite | PENDING | |
+| T-HRCONVERT2-042 | `Documentation/Build/Tests/test_tool_folders-cli.php` | Suite | PENDING | |
+| T-HRCONVERT2-043 | `Documentation/Build/Tests/test_no_sandbox-cli.php` | Suite | PENDING | |
+| T-HRCONVERT2-044 | `Documentation/Build/Tests/testtools-cli.php` | Fixture | PENDING | |
 
 The four suites run the same way. Each runs from the root of the tree, beside `convertCore.php`, as any user, & a suite started as root drops its privilege first & says so. Each lifts the functions it tests out of their source file & runs them alone, so it loads no configuration, writes nothing & needs no network. Each exits `0` when every case is right, `1` when any is wrong, & `2` when it cannot find its source file from where it was started.
 
@@ -787,3 +799,134 @@ One suite stays outside: HRConvert2's gate suite. At the Purple Team's request i
 - 016 to 020 & 023 to 025 are RETIRED, because their files are canon's again.
 - 001, 003 to 005, 008, 011 & 015 are unchanged.
 - The Inspector of the release calibrates the sixteen. At the push, each entry names the release pull request's commit, & that commit's tree is checked against the tree the last inspection names.
+
+## T-HRCONVERT2-033 `hrconvert2-test-layers.py`
+
+- **Path:** `Documentation/Build/hrconvert2-test-layers.py`, new in HRConvert2 v4.5.1, at its final `b5ae6ae`, where it is blob `8ecd6a4`.
+- **Owner:** HRConvert2's Builder, BUILD-0007.
+- **Measures:** whether any layer of an image holds the repository's `.git` or `.github`, the token its checkout was made with, anything that looks like one, or an install secret; whether the web root holds the tree's files, byte for byte, & no others; whether the folder an image is built from holds a credential. Without an image it looks at the folder alone.
+- **Run:** About three minutes for an image, as its header says. The release workflow runs it on the folder before each build & on each image.
+- **Needs:** Docker for an image, none for the folder.
+- **Can fail:** on an image of v4.5.0, 5 of 6, by the Builder. With `--earlier` it shows that it finds all. Shown by the Inspector for REL-HRConvert2-v4.5.1.
+- **Status:** PENDING, for WI-003's calibration by the Inspector for REL-HRConvert2-v4.5.1.
+
+## T-HRCONVERT2-034 `hrconvert2-test-languages-cli.php`
+
+- **Path:** `Documentation/Build/hrconvert2-test-languages-cli.php`, new in HRConvert2 v4.5.1, at its final `b5ae6ae`, where it is blob `e64f905`.
+- **Owner:** HRConvert2's Builder, BUILD-0007.
+- **Measures:** whether any language pack holds anything but text, the few statements every pack begins with & the variables the application gives it; whether one lacks a string, has one English lacks, lost what the page fills in, or holds markup but a pack's links; whether both German packs read as #191 corrected them. With `--before=TREE`, whether anything else of them changed. It loads no pack.
+- **Run:** `php Documentation/Build/hrconvert2-test-languages-cli.php`, a second. T-HRCONVERT2-009 runs it.
+- **Needs:** PHP.
+- **Can fail:** on v4.5.0, for 210 strings, by the Builder. F239 to F241. Shown by the Inspector for REL-HRConvert2-v4.5.1.
+- **Status:** PENDING, for WI-003's calibration by the Inspector for REL-HRConvert2-v4.5.1.
+
+## T-HRCONVERT2-035 `hrconvert2-test-refusals-cli.php`
+
+- **Path:** `Documentation/Build/hrconvert2-test-refusals-cli.php`, new in HRConvert2 v4.5.1, at its final `b5ae6ae`, where it is blob `5c6e9b3`.
+- **Owner:** HRConvert2's Builder, BUILD-0007.
+- **Measures:** whether any message, entry, page or document offers a setting as the fix, names another fix, leaves the number out, or does not say what running without a sandbox exposes, MN-0027.
+- **Run:** `php Documentation/Build/hrconvert2-test-refusals-cli.php`, a second. T-HRCONVERT2-009 runs it.
+- **Needs:** PHP.
+- **Can fail:** its header says a tree from before v4.5.1 fails it. Shown by the Inspector for REL-HRConvert2-v4.5.1.
+- **Status:** PENDING, for WI-003's calibration by the Inspector for REL-HRConvert2-v4.5.1.
+
+## T-HRCONVERT2-036 `hrconvert2-test-container.py`
+
+- **Path:** `Documentation/Build/hrconvert2-test-container.py`, new in HRConvert2 v4.5.1, at its final `b5ae6ae`, where it is blob `db9755d`.
+- **Owner:** HRConvert2's Builder, BUILD-0007.
+- **Measures:** whether replacing a container keeps the settings `-u` keeps, names what it puts back, & lets no visitor in; whether the accounts, files, workflow & secrets are as they were; whether an image refuses, & says why, where it can build no sandbox; whether a start writes an error, & starts the listener where it should; whether a mounted `config.php` is used where it was changed, again once it is edited, & not where it was not.
+- **Run:** five minutes, on the release pull request's workflow, both architectures.
+- **Needs:** Docker, the image & an earlier one, & a machine that does nothing else.
+- **Can fail:** not yet run: it runs first on the release pull request. Shown by the Inspector for REL-HRConvert2-v4.5.1.
+- **Status:** PENDING, for WI-003's calibration by the Inspector for REL-HRConvert2-v4.5.1.
+
+## T-HRCONVERT2-037 `test_sweeps-cli.php`
+
+- **Path:** `Documentation/Build/Tests/test_sweeps-cli.php`, new in HRConvert2 v4.5.1, at its final `b5ae6ae`, where it is blob `8d3296b`.
+- **Owner:** HRConvert2's Builder, BUILD-0007.
+- **Measures:** whether a sweep carries on wherever another takes a session from under it; whether it removes & leaves what v4.5.0's does; whether it takes what something works in; whether every request answers while an expired session holds what nobody may open; whether an upload into an expired session is kept; whether the log names what no sweep can take once.
+- **Run:** a minute & a half, in `contained-install.sh`. T-HRCONVERT2-009 runs it.
+- **Needs:** `contained-install.sh`.
+- **Can fail:** its faults in `hrconvert2-faults.txt`, T-HRCONVERT2-014, F171 to F241, by the Builder. Shown by the Inspector for REL-HRConvert2-v4.5.1.
+- **Status:** PENDING, for WI-003's calibration by the Inspector for REL-HRConvert2-v4.5.1.
+
+## T-HRCONVERT2-038 `test_budgets-cli.php`
+
+- **Path:** `Documentation/Build/Tests/test_budgets-cli.php`, new in HRConvert2 v4.5.1, at its final `b5ae6ae`, where it is blob `139b464`.
+- **Owner:** HRConvert2's Builder, BUILD-0007.
+- **Measures:** whether the listener ends or refuses any kind of operation whose command is within its type's figure, or lets one go on past it; whether a ceiling below a figure ends the command there & says so; whether a worker that outlives its time is ended & one that is gone gives its budget back; whether a session is swept while its operation runs.
+- **Run:** four minutes, or 21 with `HRP_SHIPPED_FIGURES=1`, in `contained-install.sh`, on a quiet machine. T-HRCONVERT2-009 runs it.
+- **Needs:** `contained-install.sh` & a quiet machine.
+- **Can fail:** its faults in `hrconvert2-faults.txt`, T-HRCONVERT2-014, F171 to F241, by the Builder. Shown by the Inspector for REL-HRConvert2-v4.5.1.
+- **Status:** PENDING, for WI-003's calibration by the Inspector for REL-HRConvert2-v4.5.1.
+
+## T-HRCONVERT2-039 `test_scanners-cli.php`
+
+- **Path:** `Documentation/Build/Tests/test_scanners-cli.php`, new in HRConvert2 v4.5.1, at its final `b5ae6ae`, where it is blob `92962fa`.
+- **Owner:** HRConvert2's Builder, BUILD-0007.
+- **Measures:** what ClamAV & ScanCore say of an encrypted zip, 7z & rar & of what they judged before, from the list, in a workflow, on arrival & on conversion; whether a file a scanner failed on or was stopped on goes on; whether ScanCore calls an archive clean that it cannot read inside; whether a workflow that makes a zip of one finds what was in it.
+- **Run:** two minutes, in `contained-install.sh`. T-HRCONVERT2-009 runs it.
+- **Needs:** ClamAV.
+- **Can fail:** its faults in `hrconvert2-faults.txt`, T-HRCONVERT2-014, F171 to F241, by the Builder. Shown by the Inspector for REL-HRConvert2-v4.5.1.
+- **Status:** PENDING, for WI-003's calibration by the Inspector for REL-HRConvert2-v4.5.1.
+
+## T-HRCONVERT2-040 `test_reinstall-cli.php`
+
+- **Path:** `Documentation/Build/Tests/test_reinstall-cli.php`, new in HRConvert2 v4.5.1, at its final `b5ae6ae`, where it is blob `60bdadb`.
+- **Owner:** HRConvert2's Builder, BUILD-0007.
+- **Measures:** whether a whole release installed over a server keeps its settings, & lets nobody in at any step. Part 10: a mounted `config.php`, with a mount in the place of Docker's.
+- **Run:** four minutes, in `contained-install.sh`. T-HRCONVERT2-009 runs it.
+- **Needs:** `contained-install.sh`.
+- **Can fail:** its faults in `hrconvert2-faults.txt`, T-HRCONVERT2-014, F171 to F241, by the Builder. Shown by the Inspector for REL-HRConvert2-v4.5.1.
+- **Status:** PENDING, for WI-003's calibration by the Inspector for REL-HRConvert2-v4.5.1.
+
+## T-HRCONVERT2-041 `test_scans-cli.php`
+
+- **Path:** `Documentation/Build/Tests/test_scans-cli.php`, new in HRConvert2 v4.5.1, at its final `b5ae6ae`, where it is blob `192a99f`.
+- **Owner:** HRConvert2's Builder, BUILD-0007.
+- **Measures:** whether a scanner can write where another part works; whether a group is scanned whole where it outlasts a job; what a workflow hands on after a scan, names & stops at; what is made of each answer a scanner gives; whether a scan, or a converter, that took all its time leaves its operation any.
+- **Run:** two minutes, in `contained-install.sh`, on a quiet machine. T-HRCONVERT2-009 runs it.
+- **Needs:** `contained-install.sh` & a quiet machine.
+- **Can fail:** its faults in `hrconvert2-faults.txt`, T-HRCONVERT2-014, F171 to F241, by the Builder. Shown by the Inspector for REL-HRConvert2-v4.5.1.
+- **Status:** PENDING, for WI-003's calibration by the Inspector for REL-HRConvert2-v4.5.1.
+
+## T-HRCONVERT2-042 `test_tool_folders-cli.php`
+
+- **Path:** `Documentation/Build/Tests/test_tool_folders-cli.php`, new in HRConvert2 v4.5.1, at its final `b5ae6ae`, where it is blob `b0cdda6`.
+- **Owner:** HRConvert2's Builder, BUILD-0007.
+- **Measures:** whether the tool of any pipeline can change what is not its own; whether a file is in the session before it is whole; whether a run finds what another left; whether anything is left after each way a run or a stream can end; whether the Engine refuses any other folder; whether any tool is left an open file or folder of the machine's; whether a stream at work ends with its request.
+- **Run:** two & a half minutes, in `contained-install.sh`. T-HRCONVERT2-009 runs it.
+- **Needs:** `contained-install.sh`.
+- **Can fail:** its faults in `hrconvert2-faults.txt`, T-HRCONVERT2-014, F171 to F241, by the Builder. Shown by the Inspector for REL-HRConvert2-v4.5.1.
+- **Status:** PENDING, for WI-003's calibration by the Inspector for REL-HRConvert2-v4.5.1.
+
+## T-HRCONVERT2-043 `test_no_sandbox-cli.php`
+
+- **Path:** `Documentation/Build/Tests/test_no_sandbox-cli.php`, new in HRConvert2 v4.5.1, at its final `b5ae6ae`, where it is blob `c4bc94c`.
+- **Owner:** HRConvert2's Builder, BUILD-0007.
+- **Measures:** whether anything a tool is run for runs where no sandbox can be built; whether the page, the log, `-v` & a workflow's status name the one fix & the error's number; whether each entry says truly what a setting releases.
+- **Run:** a minute & a half, in `contained-install.sh`. T-HRCONVERT2-009 runs it.
+- **Needs:** `contained-install.sh`.
+- **Can fail:** its faults in `hrconvert2-faults.txt`, T-HRCONVERT2-014, F171 to F241, by the Builder. Shown by the Inspector for REL-HRConvert2-v4.5.1.
+- **Status:** PENDING, for WI-003's calibration by the Inspector for REL-HRConvert2-v4.5.1.
+
+## T-HRCONVERT2-044 `testtools-cli.php`
+
+- **Path:** `Documentation/Build/Tests/testtools-cli.php`, new in HRConvert2 v4.5.1, at its final `b5ae6ae`, where it is blob `3f23c3d`.
+- **Owner:** HRConvert2's Builder, BUILD-0007.
+- **Measures:** nothing itself: what five suites share, a stand-in for each tool & a request for each kind of thing one is run for.
+- **Run:** no suite of its own. The suites that need it load it.
+- **Needs:** PHP.
+- **Can fail:** its faults in `hrconvert2-faults.txt`, T-HRCONVERT2-014, F171 to F241, by the Builder. Shown by the Inspector for REL-HRConvert2-v4.5.1.
+- **Status:** PENDING, for WI-003's calibration by the Inspector for REL-HRConvert2-v4.5.1.
+
+## v4.5.1's changes to registered tools
+
+Recorded on 1/1/2027 by the Quality Manager, from the Builder's *New & changed tools*. **Each is calibrated again, on v4.5.1's copy, by the Inspector for REL-HRConvert2-v4.5.1.**
+
+- **T-HRCONVERT2-028, `hrconvert2-test-image-cli.php`:** also, without Docker, whether a checkout of the workflow keeps its token, & what a container's start asks of `config.php`.
+- **T-HRCONVERT2-021, `test_fallback-cli.php`, 8.4:** whether a pair no pipeline converts is asked first of one that goes before another. **T-HRCONVERT2-032, `test_updater-cli.php`, Part 6:** whether an update keeps a `config.php` put aside earlier. **T-HRCONVERT2-029, `hrconvert2-test-requests-cli.php`, 4.5:** whether each page has words for the two new notices.
+- **T-HRCONVERT2-010, `hrconvert2-test-e2e.py`:** Part 10, how workflows that scan end over HTTP, & that every scanner names an encrypted zip. Part 11, the name & kind of what each conversion & operation makes, whether it is seen before it is whole, & whether a folder is left.
+- **T-HRCONVERT2-014, `hrconvert2-faults.txt`:** F171 to F241. F41, F42, F205, F209 & F210 name canon's.
+- **`test_session_files-cli.php`, whose entry T-HRCONVERT2-023 is retired:** HRConvert2's copy differs from canon's again, 5.21a & 5.35 to 5.40: where Identify writes its report, whether a scan that fails leaves anything, & whether ScanCore's pipeline knows each kind of archive ScanCore cannot read inside. The Inspector calibrates this copy, & it takes an entry of its own with the record.
+- **T-HRCONVERT2-022, `test_outputs-cli.php`, 2.3 & 2.3c,** & **T-HRCONVERT2-009, `hrconvert2-run-suites.sh`, a comment alone:** what they did.
