@@ -6,9 +6,11 @@ Usage, as root:
         Install a released version by its own documents on a clean machine, & keep it as the image <product>-<tag>. Once for each release.
         <product>-<tag>-tests is the same with what the suites need beside it.
     inspect.py <Product> <clone> <tag> <final> [--in=CLONE] [--keep=IMAGE] [--only=STEP,STEP] [--without=STEP,STEP] [--logs=FOLDER] [--lanes=N] [--canon=CLONE]
+               [--faults=F01,F02]
         Inspect <final> against the newest release, <tag>. <clone> is a clone of the product, which holds the tag. --in names the clone that
         holds the final where that is another one, such as Town_Archive's. --keep keeps the upgraded server as an image, for whoever tries
-        what is new. --canon names a clone of HRProprietary for the drift check. Without it, one beside <clone> is used.
+        what is new. --canon names a clone of HRProprietary for the drift check. Without it, one beside <clone> is used. --faults names
+        the faults the step faults plants.
 
 <Product> is HRConvert2, HRCloud3, HRProtect or HRProprietary. HRProprietary is a kit, so what is installed is its Example's assembly, &
 its suites run on every example it holds.
@@ -25,6 +27,8 @@ Steps:
     upgrade    From the installed release by hand, as its documents say, with settings an administrator changed & an account of theirs.
     update     The same by -u, with inside/github.sh answering for GitHub.
     use        The product's own end to end test, on what the upgrade left, where it has one.
+    faults     The faults --faults names, each planted by the product's own planter in what the upgrade left, --installed, &
+               judged by the test its list names, from 1/1/2027. The planter's verdicts are its own. PASS where it ends with 0.
     install    The documented install of the final on a clean machine. It builds what the documents have it build, so it takes longest.
 
 Verdicts:
@@ -53,7 +57,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 CELL = os.path.join(HERE, 'cell.sh')
 INSIDE = os.path.join(HERE, 'inside')
 TOOLS = os.path.dirname(HERE)
-STEPS = ('tree', 'gates', 'register', 'suites', 'upgrade', 'update', 'use', 'install')
+STEPS = ('tree', 'gates', 'register', 'suites', 'upgrade', 'update', 'use', 'faults', 'install')
 # The name a product installs itself under, the file its commands are given to, what its address answers a stranger & whether it is a kit.
 # A kit's are its Example's. HRProtect serves no page, so it refuses every request.
 PRODUCTS = {
@@ -482,6 +486,25 @@ class Inspection:
                                                    f'/DATA/{self.application}/Application', f'Documentation/Build/{tests[0]}', self.version[1:]], 'use')
         self.say('use', 'end to end', 'PASS' if status == 0 else 'FAIL', began, count_line(text))
 
+    def step_faults(self):
+        """The faults a list plants Where: installed, in what the upgrade left. A suite or a planter that needs a tree runs
+        elsewhere: runs.py plans a tree's faults, & leaves these out."""
+        began, folder = time.time(), f'/DATA/{self.application}/Application'
+        planter = f'Documentation/Build/{self.application.lower()}-plant-faults.py'
+        if not self.faults:
+            self.say('faults', 'planted in the installation', 'SKIP', began, 'None was named. --faults names them.')
+            return
+        if not self.upgraded:
+            self.say('faults', 'planted in the installation', 'SKIP', began, 'They are planted in what the upgrade leaves, & the upgrade was not run.')
+            return
+        status, text = self.inside(self.upgraded, ['bash', '-c', 'apachectl start > /dev/null 2>&1; cd "$0" && exec python3 -I -B "$1" --only="$2" --installed="$0"',
+                                                   folder, planter, ','.join(self.faults)], 'faults', seconds=4 * 3600)
+        verdicts = re.findall(r'^(CAUGHT|MISSED|NO PASS|REFUSED|SKIPPED)\s+([A-Z]\d+)\b', text, re.M)
+        told = ', '.join(f'{sum(1 for word, _ in verdicts if word == kind)} {kind}' for kind in ('CAUGHT', 'MISSED', 'NO PASS', 'REFUSED', 'SKIPPED'))
+        unheard = [fault for fault in self.faults if fault not in {name for _, name in verdicts}]
+        self.say('faults', f'{len(self.faults)} planted in the installation', 'PASS' if status == 0 and not unheard else 'FAIL', began,
+                 f'{told}.' + (f' Not reported: {", ".join(unheard)}.' if unheard else '') + f' The planter ended with {status}.')
+
     def step_install(self):
         began = time.time()
         machine = self.bench.machine('base')
@@ -515,7 +538,7 @@ def main(arguments):
     options = dict(argument[2:].split('=', 1) if '=' in argument else (argument[2:], '') for argument in arguments if argument.startswith('--'))
     preparing = words[:1] == ['prepare']
     words = words[1:] if preparing else words
-    unknown = [name for name in options if name not in ('in', 'keep', 'only', 'without', 'logs', 'lanes', 'canon')]
+    unknown = [name for name in options if name not in ('in', 'keep', 'only', 'without', 'logs', 'lanes', 'canon', 'faults')]
     if len(words) != (3 if preparing else 4) or unknown or words[0] not in PRODUCTS:
         print(__doc__.strip(), file=sys.stderr)
         return 2
@@ -532,6 +555,7 @@ def main(arguments):
         if options.get('logs'):
             os.makedirs(logs)
         inspection = Inspection(product, clone, tag, words[-1], logs, int(options.get('lanes') or os.cpu_count() or 1), options.get('canon'), options.get('in'), options.get('keep'))
+        inspection.faults = [name for name in options.get('faults', '').replace(' ', ',').split(',') if name]
         if preparing:
             return inspection.prepare()
         if not re.search(rf'^image +{re.escape(inspection.image)} ', run([CELL, 'list'])[1], re.M):
