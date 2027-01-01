@@ -52,6 +52,7 @@ The Quality Manager is pinned to M-001, the dependency approval chat, claim clea
 | BUILD-0005 | Builder | HRDyno, in canon | Claude Opus 5.6, maximum, by its notes | *to be declared* | `ACTIVE` |
 | BUILD-0006 | Builder | ScanCore | Claude Fable 5.2, maximum | *to be declared* | `ACTIVE` |
 | BUILD-0007 | Builder | HRConvert2 | Claude Opus 5.6, maximum | 2026-12-29 | `ACTIVE`, seated by the Owner: [MN-0023](../MEETINGS/MN-0023.md), [MN-0027](../MEETINGS/MN-0027.md). Its session is in the first lines of Town_Archive's `NOTES/HRConvert2/v4.5.1/STATUS.md` |
+| BUILD-0008 | Builder | HRProprietary, canon | Claude Opus 5.6, maximum | 2027-01-01 | `ACTIVE`, seated by the Owner's merge of this row, for [WO-0027](../WORK_ORDERS/WO-0027_CANON_V522.md). Its prompt is Town_Archive's `NOTES/HRProprietary/v5.2.2/BUILDER_PROMPT.md`, & its session goes in the first lines of `NOTES/HRProprietary/v5.2.2/STATUS.md` |
 | DEPS-0001 | Dependency approval | Every product | *to be declared* | *to be declared* | `RETIRED` on 2026-12-25: [MN-0017](../MEETINGS/MN-0017.md), the 2026 Dependency Audit |
 | DEPS-0002 | Dependency approval | Every product | Claude Opus 5.5, maximum, by its notes | 2026-12-25 | `ACTIVE`. Its commits name no model |
 | CLERK-0001 | Clerk | Town_Hall | Claude Opus 5.5, maximum | 2026-12-25 | `ACTIVE`, by the Owner's word of 12/25, in Town_Hall's charter. `session_01EZy3CdarjrkYVBhKfUBGyz` |

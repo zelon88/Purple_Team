@@ -1523,3 +1523,9 @@ Two records from what HRProtect left to canon, which canon's Lead found no recor
 -NCR-0109, Minor: six more things HRProtect saw in the Engine & left to canon, which no record held.
 -WO-0027: each is the Owner's to add to bite 1.
 -NCR-0092: `sudo -i` keeps SUDO_UID, so its containment now names `sudo su -`.
+
+--------------------
+COMMIT 01/01/2027
+Canon's Builder, BUILD-0008, on Opus 5.6, for the Owner to seat by merging its row.
+
+-REGISTERS/MODELS.md: BUILD-0008's row. Its prompt is in Town_Archive, with the Quality Manager's answers to canon's Lead.
