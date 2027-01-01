@@ -84,6 +84,8 @@ def work_of(tree, rounds):
                 left.append({'what': fault, 'why': f'planted in an installation, {where}'})
             elif suite and suite.startswith('test_') and suite not in present:
                 left.append({'what': fault, 'why': f'its suite, {suite}, is not in this tree'})
+            elif suite in left_out:
+                left.append({'what': fault, 'why': f'its suite, {suite}, is one the runner leaves out'})
             else:
                 faults.append((planter, fault))
     return name, runner, engine + mine, faults, left

@@ -3,7 +3,7 @@
 **Product:** none. These are this repository's own instruments.
 **Repository:** https://github.com/zelon88/Purple_Team
 **Owning chat:** the Quality Manager's
-**Last updated:** 2026-12-31
+**Last updated:** 2027-01-01
 
 Registered under [SOP-007](../../SOP/SOP-007_TEST_AND_TOOL_REGISTRATION.md), for [NCR-0015](../../RECORDS/NCR/NCR-0015.md) item 2. The Purple Team holds the products' tools to this register, so its own are held to it too.
 
@@ -27,7 +27,7 @@ A tool here is the copy in this repository at the commit that is read. Git keeps
 | T-PURPLE-010 | `TOOLS/cell/inspect.py`, with `TOOLS/cell/inside/` | Harness | CALIBRATED | 2028-01-01 |
 | T-PURPLE-011 | `TOOLS/document_check.py` | Checker | CALIBRATED | 2028-01-01 |
 | T-PURPLE-012 | `TOOLS/weekly_lists.py` | Reader | CALIBRATED | 2028-01-01 |
-| T-PURPLE-013 | `TOOLS/cell/runs.py`, with Town_Archive's workflow *Test run* | Harness | PENDING | |
+| T-PURPLE-013 | `TOOLS/cell/runs.py`, with Town_Archive's workflow *Test run* | Harness | CALIBRATED | 2028-01-01 |
 
 ## T-PURPLE-001 to 007, & 011 The checkers
 
@@ -119,5 +119,8 @@ A tool here is the copy in this repository at the commit that is read. Git keeps
 - **Can fail:** thirteen negative tests, `TOOLS/cell/tests/runs_tests.py`, with no machine. Seen on 2026-12-31 in the Quality Manager's workspace: two parts on v4.5.0, in machines made from the store's `hrconvert2-v4.5.0-tests`, ran test_gate & test_kernel twice, an own suite once & four faults of both lists, each printed as the runner & the planters print it, & ALL PASSED. Candidate 2 of v4.5.1 splits into 20 parts of about 27 minutes each, by candidate 1's measured times, & no suite loses a round.
 - **Twin:** the Tester's own run of R10.2's commands on its computer, which this takes the place of for the rounds & the faults planted in the tree, once it is calibrated.
 - **Limits:** a machine holds the tools a release installed by its documents, so a candidate that needs a newer tool fails where its own install would have put one in. Faults planted in an installation, the end to end, sign in, page & egress tests, the variants, the gates & the drop in are not its, & the Tester runs them. It knows HRConvert2's tree alone so far.
-- **Status:** PENDING. It is calibrated by a run on v4.5.0's tree in v4.5.0's image, against v4.5.0's record: ALL PASSED, 367 suite runs, & the faults planted in the tree caught, F06 skipped for want of pasta. And by a run with one fault left planted in the tree, which it must report as failed. Until then what it reports is not evidence.
+- **Status:** CALIBRATED on 2027-01-01, by the Quality Manager, by the two runs below: one on v4.5.0 that agreed with its record, & one with a fault left planted, which it reported as failed. Expires 2028-01-01.
+- **2027-01-01, calibrated on GitHub,** by the Quality Manager, Claude Opus 5.5, at the Owner's yes of 11:31 PM EST on 12/31 to the testing workflows, privately from Town_Archive. Both runs are kept in Town_Archive's release `test-runs`:
+  - **Seen to fail,** run `53089031830`: v4.5.0 with F123 left planted, `purple-team/calibration-v4.5.0-f123`, with `only` test_session_files & test_gate, two rounds. test_session_files FAIL, 0 of 2 rounds, 16 of 234 checks failed in each, test_gate PASS, 2 of 2, & the run FAILED. 4 minutes long, 10 minutes of Actions.
+  - **Seen to agree with v4.5.0's record,** run `53089665626`: v4.5.0's tree in its own image, ten rounds, 20 parts, none missing. 43 suites passed every round, 367 suite runs, as the record has it. HRConvert2's 113 faults planted in the tree were caught, but F06, skipped for want of pasta, as the record has it. Of canon's 155, 152 were caught. E21 was missed, on a host at UTC, which is WO-0027's bite 1 item 9. E41 was refused & E10 skipped, each for a suite HRConvert2's runner leaves out, & the plan leaves those out now, the one correction the run asked for. Nothing went unreported. 32 minutes long, & 310 minutes of Actions, as GitHub rounds each part up. test_pdf_pages, at 119 seconds a round here, made the longest part, so the next plan takes the times measured here.
 
