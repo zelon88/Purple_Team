@@ -1571,3 +1571,4 @@ After HRConvert2 v4.5.1's inspection: two records, an order for documents, & can
 -NCR-0112: a tenth item, no gate holds a header's version to the one declared.
 -WO-0027: canon's candidate 4 is bite 1 whole, & the first a Tester runs.
 -TR-HRProprietary: the smoke set canon's Lead chose.
+-WO-0027: Bubblewrap's approvals 5 & 6 get their fresh audit in v5.2.2's final inspection, by the Owner's yes of 6:39 PM.
