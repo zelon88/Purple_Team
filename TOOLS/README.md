@@ -122,4 +122,4 @@ The Monday lists of SOP-006 *Weekly & monthly*, in Markdown: open records whose 
 
 ## Negative tests
 
-Every tool was seen to fail before it was trusted. See `tests/run_negative_tests.sh`, & for the cell, which needs root, `cell/tests/cell_tests.sh`. How the cell writes each suite, & puts back an image's links, need no machine: for the negative tests, `cell/tests/suites_tests.py` plants each way a suite can end, & `cell/tests/relink_tests.py` each way a link can come out of an archive. Each is registered in [TR-Purple_Team](../REGISTERS/TOOLS/TR-Purple_Team.md).
+Every tool was seen to fail before it was trusted. See `tests/run_negative_tests.sh`, & for the cell, which needs root, `cell/tests/cell_tests.sh`. How the cell writes each suite, & puts back an image's links, need no machine: for the negative tests, `cell/tests/suites_tests.py` plants each way a suite can end, `cell/tests/relink_tests.py` each way a link can come out of an archive, & `cell/tests/runs_tests.py` each way a part of a run can fail to be read as passed. Each is registered in [TR-Purple_Team](../REGISTERS/TOOLS/TR-Purple_Team.md).

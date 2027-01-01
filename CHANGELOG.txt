@@ -1497,3 +1497,11 @@ WO-0027: canon's one order, for v5.2.2, & its Lead, LEAD-0002.
 -WO-0008, WO-0016, WO-0020 & WO-0021 are DONE, in v5.2.1. WO-0004, WO-0005 & WO-0024 are CLOSED into WO-0027.
 -REGISTERS/MODELS.md: LEAD-0002, canon's Lead.
 -NCR-0080: WO-0024 had no item 11, so WO-0027 takes it.
+
+--------------------
+COMMIT 12/31/2026
+T-PURPLE-013: a candidate's rounds & planted faults, in parts at once on GitHub's machines. PENDING until calibrated.
+
+-New TOOLS/cell/runs.py: plan, part & gather. Town_Archive's workflow Test run runs it.
+-New TOOLS/cell/tests/runs_tests.py: ten negative tests. 180 in all.
+-TR-Purple_Team, the cell's page & the tools' page name it.

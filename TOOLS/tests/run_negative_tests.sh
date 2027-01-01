@@ -722,6 +722,19 @@ expectSaying 0 "cell: nothing outside the folder is written for a name that leav
 expectSaying 0 "cell: nothing is written through a folder that is a link out of it" "outside/lock is a plain file holding" $RELINK under-a-link
 expectSaying 2 "cell: words that are no archive exit 2" "It had put back 0 links." $RELINK not-an-archive
 
+# How runs.py splits a run into parts & reads them back, T-PURPLE-013, with no machine & no GitHub. NCR-0091.
+RUNS="python3 $TOOLS/cell/tests/runs_tests.py"
+expectSaying 0 "cell: a long suite's rounds go to several parts, & none is lost" "test_budgets 4+3+3" $RUNS plan
+expectSaying 0 "cell: a fault planted in an installation is left, with its suite's that is not there" "left: test_starter, F09, E36, E100" $RUNS plan
+expectSaying 0 "cell: parts that all passed pass the run" "ALL PASSED." $RUNS all-passed
+expectSaying 1 "cell: a part never run fails the run" "1 missing (02)" $RUNS part-missing
+expectSaying 1 "cell: a round that failed fails the run" "1 of 2 rounds passed, 1 FAIL" $RUNS round-failed
+expectSaying 1 "cell: a round not run fails the run" "1 of 2 rounds passed, 1 not run" $RUNS round-not-run
+expectSaying 1 "cell: a fault no planter reported fails the run" "NOT REPORTED E36" $RUNS not-reported
+expectSaying 1 "cell: a planter that stopped fails the run, whatever it printed" "ENDED     part 02, engine, with 2" $RUNS planter-stopped
+expectSaying 1 "cell: a fault missed fails the run" "MISSED    F01" $RUNS fault-missed
+expectSaying 2 "cell: a folder that is no product's tree stops with 2" "is no tree of a product" $RUNS no-tree
+
 echo
 echo "$PASS passed, $FAIL failed."
 [ "$FAIL" = 0 ]
