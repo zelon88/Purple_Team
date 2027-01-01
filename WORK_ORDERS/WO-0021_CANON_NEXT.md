@@ -1,7 +1,7 @@
 # WO-0021 Canon's next version: HRDyno comes in, & what has built up
 
 **ID:** WO-0021
-**Status:** IN PROGRESS
+**Status:** DONE
 **For:** Canon
 **Size:** Large, in four bites. Each can ship by itself.
 **Waits for:** nothing for bites 1, 3 & 4. Bite 2 waits for the Owner's freeze of HRDyno's part 1.
@@ -86,3 +86,5 @@ Each item has shipped in a canon release, or has an order of its own, & its insp
 2026-12-23, recorded by the Quality Manager. **Canon's chat has it,** by the Owner's word, all four bites, & with his freeze given in advance. By 5:38 AM EST bites 1, 2 & 3 were built, HRDyno's part 1 merged among them. HRDyno is tested in canon's one full run, & inspected with canon. *The Owner's to add, or leave* is left out of v5.1.8.
 
 2026-12-23, recorded by the Quality Manager. **v5.1.8's final holds all four bites,** but for the few items its notes leave out with a reason, **& everything under *The Owner's to add, or leave*.** The last sentence of the note above is not so: the Owner's instructions to canon's chat ended with "The Owner section is approved in full including all 3 items especially WO-0017 Looking Glass." What it leaves out is in [WO-0024](WO-0024_CANON_AFTER_V518.md), part 2. The records it answers are brought up to date once it is public.
+
+2026-12-31, recorded by the Quality Manager. **Done,** in canon v5.2.1, which the Owner released on 12/26 with v5.1.8 whole. What its notes left out went to WO-0024's part 2, & from today to [WO-0027](WO-0027_CANON_V522.md), canon's one order.

@@ -1,7 +1,7 @@
 # WO-0024 Canon after v5.1.8: five faults of the Engine's, & what v5.1.8 left
 
 **ID:** WO-0024
-**Status:** READY
+**Status:** CLOSED
 **For:** Canon
 **Size:** Part 1 Small. Part 2 Medium.
 **Waits for:** nothing. A correction to v5.1.8, if its inspection asks for one, comes first.
@@ -75,3 +75,5 @@ Part 1 is in a release of canon's & in HRConvert2's. Each item of part 2 has shi
 2026-12-23, recorded by the Quality Manager. **Part 1's first five are built,** `canon/v5.1.9-c2`, & HRConvert2 can take them. Item 6 & part 2's item 10 are new today.
 
 2026-12-29, recorded by the Quality Manager. **Noted for canon, by HRConvert2's Lead:** canon's `Documentation/CODING_CONVENTIONS.txt` calls itself HRConvert2's, in its *File Information* & *Build Process*, though every product reads it as canon's. A line to correct when canon is in that file, & no reason to open it.
+
+2026-12-31, recorded by the Quality Manager. **Closed into [WO-0027](WO-0027_CANON_V522.md),** canon's one order, by the Owner's word of 11:11 PM EST. Part 1 is done, in canon v5.2.1. Part 2's items 5, 6 & 9 are in WO-0027's bites, & the rest in its *The Owner's to add, or leave*.

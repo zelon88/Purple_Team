@@ -44,6 +44,7 @@ The Quality Manager is pinned to M-001, the dependency approval chat, claim clea
 | QM-0002 | Quality Manager | Purple_Team | Claude Opus 5.6, maximum | 2026-12-21 | `RETIRED` on 2026-12-24, by the Owner. [MN-0014](../MEETINGS/MN-0014.md) & [MN-0015](../MEETINGS/MN-0015.md) |
 | QM-0003 | Quality Manager | Purple_Team | Claude Opus 5.5, maximum | 2026-12-24 | `ACTIVE`. `session_01EZy3CdCzLyHR9STMV9bMk4` |
 | LEAD-0001 | Lead | HRConvert2 | Claude Opus 5.5, maximum | 2026-12-29 | `ACTIVE`, seated by the Owner: [MN-0023](../MEETINGS/MN-0023.md). Its session is in the first lines of Town_Archive's `NOTES/HRConvert2/LEAD.md` |
+| LEAD-0002 | Lead | HRProprietary, canon & HRDyno | Claude Opus 5.5, maximum | 2026-12-31 | `ACTIVE`, seated by the Owner's word of 11:11 PM EST on 12/31 & the merge of this row, for [WO-0027](../WORK_ORDERS/WO-0027_CANON_V522.md). Its session is in the first lines of Town_Archive's `NOTES/HRProprietary/LEAD.md` |
 | BUILD-0001 | Builder | HRProprietary, canon | Claude Opus 5.6, maximum, by its notes | *to be declared* | `ACTIVE`. Its commits name no model |
 | BUILD-0002 | Builder | HRConvert2 | Claude Opus 5.6, maximum, by its notes | *to be declared* | `RETIRED` on 2026-12-29, by the Owner, for a new team: [MN-0023](../MEETINGS/MN-0023.md). He had promoted it to HRConvert2's Lead on 2026-12-25, before these rules. Its commits name no model |
 | BUILD-0003 | Builder | HRCloud3 | Claude Opus 5.6, maximum | *to be declared* | `ACTIVE`. `session_01EZy3CeZtUKspafuUZqQcYB` |
@@ -71,3 +72,5 @@ LEAD-0001 is the first Lead. A Lead is seated by a row here, which the Owner app
 2026-12-30, recorded by the Quality Manager. **CLERK-0001's row gives its session & its day,** [MN-0029](../MEETINGS/MN-0029.md). Its commits to Town_Hall since 12/25 are by "Clerk CLERK-0001 (Claude Opus 5.5)" & name that session. They name no effort, which SOP-009 *Who a chat is* also asks.
 
 2026-12-30, recorded by the Quality Manager. **CRIER-0001's row gives its model, session & day,** at the Owner's ask of 2:49 PM EST, from its commits to Town_Crier since 12/10. They name no effort, which SOP-009 *Who a chat is* also asks. A move to another Sonnet is a new chair, CRIER-0002, as SOP-009 asks.
+
+2026-12-31, drafted by the Quality Manager. **Canon's Lead is LEAD-0002,** by the Owner's word of 11:11 PM EST, with [WO-0027](../WORK_ORDERS/WO-0027_CANON_V522.md), canon's one order. Canon's Builder is his to seat: BUILD-0001, or a new chair, as HRConvert2's team began with BUILD-0007.

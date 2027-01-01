@@ -1,7 +1,7 @@
 # WO-0020 The configuration utility reads config.php as PHP does
 
 **ID:** WO-0020
-**Status:** READY
+**Status:** DONE
 **For:** Canon. Each product takes it with the Engine.
 **Size:** Small: one function, one look before a file is put in place, & a suite
 **Waits for:** nothing
@@ -32,3 +32,5 @@
 A canon release carries it, & its Inspector saw each test fail without it. NCR-0069 closes when each product has taken it. HRCloud3's README.md says that the repair "keeps every value you set", which is so from then on.
 
 2026-12-23, recorded by the Quality Manager. It is the first item of [WO-0021](WO-0021_CANON_NEXT.md).
+
+2026-12-31, recorded by the Quality Manager. **Done,** in canon v5.2.1, released on 12/26, as WO-0021's first item. Each product takes it with the Engine.
