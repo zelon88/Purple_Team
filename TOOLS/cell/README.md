@@ -63,7 +63,8 @@ bash TOOLS/cell/cell.sh drop look
 | `inspect.py` | Runs each step of an inspection in machines of its own, several at once, & prints the table. |
 | `fetch.sh` | Fetches images that are built already from Town_Archive, & checks & loads each. It needs `gh` & Python 3. |
 | `relink.py` | Puts back the links of an image that a claude.ai workspace's tar saved as plain files. `fetch.sh` runs it. |
-| `tests/` | `cell_tests.sh`, the machines' own tests, as root, & with no machine, `suites_tests.py`, how each suite is written, & `relink_tests.py`, how links are put back. |
+| `runs.py` | Splits a candidate's rounds & planted faults into parts, runs one part in a machine, & gathers the parts' logs. Town_Archive's workflow *Test run* runs the parts at once on GitHub's machines, T-PURPLE-013. |
+| `tests/` | `cell_tests.sh`, the machines' own tests, as root, & with no machine, `suites_tests.py`, how each suite is written, `relink_tests.py`, how links are put back, & `runs_tests.py`, how a run is split & read back. |
 | `inside/` | What runs inside a machine: the documented install, a look at what is installed, both ways of upgrading, & a stand-in for GitHub, so an installation can update to a release that is not out yet. |
 
 ## What it cannot see

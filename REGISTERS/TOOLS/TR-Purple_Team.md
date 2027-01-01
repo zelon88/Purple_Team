@@ -27,6 +27,7 @@ A tool here is the copy in this repository at the commit that is read. Git keeps
 | T-PURPLE-010 | `TOOLS/cell/inspect.py`, with `TOOLS/cell/inside/` | Harness | CALIBRATED | 2028-01-01 |
 | T-PURPLE-011 | `TOOLS/document_check.py` | Checker | CALIBRATED | 2028-01-01 |
 | T-PURPLE-012 | `TOOLS/weekly_lists.py` | Reader | CALIBRATED | 2028-01-01 |
+| T-PURPLE-013 | `TOOLS/cell/runs.py`, with Town_Archive's workflow *Test run* | Harness | PENDING | |
 
 ## T-PURPLE-001 to 007, & 011 The checkers
 
@@ -108,3 +109,15 @@ A tool here is the copy in this repository at the commit that is read. Git keeps
 - **Limits:** it reads words, not meaning. A record that leaves the Owner a question in other words is not listed as waiting. It reads only a record's last word, so a question above a later dated note is taken as answered by it. A work order's commits are in the products & Town_Archive, which it does not read, so a work order is quiet when its notes are. Two versions of one product unreleased at once are in Town_Archive, & are the Clerk's to name.
 - **Status:** CALIBRATED on 2026-12-30, by the Quality Manager, Claude Opus 5.5. Expires 2028-01-01.
 - **2026-12-30, audits,** at the Clerk's ask, through the Owner at 3:12 PM EST. Open audits are listed beside NCRs, holds & CAPAs, & a heading that starts with a date is a dated note, as AUD-0005 writes its own. A sentence also ends after closing quotes & bold marks. Four negative tests more. On our records it listed AUD-0006 & AUD-0007 as waiting on the Owner, beside NCR-0099. AUD-0006's question had been answered on 12/25, & it is closed with a note.
+
+## T-PURPLE-013 `runs.py`
+
+- **Measures:** nothing of its own. It runs a candidate's long runs, every round of every suite & every fault both planters declare for its tree, in parts at once on GitHub's machines, each part in a machine of T-PURPLE-009 made from an image of the store, & reports what the product's own runner & planters printed. So the 9.7 of candidate 1's 11.3 hours that were rounds & faults take under an hour. The Owner asked for it at 11:11 PM EST on 12/31: "If there is anything you need from me to just go ahead and start taking full advantage of that lmk. I want to start asap".
+- **Run:** Town_Archive's workflow *Test run*, with the tree's ref & the image, & with `only` for the suites & faults named alone, such as what failed on the candidate before. By hand: `runs.py plan`, `runs.py part` as root, & `runs.py gather`, as its header says.
+- **Needs:** T-PURPLE-009 with the image loaded, & Python 3. The workflow needs `gh` & the Owner's Actions minutes, about 12 hours of them for a whole run of HRConvert2.
+- **Checks:** every suite ran every round it was planned for & passed, & every fault a planter was given was reported, & caught or skipped. A part with no logs, a round not run, a fault no planter reported, & a command that ended otherwise than 0, each fail the run, & `summary.txt` names each, [NCR-0091](../../RECORDS/NCR/NCR-0091.md).
+- **Can fail:** thirteen negative tests, `TOOLS/cell/tests/runs_tests.py`, with no machine. Seen on 2026-12-31 in the Quality Manager's workspace: two parts on v4.5.0, in machines made from the store's `hrconvert2-v4.5.0-tests`, ran test_gate & test_kernel twice, an own suite once & four faults of both lists, each printed as the runner & the planters print it, & ALL PASSED. Candidate 2 of v4.5.1 splits into 20 parts of about 27 minutes each, by candidate 1's measured times, & no suite loses a round.
+- **Twin:** the Tester's own run of R10.2's commands on its computer, which this takes the place of for the rounds & the faults planted in the tree, once it is calibrated.
+- **Limits:** a machine holds the tools a release installed by its documents, so a candidate that needs a newer tool fails where its own install would have put one in. Faults planted in an installation, the end to end, sign in, page & egress tests, the variants, the gates & the drop in are not its, & the Tester runs them. It knows HRConvert2's tree alone so far.
+- **Status:** PENDING. It is calibrated by a run on v4.5.0's tree in v4.5.0's image, against v4.5.0's record: ALL PASSED, 367 suite runs, & the faults planted in the tree caught, F06 skipped for want of pasta. And by a run with one fault left planted in the tree, which it must report as failed. Until then what it reports is not evidence.
+
