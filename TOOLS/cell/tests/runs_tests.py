@@ -63,7 +63,7 @@ def tree(folder):
     with open(os.path.join(folder, 'Documentation/Build/hrconvert2-faults.txt'), 'w') as handle:
         handle.write('FAULT F01\nTool: T-HRCONVERT2-001 x\n\nFAULT F09\nWhere: installed\nTool: T-HRCONVERT2-010 x\n')
     with open(os.path.join(folder, 'Documentation/Build/engine-faults.txt'), 'w') as handle:
-        handle.write('FAULT E36\nSuite: test_limits\n\nFAULT E100\nSuite: test_dyno\n\nFAULT E110\nSuite: test_kernel\n')
+        handle.write('FAULT E10\nSuite: test_starter\n\nFAULT E36\nSuite: test_limits\n\nFAULT E100\nSuite: test_dyno\n\nFAULT E110\nSuite: test_kernel\n')
 
 
 # Runs one case & returns runs.py's exit status.

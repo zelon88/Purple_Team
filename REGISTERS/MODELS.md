@@ -44,14 +44,15 @@ The Quality Manager is pinned to M-001, the dependency approval chat, claim clea
 | QM-0002 | Quality Manager | Purple_Team | Claude Opus 5.6, maximum | 2026-12-21 | `RETIRED` on 2026-12-24, by the Owner. [MN-0014](../MEETINGS/MN-0014.md) & [MN-0015](../MEETINGS/MN-0015.md) |
 | QM-0003 | Quality Manager | Purple_Team | Claude Opus 5.5, maximum | 2026-12-24 | `ACTIVE`. `session_01EZy3CdCzLyHR9STMV9bMk4` |
 | LEAD-0001 | Lead | HRConvert2 | Claude Opus 5.5, maximum | 2026-12-29 | `ACTIVE`, seated by the Owner: [MN-0023](../MEETINGS/MN-0023.md). Its session is in the first lines of Town_Archive's `NOTES/HRConvert2/LEAD.md` |
-| LEAD-0002 | Lead | HRProprietary, canon & HRDyno | Claude Opus 5.5, maximum | 2026-12-31 | `ACTIVE`, seated by the Owner's word of 11:11 PM EST on 12/31 & the merge of this row, for [WO-0027](../WORK_ORDERS/WO-0027_CANON_V522.md). Its session is in the first lines of Town_Archive's `NOTES/HRProprietary/LEAD.md` |
-| BUILD-0001 | Builder | HRProprietary, canon | Claude Opus 5.6, maximum, by its notes | *to be declared* | `ACTIVE`. Its commits name no model |
+| LEAD-0002 | Lead | HRProprietary, canon & HRDyno | Claude Opus 5.5, maximum | 2026-12-31 | `ACTIVE`, seated by the Owner's word of 11:11 PM EST on 12/31 & the merge of this row, for [WO-0027](../WORK_ORDERS/WO-0027_CANON_V522.md). It is canon's chat that was BUILD-0001, moved to Opus 5.5 in place. Its session is in the first lines of Town_Archive's `NOTES/HRProprietary/LEAD.md` |
+| BUILD-0001 | Builder | HRProprietary, canon | Claude Opus 5.6, maximum, by its notes | *to be declared* | `RETIRED` on 2026-12-31, when the Owner moved its chat to Opus 5.5 in place & made it LEAD-0002. Its commits name no model |
 | BUILD-0002 | Builder | HRConvert2 | Claude Opus 5.6, maximum, by its notes | *to be declared* | `RETIRED` on 2026-12-29, by the Owner, for a new team: [MN-0023](../MEETINGS/MN-0023.md). He had promoted it to HRConvert2's Lead on 2026-12-25, before these rules. Its commits name no model |
 | BUILD-0003 | Builder | HRCloud3 | Claude Opus 5.6, maximum | *to be declared* | `ACTIVE`. `session_01EZy3CeZtUKspafuUZqQcYB` |
 | BUILD-0004 | Builder | HRProtect | Claude Fable 5.2, maximum | *to be declared* | `ACTIVE`. `session_01EZy3CakrfUbeggsF3FN3aj` |
 | BUILD-0005 | Builder | HRDyno, in canon | Claude Opus 5.6, maximum, by its notes | *to be declared* | `ACTIVE` |
 | BUILD-0006 | Builder | ScanCore | Claude Fable 5.2, maximum | *to be declared* | `ACTIVE` |
 | BUILD-0007 | Builder | HRConvert2 | Claude Opus 5.6, maximum | 2026-12-29 | `ACTIVE`, seated by the Owner: [MN-0023](../MEETINGS/MN-0023.md), [MN-0027](../MEETINGS/MN-0027.md). Its session is in the first lines of Town_Archive's `NOTES/HRConvert2/v4.5.1/STATUS.md` |
+| BUILD-0008 | Builder | HRProprietary, canon | Claude Opus 5.6, maximum | 2027-01-01 | `ACTIVE`, seated by the Owner's merge of this row, for [WO-0027](../WORK_ORDERS/WO-0027_CANON_V522.md). Its prompt is Town_Archive's `NOTES/HRProprietary/v5.2.2/BUILDER_PROMPT.md`, & its session goes in the first lines of `NOTES/HRProprietary/v5.2.2/STATUS.md` |
 | DEPS-0001 | Dependency approval | Every product | *to be declared* | *to be declared* | `RETIRED` on 2026-12-25: [MN-0017](../MEETINGS/MN-0017.md), the 2026 Dependency Audit |
 | DEPS-0002 | Dependency approval | Every product | Claude Opus 5.5, maximum, by its notes | 2026-12-25 | `ACTIVE`. Its commits name no model |
 | CLERK-0001 | Clerk | Town_Hall | Claude Opus 5.5, maximum | 2026-12-25 | `ACTIVE`, by the Owner's word of 12/25, in Town_Hall's charter. `session_01EZy3CdarjrkYVBhKfUBGyz` |
@@ -59,7 +60,7 @@ The Quality Manager is pinned to M-001, the dependency approval chat, claim clea
 
 LEAD-0001 is the first Lead. A Lead is seated by a row here, which the Owner approves by merging.
 
-**Two standing chairs name no model in their commits,** BUILD-0001 & DEPS-0002, so their model is known only from their notes. [SOP-009](../SOP/SOP-009_PRODUCT_TEAMS.md) *Who a chat is* asks every commit to name it.
+**Two chairs named no model in their commits,** BUILD-0001 & DEPS-0002, so their model is known only from their notes. [SOP-009](../SOP/SOP-009_PRODUCT_TEAMS.md) *Who a chat is* asks every commit to name it.
 
 2026-12-29, drafted by the Quality Manager. **HRConvert2's new team,** by [MN-0023](../MEETINGS/MN-0023.md): BUILD-0002 retired, LEAD-0001 seated & BUILD-0007 to come. M-005 names its two releases, each passed by an inspection on Opus 5.5.
 
@@ -74,3 +75,5 @@ LEAD-0001 is the first Lead. A Lead is seated by a row here, which the Owner app
 2026-12-30, recorded by the Quality Manager. **CRIER-0001's row gives its model, session & day,** at the Owner's ask of 2:49 PM EST, from its commits to Town_Crier since 12/10. They name no effort, which SOP-009 *Who a chat is* also asks. A move to another Sonnet is a new chair, CRIER-0002, as SOP-009 asks.
 
 2026-12-31, drafted by the Quality Manager. **Canon's Lead is LEAD-0002,** by the Owner's word of 11:11 PM EST, with [WO-0027](../WORK_ORDERS/WO-0027_CANON_V522.md), canon's one order. Canon's Builder is his to seat: BUILD-0001, or a new chair, as HRConvert2's team began with BUILD-0007.
+
+2026-12-31, recorded by the Quality Manager. **LEAD-0002 is canon's chat that was BUILD-0001,** moved to Opus 5.5 in place by the Owner, as QM-0002 became QM-0003: "I'm keeping build 0001", at 11:35 PM EST, "I mean lead 0002", at 11:49 PM, & before midnight, "I changed model to 5.5 and made canons existing chat into lead 0002. Is that salvageable?" It builds nothing from now on. It names in its `LEAD.md` each requirement that touches code it wrote as BUILD-0001, & the Quality Manager reads those with it. Canon's Builder is a new chair on Opus 5.6, once the Owner seats it.
