@@ -1535,3 +1535,11 @@ COMMIT 01/01/2027
 What canon v5.2.2 adds, by the Owner's word of 12:31 AM.
 
 -WO-0027: the nine's items 1, 4, 7 & 9, the Lead's items 10 & 11, more lines of item 12's kind, & NCR-0108. Item 3 at bite 2.
+
+--------------------
+COMMIT 01/01/2027
+A bite is not a candidate until the Builder asks for a Tester, for the Owner's written yes. NCR-0107 is closed.
+
+-MN-0033: the Owner's question of 11:23 AM, what is decided & the Quality Manager's agreement.
+-SOP-009: a marked bite a later candidate holds whole is superseded, & a related run counts from the last candidate a Tester ran.
+-NCR-0107: candidate 2's Tester fetched three images & ran in them, in its own session.

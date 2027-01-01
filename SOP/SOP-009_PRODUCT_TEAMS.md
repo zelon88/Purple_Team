@@ -29,7 +29,7 @@ A product is built by a team of chats, each in one role, & no chat judges its ow
 
 1. **The Lead writes the requirements,** from the product's one work order & every open record that names the product, as SOP-004 *Who plans* asks. Each says how it will be known to be met. They go in Town_Archive's notes before the Builder starts.
 2. **The Builder plans how to build them,** builds, & marks each candidate with its branch, as Town_Archive's README says, for tags do not push through the sessions' git proxy. It stops before the full suite & asks the Owner to freeze the design, as SOP-004 *Design freeze* says. **It runs no full suite & plants no fault, before the freeze or after it.** Its own tests show that its change works. The full suite & the planted faults are a Tester's, on the run the catalog chooses & on the final, [NCR-0106](../RECORDS/NCR/NCR-0106.md).
-3. **A Tester runs each candidate,** with the run the catalog chooses, below, & hands over what the suites printed, unedited. No failure is passed over, & none is called flaky without the run that shows it.
+3. **A Tester runs each candidate,** with the run the catalog chooses, below, & hands over what the suites printed, unedited. No failure is passed over, & none is called flaky without the run that shows it. **A bite is not a candidate until the Builder asks a Tester to run it.** A Builder may mark each bite as it builds. A marked bite that a later candidate holds whole, before a Tester has started on it, is superseded: no Tester runs it, & the Lead judges none of it, [MN-0033](../MEETINGS/MN-0033.md).
 4. **The Lead accepts the candidate or sends it back,** naming the requirement each failure or gap misses. It judges from the requirements & the Tester's output, & reads the Builder's notes last.
 5. **The final runs the whole suite once,** on the candidate the Lead accepts, as [SOP-005](SOP-005_RELEASE.md) asks of every version. **A final that differs only in words from a candidate whose run was the whole suite** runs the gates alone, which read the documents as well as the code, & that candidate's run stands for the rest. Words are documents, & the comments of a file a program runs. Where a comment changed, the suites the catalog chooses for that file run too, for the gates do not lint every file, [MN-0032](../MEETINGS/MN-0032.md).
 6. **An Inspector inspects it** under WI-003. It reads the change & the Lead's requirements first, & the Builder's notes last.
@@ -39,8 +39,8 @@ A product is built by a team of chats, each in one role, & no chat judges its ow
 
 Each product keeps a catalog of its tests: for each, what it covers, in its tool register entry under [SOP-007](SOP-007_TEST_AND_TOOL_REGISTRATION.md). A candidate between finals runs:
 
-- **what failed** on the candidate before it;
-- **what covers what changed,** & everything downstream of it in the code, as far as anything that calls it;
+- **what failed** on the last candidate a Tester ran;
+- **what covers what changed** since that candidate, or since the last release where none has run, & everything downstream of it in the code, as far as anything that calls it. So nothing a superseded bite changed goes unrun;
 - **a smoke set** the catalog names, which always runs.
 
 A run the catalog cannot choose, because what changed is in no entry, is the whole suite, & the catalog takes the entry it lacked.
