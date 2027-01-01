@@ -1543,3 +1543,14 @@ A bite is not a candidate until the Builder asks for a Tester, for the Owner's w
 -MN-0033: the Owner's question of 11:23 AM, what is decided & the Quality Manager's agreement.
 -SOP-009: a marked bite a later candidate holds whole is superseded, & a related run counts from the last candidate a Tester ran.
 -NCR-0107: candidate 2's Tester fetched three images & ran in them, in its own session.
+
+--------------------
+COMMIT 01/01/2027
+What the Builders' notes held for the Quality Manager, recorded. MN-0033's yes.
+
+-NCR-0110, Major: HRProtect reads neither of its storage settings.
+-NCR-0111, Major: OCR of a PDF offers three formats it does not make.
+-NCR-0112, Minor: nine smaller things the Builders found.
+-NCR-0081: one file system is enough. The published advisory gives two, & is the Owner's.
+-NCR-0043, NCR-0095, NCR-0096, NCR-0097, NCR-0098, NCR-0103 & NCR-0104: what the Builders found past what each said.
+-MN-0033: the Owner's yes of 11:42 AM.
