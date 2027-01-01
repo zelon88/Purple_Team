@@ -81,3 +81,4 @@ A work order for something [SOP-002](../SOP/SOP-002_COORDINATED_DISCLOSURE.md) s
 | [WO-0025](WO-0025_SANDBOX_IN_A_CONTAINER.md) | In a container, HRProtect & HRCloud3 sandbox, or say that they do not | HRProtect & HRCloud3 | Small | – | READY |
 | [WO-0026](WO-0026_HRCONVERT2_V451.md) | **HRConvert2 v4.5.1:** every tool writes in a folder of its own, & a workflow hands on what a scan found | HRConvert2 | Medium | – | IN PROGRESS |
 | [WO-0027](WO-0027_CANON_V522.md) | **Canon v5.2.2:** the products' changes to the Engine come home, & what canon's orders left | Canon's team | Large, in 2 bites | HRConvert2 v4.5.1's release, for bite 2 | READY |
+| [WO-0028](WO-0028_HARDENED_WEB_SERVICE_DOCUMENTS.md) | Each install document says what a hardened web server service does, Ubuntu 26.04's first | A Tester or the Owner, then HRConvert2, canon & HRCloud3 | Small | – | READY |

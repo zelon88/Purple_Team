@@ -1560,3 +1560,14 @@ COMMIT 01/01/2027
 HRConvert2 v4.5.1's tools in its register, for its inspection.
 
 -TR-HRConvert2: twelve new tools, T-HRCONVERT2-033 to T-HRCONVERT2-044, PENDING, & what v4.5.1 changed in nine.
+
+--------------------
+COMMIT 01/01/2027
+After HRConvert2 v4.5.1's inspection: two records, an order for documents, & canon's smoke set.
+
+-NCR-0113, Major: a sandbox that ends with status 15 stops the container's Apache, which is HRConvert2's image's first process. Tried, & --init keeps it up.
+-NCR-0114, Major: a hardened web server service stops conversions, or shares its /proc, & Ubuntu 26.04's Apache service stops every conversion.
+-WO-0028: each install document says what such a service does, after one run on a real Ubuntu 26.04 server, by the Owner's word of 3:59 PM.
+-NCR-0112: a tenth item, no gate holds a header's version to the one declared.
+-WO-0027: canon's candidate 4 is bite 1 whole, & the first a Tester runs.
+-TR-HRProprietary: the smoke set canon's Lead chose.
