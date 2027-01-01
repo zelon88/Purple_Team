@@ -726,6 +726,9 @@ expectSaying 2 "cell: words that are no archive exit 2" "It had put back 0 links
 RUNS="python3 $TOOLS/cell/tests/runs_tests.py"
 expectSaying 0 "cell: a long suite's rounds go to several parts, & none is lost" "test_budgets 4+3+3" $RUNS plan
 expectSaying 0 "cell: a fault planted in an installation is left, with its suite's that is not there" "left: test_starter, F09, E36, E100" $RUNS plan
+expectSaying 0 "cell: --only plans the suite it names, & no other" "rounds by part: test_gate 5+5" $RUNS plan-only
+expectSaying 0 "cell: --only plans the fault it names, & leaves nothing" "faults: F01; left: " $RUNS plan-only
+expectSaying 2 "cell: --only naming what the tree does not hold stops with 2" "not in this tree, or not for a part: F77." $RUNS only-unknown
 expectSaying 0 "cell: parts that all passed pass the run" "ALL PASSED." $RUNS all-passed
 expectSaying 1 "cell: a part never run fails the run" "1 missing (02)" $RUNS part-missing
 expectSaying 1 "cell: a round that failed fails the run" "1 of 2 rounds passed, 1 FAIL" $RUNS round-failed

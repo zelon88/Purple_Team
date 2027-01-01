@@ -2,9 +2,10 @@
 """A candidate's long runs, split across GitHub's machines: every round of every suite & every planted fault, T-PURPLE-013.
 
 Usage:
-    runs.py plan <tree> [--rounds=10] [--parts=20] [--costs=FILE]
+    runs.py plan <tree> [--rounds=10] [--parts=20] [--costs=FILE] [--only=NAME,NAME]
         Print the parts as JSON: every suite the tree's runner runs, for every round, & every fault both planters declare for the
         tree, in parts of about the same length by the costs given, in seconds. What cannot run in a part is listed as left.
+        --only plans the suites & faults named alone, such as what failed on the candidate before, SOP-009 The catalog.
     runs.py part <tree> <image> <part.json> <logs>
         As root, with the image loaded: run one part in a new machine made from the image, with the tree at /srv/tree, & write
         what each command printed, & status.json, into <logs>, a folder that must not exist yet.
@@ -89,8 +90,13 @@ def work_of(tree, rounds):
 
 
 # The parts: units split so that a suite's rounds may go to several parts, each part about as long as the others.
-def plan(tree, rounds, count, costs):
+def plan(tree, rounds, count, costs, only=None):
     name, runner, suites, faults, left = work_of(tree, rounds)
+    if only:
+        unknown = sorted(set(only) - {suite for suite, _ in suites} - {fault for _, fault in faults})
+        if unknown:
+            stop('not in this tree, or not for a part: ' + ', '.join(unknown) + '.')
+        suites, faults, left = [unit for unit in suites if unit[0] in only], [unit for unit in faults if unit[1] in only], []
     units = [(costs.get(f'suite:{suite}', 60) * runs, 'suite', suite, runs) for suite, runs in suites]
     units += [(costs.get(f'fault:{fault}', DEFAULT.get(planter, 60)), planter, fault, 0) for planter, fault in faults]
     target = max(sum(unit[0] for unit in units) / max(count, 1), 1)
@@ -225,14 +231,15 @@ def gather(path, folder):
 def main(arguments):
     words = [word for word in arguments if not word.startswith('--')]
     options = dict(word[2:].split('=', 1) for word in arguments if word.startswith('--') and '=' in word)
-    if any(word.startswith('--') and '=' not in word for word in arguments) or set(options) - {'rounds', 'parts', 'costs'}:
+    if any(word.startswith('--') and '=' not in word for word in arguments) or set(options) - {'rounds', 'parts', 'costs', 'only'}:
         stop('an option it does not know. ' + __doc__.split('\n\n')[1].strip())
     if words[:1] == ['plan'] and len(words) == 2:
         costs = {}
         if options.get('costs'):
             with open(options['costs'], encoding='utf-8') as handle:
                 costs = json.load(handle)
-        print(json.dumps(plan(words[1], int(options.get('rounds', 10)), int(options.get('parts', 20)), costs), indent=1))
+        only = [name for name in options.get('only', '').replace(' ', ',').split(',') if name]
+        print(json.dumps(plan(words[1], int(options.get('rounds', 10)), int(options.get('parts', 20)), costs, only), indent=1))
         return 0
     if words[:1] == ['part'] and len(words) == 5:
         if os.geteuid() != 0:

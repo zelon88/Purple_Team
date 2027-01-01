@@ -1503,5 +1503,5 @@ COMMIT 12/31/2026
 T-PURPLE-013: a candidate's rounds & planted faults, in parts at once on GitHub's machines. PENDING until calibrated.
 
 -New TOOLS/cell/runs.py: plan, part & gather. Town_Archive's workflow Test run runs it.
--New TOOLS/cell/tests/runs_tests.py: ten negative tests. 180 in all.
+-New TOOLS/cell/tests/runs_tests.py: thirteen negative tests. 183 in all. --only plans what it names alone.
 -TR-Purple_Team, the cell's page & the tools' page name it.

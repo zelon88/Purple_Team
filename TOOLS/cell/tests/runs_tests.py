@@ -9,6 +9,8 @@ exits as it did. NCR-0091 is why a part that is missing, a round not run & a fau
 
 Cases:
     plan             A tree of three suites, one long, two lists of faults & costs. The long suite's rounds go to two parts.
+    plan-only        The same tree, with --only naming one suite & one fault. Nothing else is planned.
+    only-unknown     --only naming what the tree does not hold. Exit 2.
     all-passed       Two parts, every round passed & every fault caught. Exit 0.
     part-missing     A part planned & never run. Exit 1.
     round-failed     One round of one suite failed. Exit 1.
@@ -66,20 +68,21 @@ def tree(folder):
 
 # Runs one case & returns runs.py's exit status.
 def main(arguments):
-    cases = ('plan', 'all-passed', 'part-missing', 'round-failed', 'round-not-run', 'not-reported', 'planter-stopped', 'fault-missed', 'no-tree')
+    cases = ('plan', 'plan-only', 'only-unknown', 'all-passed', 'part-missing', 'round-failed', 'round-not-run', 'not-reported', 'planter-stopped', 'fault-missed', 'no-tree')
     if len(arguments) != 1 or arguments[0] not in cases:
         print(__doc__.strip(), file=sys.stderr)
         return 2
     case, work = arguments[0], tempfile.mkdtemp(prefix='runs-')
     try:
-        if case in ('plan', 'no-tree'):
-            if case == 'plan':
+        if case in ('plan', 'plan-only', 'only-unknown', 'no-tree'):
+            if case != 'no-tree':
                 tree(work)
                 with open(os.path.join(work, 'costs.json'), 'w') as handle:
                     json.dump({'suite:test_budgets': 300, 'suite:test_gate': 10, 'suite:test_kernel': 10}, handle)
-            ran = subprocess.run([sys.executable, '-I', RUNS, 'plan', work, '--rounds=10', '--parts=3', '--costs=' + os.path.join(work, 'costs.json')], capture_output=True, text=True) \
-                if case == 'plan' else subprocess.run([sys.executable, '-I', RUNS, 'plan', work], capture_output=True, text=True)
-            if case == 'plan' and ran.returncode == 0:
+            only = {'plan-only': ['--only=test_gate,F01'], 'only-unknown': ['--only=test_gate,F77']}.get(case, [])
+            ran = subprocess.run([sys.executable, '-I', RUNS, 'plan', work, '--rounds=10', '--parts=3', '--costs=' + os.path.join(work, 'costs.json'), *only], capture_output=True, text=True) \
+                if case != 'no-tree' else subprocess.run([sys.executable, '-I', RUNS, 'plan', work], capture_output=True, text=True)
+            if case != 'no-tree' and ran.returncode == 0:
                 planned = json.loads(ran.stdout)
                 rounds = {}
                 for part in planned['parts']:
@@ -88,7 +91,7 @@ def main(arguments):
                             rounds.setdefault(suite, []).append(int(runs))
                 print('rounds by part: ' + ', '.join(f'{suite} {"+".join(map(str, runs))}' for suite, runs in sorted(rounds.items())))
                 print('faults: ' + ', '.join(planned['faults']) + '; left: ' + ', '.join(item['what'] for item in planned['left']))
-            print(ran.stdout[-400:] if case != 'plan' else '', ran.stderr, sep='', end='')
+            print(ran.stdout[-400:] if ran.returncode != 0 else '', ran.stderr, sep='', end='')
             return ran.returncode
         plan, parts, statuses = json.loads(json.dumps(PLAN)), json.loads(json.dumps(PASSED)), {}
         if case == 'part-missing':
