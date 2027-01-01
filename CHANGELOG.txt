@@ -1514,3 +1514,12 @@ T-PURPLE-013 is calibrated on GitHub. LEAD-0002 is canon's chat that was BUILD-0
 -TOOLS/cell/runs.py: a fault whose suite the runner leaves out is left, as E41 & E10 asked.
 -REGISTERS/MODELS.md: BUILD-0001 is retired into LEAD-0002. Canon's Builder is a new chair, once seated.
 -WO-0027: LEAD-0002's seat, & E21 missed on a host at UTC too.
+
+--------------------
+COMMIT 01/01/2027
+Two records from what HRProtect left to canon, which canon's Lead found no record held.
+
+-NCR-0108, Major: the ClamAV pipeline calls a file infected where its sandbox could not be built. HRProtect left it to canon at its v1.0.0.
+-NCR-0109, Minor: six more things HRProtect saw in the Engine & left to canon, which no record held.
+-WO-0027: each is the Owner's to add to bite 1.
+-NCR-0092: `sudo -i` keeps SUDO_UID, so its containment now names `sudo su -`.
