@@ -1529,3 +1529,9 @@ COMMIT 01/01/2027
 Canon's Builder, BUILD-0008, on Opus 5.6, for the Owner to seat by merging its row.
 
 -REGISTERS/MODELS.md: BUILD-0008's row. Its prompt is in Town_Archive, with the Quality Manager's answers to canon's Lead.
+
+--------------------
+COMMIT 01/01/2027
+What canon v5.2.2 adds, by the Owner's word of 12:31 AM.
+
+-WO-0027: the nine's items 1, 4, 7 & 9, the Lead's two more of item 12's kind, & NCR-0108. Item 3 at bite 2.
