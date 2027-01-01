@@ -1488,3 +1488,12 @@ NCR-0107: the test cell keeps every image, & our sessions can use them. T-PURPLE
 -New TOOLS/cell/relink.py & tests/relink_tests.py: eight negative tests. 170 in all.
 -Town_Archive ce0c3f9: the workflow makes room, & never keeps a part cut short.
 -The Owner confirmed at 4:45 PM EST that the images are ours, so their links are kept.
+
+--------------------
+COMMIT 12/31/2026
+WO-0027: canon's one order, for v5.2.2, & its Lead, LEAD-0002.
+
+-New WORK_ORDERS/WO-0027_CANON_V522.md: bite 1 now, HRProtect v1.0.1's & HRConvert2 v4.5.0's Engine & canon's own, NCR-0081 first. Bite 2, HRConvert2 v4.5.1's Engine, once it is released.
+-WO-0008, WO-0016, WO-0020 & WO-0021 are DONE, in v5.2.1. WO-0004, WO-0005 & WO-0024 are CLOSED into WO-0027.
+-REGISTERS/MODELS.md: LEAD-0002, canon's Lead.
+-NCR-0080: WO-0024 had no item 11, so WO-0027 takes it.

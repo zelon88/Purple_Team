@@ -1,7 +1,7 @@
 # WO-0008 One expiry rule & one clock for approvals
 
 **ID:** WO-0008
-**Status:** READY
+**Status:** DONE
 **For:** Canon
 **Size:** Small to Medium
 **Answers:** NCR-0016 items 1 & 4, NCR-0017, MN-0003
@@ -39,3 +39,5 @@ PyMeshLab's condition says *Approved through 01/01/2027 only. It is not renewed 
 2026-12-21, recorded by the Quality Manager. Best built with NCR-0012, which is in the same tool: [WO-0016](WO-0016_CANON_TAKES_THE_FALLBACK.md) item 2.
 
 2026-12-23, recorded by the Quality Manager. It is in [WO-0021](WO-0021_CANON_NEXT.md), bite 1.
+
+2026-12-31, recorded by the Quality Manager. **Done,** in canon v5.2.1, released on 12/26, as WO-0021's bite 1. v5.2.1's status notes list it.

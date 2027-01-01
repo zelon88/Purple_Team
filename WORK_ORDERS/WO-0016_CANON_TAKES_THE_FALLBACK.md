@@ -1,7 +1,7 @@
 # WO-0016 Canon takes the fallback, & approvals get one rule & one clock
 
 **ID:** WO-0016
-**Status:** READY
+**Status:** DONE
 **For:** Canon
 **Size:** Medium: one core & one suite taken, one tool & one function of the kernel mended
 **Waits for:** [WO-0015](WO-0015_PIPELINE_FALLBACK.md), for item 1, & HRConvert2 v4.4.9 & HRProprietary v5.1.7, both public, for item 5. The rest waits for nothing.
@@ -35,3 +35,5 @@ The fallback comes to canon already proven on real files in HRConvert2. The rest
 Canon has shipped each item, & its Inspector saw the tests above. WO-0008 is DONE, & canon's part of NCR-0012, NCR-0016 items 1 & 4 & NCR-0017 is met.
 
 2026-12-23, recorded by the Quality Manager. **Folded into [WO-0021](WO-0021_CANON_NEXT.md),** canon's next version: item 1 is its bite 3, item 2 its bite 1, item 3 its bite 4 & item 5 its bite 3. Item 4 is done: v5.1.7 has Blender & Preview.
+
+2026-12-31, recorded by the Quality Manager. **Done,** in canon v5.2.1, released on 12/26, as WO-0021's bites 1, 3 & 4, & item 4 in v5.1.7. v5.2.1's status notes list it.

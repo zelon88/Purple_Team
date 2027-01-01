@@ -1,7 +1,7 @@
 # WO-0004 Replace Genisoimage & Syslinux Utils with xorriso
 
 **ID:** WO-0004
-**Status:** READY
+**Status:** CLOSED
 **For:** Canon (the HRProprietary chat), with the dependency approval chat for the new approval
 **Size:** Medium
 **Answers:** NCR-0016 item 9, MN-0003
@@ -26,3 +26,5 @@ Genisoimage & Syslinux Utils write the Archive pipeline's ISO images. Their 2027
 ## Done means
 
 No pipeline runs Genisoimage or Syslinux Utils, xorriso is approved, & both old records are marked retired.
+
+2026-12-31, recorded by the Quality Manager. **Closed into [WO-0027](WO-0027_CANON_V522.md),** canon's one order, by the Owner's word of 11:11 PM EST. It is item 8 of WO-0027's *The Owner's to add, or leave*, & waits for a dependency approval, as before.
