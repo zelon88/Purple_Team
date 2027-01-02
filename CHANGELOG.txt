@@ -1578,3 +1578,10 @@ COMMIT 01/01/2027
 WO-0029: HRConvert2 v4.5.2, a security update, ahead of everything else.
 
 -WO-0029, READY: its scope is private until it ships, SOP-002, & written in full the day it does. The Owner's yes of 10:37 PM EST.
+
+--------------------
+COMMIT 01/01/2027
+MN-0034: the Owner talks with the Lead & the Quality Manager, & a Builder builds what it is given.
+
+-MN-0034, for the Owner's written yes: a Builder & a Tester ask the Owner nothing & write to their Lead; a Builder does not check again what it was given; the freeze goes through the Lead; a finding is proved once. The Owner's word of 11:19 PM EST.
+-SOP-009, SOP-004 & AGENTS.md: the lines that had a Builder ask the Owner.

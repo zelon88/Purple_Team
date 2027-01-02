@@ -53,7 +53,7 @@ This ties the pace of building to the pace of inspection. Quota still decides ho
 A version goes through these steps in this order:
 
 1. **Build.** Make the change, on the version number the order gives. Run only what shows the build works: the checkers, & the one suite for the part you changed. Deliver it as a partial.
-2. **Stop & ask for the freeze.** Before the full suite, before planted faults, & before the three release documents are finished. Say what was built & what is not done, in a few lines, & ask: *"Freeze vX.Y.Z as it stands?"*
+2. **Stop & ask for the freeze.** Before the full suite, before planted faults, & before the three release documents are finished. Say what was built & what is not done, in a few lines, & ask: *"Freeze vX.Y.Z as it stands?"* On a product with a team, the Builder says so in its status notes, & its Lead asks the Owner, [SOP-009](SOP-009_PRODUCT_TEAMS.md).
 3. **The Owner reviews.** He may change the functionality now, while a change is cheap. Each change is built & delivered as another partial, & the team stops & asks again.
 4. **The freeze is one sentence from the Owner**, such as *"freeze v5.1.5 as it stands"*. The status notes record it, word for word, with the date & time.
 5. **Then finalize:** see that every stamp is right, run the full suite, plant the faults, & finish the three release documents. A stamp the freeze changes is changed before anything is tested. **On a product with a team,** the Builder sees to the stamps & the documents, & a Tester runs the full suite & plants the faults, [SOP-009](SOP-009_PRODUCT_TEAMS.md).
