@@ -3,7 +3,7 @@
 **Product:** HRProprietary, the canon Engine kit
 **Repository:** https://github.com/zelon88/HRProprietary
 **Owning chat:** Canon, the HRProprietary chat
-**Last updated:** 2026-12-29, by the Quality Manager, with the own faults [REL-HRConvert2-v4.5.0](../../RECORDS/RELEASES/REL-HRConvert2-v4.5.0.md) planted in 001 & 004. Before that 2026-12-26, by the Quality Manager, at v5.2.1's push, with the calibrations of the 42 copies v5.2.1 changes or adds, from REL-HRProprietary-v5.2.1. Before that 2026-12-25, by the Canon chat, with v5.2.1's delivery. Before that 2026-12-23, by the Quality Manager, at v5.1.7's push. Before that 2026-12-22, by the Inspector for [REL-HRProprietary-v5.1.7](../../RECORDS/RELEASES/REL-HRProprietary-v5.1.7.md), on its re-inspection, with the calibrations of the 22 copies v5.1.7's corrected delivery changes or adds. Before that the same day, by the Canon chat, with that delivery. Before that the same day, by the Inspector for [REL-HRProprietary-v5.1.7](../../RECORDS/RELEASES/REL-HRProprietary-v5.1.7.md), with the calibrations of the 21 copies v5.1.7's delivery changes or adds. Before that 2026-12-21, by the Canon chat, with v5.1.7's delivery. Before that the same day, by the Quality Manager, at v5.1.6's push. Before that the same day, by the Inspector for [REL-HRProprietary-v5.1.6](../../RECORDS/RELEASES/REL-HRProprietary-v5.1.6.md), with the calibrations of T-HRPROPRIETARY-019's v5.1.6 copy, 030 & 031, & by the Canon chat, with v5.1.6's delivery, & 2026-12-18, by the Quality Manager, at v5.1.5's push, & its expiries by MN-0006 the same day
+**Last updated:** 2027-01-01, by the Quality Manager, with *The smoke set*, as canon's Lead chose it for v5.2.2. Before that 2026-12-29, by the Quality Manager, with the own faults [REL-HRConvert2-v4.5.0](../../RECORDS/RELEASES/REL-HRConvert2-v4.5.0.md) planted in 001 & 004. Before that 2026-12-26, by the Quality Manager, at v5.2.1's push, with the calibrations of the 42 copies v5.2.1 changes or adds, from REL-HRProprietary-v5.2.1. Before that 2026-12-25, by the Canon chat, with v5.2.1's delivery. Before that 2026-12-23, by the Quality Manager, at v5.1.7's push. Before that 2026-12-22, by the Inspector for [REL-HRProprietary-v5.1.7](../../RECORDS/RELEASES/REL-HRProprietary-v5.1.7.md), on its re-inspection, with the calibrations of the 22 copies v5.1.7's corrected delivery changes or adds. Before that the same day, by the Canon chat, with that delivery. Before that the same day, by the Inspector for [REL-HRProprietary-v5.1.7](../../RECORDS/RELEASES/REL-HRProprietary-v5.1.7.md), with the calibrations of the 21 copies v5.1.7's delivery changes or adds. Before that 2026-12-21, by the Canon chat, with v5.1.7's delivery. Before that the same day, by the Quality Manager, at v5.1.6's push. Before that the same day, by the Inspector for [REL-HRProprietary-v5.1.6](../../RECORDS/RELEASES/REL-HRProprietary-v5.1.6.md), with the calibrations of T-HRPROPRIETARY-019's v5.1.6 copy, 030 & 031, & by the Canon chat, with v5.1.6's delivery, & 2026-12-18, by the Quality Manager, at v5.1.5's push, & its expiries by MN-0006 the same day
 
 Registered under [SOP-007](../../SOP/SOP-007_TEST_AND_TOOL_REGISTRATION.md). Every entry was first held at commit `5c3eb017bbd68326851e852eef17d58e34956db6`, the merge of canon v5.1.4, & each push since has moved them, as below. Each tool's file at the commit its entry names is byte for byte the copy calibrated. Canon's v5.1.2, v5.1.3 & v5.1.4 were pushed on 2026-12-10, as `eaf8d29`, `85e2236` & `5c3eb01`.
 
@@ -106,6 +106,28 @@ No "Can fail" line below is a calibration. Each names a fault the Canon chat pla
 | T-HRPROPRIETARY-055 | `Documentation/Build/Tests/test_container-cli.php` | Suite | CALIBRATED, v5.2.1's, new in it | |
 
 The checkers run from the root of an application assembled from the kit by `assemble-example.sh`, or of an installation. A release runs them inside `contained.sh`, as written below. Counts are this commit's, from a full run on 2026-12-09.
+
+## The smoke set
+
+[SOP-009](../../SOP/SOP-009_PRODUCT_TEAMS.md) *The catalog*. It runs on every candidate, beside what failed on the candidate before it & what covers what changed. Canon's Lead, LEAD-0002, chose it on 2027-01-01, in v5.2.2's requirements, at about five minutes. It first runs on v5.2.2's candidate 4, inside that candidate's whole suite
+
+| Tool | Entry | What it covers |
+| :--- | :--- | :--- |
+| The five gates, from the Example's assembly | T-HRPROPRIETARY-001 to 005 | The code's shape & pins, the documents, every message, the approvals |
+| test_kernel | T-HRPROPRIETARY-014 | The kernel |
+| test_checkers | T-HRPROPRIETARY-047 | The checkers |
+| test_config | T-HRPROPRIETARY-046 | The configuration utility |
+| test_session_files & test_folders | T-HRPROPRIETARY-040 & 036 | What each pipeline reads & writes in a session, & its folders |
+| test_sandbox_root & test_limits | T-HRPROPRIETARY-031 & 029 | How a command is sandboxed & limited |
+| test_outputs & test_pipeline_output | T-HRPROPRIETARY-039 & 034 | What a tool leaves, & what is taken from it |
+| test_fallback | T-HRPROPRIETARY-048 | The next pipeline's try |
+| test_sessions | T-HRPROPRIETARY-054 | Sessions, tokens & time zones |
+| test_quarantine | T-HRPROPRIETARY-018 | The Quarantine pipeline |
+| test_approvals | T-HRPROPRIETARY-022 | Approvals |
+| test_starter, from the Starter's assembly | T-HRPROPRIETARY-019 | The Starter's acceptance |
+| test_dyno & test_dyno_engine, from HRDyno's | T-HRPROPRIETARY-041 & 042 | HRDyno |
+
+A version's new tests join it once they are registered. v5.2.2 adds test_clamav, test_messages & test_requests, which are registered before its final is inspected.
 
 ## T-HRPROPRIETARY-001 `engine-check.py`, was `hrconvert2-check.py`
 
